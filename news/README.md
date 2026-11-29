@@ -1,6 +1,6 @@
 # Regulation Desk
 
-Edition of 2026-11-28: the stories of the last 14 days, most important first. Every story links to its official source. Drafts are not law. New since the edition of 2026-11-27: marked *new*.
+Edition of 2026-11-29: the stories of the last 14 days, most important first. Every story links to its official source. Drafts are not law. New since the edition of 2026-11-28: marked *new*.
 
 - 2026-11-25 · Legislation · Quantum Act: [Commission proposal: Quantum Act](../acts/quantum-act.html). Quantum Act (COM(2026) 965).
 - 2026-11-25 · Legislation · Cybersecurity Act 2: [Cybersecurity Act 2 · Council Presidency: third compromise text on Title IV (Security of ICT Supply Chains)](../procedures/csa2.html). Presidency compromise text: the Presidency's proposal, not the Council's position.
@@ -38,7 +38,6 @@ Edition of 2026-11-28: the stories of the last 14 days, most important first. Ev
 - 2026-11-20 · Standards · Machinery Regulation: [Machinery Regulation: new status for standard EN 50742:2026](../acts/machinery-regulation.html). Safety of machinery - Protection against corruption. The standard is in the Commission's assessment (step 7 of 8: HAS process).
 - 2026-11-23 · Documents · Cloud and AI Development Act: [Council releases 1 Cloud and AI Development Act document](../procedures/cloud-ai-development-act.html). 1 note: Cloud and AI Development Act: Presentation. Listed as not public since 1 Oct 2026; now public in the register.
 - 2026-11-27 · Committees · Artificial Intelligence Act: [Agenda published: Tenth meeting of the European Artificial Intelligence Board (2026-11-18)](../acts/ai-act.html#committees). European Artificial Intelligence Board.
-- 2026-11-14 · Analysis · Site: [Where ENISA consults: ten channels, two feeds, and drafts that are announced elsewhere](articles/enisa-consultations.html). ENISA does not publish more than it did in 2023, but in more places and by more rules. Its certification work consults in an orderly way on its own website. Its guidance for manufacturers under the Cyber Resilience Act was put out for comment in 2026 as PDF files on its server, mostly without a news item on its site, and became known through LinkedIn and community mailing lists. The Cybersecurity Act 2 would make such guidance a standing task of ENISA, so far without a duty to consult on it.
 - 2026-11-24 · Legislation · Digital Networks Act: [Digital Networks Act: Progress report](../procedures/dna.html). Council.
 - 2026-11-16 · Legislation · Cloud and AI Development Act: [Cloud and AI Development Act · Council Presidency: compromise text (Part 2)](../procedures/cloud-ai-development-act.html). Presidency compromise text: the Presidency's proposal, not the Council's position.
 - 2026-11-20 · Documents · Public Procurement Act: [Council releases 2 Public Procurement Act documents](../procedures/public-procurement-act.html). 2 notes: Public Procurement Act: Proposal for a Regulation of the European Parliament and of the …; Public Procurement Act: Proposal for a Regulation of the European Parliament and of the … Listed as not public since 2 Nov 2026; now public in the register.
