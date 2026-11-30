@@ -1,6 +1,6 @@
 {
- "edition": "2026-11-29",
- "previous": "2026-11-28",
+ "edition": "2026-11-30",
+ "previous": "2026-11-29",
  "stories": [
   {
    "id": "quantum-act/proposal",
@@ -36,7 +36,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 107,
+   "score": 105,
    "crumbs": {
     "en": [
      "Quantum Act",
@@ -79,7 +79,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 62,
+   "score": 60,
    "not_public": true,
    "crumbs": {
     "en": [
@@ -128,7 +128,7 @@
     }
    ],
    "brief": null,
-   "score": 62,
+   "score": 60,
    "crumbs": {
     "en": [
      "EU Space Act",
@@ -177,7 +177,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 55,
+   "score": 53,
    "crumbs": {
     "en": [
      "Artificial Intelligence Act",
@@ -222,7 +222,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 55,
+   "score": 53,
    "crumbs": {
     "en": [
      "NIS 2 Directive",
@@ -243,9 +243,9 @@
    "act": "red",
    "kicker": "Radio Equipment Directive",
    "kicker_de": "Funkanlagenrichtlinie",
-   "headline": "Radio Equipment Directive: 2 standards a step further this week",
+   "headline": "Radio Equipment Directive: 2 standards a step further in week 48",
    "deck": "2 adopted, 2 in the public enquiry on the draft, 6 in drafting. Standardisation request M/536.",
-   "headline_de": "Funkanlagenrichtlinie: 2 Normen diese Woche einen Schritt weiter",
+   "headline_de": "Funkanlagenrichtlinie: 2 Normen in KW 48 einen Schritt weiter",
    "deck_de": "2 angenommen, 2 in der Umfrage zum Entwurf, 6 in der Ausarbeitung. Normungsauftrag M/536.",
    "facts": [
     "M/536"
@@ -314,7 +314,7 @@
     "en": "A step further: EN 301 442 to Voting prEN; EN 302 054 to Voting prEN; 2 only changed status within their step (Drafting prEN); 8 without an earlier status on record (EN 302 858, EN 300 422-1, EN 302 977 …).",
     "de": "Einen Schritt weiter: EN 301 442 auf Umfrage prEN; EN 302 054 auf Umfrage prEN; 2 nur mit neuem Status im selben Schritt (Entwurf prEN); 8 ohne früheren Stand in den Daten (EN 302 858, EN 300 422-1, EN 302 977 …)."
    },
-   "score": 53,
+   "score": 51,
    "tree": {
     "": {
      "ETSI": {
@@ -576,7 +576,7 @@
     }
    ],
    "brief": null,
-   "score": 52,
+   "score": 50,
    "not_public": true,
    "crumbs": {
     "en": [
@@ -621,7 +621,7 @@
     "de": "Like the rapporteur's draft report, it removes the proposal's own cybersecurity regime for space operators (risk management, incident reporting and the resilience annex) and instead extends the space sector of the NIS 2 Directive to all space activities, space services and Union-owned assets, with transposition 24 months after entry into force; unlike the draft, it keeps the link to NIS 2 as a without-prejudice clause and drops the reduced duty to report incidents. It also cuts the authorisation deadline to six months with tacit approval where national law allows (not for launch services), adds a security and defence filter for authorisations, exempts SMEs and research institutions from the environmental footprint rules and deletes the Union Space Label; none of the tracked concepts is touched.",
     "lang": "en"
    },
-   "score": 52,
+   "score": 50,
    "deck_lang": "en",
    "crumbs": {
     "en": [
@@ -661,7 +661,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 50,
+   "score": 48,
    "crumbs": {
     "en": [
      "Analysis"
@@ -713,7 +713,7 @@
     }
    ],
    "brief": null,
-   "score": 48,
+   "score": 46,
    "crumbs": {
     "en": [
      "Cybersecurity Act 2",
@@ -764,7 +764,7 @@
     "en": "The procedure reached a new step: Trilogues can start (before: Referral to EP committee).",
     "de": "Das Verfahren hat einen neuen Schritt erreicht: Beginn der Trilogverhandlungen (zuvor: Überweisung an den Ausschuss des Parlaments)."
    },
-   "score": 48,
+   "score": 46,
    "ladder": {
     "place": {
      "en": [
@@ -815,7 +815,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 47,
+   "score": 45,
    "crumbs": {
     "en": [
      "Quantum Act",
@@ -858,7 +858,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 45,
+   "score": 43,
    "not_public": true,
    "crumbs": {
     "en": [
@@ -908,7 +908,7 @@
     "en": "The forecast now starts from the next step.",
     "de": "Die Prognose geht jetzt vom nächsten Schritt aus."
    },
-   "score": 45,
+   "score": 43,
    "ladder": {
     "place": {
      "en": [
@@ -942,9 +942,9 @@
    "kicker": "Omnibus IV – Digitalisation and common specifications (Directive)",
    "kicker_de": "Omnibus IV – Digitalisation and common specifications (Directive)",
    "headline": "Omnibus IV – Digitalisation and common specifications (Directive): EP position at first reading (Art. 294(3) TFEU)",
-   "deck": "European Parliament.",
+   "deck": "Position of the European Parliament adopted at first reading on 24 November 2026 on the Omnibus IV Directive on digitalisation and common specifications (COM(2025) 503), on the basis of the provisional agreement approved by its IMCO committee and the Council's undertaking of 26 June 2026 to approve it; it is not yet law, as the Council still has to approve it.",
    "headline_de": "Omnibus IV – Digitalisation and common specifications (Directive): neuer Schritt im Verfahren",
-   "deck_de": "Europäisches Parlament (im Original): EP position at first reading (Art. 294(3) TFEU)",
+   "deck_de": "Position of the European Parliament adopted at first reading on 24 November 2026 on the Omnibus IV Directive on digitalisation and common specifications (COM(2025) 503), on the basis of the provisional agreement approved by its IMCO committee and the Council's undertaking of 26 June 2026 to approve it; it is not yet law, as the Council still has to approve it.",
    "facts": [],
    "facts_de": [],
    "links": [
@@ -958,8 +958,14 @@
     ]
    ],
    "items": [],
-   "brief": null,
-   "score": 45,
+   "brief": {
+    "status": "summary",
+    "en": "Against the agreed text of June 2026 it brings legal-linguistic revision rather than new policy: recitals renumbered 1 to 28, reference errors corrected, three unused or duplicated committee-procedure paragraphs removed, and the last-resort route for common specifications dated from 24 to 72 months after entry into force. Two changes go further: the digital product passport paragraphs no longer say the information is provided \"only\" there, and the transitional provision for products already on the market runs to 30 instead of 24 months after entry into force. As in the agreement, the EU declaration of conformity becomes electronic-only in thirteen product directives, and eleven of them allow electronic instructions with paper on request up to 24 months after purchase.",
+    "de": "Against the agreed text of June 2026 it brings legal-linguistic revision rather than new policy: recitals renumbered 1 to 28, reference errors corrected, three unused or duplicated committee-procedure paragraphs removed, and the last-resort route for common specifications dated from 24 to 72 months after entry into force. Two changes go further: the digital product passport paragraphs no longer say the information is provided \"only\" there, and the transitional provision for products already on the market runs to 30 instead of 24 months after entry into force. As in the agreement, the EU declaration of conformity becomes electronic-only in thirteen product directives, and eleven of them allow electronic instructions with paper on request up to 24 months after purchase.",
+    "lang": "en"
+   },
+   "score": 43,
+   "deck_lang": "en",
    "crumbs": {
     "en": [
      "Omnibus IV – Digitalisation and common specifications (Directive)",
@@ -1008,7 +1014,7 @@
     "en": "The forecast now starts from the next step.",
     "de": "Die Prognose geht jetzt vom nächsten Schritt aus."
    },
-   "score": 45,
+   "score": 43,
    "ladder": {
     "place": {
      "en": [
@@ -1059,7 +1065,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 45,
+   "score": 43,
    "crumbs": {
     "en": [
      "Omnibus IV – Digitalisation and common specifications (Regulation)",
@@ -1102,7 +1108,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 43,
+   "score": 41,
    "not_public": true,
    "crumbs": {
     "en": [
@@ -1124,9 +1130,9 @@
    "act": "ai-act",
    "kicker": "Artificial Intelligence Act",
    "kicker_de": "KI-VO",
-   "headline": "Artificial Intelligence Act: 1 standard a step further this week",
+   "headline": "Artificial Intelligence Act: 1 standard a step further in week 48",
    "deck": "1 in drafting of the final text. Standardisation request M/613.",
-   "headline_de": "KI-VO: 1 Norm diese Woche einen Schritt weiter",
+   "headline_de": "KI-VO: 1 Norm in KW 48 einen Schritt weiter",
    "deck_de": "1 in der Ausarbeitung des Endtexts. Normungsauftrag M/613.",
    "facts": [
     "M/613",
@@ -1157,7 +1163,7 @@
     "en": "A step further: prEN ISO/IEC 23282 to Drafting EN; 1 without an earlier status on record (FprEN ISO/IEC 24970).",
     "de": "Einen Schritt weiter: prEN ISO/IEC 23282 auf Entwurf EN; 1 ohne früheren Stand in den Daten (FprEN ISO/IEC 24970)."
    },
-   "score": 42,
+   "score": 40,
    "tree": {
     "": {
      "CEN-CENELEC": {
@@ -1250,7 +1256,7 @@
     }
    ],
    "brief": null,
-   "score": 41,
+   "score": 39,
    "crumbs": {
     "en": [
      "Simplification of the medical devices rules",
@@ -1298,7 +1304,7 @@
     "en": "The procedures did not move: the method of the forecast changed, and with it the median of publication of each act listed.",
     "de": "Nicht die Verfahren haben sich bewegt, sondern die Methode der Prognose, und mit ihr der Median der Veröffentlichung jedes genannten Rechtsakts."
    },
-   "score": 40,
+   "score": 38,
    "ladder": {
     "place": {
      "en": [
@@ -1329,9 +1335,9 @@
    "act": "cra",
    "kicker": "Cyber Resilience Act",
    "kicker_de": "CRA",
-   "headline": "Cyber Resilience Act: 17 ETSI standards with a new status this week",
+   "headline": "Cyber Resilience Act: 17 ETSI standards with a new status in week 48",
    "deck": "2 in the public enquiry on the draft. Standardisation request M/606.",
-   "headline_de": "CRA: 17 ETSI-Normen mit neuem Status diese Woche",
+   "headline_de": "CRA: 17 ETSI-Normen mit neuem Status in KW 48",
    "deck_de": "2 in der Umfrage zum Entwurf. Normungsauftrag M/606.",
    "facts": [
     "M/606",
@@ -1418,7 +1424,7 @@
     }
    ],
    "brief": null,
-   "score": 40,
+   "score": 38,
    "tree": {
     "vertical": {
      "ETSI": {
@@ -1725,7 +1731,7 @@
     }
    ],
    "brief": null,
-   "score": 39,
+   "score": 37,
    "crumbs": {
     "en": [
      "Cloud and AI Development Act",
@@ -1779,7 +1785,7 @@
     }
    ],
    "brief": null,
-   "score": 39,
+   "score": 37,
    "crumbs": {
     "en": [
      "Public Procurement Act",
@@ -1824,7 +1830,7 @@
     }
    ],
    "brief": null,
-   "score": 39,
+   "score": 37,
    "crumbs": {
     "en": [
      "EU Space Act",
@@ -1883,7 +1889,7 @@
     "de": "ST 13886/26 REV 1: ST 13886/26 REV 1 of 5 October 2026 is a revised note of the General Secretariat of the Council to the Permanent Representatives Committee with the Presidency's proposed mandate for negotiations with the European Parliament on the Digital Omnibus; it was put to Coreper for agreement and is neither the Council's position nor law. ST 13886/26: ST 13886/26 of 2 October 2026 is a note of the General Secretariat of the Council to the Permanent Representatives Committee with the Presidency's proposed mandate for negotiations with the European Parliament on the Digital Omnibus; it was put to Coreper for agreement and is neither the Council's position nor law.",
     "lang": "en"
    },
-   "score": 38,
+   "score": 36,
    "crumbs": {
     "en": [
      "Digital Omnibus",
@@ -1931,7 +1937,7 @@
     "de": "On data centres it would make the designation of acceleration zones optional and add an impact analysis, grid, water and local benefit requirements, anti-speculation rules for grid reservations and a time-limited priority for Union operators not controlled from third countries. On the cloud sovereignty framework it would add a list of public sector activities assigned to each assurance level (new Annex IIa), a Commission methodology with powers to warn, suspend and take over national recognition, auditors approved by national authorities and limits on delegated acts amending the criteria, while easing some criteria, such as processing of telemetry and operational metadata outside the Union for cybersecurity purposes at levels 1 to 3. It would oblige private entities in the sectors of Annex I to the NIS-2 Directive to assess their cloud workloads and, after a transition, to use recognised services for critical ones, and it raises the procurement target for innovative SMEs from 25 % to 35 %.",
     "lang": "en"
    },
-   "score": 36,
+   "score": 34,
    "deck_lang": "en",
    "crumbs": {
     "en": [
@@ -1976,8 +1982,13 @@
      "url": "https://data.consilium.europa.eu/doc/document/ST-14918-2026-INIT/en/pdf"
     }
    ],
-   "brief": null,
-   "score": 35,
+   "brief": {
+    "status": "summary",
+    "en": "ST 14918/26: First, partial compromise text of the Irish Presidency of 30 October 2026 on the proposed Cloud and AI Development Act, covering only the autonomy part (Articles 16 to 44, Annexes II and III and related recitals), for the Council working party of 10 November 2026; it is the Presidency's draft, not a Council position, and can still change.",
+    "de": "ST 14918/26: First, partial compromise text of the Irish Presidency of 30 October 2026 on the proposed Cloud and AI Development Act, covering only the autonomy part (Articles 16 to 44, Annexes II and III and related recitals), for the Council working party of 10 November 2026; it is the Presidency's draft, not a Council position, and can still change.",
+    "lang": "en"
+   },
+   "score": 33,
    "crumbs": {
     "en": [
      "Cloud and AI Development Act",
@@ -2031,7 +2042,7 @@
     }
    ],
    "brief": null,
-   "score": 35,
+   "score": 33,
    "crumbs": {
     "en": [
      "Simplification of the medical devices rules",
@@ -2076,7 +2087,7 @@
     }
    ],
    "brief": null,
-   "score": 35,
+   "score": 33,
    "crumbs": {
     "en": [
      "Public Procurement Act",
@@ -2126,7 +2137,7 @@
     "de": "WK 15043/26: Working document WK 15043/26 of 1 October 2026, in which the General Secretariat of the Council compiles for the Antici Group (Simplification) the written comments of 19 Member States on the Presidency's revised compromise text ST 13112/26 on the Digital Omnibus, after the group's meeting of 25 September 2026; it records national views, is neither a Presidency compromise nor a Council position, and changes no text.",
     "lang": "en"
    },
-   "score": 34,
+   "score": 32,
    "crumbs": {
     "en": [
      "Digital Omnibus",
@@ -2148,9 +2159,9 @@
    "kicker": "Cloud and AI Development Act",
    "kicker_de": "CADA",
    "headline": "Cloud and AI Development Act: Progress report",
-   "deck": "Council.",
+   "deck": "Progress report on the proposed Cloud and AI Development Act, sent by the General Secretariat of the Council to the Council on 26 November 2026 for the Council to take note of the progress made; it records the Irish Presidency's work in the working party, is not a Council position and contains no legal text.",
    "headline_de": "CADA: neuer Schritt im Verfahren",
-   "deck_de": "Rat (im Original): Progress report",
+   "deck_de": "Progress report on the proposed Cloud and AI Development Act, sent by the General Secretariat of the Council to the Council on 26 November 2026 for the Council to take note of the progress made; it records the Irish Presidency's work in the working party, is not a Council position and contains no legal text.",
    "facts": [],
    "facts_de": [],
    "links": [
@@ -2164,8 +2175,14 @@
     ]
    ],
    "items": [],
-   "brief": null,
-   "score": 34,
+   "brief": {
+    "status": "summary",
+    "en": "Against the Presidency's report of 13 November 2026 it adds that the second part of the first compromise text, on research and deployment, data centre capacities and the general and final provisions, was presented and discussed in the working party on 24 November 2026, which completes the first Presidency compromise text on the whole proposal; its account of the changes made is otherwise the same. New is the list of issues the Presidency sees on that second part, among them a possible national security and defence exemption in the subject matter, how the Centres for AI relate to the existing European digital innovation hubs, the Commission's power to amend the grand challenges by delegated act, a stronger focus on resilience and cybersecurity, the obligation to establish national cloud and AI strategies, whether data centre acceleration zones could be optional, and the phased dates of application; it does not touch the tracked concepts.",
+    "de": "Against the Presidency's report of 13 November 2026 it adds that the second part of the first compromise text, on research and deployment, data centre capacities and the general and final provisions, was presented and discussed in the working party on 24 November 2026, which completes the first Presidency compromise text on the whole proposal; its account of the changes made is otherwise the same. New is the list of issues the Presidency sees on that second part, among them a possible national security and defence exemption in the subject matter, how the Centres for AI relate to the existing European digital innovation hubs, the Commission's power to amend the grand challenges by delegated act, a stronger focus on resilience and cybersecurity, the obligation to establish national cloud and AI strategies, whether data centre acceleration zones could be optional, and the phased dates of application; it does not touch the tracked concepts.",
+    "lang": "en"
+   },
+   "score": 32,
+   "deck_lang": "en",
    "crumbs": {
     "en": [
      "Cloud and AI Development Act",
@@ -2219,7 +2236,7 @@
     }
    ],
    "brief": null,
-   "score": 33,
+   "score": 31,
    "tree": {
     "vulnerability": {
      "CEN-CENELEC": {
@@ -2329,7 +2346,7 @@
     }
    ],
    "brief": null,
-   "score": 33,
+   "score": 31,
    "tree": {
     "": {
      "CEN-CENELEC": {
@@ -2404,7 +2421,7 @@
     }
    ],
    "brief": null,
-   "score": 33,
+   "score": 31,
    "crumbs": {
     "en": [
      "Cloud and AI Development Act",
@@ -2439,7 +2456,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 31,
+   "score": 29,
    "crumbs": {
     "en": [
      "Artificial Intelligence Act",
@@ -2461,9 +2478,9 @@
    "kicker": "Digital Networks Act",
    "kicker_de": "DNA",
    "headline": "Digital Networks Act: Progress report",
-   "deck": "Council.",
+   "deck": "Note of the General Secretariat of the Council of 24 November 2026 to the Council with the progress report on the Digital Networks Act proposal, which the Council is invited to take note of; it changes no provision and is not a Council position.",
    "headline_de": "DNA: neuer Schritt im Verfahren",
-   "deck_de": "Rat (im Original): Progress report",
+   "deck_de": "Note of the General Secretariat of the Council of 24 November 2026 to the Council with the progress report on the Digital Networks Act proposal, which the Council is invited to take note of; it changes no provision and is not a Council position.",
    "facts": [],
    "facts_de": [],
    "links": [
@@ -2477,8 +2494,14 @@
     ]
    ],
    "items": [],
-   "brief": null,
-   "score": 30,
+   "brief": {
+    "status": "summary",
+    "en": "Its account of the discussions is the same as in the Presidency's report to the Permanent Representatives Committee of 13 November 2026 (ST 15128/26): the detailed examination of Parts I-III, VI and VIII and of the radio spectrum principles, satellite and numbering articles of Part IV, then of Part V and Part VII, the roadmap target for adoption in the fourth quarter of 2027, and the first, partial Presidency compromise text on Parts I-III and VI, including resilience rules meant to be consistent with NIS-2. Only the header, the conclusion, which names no Council meeting, the year added to several dates and a few typographical corrections differ. A second, partial compromise text on Part IV is still announced for December 2026, and the report still says nothing about the cybersecurity and supply chain security condition of the general authorisation or of the use of radio spectrum.",
+    "de": "Its account of the discussions is the same as in the Presidency's report to the Permanent Representatives Committee of 13 November 2026 (ST 15128/26): the detailed examination of Parts I-III, VI and VIII and of the radio spectrum principles, satellite and numbering articles of Part IV, then of Part V and Part VII, the roadmap target for adoption in the fourth quarter of 2027, and the first, partial Presidency compromise text on Parts I-III and VI, including resilience rules meant to be consistent with NIS-2. Only the header, the conclusion, which names no Council meeting, the year added to several dates and a few typographical corrections differ. A second, partial compromise text on Part IV is still announced for December 2026, and the report still says nothing about the cybersecurity and supply chain security condition of the general authorisation or of the use of radio spectrum.",
+    "lang": "en"
+   },
+   "score": 28,
+   "deck_lang": "en",
    "crumbs": {
     "en": [
      "Digital Networks Act",
@@ -2521,7 +2544,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 29,
+   "score": 27,
    "not_public": true,
    "crumbs": {
     "en": [
@@ -2576,7 +2599,7 @@
     }
    ],
    "brief": null,
-   "score": 27,
+   "score": 25,
    "crumbs": {
     "en": [
      "Public Procurement Act",
@@ -2644,7 +2667,7 @@
     "de": "WK 16104/26: Working document of the Presidency of 16 October 2026 (WK 16104/26): the clean version of the third Presidency compromise text on the Industrial Accelerator Act proposal, that is the text of ST 14387/26 of the same day with its changes applied and without marks; a Presidency draft, not law, which can still change.",
     "lang": "en"
    },
-   "score": 25,
+   "score": 23,
    "crumbs": {
     "en": [
      "Industrial Accelerator Act",
@@ -2689,7 +2712,7 @@
     }
    ],
    "brief": null,
-   "score": 25,
+   "score": 23,
    "crumbs": {
     "en": [
      "Public Procurement Act",
@@ -2739,7 +2762,7 @@
     "de": "ST 14387/26: Third Presidency compromise text of 16 October 2026 (ST 14387/26) on the Industrial Accelerator Act proposal, sent to delegations for the working party meetings of 26 and 27 October 2026 and marked against the second compromise text (ST 12236/26 REV 1); a Presidency draft, not law, which can still change.",
     "lang": "en"
    },
-   "score": 23,
+   "score": 21,
    "crumbs": {
     "en": [
      "Industrial Accelerator Act",
@@ -2819,7 +2842,7 @@
     "en": "5 only changed status within their step (Drafting prEN, Voting EN); 4 without an earlier status on record (EN 305 550-4, EN 305 550-9, EN 302 885 …).",
     "de": "5 nur mit neuem Status im selben Schritt (Abstimmung EN, Entwurf prEN); 4 ohne früheren Stand in den Daten (EN 305 550-4, EN 305 550-9, EN 302 885 …)."
    },
-   "score": 23,
+   "score": 21,
    "tree": {
     "": {
      "ETSI": {
@@ -3026,7 +3049,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 23,
+   "score": 21,
    "crumbs": {
     "en": [
      "Cybersecurity Act 2",
@@ -3038,64 +3061,6 @@
     ]
    },
    "added": "2026-11-26"
-  },
-  {
-   "id": "forecast/method/2026-W46",
-   "kind": "forecast-shift",
-   "desk": "Analysis",
-   "date": "2026-11-15",
-   "act": "site",
-   "kicker": "",
-   "kicker_de": "",
-   "headline": "Forecast method changed: 1 median moved by two months or more",
-   "deck": "After the change of 15 Nov 2026, up to 6 months; the earlier forecasts are kept in the archive.",
-   "headline_de": "Methode der Prognose geändert: 1 Median um zwei Monate oder mehr verschoben",
-   "deck_de": "Nach der Änderung vom 15. Nov. 2026 um bis zu 6 Monate; die früheren Prognosen bleiben im Archiv.",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Forecast",
-     "../forecast/index.html"
-    ],
-    [
-     "Earlier forecasts",
-     "../graphics-archive.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "EU Space Act: Jun 2028 → Dec 2027",
-     "url": "../forecast/space-act.html"
-    }
-   ],
-   "brief": {
-    "status": "rule",
-    "en": "The procedures did not move: the method of the forecast changed, and with it the median of publication of each act listed.",
-    "de": "Nicht die Verfahren haben sich bewegt, sondern die Methode der Prognose, und mit ihr der Median der Veröffentlichung jedes genannten Rechtsakts."
-   },
-   "score": 22,
-   "ladder": {
-    "place": {
-     "en": [
-      "Forecast"
-     ],
-     "de": [
-      "Prognose"
-     ]
-    }
-   },
-   "crumbs": {
-    "en": [
-     "Analysis",
-     "Forecast"
-    ],
-    "de": [
-     "Analyse",
-     "Prognose"
-    ]
-   },
-   "added": "2026-11-16"
   },
   {
    "id": "nis2-amendment/forecast/close/committee/2026-11-17",
@@ -3135,7 +3100,7 @@
     "en": "Until 16 Dec 2026 the median of publication in the Official Journal stays within 14 days of 25 Aug 2027, the median of 25 Mar 2026, when the procedure reached its current step; later, it moves later with every week. If the step came on 17 Nov 2026, the median would be 31 Jul 2027.",
     "de": "Bis 16. Dez. 2026 bleibt der Median der Veröffentlichung im Amtsblatt innerhalb von 14 Tagen um den 25. Aug. 2027, den Median vom 25. März 2026, als das Verfahren seinen jetzigen Schritt erreichte; danach rückt er mit jeder Woche später. Käme der Schritt am 17. Nov. 2026, läge der Median beim 31. Juli 2027."
    },
-   "score": 21,
+   "score": 19,
    "ladder": {
     "place": {
      "en": [
@@ -3193,7 +3158,7 @@
     }
    ],
    "brief": null,
-   "score": 21,
+   "score": 19,
    "tree": {
     "": {
      "CEN-CENELEC": {
@@ -3278,7 +3243,7 @@
     "en": "The step came after its window: the median of publication had moved later by then; the forecast now starts from the next step. On 8 Sep 2025, when the procedure reached its previous step, the median of publication in the Official Journal was 13 Aug 2027; since 19 Nov 2026 it is 4 Dec 2027.",
     "de": "Der Schritt kam nach seinem Fenster: der Median der Veröffentlichung war bis dahin später gerückt; die Prognose geht jetzt vom nächsten Schritt aus. Der Median der Veröffentlichung im Amtsblatt lag beim 13. Aug. 2027 (am 8. Sept. 2025, als das Verfahren seinen vorigen Schritt erreichte); seit dem 19. Nov. 2026 liegt er beim 4. Dez. 2027."
    },
-   "score": 20,
+   "score": 18,
    "ladder": {
     "place": {
      "en": [
@@ -3335,7 +3300,7 @@
     }
    ],
    "brief": null,
-   "score": 19,
+   "score": 17,
    "crumbs": {
     "en": [
      "Chips Act 2.0",
@@ -3370,7 +3335,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 16,
+   "score": 14,
    "crumbs": {
     "en": [
      "Regulation on European standardisation",
@@ -3409,7 +3374,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 14,
+   "score": 12,
    "crumbs": {
     "en": [
      "Public Procurement Act",
@@ -3444,7 +3409,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 13,
+   "score": 11,
    "crumbs": {
     "en": [
      "Artificial Intelligence Act",
@@ -3483,7 +3448,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 9,
+   "score": 7,
    "crumbs": {
     "en": [
      "Cybersecurity Act 2",
@@ -3518,7 +3483,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 8,
+   "score": 6,
    "crumbs": {
     "en": [
      "Cyber Solidarity Act",
@@ -3557,7 +3522,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 8,
+   "score": 6,
    "crumbs": {
     "en": [
      "EU Space Act",
@@ -3569,88 +3534,6 @@
     ]
    },
    "added": "2026-11-26"
-  },
-  {
-   "id": "red/standards/M536/2026-W46",
-   "kind": "standard",
-   "desk": "Standards",
-   "date": "2026-11-15",
-   "act": "red",
-   "kicker": "Radio Equipment Directive",
-   "kicker_de": "Funkanlagenrichtlinie",
-   "headline": "Radio Equipment Directive: 1 standard a step further in week 46",
-   "deck": "Radiosondes to be used in the 1 668,4 MHz to 1 690 MHz frequency range with power levels ranging up to 1 500 mW; Harmonised Standard for access to radio spectrum. The standard is in the public enquiry on the draft (step 3 of 8: Voting prEN).",
-   "headline_de": "Funkanlagenrichtlinie: 1 Norm in KW 46 einen Schritt weiter",
-   "deck_de": "Radiosondes to be used in the 1 668,4 MHz to 1 690 MHz frequency range with power levels ranging up to 1 500 mW; Harmonised Standard for access to radio spectrum. Die Norm ist in der Umfrage zum Entwurf (Schritt 3 von 8: Umfrage prEN).",
-   "facts": [
-    "M/536"
-   ],
-   "facts_de": [
-    "M/536"
-   ],
-   "links": [
-    [
-     "Standards on the act page",
-     "../procedures/standardisation.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "EN 302 454: Approval Stage – Deliverable approval procedure initiated",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74361"
-    }
-   ],
-   "brief": {
-    "status": "rule",
-    "en": "A step further: EN 302 454 to Voting prEN.",
-    "de": "Einen Schritt weiter: EN 302 454 auf Umfrage prEN."
-   },
-   "score": 6,
-   "tree": {
-    "": {
-     "ETSI": {
-      "ERM WGAERO": [
-       {
-        "project": "EN 302 454",
-        "title": "Radiosondes to be used in the 1 668,4 MHz to 1 690 MHz frequency range with power levels ranging up to 1 500 mW; Harmonised Standard for access to radio spectrum",
-        "now": "Approval Stage – Deliverable approval procedure initiated",
-        "date": "2026-11-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74361",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/536",
-    "org": "ETSI"
-   },
-   "crumbs": {
-    "en": [
-     "Radio Equipment Directive",
-     "Standards",
-     "M/536",
-     "ETSI"
-    ],
-    "de": [
-     "Funkanlagenrichtlinie",
-     "Normen",
-     "M/536",
-     "ETSI"
-    ]
-   },
-   "added": "2026-11-10"
   },
   {
    "id": "cyber-solidarity-act/committee/2026-11-20",
@@ -3674,7 +3557,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 2,
+   "score": 0,
    "crumbs": {
     "en": [
      "Cyber Solidarity Act",
@@ -3713,7 +3596,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 2,
+   "score": 0,
    "crumbs": {
     "en": [
      "EU Space Act",
@@ -3752,7 +3635,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 0,
+   "score": -2,
    "crumbs": {
     "en": [
      "Public Procurement Act",
@@ -3787,7 +3670,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": -4,
+   "score": -6,
    "crumbs": {
     "en": [
      "Cyber Resilience Act",
@@ -3822,7 +3705,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": -4,
+   "score": -6,
    "crumbs": {
     "en": [
      "Cyber Solidarity Act",
@@ -3857,7 +3740,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": -4,
+   "score": -6,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -3872,20 +3755,6 @@
   }
  ],
  "ahead": [
-  {
-   "date": "2026-11-30",
-   "act": "Cyber Resilience Act",
-   "text": "M/606: deadline for the ESOs to adopt the requested standards (items 1, 15), extended from 2026-08-30 by …",
-   "url": "../acts/cra.html",
-   "top": true
-  },
-  {
-   "date": "2026-11-30",
-   "act": "Artificial Intelligence Act",
-   "text": "Formal vote forecast by CEN-CENELEC: prEN 18229-3",
-   "url": "../acts/ai-act.html",
-   "top": true
-  },
   {
    "date": "2026-12-01",
    "act": "NIS 2 Directive",

@@ -4,6 +4,7 @@ New documents and events of the legislative procedures, committees and expert gr
 
 | Date | Type | Act | Actor | Event | Document |
 | --- | --- | --- | --- | --- | --- |
+| 2026-11-30 | Legislation | [Public Procurement Act – COM(2026) 590 (proposal)](public-procurement-act.md) | European Parliament | INTA committee meeting held: agenda item 6 | [OJ-PE798.533](https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/INTA/OJ/2026/11-30/1355227EN.pdf) |
 | 2026-11-27 | Committees | [Standardisation Regulation](standardisation-regulation.md) | Committee on Standards | 33rd meeting of the Committee on standards | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/119034/1/consult) |
 | 2026-11-27 | Released | [Simplification of the medical devices rules – COM(2025) 1023 (proposal)](medical-devices-simplification.md) | Council | Released: Council note of 2026-09-17 (Meeting of the Working Party on Pharmaceuticals and Medical Devices - Flash from the …), listed as not public since 2026-09-25 | [WK 14267/26](https://data.consilium.europa.eu/doc/document/WK-14267-2026-INIT/en/pdf) |
 | 2026-11-27 | Standardisation | [RED](committees.md) | ERM WGSRR | EN 302 858 – Harmonised Standard for access to radio spectrum; Radar equipment operating in the 24,05 G: Drafting Stage – Early draft | [EN 302 858](https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=61445) |

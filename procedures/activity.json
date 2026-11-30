@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "date": "2026-11-30",
+   "act": "public-procurement-act",
+   "title": "Public Procurement Act – COM(2026) 590 (proposal)",
+   "actor": "European Parliament",
+   "label": "INTA committee meeting held: agenda item 6",
+   "doc": "OJ-PE798.533",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/INTA/OJ/2026/11-30/1355227EN.pdf",
+   "key": "emeeting-INTA(2026)1130_1-2026-11-30",
+   "page": "public-procurement-act",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
    "date": "2026-11-27",
    "act": "standardisation-regulation",
    "title": "Standardisation Regulation",

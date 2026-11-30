@@ -1,25 +1,11 @@
 {
- "as_of": "2026-11-29",
+ "as_of": "2026-11-30",
  "views": [
   {
    "key": "all",
    "label": "All acts",
    "note": "All acts we follow",
    "ahead": [
-    {
-     "date": "2026-11-30",
-     "act": "Cyber Resilience Act",
-     "text": "M/606: deadline for the ESOs to adopt the requested standards (items 1, 15), extended from 2026-08-30 by …",
-     "url": "acts/cra.html",
-     "top": true
-    },
-    {
-     "date": "2026-11-30",
-     "act": "Artificial Intelligence Act",
-     "text": "Formal vote forecast by CEN-CENELEC: prEN 18229-3",
-     "url": "acts/ai-act.html",
-     "top": true
-    },
     {
      "date": "2026-12-01",
      "act": "NIS 2 Directive",
@@ -58,6 +44,13 @@
      "top": true
     },
     {
+     "date": "2026-11-30",
+     "act": "Public Procurement Act",
+     "text": "European Parliament: INTA committee meeting held: agenda item 6",
+     "url": "procedures/public-procurement-act.html",
+     "top": true
+    },
+    {
      "date": "2026-11-26",
      "act": "Cloud and AI Development Act",
      "text": "Council: Progress report",
@@ -69,7 +62,7 @@
      "act": "EU Space Act",
      "text": "European Parliament: Plenary confirms mandate for trilogues",
      "url": "procedures/space-act.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-11-24",
@@ -197,20 +190,6 @@
    "label": "Cybersecurity",
    "note": "Only the acts of the timeline view “Cybersecurity incl. NIS-2” and the proposals that change them",
    "ahead": [
-    {
-     "date": "2026-11-30",
-     "act": "Cyber Resilience Act",
-     "text": "M/606: deadline for the ESOs to adopt the requested standards (items 1, 15), extended from 2026-08-30 by …",
-     "url": "acts/cra.html",
-     "top": true
-    },
-    {
-     "date": "2026-11-30",
-     "act": "Artificial Intelligence Act",
-     "text": "Formal vote forecast by CEN-CENELEC: prEN 18229-3",
-     "url": "acts/ai-act.html",
-     "top": true
-    },
     {
      "date": "2026-12-01",
      "act": "NIS 2 Directive",

@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-11-30",
+   "title": "Public Procurement Act – COM(2026) 590 (proposal)",
+   "actor": "European Parliament",
+   "label": "INTA committee meeting held: agenda item 6",
+   "doc": "OJ-PE798.533",
+   "page": "public-procurement-act.html"
+  },
+  {
    "date": "2026-11-27",
    "title": "Standardisation Regulation",
    "actor": "Committee on Standards",
@@ -54,14 +62,6 @@
    "actor": "SES HARM",
    "label": "EN 302 977 – Satellite Earth Stations and Systems (SES); Vehicle-Mounted Earth Stations (VMES) operatin: Publication",
    "doc": "EN 302 977",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "RED",
-   "actor": "MSG TFES",
-   "label": "EN 301 908-1 – Harmonised Standard for access to radio spectrum; Part 1: Introduction and common requirem: Drafting Stage – Stable draft",
-   "doc": "EN 301 908-1",
    "page": "committees.html"
   }
  ]

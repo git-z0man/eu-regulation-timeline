@@ -8,7 +8,7 @@ Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procu
 - **Stage:** EP committee stage
 - **Parliament:** in committee since 11 Nov 2026
 - **Council:** working party, latest document 17 Nov 2026
-- **Latest activity:** 19 Nov 2026 · Council: Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination of the … (CM 5033/26)
+- **Latest activity:** 30 Nov 2026 · European Parliament: INTA committee meeting held: agenda item 6 (OJ-PE798.533)
 - **Next steps:** 30 Nov 2026: INTA committee meeting (EP committee agenda); EP: rapporteur's draft report; Council: working party towards a negotiating mandate
 - **Forecast:** Official Journal around Nov 2028 (median; half of the runs Apr 2028 – Nov 2029), [forecast page](../forecast/public-procurement-act.html). Next step: EP committee vote. On track until 17 Nov 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
