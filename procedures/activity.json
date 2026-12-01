@@ -1,6 +1,97 @@
 {
  "items": [
   {
+   "date": "2026-12-01",
+   "act": "cloud-ai-development-act",
+   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
+   "actor": "European Parliament",
+   "label": "CJ18 (IMCO, ITRE) committee meeting held: agenda item 3",
+   "doc": "OJ-PE798.538",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/CJ18/OJ/2026/12-01/1355276EN.pdf",
+   "key": "emeeting-CJ18(2026)1201_1-2026-12-01",
+   "page": "cloud-ai-development-act",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
+   "date": "2026-12-01",
+   "act": "chips-act-2",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "European Parliament",
+   "label": "ITRE committee meeting held: agenda item 11",
+   "doc": "OJ-PE798.539",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/ITRE/OJ/2026/11-30/1355277EN.pdf",
+   "key": "emeeting-ITRE(2026)1130_1-2026-12-01",
+   "page": "chips-act-2",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
+   "date": "2026-12-01",
+   "act": "chips-act-2",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "European Parliament",
+   "label": "IMCO committee meeting held: agenda item 11",
+   "doc": "OJ-PE797.741",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/IMCO/OJ/2026/11-30/1354802EN.pdf",
+   "key": "emeeting-IMCO(2026)1130_1-2026-12-01",
+   "page": "chips-act-2",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
+   "date": "2026-11-30",
+   "act": "red",
+   "title": "RED",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 304 661 – Low Power Hearing Implant (LP-HI) systems operating in the frequency ranges 2000-3000 kHz : Drafting Stage – Stable draft",
+   "doc": "EN 304 661",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78881",
+   "key": "eso-DEN/ERM-WGMED-329-2026-11-30",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-11-30",
+   "act": "red",
+   "title": "RED",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 304 118 – Medical implantable Wireless Power Transmission (WPT) equipment; Harmonised Standard for a: Drafting Stage – Final draft",
+   "doc": "EN 304 118",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73697",
+   "key": "eso-DEN/ERM-WGMED-325-2026-11-30",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-11-30",
+   "act": "red",
+   "title": "RED",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 302 510 – Ultra Low Power Active Medical Membrane Implants (ULP-AMI-M) and Peripherals (ULP-AMI-M-P): Drafting Stage – Stable draft",
+   "doc": "EN 302 510",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78774",
+   "key": "eso-REN/ERM-WGMED-328-2026-11-30",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-11-30",
+   "act": "red",
+   "title": "RED",
+   "actor": "ERM WGEMC",
+   "label": "EN 301 489-57 – ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 57: Sp: Drafting Stage – Early draft",
+   "doc": "EN 301 489-57",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=77487",
+   "key": "eso-DEN/ERM-EMC-429-2026-11-30",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
    "date": "2026-11-30",
    "act": "public-procurement-act",
    "title": "Public Procurement Act – COM(2026) 590 (proposal)",
@@ -12,6 +103,58 @@
    "page": "public-procurement-act",
    "type": "Legislation",
    "meeting": true
+  },
+  {
+   "date": "2026-11-30",
+   "act": "nis2",
+   "title": "NIS-2",
+   "actor": "NIS Cooperation Group",
+   "label": "Agenda published: 41st meeting (2026-11-25)",
+   "doc": "agenda",
+   "url": "https://ec.europa.eu/newsroom/dae/redirection/document/135486",
+   "key": "NIS-CG-https://ec.europa.eu/newsroom/dae/redirection/document/135486",
+   "page": "nis2",
+   "type": "Committees",
+   "hub": "committees"
+  },
+  {
+   "date": "2026-11-30",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – EC assessment before WNV received",
+   "doc": "EN 304 635",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
+   "key": "eso-DEN/CYBER-EUS-0016-2026-11-30",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-11-30",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 621",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
+   "key": "eso-DEN/CYBER-EUS-009-2026-11-30",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-11-30",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 619 – Cybersecurity requirements for software that searches for, removes, or quarantines malicio: Approval Stage – EC assessment before WNV received",
+   "doc": "EN 304 619",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
+   "key": "eso-DEN/CYBER-EUS-0018-2026-11-30",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
   },
   {
    "date": "2026-11-27",
@@ -47,6 +190,18 @@
    "doc_title": "Meeting of the Working Party on Pharmaceuticals and Medical Devices - Flash from the …",
    "withheld_since": "2026-09-25",
    "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)"
+  },
+  {
+   "date": "2026-11-27",
+   "act": "medical-devices-simplification",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "Council",
+   "label": "General approach",
+   "doc": "ST 16416/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf",
+   "key": "ST 16416/26",
+   "page": "medical-devices-simplification",
+   "type": "Legislation"
   },
   {
    "date": "2026-11-27",
@@ -86,6 +241,19 @@
    "page": null,
    "type": "Standardisation",
    "hub": null
+  },
+  {
+   "date": "2026-11-27",
+   "act": "chips-act-2",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "Council",
+   "label": "Second Presidency compromise text (not public)",
+   "doc": "ST 16380/26",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/106574",
+   "key": "ST 16380/26",
+   "page": "chips-act-2",
+   "type": "Legislation",
+   "listed": "council-compromise"
   },
   {
    "date": "2026-11-27",
@@ -186,6 +354,18 @@
   },
   {
    "date": "2026-11-26",
+   "act": "standardisation-revision",
+   "title": "New Standardisation Regulation – COM(2026) 780 (proposal)",
+   "actor": "European Parliament",
+   "label": "Referral to committee announced in plenary",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0307%28COD%29",
+   "key": "Referral to committee announced in plenary",
+   "page": "standardisation-revision",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-11-26",
    "act": "space-act",
    "actor": "Council",
    "label": "Released: Council compromise of 2026-11-04 (October 2026 Presidency compromise text – Explanations), listed as not public since 2026-11-05",
@@ -223,7 +403,7 @@
    "actor": "Council",
    "label": "Progress report",
    "doc": "ST 16007/26",
-   "url": "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/en/pdf",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf",
    "key": "ST 16007/26",
    "page": "cloud-ai-development-act",
    "type": "Legislation"
@@ -278,6 +458,25 @@
    "key": "COM(2026) 965",
    "page": "quantum-act",
    "type": "Legislation"
+  },
+  {
+   "date": "2026-11-25",
+   "act": "nis2",
+   "title": "NIS-2",
+   "actor": "NIS Cooperation Group",
+   "label": "41st meeting",
+   "doc": "agenda",
+   "url": "https://digital-strategy.ec.europa.eu/en/library/nis-cooperation-group-meetings-agendas",
+   "key": "NIS-CG-NIS-CG-41",
+   "links": [
+    [
+     "agenda",
+     "https://ec.europa.eu/newsroom/dae/redirection/document/135486"
+    ]
+   ],
+   "page": "nis2",
+   "type": "Committees",
+   "hub": "committees"
   },
   {
    "date": "2026-11-25",
@@ -458,19 +657,6 @@
   },
   {
    "date": "2026-11-24",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 621",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
-   "key": "eso-DEN/CYBER-EUS-009-2026-11-24",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-11-24",
    "act": "ai-act",
    "title": "AI Act",
    "actor": "CEN/CLC/JTC 21",
@@ -637,19 +823,6 @@
    "act": "cra",
    "title": "CRA",
    "actor": "CYBER EUSR",
-   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – EC assessment before WNV requested",
-   "doc": "EN 304 635",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
-   "key": "eso-DEN/CYBER-EUS-0016-2026-11-23",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-11-23",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
    "label": "EN 304 634 – Cybersecurity requirements for personal wearable: Approval Stage – Draft Review after PE",
    "doc": "EN 304 634",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74419",
@@ -754,19 +927,6 @@
    "act": "cra",
    "title": "CRA",
    "actor": "CYBER EUSR",
-   "label": "EN 304 619 – Cybersecurity requirements for software that searches for, removes, or quarantines malicio: Approval Stage – EC assessment before WNV requested",
-   "doc": "EN 304 619",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
-   "key": "eso-DEN/CYBER-EUS-0018-2026-11-23",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-11-23",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
    "label": "EN 304 618 – Cybersecurity requirements for password managers: Approval Stage – Draft Review after PE",
    "doc": "EN 304 618",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
@@ -809,7 +969,7 @@
    "label": "EN 305 550-4 – Short Range Devices (SRD) to be used in the 40 GHz to 260 GHz frequency range Harmonised S: Drafting Stage – Early draft",
    "doc": "EN 305 550-4",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=58456",
-   "key": "eso-DEN/ERM-WGUWB-599EN 305 550-4-2026-11-20",
+   "key": "eso-DEN/ERM-WGUWB-599-2026-11-20",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -962,6 +1122,18 @@
    "doc_title": "Working Party Meeting on Competitiveness and Growth (Public Procurement) on 2 October …",
    "withheld_since": "2026-10-04",
    "title": "Public Procurement Act – COM(2026) 590 (proposal)"
+  },
+  {
+   "date": "2026-11-19",
+   "act": "standardisation-revision",
+   "title": "New Standardisation Regulation – COM(2026) 780 (proposal)",
+   "actor": "European Parliament",
+   "label": "IMCO rapporteur appointed (Christel Schaldemose, S-D)",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0307%28COD%29",
+   "key": "IMCO rapporteur appointed (Christel Schaldemose, S-D)",
+   "page": "standardisation-revision",
+   "type": "Legislation"
   },
   {
    "date": "2026-11-19",
@@ -2996,19 +3168,6 @@
   },
   {
    "date": "2026-10-22",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WGMEDICAL",
-   "label": "EN 304 118 – Medical implantable Wireless Power Transmission (WPT) equipment; Harmonised Standard for a: Drafting Stage – 7 VR – EC assessment before EV received",
-   "doc": "EN 304 118",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73697",
-   "key": "eso-DEN/ERM-WGMED-325-2026-10-22",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-10-22",
    "act": "machinery-regulation",
    "title": "MR",
    "actor": "Commission Expert Group on Machinery",
@@ -3524,6 +3683,19 @@
    "page": "csa2",
    "type": "Legislation",
    "listed": "council-compromise"
+  },
+  {
+   "date": "2026-10-14",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "prEN 50770-1-2 – (EN 50770-1-2) Security Profile for intrusion detection and prevention systems (based on I: Under Drafting",
+   "doc": "prEN 50770-1-2",
+   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:85094,25&cs=1F1947C8403E84EEB5096C76363C56737",
+   "key": "eso-prEN 50770-1-2-2026-10-14",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
   },
   {
    "date": "2026-10-13",
@@ -5040,7 +5212,7 @@
    "label": "EN 305 550-3-1 – Short Range Devices (SRD) to be used in the 40 GHz to 260 GHz frequency range; Harmonised : Drafting Stage – Stable draft",
    "doc": "EN 305 550-3-1",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=58455",
-   "key": "eso-DEN/ERM-TGUWB-598-2026-09-10",
+   "key": "eso-DEN/ERM-WGUWB-598-2026-09-10",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -5190,7 +5362,7 @@
    "label": "EN 305 550-1 – Short Range Devices (SRD) to be used in the 40 GHz to 260 GHz frequency range Harmonised S: Drafting Stage – Early draft",
    "doc": "EN 305 550-1",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=58453",
-   "key": "eso-REN/ERM-TGUWB-596-2026-09-07",
+   "key": "eso-REN/ERM-WGUWB-596-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -5456,7 +5628,7 @@
    "label": "EN 301 091-2 – Radar equipment operating in the 76 GHz to 77 GHz range; Harmonised Standard covering the : Drafting Stage – Early draft",
    "doc": "EN 301 091-2",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=59543",
-   "key": "eso-REN/ERM-TGSRR-580-2026-09-01",
+   "key": "eso-REN/ERM-WGSRR-580-2026-09-01",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -5552,36 +5724,10 @@
    "act": "red",
    "title": "RED",
    "actor": "ERM WGMEDICAL",
-   "label": "EN 304 661 – Low Power Hearing Implant (LP-HI) systems operating in the frequency ranges 2000-3000 kHz : Drafting Stage – Early draft",
-   "doc": "EN 304 661",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78881",
-   "key": "eso-DEN/ERM-WGMED-329-2026-08-07",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-08-07",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WGMEDICAL",
    "label": "EN 304 660 – Low Power Active Medical Implants (LP-AMI) and associated Peripherals (LP-AMI-P), Low Powe: Drafting Stage – Early draft",
    "doc": "EN 304 660",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78777",
    "key": "eso-DEN/ERM-WGMED-327-2026-08-07",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-08-07",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WGMEDICAL",
-   "label": "EN 302 510 – Ultra Low Power Active Medical Membrane Implants (ULP-AMI-M) and Peripherals (ULP-AMI-M-P): Drafting Stage – Early draft",
-   "doc": "EN 302 510",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78774",
-   "key": "eso-REN/ERM-WGMED-328-2026-08-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6405,7 +6551,7 @@
    "label": "EN 301 091-1 – Radar equipment operating in the 76 GHz to 77 GHz range; Harmonised Standard covering the : Drafting Stage – Early draft",
    "doc": "EN 301 091-1",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=59542",
-   "key": "eso-REN/ERM-TGSRR-579-2026-06-29",
+   "key": "eso-REN/ERM-WGSRR-579-2026-06-29",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -7048,7 +7194,7 @@
    "label": "EN 305 550-3-2 – Short Range Devices (SRD) to be used in the 40 GHz to 260 GHz frequency range; Harmonised : Drafting Stage – Early draft",
    "doc": "EN 305 550-3-2",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78286",
-   "key": "eso-DEN/ERM-TGUWB-641-2026-06-10",
+   "key": "eso-DEN/ERM-WGUWB-641-2026-06-10",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -8154,10 +8300,10 @@
    "act": "red",
    "title": "RED",
    "actor": "ERM WGUWB",
-   "label": "EN 305 550-7 – Short Range Devices (SRD) to be used in the 40 GHz to 260 GHz frequency range; Harmonised : Drafting Stage – Work item change closed",
+   "label": "EN 305 550-7 – Short Range Devices (SRD) to be used in the 40 GHz to 260 GHz frequency range; Harmonised : Drafting Stage – Work item change adopted",
    "doc": "EN 305 550-7",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73775",
-   "key": "eso-DEN/ERM-TGUWB-632-2026-05-04",
+   "key": "eso-DEN/ERM-WGUWB-632-2026-05-04",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -8613,19 +8759,6 @@
    "key": "C131500-S114545/1",
    "page": "ehds",
    "type": "Committees",
-   "hub": null
-  },
-  {
-   "date": "2026-03-31",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WGEMC",
-   "label": "EN 301 489-57 – ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 57: Sp: Drafting Stage – Start of work",
-   "doc": "EN 301 489-57",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=77487",
-   "key": "eso-DEN/ERM-EMC-429-2026-03-31",
-   "page": null,
-   "type": "Standardisation",
    "hub": null
   },
   {
@@ -9625,7 +9758,7 @@
    "label": "EN 302 065-4-2 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard for : Drafting Stage – Early draft",
    "doc": "EN 302 065-4-2",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=58040",
-   "key": "eso-DEN/ERM-TGUWB-594-2026-02-24",
+   "key": "eso-DEN/ERM-WGUWB-594-2026-02-24",
    "page": null,
    "type": "Standardisation",
    "hub": null

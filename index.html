@@ -578,7 +578,7 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
 <div class="sitefoot">EU regulation timeline, a private project by <a href="about.html">Steffen Zimmermann</a> · <a href="LICENSE.md">CC BY 4.0</a></div></main></div>
 
 <script type="application/json" id="data">{
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "horizon": {
   "start": "2024-01-01",
   "end": "2031-01-01"
@@ -2498,17 +2498,19 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
   }
   // The downloads of the whole timeline, in the colours shown (the rank palette when it is switched on and the
   // public build has the files): once near the palette switch, once in the start page's timeline block.
+  // PNG, SVG and PDF open in a new tab, the draw.io file stays a download (tools/slides.py link_attrs)
+  const fileAttrs = ext => ["png", "svg", "pdf"].includes(ext) ? { target: "_blank", rel: "noopener" } : { download: "" };
   function renderDownloads() {
     const suffix = D.rank_files && paletteNow() === "rank" ? "-rank" : "";
     const links = (labels) => labels.flatMap(([ext, label], i) =>
-      [i ? " · " : "", el("a", { href: profileKey + suffix + "." + ext, download: "" }, label)]);
+      [i ? " · " : "", el("a", { href: profileKey + suffix + "." + ext, ...fileAttrs(ext) }, label)]);
     $("#downloads").hidden = !!D.rank_files;   // the public page has one download row, next to the colour switch
-    const slide = D.rank_files ? [" · ", el("a", { href: profileKey + "-slide" + suffix + ".png", download: "" }, "overview for a slide (16:9, PNG)")] : [];
+    const slide = D.rank_files ? [" · ", el("a", { href: profileKey + "-slide" + suffix + ".png", ...fileAttrs("png") }, "overview for a slide (16:9, PNG)")] : [];
     fill($("#downloads"), "This timeline as ", ...links([["png", "image (PNG)"], ["pdf", "print (PDF, A3)"], ["svg", "SVG"], ["drawio", "draw.io"]]), ...slide,
       D.rank_files ? " (in the colours shown)" : "",
       ...($("#slot-downloads") ? [] : [" · ", el("a", { href: "chart.html#profile=" + profileKey }, "only the acts you pick (PNG for slides)")]));
     fill($("#dl-near"), "Download", ...links([["png", "PNG"], ["pdf", "PDF (A3)"], ["svg", "SVG"], ["drawio", "draw.io"]]).filter(x => x !== " · "),
-      D.rank_files ? el("a", { href: profileKey + "-slide" + suffix + ".png", download: "", title: "The whole timeline without the notes column, 16:9" }, "slide (16:9)") : null,
+      D.rank_files ? el("a", { href: profileKey + "-slide" + suffix + ".png", ...fileAttrs("png"), title: "The whole timeline without the notes column, 16:9" }, "slide (16:9)") : null,
       el("a", { href: "chart.html#profile=" + profileKey + (paletteNow() === "rank" ? "&colours=rank" : "") }, "pick acts"));
   }
   function renderChips() {

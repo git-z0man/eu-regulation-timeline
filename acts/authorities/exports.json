@@ -12,7 +12,7 @@
   "eccc-countries": {
     "pdf": "eccc-countries.pdf",
     "png": "eccc-countries.png",
-    "svg_sha256": "e4b84353ae54668ae1c0160be5a669833e5ac8dece878ce7d091bb8b9166388b"
+    "svg_sha256": "f00947ddc08962ddbd47ebcbc2da1f1ff045adefb647c3a929dc2c84405aef1f"
   },
   "eccc-execution": {
     "pdf": "eccc-execution.pdf",
@@ -22,7 +22,7 @@
   "eccc-grants": {
     "pdf": "eccc-grants.pdf",
     "png": "eccc-grants.png",
-    "svg_sha256": "57526012cf970a4ca8c8dd5dccda619cbcc5078702b920a56da3073456dc5c82"
+    "svg_sha256": "5eda5d05916722ab6c003e7de457fc5c5d2e1ea727fb52d6a554b485abceddb5"
   },
   "eccc-staff": {
     "pdf": "eccc-staff.pdf",
@@ -32,7 +32,7 @@
   "enisa-agreements": {
     "pdf": "enisa-agreements.pdf",
     "png": "enisa-agreements.png",
-    "svg_sha256": "1e0f603bac571b01f6cd728d9dd87de0181fa0b0cd5101fa64628c49dd859bd8"
+    "svg_sha256": "a38c85680c3ace4bad8cc05aa041c7e329f9377c3723a532e68c5cf7e3ccf2a0"
   },
   "enisa-outlook": {
     "pdf": "enisa-outlook.pdf",

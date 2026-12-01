@@ -1,6 +1,6 @@
 # Legislative procedure – Digital Omnibus – COM(2025) 837 (proposal)
 
-Procedure 2025/0360(COD), as of 27 Nov 2026.
+Procedure 2025/0360(COD), as of 30 Nov 2026.
 Drawing: [digital-omnibus.svg](digital-omnibus.svg), [digital-omnibus.pdf](digital-omnibus.pdf) · Web page: [digital-omnibus.html](digital-omnibus.html)
 
 ## Status and next steps
@@ -8,9 +8,9 @@ Drawing: [digital-omnibus.svg](digital-omnibus.svg), [digital-omnibus.pdf](digit
 - **Stage:** Council mandate adopted
 - **Parliament:** draft report 22 Jun 2026
 - **Council:** mandate (ST 14756/26 of 22 Oct 2026)
-- **Latest activity:** 27 Nov 2026 · Council: Opinion on the application of the Principles of Subsidiarity and Proportionality (ST 16404/26)
+- **Latest activity:** 27 Nov 2026 · Council: Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover … (ST 16404/26)
 - **Next steps:** EP committee report and mandate; then trilogues
-- **Forecast:** Official Journal around Apr 2028 (median; half of the runs Jan 2028 – Dec 2028), [forecast page](../forecast/digital-omnibus.html). Next step: EP committee vote. On track until 4 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Apr 2028 (median; half of the runs Jan 2028 – Jan 2029), [forecast page](../forecast/digital-omnibus.html). Next step: EP committee vote. On track until 4 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 
@@ -171,9 +171,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-11 | [PE789.142](https://www.europarl.europa.eu/doceo/document/JURI-AD-789142_EN.pdf) | ep-opinion | Opinion on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2016/679, (EU) 2018/1724, (EU) 2018/1725, (EU) … | public | – | – | – |
 | 2026-11-12 | [ST 15001/26](https://data.consilium.europa.eu/doc/document/ST-15001-2026-INIT/en/pdf) | council-note | AOB item for the meeting of the General Affairs Council on 19 November 2026 Omnibus simplification packages: state of play - Information from the Presidency | public | – | – | – |
 | 2026-11-20 | [PE789.877](https://www.europarl.europa.eu/doceo/document/IMCO-AD-789877_EN.pdf) | ep-opinion | Opinion on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2016/679, (EU) 2018/1724, (EU) 2018/1725, (EU) … | public | – | – | – |
-| 2026-11-27 | [ST 16404/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106305) | council-note | Opinion on the application of the Principles of Subsidiarity and Proportionality | not public\* | – | – | – |
+| 2026-11-27 | [ST 16404/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106305) | council-note | Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover note from the Italian Chamber of Deputies | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-11-27.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-11-30.
 
 ## Documents known only from unofficially leaked copies
 

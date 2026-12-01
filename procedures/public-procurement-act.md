@@ -10,7 +10,7 @@ Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procu
 - **Council:** working party, latest document 17 Nov 2026
 - **Latest activity:** 30 Nov 2026 · European Parliament: INTA committee meeting held: agenda item 6 (OJ-PE798.533)
 - **Next steps:** 30 Nov 2026: INTA committee meeting (EP committee agenda); EP: rapporteur's draft report; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Apr 2028 – Nov 2029), [forecast page](../forecast/public-procurement-act.html). Next step: EP committee vote. On track until 17 Nov 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Nov 2028 (median; half of the runs May 2028 – Nov 2029), [forecast page](../forecast/public-procurement-act.html). Next step: EP committee vote. On track until 17 Nov 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 
@@ -74,7 +74,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-16 | [ST 15648/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/103696) | council-note | Preparation of the Competitiveness Council (Internal Market, Industry, Research, and Space) on 3 December 2026: Public Procurement Act: The Proposed Reform of … | not public\* | – | – | – |
 | 2026-11-17 | ST 15648/26 REV 1 | council-note | Preparation of the Competitiveness Council (Internal Market, Industry, Research, and Space) on 3 December 2026: Regulation on public contracts and concessions … | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-11-27.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-11-30.
 
 ## Texts as Markdown
 

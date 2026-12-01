@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-30",
+ "as_of": "2026-12-01",
  "views": [
   {
    "key": "all",
@@ -23,6 +23,13 @@
    ],
    "recap": [
     {
+     "date": "2026-11-26",
+     "act": "New Standardisation Regulation",
+     "text": "European Parliament: Referral to committee announced in plenary",
+     "url": "procedures/standardisation-revision.html",
+     "top": true
+    },
+    {
      "date": "2026-11-25",
      "act": "Quantum Act",
      "text": "European Commission: Commission proposal (Art. 294(2) TFEU)",
@@ -44,18 +51,46 @@
      "top": true
     },
     {
+     "date": "2026-12-01",
+     "act": "Cloud and AI Development Act",
+     "text": "European Parliament: CJ18 (IMCO, ITRE) committee meeting held: agenda item 3",
+     "url": "procedures/cloud-ai-development-act.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-01",
+     "act": "Chips Act 2.0",
+     "text": "European Parliament: ITRE committee meeting held: agenda item 11",
+     "url": "procedures/chips-act-2.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-01",
+     "act": "Chips Act 2.0",
+     "text": "European Parliament: IMCO committee meeting held: agenda item 11",
+     "url": "procedures/chips-act-2.html",
+     "top": false
+    },
+    {
      "date": "2026-11-30",
      "act": "Public Procurement Act",
      "text": "European Parliament: INTA committee meeting held: agenda item 6",
      "url": "procedures/public-procurement-act.html",
-     "top": true
+     "top": false
+    },
+    {
+     "date": "2026-11-27",
+     "act": "Simplification of the medical devices rules",
+     "text": "Council: General approach",
+     "url": "procedures/medical-devices-simplification.html",
+     "top": false
     },
     {
      "date": "2026-11-26",
      "act": "Cloud and AI Development Act",
      "text": "Council: Progress report",
      "url": "procedures/cloud-ai-development-act.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-11-25",
@@ -79,17 +114,24 @@
      "top": false
     },
     {
-     "date": "2026-11-26",
-     "act": "EU Space Act",
-     "text": "Council released 1 document listed as not public, incl. October 2026 Presidency compromise text – Explanations",
-     "url": "procedures/space-act.html",
+     "date": "2026-11-27",
+     "act": "Chips Act 2.0",
+     "text": "Council: Second Presidency compromise text (not public)",
+     "url": "procedures/chips-act-2.html",
      "top": false
     },
     {
      "date": "2026-11-26",
      "act": "Cloud and AI Development Act",
-     "text": "Council released 3 documents listed as not public, incl. Presidency compromise text",
+     "text": "Council released 2 documents listed as not public, incl. Presidency compromise text",
      "url": "procedures/cloud-ai-development-act.html",
+     "top": false
+    },
+    {
+     "date": "2026-11-26",
+     "act": "EU Space Act",
+     "text": "Council released 1 document listed as not public, incl. October 2026 Presidency compromise text – Explanations",
+     "url": "procedures/space-act.html",
      "top": false
     },
     {
@@ -100,16 +142,9 @@
      "top": false
     },
     {
-     "date": "2026-11-23",
-     "act": "Industrial Accelerator Act",
-     "text": "Council: Fourth Presidency compromise text (not public)",
-     "url": "procedures/industrial-accelerator-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-11-26",
+     "date": "2026-11-30",
      "act": "Cyber Resilience Act",
-     "text": "17 standardisation projects moved on, e.g. EN 304 625: Approval Stage – Draft Review after PE",
+     "text": "6 standardisation projects moved on, e.g. EN 304 635: Approval Stage – EC assessment before WNV received",
      "url": "acts/cra.html#standardisation",
      "top": false
     },
@@ -121,17 +156,10 @@
      "top": false
     },
     {
-     "date": "2026-11-23",
-     "act": "Cybersecurity Act 2",
-     "text": "Council: Horizontal Working Party on Cyber Issues: Discussion WK17271/2026",
-     "url": "procedures/csa2.html",
-     "top": false
-    },
-    {
-     "date": "2026-11-23",
-     "act": "Cybersecurity Act 2",
-     "text": "Council released 2 documents listed as not public",
-     "url": "procedures/csa2.html",
+     "date": "2026-11-30",
+     "act": "Radio Equipment Directive",
+     "text": "13 standardisation projects moved on, e.g. EN 302 977: Publication",
+     "url": "procedures/index.html",
      "top": false
     },
     {
@@ -142,24 +170,10 @@
      "top": false
     },
     {
-     "date": "2026-11-27",
-     "act": "Radio Equipment Directive",
-     "text": "12 standardisation projects moved on, e.g. EN 302 977: Publication",
-     "url": "procedures/index.html",
-     "top": false
-    },
-    {
      "date": "2026-11-26",
      "act": "Public Procurement Act",
      "text": "Council released 3 documents listed as not public",
      "url": "procedures/public-procurement-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-11-23",
-     "act": "EU Space Act",
-     "text": "Council: Space Working Party meeting: clean version: doc. ) – Examination (14787/26, 15118/26)",
-     "url": "procedures/space-act.html",
      "top": false
     },
     {
@@ -170,17 +184,17 @@
      "top": false
     },
     {
+     "date": "2026-11-30",
+     "act": "NIS 2 Directive",
+     "text": "2 new meetings or documents of committees and expert groups",
+     "url": "acts/nis2.html#committees",
+     "top": false
+    },
+    {
      "date": "2026-11-27",
      "act": "Regulation on European standardisation",
      "text": "Committee on Standards: 33rd meeting of the Committee on standards",
      "url": "procedures/standardisation-regulation.html",
-     "top": false
-    },
-    {
-     "date": "2026-11-23",
-     "act": "Cyber Solidarity Act",
-     "text": "Digital Europe Programme Coordination Committee: Voting sheet published: COMMISSION IMPLEMENTING DECISION …",
-     "url": "procedures/cyber-solidarity-act.html",
      "top": false
     }
    ]
@@ -207,6 +221,13 @@
    ],
    "recap": [
     {
+     "date": "2026-11-26",
+     "act": "New Standardisation Regulation",
+     "text": "European Parliament: Referral to committee announced in plenary",
+     "url": "procedures/standardisation-revision.html",
+     "top": true
+    },
+    {
      "date": "2026-11-25",
      "act": "Cybersecurity Act 2",
      "text": "Council: Presidency third compromise text on Title IV (Security of ICT Supply Chains) (not public)",
@@ -214,9 +235,9 @@
      "top": true
     },
     {
-     "date": "2026-11-26",
+     "date": "2026-11-30",
      "act": "Cyber Resilience Act",
-     "text": "17 standardisation projects moved on, e.g. EN 304 625: Approval Stage – Draft Review after PE",
+     "text": "6 standardisation projects moved on, e.g. EN 304 635: Approval Stage – EC assessment before WNV received",
      "url": "acts/cra.html#standardisation",
      "top": true
     },
@@ -228,24 +249,17 @@
      "top": true
     },
     {
-     "date": "2026-11-23",
-     "act": "Cybersecurity Act 2",
-     "text": "Council: Horizontal Working Party on Cyber Issues: Discussion WK17271/2026",
-     "url": "procedures/csa2.html",
-     "top": true
-    },
-    {
-     "date": "2026-11-23",
-     "act": "Cybersecurity Act 2",
-     "text": "Council released 2 documents listed as not public",
-     "url": "procedures/csa2.html",
-     "top": true
-    },
-    {
      "date": "2026-11-27",
      "act": "Artificial Intelligence Act",
      "text": "European Artificial Intelligence Board: Agenda published: Tenth meeting of the European Artificial …",
      "url": "acts/ai-act.html#committees",
+     "top": true
+    },
+    {
+     "date": "2026-11-30",
+     "act": "NIS 2 Directive",
+     "text": "2 new meetings or documents of committees and expert groups",
+     "url": "acts/nis2.html#committees",
      "top": false
     },
     {

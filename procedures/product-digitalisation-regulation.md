@@ -1,6 +1,6 @@
 # Legislative procedure – Omnibus IV – Digitalisation and common specifications (Regulation) – COM(2025) 504 (proposal)
 
-Procedure 2025/0134(COD), as of 26 Nov 2026.
+Procedure 2025/0134(COD), as of 30 Nov 2026.
 Drawing: [product-digitalisation-regulation.svg](product-digitalisation-regulation.svg), [product-digitalisation-regulation.pdf](product-digitalisation-regulation.pdf) · Web page: [product-digitalisation-regulation.html](product-digitalisation-regulation.html)
 
 ## Status and next steps
@@ -8,7 +8,7 @@ Drawing: [product-digitalisation-regulation.svg](product-digitalisation-regulati
 - **Stage:** EP position adopted
 - **Parliament:** position at first reading 24 Nov 2026
 - **Council:** mandate (ST 13232/25 of 26 Sep 2025)
-- **Latest activity:** 24 Nov 2026 · European Parliament: EP position at first reading (P10_TA(2026)0385)
+- **Latest activity:** 27 Nov 2026 · Council: Outcome of the European Parliament’s first reading (Strasbourg, 23 to 26 November 2026) (ST 16470/26)
 - **Next steps:** Council approves the EP position (Art. 294(4) TFEU); signature and publication in the OJ
 - **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Oct 2027), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
 
@@ -136,9 +136,10 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-18 | [A10-0024/1-83](https://data.europarl.europa.eu/distribution/reds_iPlRp_Amd/A-10-2026-0024-AM-001-083/A-10-2026-0024-AM-001-083_es.pdf) | ep-amendments | – | public | – | – | – |
 | 2026-11-18 | [A10-0024/1-85](https://www.europarl.europa.eu/doceo/document/A-10-2026-0024-AM-001-085_EN.pdf) | ep-amendments | Amendment 001-085 - Reinier Van Lanschot - Report A10-0024/2026 - Amending certain Regulations as regards digitalisation and common specifications (Omnibus IV) | public | – | – | – |
 | 2026-11-18 | [A10-0024/86](https://www.europarl.europa.eu/doceo/document/A-10-2026-0024-AM-086-086_EN.pdf) | ep-amendments | Amendment - Anna Cavazzini - Amending certain Regulations as regards digitalisation and common specifications (Omnibus IV) | public | – | – | – |
-| 2026-11-24 | [P10_TA(2026)0385](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0385_EN.pdf) | ep-position | Amending certain Regulations as regards digitalisation and common specifications (Omnibus IV) | public | – | – | [en](../texts/product-digitalisation-regulation/2026-11-24_ep-position-p10-ta-2026-0385.en.md) [de](../texts/product-digitalisation-regulation/2026-11-24_ep-position-p10-ta-2026-0385.de.md) |
+| 2026-11-24 | [P10_TA(2026)0385](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0385_EN.pdf) | ep-position | Amending certain Regulations as regards digitalisation and common specifications (Omnibus IV)<br>*Our summary:* Position of the European Parliament at first reading of 24 November 2026 on the Omnibus IV Regulation on digitalisation and common specifications (COM(2025) 504), adopted on the provisional agreement after the Council representative undertook by letter of 26 June 2026 to approve Parliament's position; not law until the Council approves it and the act is signed and published. It is the agreed text PE790.900 as apparently revised by the lawyer-linguists (Articles renumbered 1 to 8, recitals 1 to 29, paragraphs of the new common specification Articles reordered, placeholders for the dates) and, like PE790.900, does not amend point 4.3.3 of Annex III to the Gas Appliances Regulation. A few revised passages read differently from the agreed text: the digital product passport is no longer the only place for the declaration and instructions, the instructions for gas fittings are to be contained in the EU declaration of conformity, the amended objection rules for common specifications for machinery and batteries apply from entry into force, and the list of provisions applying after 30 months now covers the gas appliances common specification Article, apparently because its point numbers were not updated. The 30-month deferral of the other machinery amendments and the extension of the ecodesign transition to 31 December 2028 are unchanged.<br>*Updated 2026-11-30:* "What it is": the provisional agreement was tabled as plenary amendment A10-0024/86 of 18 November 2026 on behalf of IMCO; A10-0024/1-85 of the same day are the committee's 85 amendments of the report (cover pages of both EP documents). Section 1: the gas appliances deferral list, point (12) read literally, clashes with Art. 8, point (i). The points marked to be checked against Regulations (EU) 2016/426 and 2016/424 settled against the Cellar text: the instructions for fittings in the declaration, the cooperation sentence, point 4.4 of Annex III to Regulation (EU) 2016/424. DE/EN: "PSA" in the gas appliances clause. Summary: "the other machinery amendments" (rule, r1 to r6). (source: [P10_TA(2026)0385](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0385_EN.pdf)) | public | – | – | [en](../texts/product-digitalisation-regulation/2026-11-24_ep-position-p10-ta-2026-0385.en.md) [de](../texts/product-digitalisation-regulation/2026-11-24_ep-position-p10-ta-2026-0385.de.md) |
+| 2026-11-27 | [ST 16470/26](https://data.consilium.europa.eu/doc/document/ST-16470-2026-INIT/en/pdf) | council-note | Outcome of the European Parliament’s first reading (Strasbourg, 23 to 26 November 2026) | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-11-27.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-11-30.
 
 ## Texts as Markdown
 

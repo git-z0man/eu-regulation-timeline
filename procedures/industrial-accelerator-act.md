@@ -1,6 +1,6 @@
 # Legislative procedure – Industrial Accelerator Act – COM(2026) 100 (proposal)
 
-Procedure 2026/0068(COD), as of 27 Nov 2026.
+Procedure 2026/0068(COD), as of 30 Nov 2026.
 Drawing: [industrial-accelerator-act.svg](industrial-accelerator-act.svg), [industrial-accelerator-act.pdf](industrial-accelerator-act.pdf) · Web page: [industrial-accelerator-act.html](industrial-accelerator-act.html)
 
 ## Status and next steps
@@ -8,7 +8,7 @@ Drawing: [industrial-accelerator-act.svg](industrial-accelerator-act.svg), [indu
 - **Stage:** EP committee stage
 - **Parliament:** draft report 11 Sep 2026
 - **Council:** working party, latest document 26 Nov 2026
-- **Latest activity:** 26 Nov 2026 · Council: Policy debate (ST 16058/26)
+- **Latest activity:** 26 Nov 2026 · Council: Preparation of the Competitiveness Council (Internal Market, Industry, Research, and … (ST 16058/26)
 - **Next steps:** 14 Dec 2026: Indicative plenary sitting date, 1st reading (EP forecast); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
 - **Forecast:** Official Journal around Jun 2028 (median; half of the runs Dec 2027 – Nov 2028), [forecast page](../forecast/industrial-accelerator-act.html). Next step: EP committee vote. On track until 1 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
@@ -174,9 +174,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-06 | [ST 15309/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/102099) | council-note | Guidance for further work | not public\* | – | – | – |
 | 2026-11-23 | [ST 15418/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/105318) | council-compromise | Fourth Presidency compromise text | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2015418%2F2026%20INIT%20%28Industrial%20Accelerator%20Act%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2015418%2F2026%20INIT%20of%2023%20November%202026%3A%20Fourth%20Presidency%20compromise%20text%0A%20%20%28interinstitutional%20file%202026%2F0068%28COD%29%2C%20Industrial%20Accelerator%20Act%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-15418-2026-INIT) | – | – |
 | 2026-11-24 | [WK 18171/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/105426) | council-compromise | Fourth Presidency compromise text on the draft proposal for a Regulation on establishing a framework of measures for accelerating industrial capacity and … | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20WK%2018171%2F2026%20INIT%20%28Industrial%20Accelerator%20Act%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20WK%2018171%2F2026%20INIT%20of%2024%20November%202026%3A%20Fourth%20Presidency%20compromise%20text%20on%20the%20draft%20proposal%20for%20a%20Regulation%20on%20establishing%20a%20framework%20of%20measures%20for%20accelerating%20industrial%20capacity%20and%20decarbonisation%20in%20strategic%20sectors%20%28Industrial%20Accelerator%20Act%29%0A%20%20%28interinstitutional%20file%202026%2F0068%28COD%29%2C%20Industrial%20Accelerator%20Act%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AWK-18171-2026-INIT) | – | – |
-| 2026-11-26 | [ST 16058/26](https://data.consilium.europa.eu/doc/document/ST-16058-2026-INIT/en/pdf) | council-note | Policy debate | public | – | – | – |
+| 2026-11-26 | [ST 16058/26](https://data.consilium.europa.eu/doc/document/ST-16058-2026-INIT/en/pdf) | council-note | Preparation of the Competitiveness Council (Internal Market, Industry, Research, and Space) on 3 December 2026: Regulation on accelerating industrial capacity … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-11-27.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-11-30.
 
 ## Texts as Markdown
 

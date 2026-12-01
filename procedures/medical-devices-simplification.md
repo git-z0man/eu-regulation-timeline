@@ -1,15 +1,15 @@
 # Legislative procedure – Simplification of the medical devices rules – COM(2025) 1023 (proposal)
 
-Procedure 2025/0404(COD), as of 27 Nov 2026.
+Procedure 2025/0404(COD), as of 30 Nov 2026.
 Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg), [medical-devices-simplification.pdf](medical-devices-simplification.pdf) · Web page: [medical-devices-simplification.html](medical-devices-simplification.html)
 
 ## Status and next steps
 
-- **Stage:** EP committee stage
+- **Stage:** Council mandate adopted
 - **Parliament:** draft report 30 Jun 2026
-- **Council:** draft mandate before Coreper (ST 15342/26 ADD 2 of 20 Nov 2026)
-- **Latest activity:** 20 Nov 2026 · Council: General approach (ST 15342/26)
-- **Next steps:** 3 Dec 2026: SANT committee vote scheduled (EP committee agenda); 18 Jan 2027: Indicative plenary sitting date, 1st reading (EP forecast); EP: amendments and committee vote on the report and mandate; Council: Coreper to agree the mandate (ST 15342/26 ADD 2)
+- **Council:** mandate (ST 16416/26 of 27 Nov 2026)
+- **Latest activity:** 27 Nov 2026 · Council: General approach (ST 16416/26)
+- **Next steps:** 3 Dec 2026: SANT committee vote scheduled (EP committee agenda); 18 Jan 2027: Indicative plenary sitting date, 1st reading (EP forecast); EP committee report and mandate; then trilogues
 - **Forecast:** Official Journal around Dec 2027 (median; half of the runs Sep 2027 – Sep 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: EP committee vote, scheduled for 3 Dec 2026 (EP committee agenda). The forecast starts from that day.
 
 ## Events
@@ -39,6 +39,7 @@ Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg
 | 2026-11-04 | European Parliament | BUDG opinion adopted | [PE788.813](https://www.europarl.europa.eu/doceo/document/BUDG-AD-788813_EN.pdf) | EP Open Data API, procedure 2025-0404 (COMMITTEE_ADOPTING_OPINION) |
 | 2026-11-10 | European Parliament | IMCO opinion adopted | [PE789.887](https://www.europarl.europa.eu/doceo/document/IMCO-AD-789887_EN.pdf) | EP Open Data API, procedure 2025-0404 (COMMITTEE_ADOPTING_OPINION) |
 | 2026-11-12 | Council | Working Party on Pharmaceuticals and Medical Devices: = Exchange of views on the fourth compromise proposed … | [CM 4831/26](https://data.consilium.europa.eu/doc/document/CM-4831-2026-INIT/en/pdf) | Council register, CM 4831/26 (notice of meeting and provisional agenda) |
+| 2026-11-27 | Council | General approach | [ST 16416/26](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf) · [en.md](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) | Parliament of Austria, EU database (interinstitutional file 2025/0404(COD)) |
 
 ## European Parliament committees
 
@@ -142,8 +143,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-20 | [ST 15342/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/104990) | council-position | General approach | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2015342%2F2026%20INIT%20%28Simplification%20of%20the%20medical%20devices%20rules%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2015342%2F2026%20INIT%20of%2020%20November%202026%3A%20General%20approach%0A%20%20%28interinstitutional%20file%202025%2F0404%28COD%29%2C%20Simplification%20of%20the%20medical%20devices%20rules%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-15342-2026-INIT) | – | – |
 | 2026-11-20 | ST 15342/26 ADD 1 | council-position | General approach | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2015342%2F2026%20ADD%201%20%28Simplification%20of%20the%20medical%20devices%20rules%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2015342%2F2026%20ADD%201%20of%2020%20November%202026%3A%20General%20approach%0A%20%20%28interinstitutional%20file%202025%2F0404%28COD%29%2C%20Simplification%20of%20the%20medical%20devices%20rules%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-15342-2026-ADD-1) | – | – |
 | 2026-11-20 | ST 15342/26 ADD 2 | council-position | General approach | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2015342%2F2026%20ADD%202%20%28Simplification%20of%20the%20medical%20devices%20rules%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2015342%2F2026%20ADD%202%20of%2020%20November%202026%3A%20General%20approach%0A%20%20%28interinstitutional%20file%202025%2F0404%28COD%29%2C%20Simplification%20of%20the%20medical%20devices%20rules%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-15342-2026-ADD-2) | – | – |
+| 2026-11-27 | [ST 16416/26](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf) | council-position | General approach | public | – | – | [en](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-11-27.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-11-30.
 
 ## Texts as Markdown
 
@@ -154,5 +156,6 @@ Unofficial Markdown conversions for reading, searching and project folders; only
 | 2025-12-16 | com-proposal | [CELEX 52025PC1023](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC1023) | [en](../texts/medical-devices-simplification/2025-12-16_com-proposal.en.md) [de](../texts/medical-devices-simplification/2025-12-16_com-proposal.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md) |
 | 2026-05-28 | council-progress-report | [ST 9114/26](https://data.consilium.europa.eu/doc/document/ST-9114-2026-INIT/en/pdf) | [en](../texts/medical-devices-simplification/2026-05-28_council-progress-report-st-9114-26.en.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-05-28_council-progress-report-st-9114-26.en.md) |
 | 2026-06-30 | ep-draft-report | [PE787.987](https://data.europarl.europa.eu/distribution/reds_iCmRp-Dft/SANT-PR-787987/SANT-PR-787987_en.docx) | [en](../texts/medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.en.md) [de](../texts/medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.en.md) |
+| 2026-11-27 | council-position | [ST 16416/26](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf) | [en](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) |
 
 Built from public sources only: the EP Open Data API, the Cellar procedure file of the Publications Office, documents the Council register releases, the Comitology Register, the Register of Commission expert groups, eNorm, the Register of Commission documents and the work programmes of CEN-CENELEC and ETSI. Documents that are not public are listed with their state only, never their text. Our own compilation, not an official record and not legal advice. Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). If you quote, summarise or adapt it, also with or as an AI system, credit it as: Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0. EU documents keep the credit of their institution, given in their `reuse` line.

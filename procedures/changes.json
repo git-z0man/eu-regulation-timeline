@@ -1,68 +1,68 @@
 {
  "items": [
   {
+   "date": "2026-12-01",
+   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
+   "actor": "European Parliament",
+   "label": "CJ18 (IMCO, ITRE) committee meeting held: agenda item 3",
+   "doc": "OJ-PE798.538",
+   "page": "cloud-ai-development-act.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "European Parliament",
+   "label": "ITRE committee meeting held: agenda item 11",
+   "doc": "OJ-PE798.539",
+   "page": "chips-act-2.html"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "European Parliament",
+   "label": "IMCO committee meeting held: agenda item 11",
+   "doc": "OJ-PE797.741",
+   "page": "chips-act-2.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "RED",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 304 661 – Low Power Hearing Implant (LP-HI) systems operating in the frequency ranges 2000-3000 kHz : Drafting Stage – Stable draft",
+   "doc": "EN 304 661",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "RED",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 304 118 – Medical implantable Wireless Power Transmission (WPT) equipment; Harmonised Standard for a: Drafting Stage – Final draft",
+   "doc": "EN 304 118",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "RED",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 302 510 – Ultra Low Power Active Medical Membrane Implants (ULP-AMI-M) and Peripherals (ULP-AMI-M-P): Drafting Stage – Stable draft",
+   "doc": "EN 302 510",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "RED",
+   "actor": "ERM WGEMC",
+   "label": "EN 301 489-57 – ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 57: Sp: Drafting Stage – Early draft",
+   "doc": "EN 301 489-57",
+   "page": "committees.html"
+  },
+  {
    "date": "2026-11-30",
    "title": "Public Procurement Act – COM(2026) 590 (proposal)",
    "actor": "European Parliament",
    "label": "INTA committee meeting held: agenda item 6",
    "doc": "OJ-PE798.533",
    "page": "public-procurement-act.html"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Standardisation Regulation",
-   "actor": "Committee on Standards",
-   "label": "33rd meeting of the Committee on standards",
-   "doc": "agenda",
-   "page": "standardisation-regulation.html"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
-   "actor": "Council",
-   "label": "Released: Council note of 2026-09-17 (Meeting of the Working Party on Pharmaceuticals and Medical Devices - Flash from the …), listed as not public since 2026-09-25",
-   "doc": "WK 14267/26",
-   "page": "medical-devices-simplification.html"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "RED",
-   "actor": "ERM WGSRR",
-   "label": "EN 302 858 – Harmonised Standard for access to radio spectrum; Radar equipment operating in the 24,05 G: Drafting Stage – Early draft",
-   "doc": "EN 302 858",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "RED",
-   "actor": "ERM WG17",
-   "label": "EN 300 422-4 – Part 4: Assistive Listening Devices including: Cochlear Implants, personal sound amplifier: Drafting Stage – Stable draft",
-   "doc": "EN 300 422-4",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "RED",
-   "actor": "ERM WG17 WP3",
-   "label": "EN 300 422-1 – Harmonised Standard for access to radio spectrum Wireless microphones, Audio PMSE up to 3 : Drafting Stage – Early draft",
-   "doc": "EN 300 422-1",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "AI Act",
-   "actor": "European Artificial Intelligence Board",
-   "label": "Agenda published: Tenth meeting of the European Artificial Intelligence Board (2026-11-18)",
-   "doc": "agenda",
-   "page": "../acts/ai-act.html#committees"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 302 977 – Satellite Earth Stations and Systems (SES); Vehicle-Mounted Earth Stations (VMES) operatin: Publication",
-   "doc": "EN 302 977",
-   "page": "committees.html"
   }
  ]
 }

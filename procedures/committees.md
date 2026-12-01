@@ -36,7 +36,7 @@ Comitology committees of Member State representatives give opinions on draft imp
 | [Market Surveillance Regulation](market-surveillance.md) | [Committee on market surveillance and compliance of products](committee-c52400.md) | Comitology committee | 1 | 2024-06-27 | – |
 | [Market Surveillance Regulation](market-surveillance.md) | [IMP-EG](committee-e02798.md) | Expert group | 0 | – | – |
 | [NIS 2 Directive](nis2.md) | [Cybersecurity Committee](committee-c127400.md) | Comitology committee | 3 | 2024-10-02 | – |
-| [NIS 2 Directive](nis2.md) | [NIS Cooperation Group](committee-nis-cg.md) | Group set up by the act | 11 | 2026-10-05 | – |
+| [NIS 2 Directive](nis2.md) | [NIS Cooperation Group](committee-nis-cg.md) | Group set up by the act | 12 | 2026-11-25 | – |
 | [NIS 2 Directive](nis2.md) | [ENISA AHWG Security Architecture and Vulnerability Management](committee-enisa-ahwg-saevm.md) | ENISA ad hoc working group | 0 | – | – |
 | [Net Zero Industry Act](nzia.md) | [Energy Union Committee](committee-c51000.md) | Comitology committee | 5 | 2026-06-09 | – |
 | [Net Zero Industry Act](nzia.md) | [Net-zero technologies committee](committee-c129000.md) | Comitology committee | 5 | 2026-10-26 | – |

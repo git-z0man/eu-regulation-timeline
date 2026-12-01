@@ -1,6 +1,6 @@
 # Legislative procedure – Omnibus IV – Digitalisation and common specifications (Directive) – COM(2025) 503 (proposal)
 
-Procedure 2025/0133(COD), as of 26 Nov 2026.
+Procedure 2025/0133(COD), as of 30 Nov 2026.
 Drawing: [product-digitalisation-directive.svg](product-digitalisation-directive.svg), [product-digitalisation-directive.pdf](product-digitalisation-directive.pdf) · Web page: [product-digitalisation-directive.html](product-digitalisation-directive.html)
 
 ## Status and next steps
@@ -8,9 +8,9 @@ Drawing: [product-digitalisation-directive.svg](product-digitalisation-directive
 - **Stage:** EP position adopted
 - **Parliament:** position at first reading 24 Nov 2026
 - **Council:** mandate (ST 13233/25 of 26 Sep 2025)
-- **Latest activity:** 24 Nov 2026 · European Parliament: EP position at first reading (P10_TA(2026)0384)
+- **Latest activity:** 27 Nov 2026 · Council: Outcome of the European Parliament’s first reading (Strasbourg, 23 to 26 November 2026) (ST 16469/26)
 - **Next steps:** Council approves the EP position (Art. 294(4) TFEU); signature and publication in the OJ
-- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Apr 2027), [forecast page](../forecast/product-digitalisation-directive.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
+- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Jan 2028), [forecast page](../forecast/product-digitalisation-directive.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
 
 ## Events
 
@@ -136,8 +136,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-18 | [A10-0023/1-180](https://www.europarl.europa.eu/doceo/document/A-10-2026-0023-AM-001-180_EN.pdf) | ep-amendments | Amendment 001-180 - Reinier Van Lanschot - Report A10-0023/2026 - Amending certain Directives as regards digitalisation and common specifications (Omnibus IV) | public | – | – | – |
 | 2026-11-18 | [A10-0023/181](https://www.europarl.europa.eu/doceo/document/A-10-2026-0023-AM-181-181_EN.pdf) | ep-amendments | Amendment - Anna Cavazzini - Amending certain Directives as regards digitalisation and common specifications (Omnibus IV) | public | – | – | – |
 | 2026-11-24 | [P10_TA(2026)0384](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0384_EN.pdf) | ep-position | Amending certain Directives as regards digitalisation and common specifications (Omnibus IV)<br>*Our summary:* Position of the European Parliament adopted at first reading on 24 November 2026 on the Omnibus IV Directive on digitalisation and common specifications (COM(2025) 503), on the basis of the provisional agreement approved by its IMCO committee and the Council's undertaking of 26 June 2026 to approve it; it is not yet law, as the Council still has to approve it. Against the agreed text of June 2026 it brings legal-linguistic revision rather than new policy: recitals renumbered 1 to 28, reference errors corrected, three unused or duplicated committee-procedure paragraphs removed, and the last-resort route for common specifications dated from 24 to 72 months after entry into force. Two changes go further: the digital product passport paragraphs no longer say the information is provided "only" there, and the transitional provision for products already on the market runs to 30 instead of 24 months after entry into force. As in the agreement, the EU declaration of conformity becomes electronic-only in thirteen product directives, and eleven of them allow electronic instructions with paper on request up to 24 months after purchase.<br>*Updated 2026-11-30:* Open points: added that the reference to the sixth indent of Annex XII, point (2)(c)(ii), in Art. 15(1), third subparagraph, point (y), cannot be matched to an indent in the converted text; added that a reading of the four base directives outside the repository points to no change of substance in the four points marked to be checked (rule, r1 and r2). (source: [P10_TA(2026)0384](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0384_EN.pdf)) | public | – | – | [en](../texts/product-digitalisation-directive/2026-11-24_ep-position-p10-ta-2026-0384.en.md) [de](../texts/product-digitalisation-directive/2026-11-24_ep-position-p10-ta-2026-0384.de.md) |
+| 2026-11-27 | [ST 16469/26](https://data.consilium.europa.eu/doc/document/ST-16469-2026-INIT/en/pdf) | council-note | Outcome of the European Parliament’s first reading (Strasbourg, 23 to 26 November 2026) | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-11-27.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-11-30.
 
 ## Texts as Markdown
 
