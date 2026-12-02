@@ -10886,31 +10886,6 @@
    "key": "PE778.331",
    "page": "product-digitalisation-directive",
    "type": "Legislation"
-  },
-  {
-   "date": "2025-12-01",
-   "act": "espr",
-   "title": "ESPR",
-   "actor": "Ecodesign for Sustainable Products Committee",
-   "label": "Summary record published: 1st meeting of the Ecodesign for Sustainable Products Committee​ (2025-09-16)",
-   "doc": "summary record",
-   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/111587/1/consult",
-   "key": "C130300-S111587/1",
-   "page": "espr",
-   "type": "Committees",
-   "hub": null
-  },
-  {
-   "date": "2025-12-01",
-   "act": "digital-omnibus",
-   "title": "Digital Omnibus – COM(2025) 837 (proposal)",
-   "actor": "Council",
-   "label": "Meeting of the Antici Group (Simplification): Examination of the Commission proposal INIT + ADD 1 + ADD 2 (ST …",
-   "doc": "CM 5239/25",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5239-2025-INIT/en/pdf",
-   "key": "CM 5239/25",
-   "page": "digital-omnibus",
-   "type": "Legislation"
   }
  ]
 }
