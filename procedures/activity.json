@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "date": "2026-12-03",
+   "act": "medical-devices-simplification",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "European Parliament",
+   "label": "SANT committee meeting held: agenda item 8 (vote)",
+   "doc": "OJ-PE798.541",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/SANT/OJ/2026/12-03/1355498EN.pdf",
+   "key": "emeeting-SANT(2026)1203_1-2026-12-03",
+   "page": "medical-devices-simplification",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
    "date": "2026-12-01",
    "act": "cloud-ai-development-act",
    "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",

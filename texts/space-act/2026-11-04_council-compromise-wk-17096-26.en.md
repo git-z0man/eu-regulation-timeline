@@ -9,7 +9,7 @@ retrieved: '2026-11-27'
 converter: tools/pdf2md.py
 counts:
   recitals: 0
-  articles: 2
+  articles: 0
   annexes: 0
 official_source: https://data.consilium.europa.eu/doc/document/WK-17096-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -518,10 +518,8 @@ Annex Heading Comments III Ground segment No substantive change software referre
 
 V Spacecraft space Changes reflect changes to the space debris debris mitigation measures set out in **Art.70**, including to deleting referred to in article requirements relating to on board sources of energy, 70 passivation, reliability design and control, certain operational procedures, and requirements relating to re-entry for LEO.
 
-VI Constellations Changes reflect changes to **Art.70** re collision risk referred to in
+VI Constellations Changes reflect changes to **Art.70** re collision risk referred to in Article 73
 
-<a id="art-73"></a>
-### Article 73 – VIII In-space No substantive change operations and services (ISOS) referred to in
+VIII In-space No substantive change operations and services (ISOS) referred to in Article 101
 
-<a id="art-101"></a>
-### Article 101 – IX Qualified technical No substantive change bodies referred to in Article 32a
+IX Qualified technical No substantive change bodies referred to in Article 32a

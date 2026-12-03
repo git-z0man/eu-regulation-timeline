@@ -4,6 +4,7 @@ New documents and events of the legislative procedures, committees and expert gr
 
 | Date | Type | Act | Actor | Event | Document |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-03 | Legislation | [Simplification of the medical devices rules – COM(2025) 1023 (proposal)](medical-devices-simplification.md) | European Parliament | SANT committee meeting held: agenda item 8 (vote) | [OJ-PE798.541](https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/SANT/OJ/2026/12-03/1355498EN.pdf) |
 | 2026-12-01 | Legislation | [Cloud and AI Development Act – COM(2026) 502 (proposal)](cloud-ai-development-act.md) | European Parliament | CJ18 (IMCO, ITRE) committee meeting held: agenda item 3 | [OJ-PE798.538](https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/CJ18/OJ/2026/12-01/1355276EN.pdf) |
 | 2026-12-01 | Legislation | [Chips Act 2.0 – COM(2026) 504 (proposal)](chips-act-2.md) | European Parliament | ITRE committee meeting held: agenda item 11 | [OJ-PE798.539](https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/ITRE/OJ/2026/11-30/1355277EN.pdf) |
 | 2026-12-01 | Legislation | [Chips Act 2.0 – COM(2026) 504 (proposal)](chips-act-2.md) | European Parliament | IMCO committee meeting held: agenda item 11 | [OJ-PE797.741](https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/IMCO/OJ/2026/11-30/1354802EN.pdf) |

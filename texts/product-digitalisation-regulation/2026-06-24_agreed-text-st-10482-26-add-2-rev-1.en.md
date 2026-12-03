@@ -665,9 +665,7 @@ When the instructions **and information**, referred to in the first subparagraph
 
     - (c) make them accessible online during the expected lifetime of the apparatus and for at least 10 years after the placing on the market of the apparatus.
 
-However, the end-user may, at time of the purchase of the apparatus, or up to **24** months after that purchase, request the instructions or information referred to in
-
-Article 18 in paper format. Where the end-user requests those instructions or information referred to in Article 18, the manufacturer shall provide them to the end-user, free of charge, within one month of receiving the request.; **The** **information shall clearly inform the end-user of their right to request the** **instructions in paper format.’**
+However, the end-user may, at time of the purchase of the apparatus, or up to **24** months after that purchase, request the instructions or information referred to in Article 18 in paper format. Where the end-user requests those instructions or information referred to in Article 18, the manufacturer shall provide them to the end-user, free of charge, within one month of receiving the request.; **The** **information shall clearly inform the end-user of their right to request the** **instructions in paper format.’**
 
   - (e) in paragraph 9, the first sentence is replaced by the following:
 

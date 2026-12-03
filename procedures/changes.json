@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-03",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "European Parliament",
+   "label": "SANT committee meeting held: agenda item 8 (vote)",
+   "doc": "OJ-PE798.541",
+   "page": "medical-devices-simplification.html"
+  },
+  {
    "date": "2026-12-01",
    "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
    "actor": "European Parliament",
@@ -55,14 +63,6 @@
    "label": "EN 301 489-57 – ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 57: Sp: Drafting Stage – Early draft",
    "doc": "EN 301 489-57",
    "page": "committees.html"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Public Procurement Act – COM(2026) 590 (proposal)",
-   "actor": "European Parliament",
-   "label": "INTA committee meeting held: agenda item 6",
-   "doc": "OJ-PE798.533",
-   "page": "public-procurement-act.html"
   }
  ]
 }

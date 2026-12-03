@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "views": [
   {
    "key": "all",
@@ -15,10 +15,10 @@
      "top": true
     },
     {
-     "date": "2026-11-25",
-     "act": "Quantum Act",
-     "text": "European Commission: Commission proposal (Art. 294(2) TFEU)",
-     "url": "procedures/quantum-act.html",
+     "date": "2026-12-03",
+     "act": "Simplification of the medical devices rules",
+     "text": "European Parliament: SANT committee meeting held: agenda item 8 (vote)",
+     "url": "procedures/medical-devices-simplification.html",
      "top": true
     },
     {
@@ -64,20 +64,6 @@
      "top": false
     },
     {
-     "date": "2026-11-25",
-     "act": "EU Space Act",
-     "text": "European Parliament: Plenary confirms mandate for trilogues",
-     "url": "procedures/space-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-11-25",
-     "act": "Cybersecurity Act 2",
-     "text": "Council: Presidency third compromise text on Title IV (Security of ICT Supply Chains) (not public)",
-     "url": "procedures/csa2.html",
-     "top": false
-    },
-    {
      "date": "2026-11-27",
      "act": "Chips Act 2.0",
      "text": "Council: Second Presidency compromise text (not public)",
@@ -94,21 +80,14 @@
     {
      "date": "2026-11-30",
      "act": "Cyber Resilience Act",
-     "text": "6 standardisation projects moved on, e.g. EN 304 635: Approval Stage – EC assessment before WNV received",
+     "text": "4 standardisation projects moved on, e.g. EN 304 635: Approval Stage – EC assessment before WNV received",
      "url": "acts/cra.html#standardisation",
-     "top": false
-    },
-    {
-     "date": "2026-11-25",
-     "act": "Artificial Intelligence Act",
-     "text": "Standardisation: prEN ISO/IEC 23282: Under Approval",
-     "url": "acts/ai-act.html#standardisation",
      "top": false
     },
     {
      "date": "2026-11-30",
      "act": "Radio Equipment Directive",
-     "text": "13 standardisation projects moved on, e.g. EN 302 977: Publication",
+     "text": "11 standardisation projects moved on, e.g. EN 302 977: Publication",
      "url": "procedures/index.html",
      "top": false
     },
@@ -143,7 +122,7 @@
     {
      "date": "2026-11-30",
      "act": "NIS 2 Directive",
-     "text": "2 new meetings or documents of committees and expert groups",
+     "text": "NIS Cooperation Group: Agenda published: 41st meeting (2026-11-25)",
      "url": "acts/nis2.html#committees",
      "top": false
     },
@@ -170,24 +149,10 @@
      "top": true
     },
     {
-     "date": "2026-11-25",
-     "act": "Cybersecurity Act 2",
-     "text": "Council: Presidency third compromise text on Title IV (Security of ICT Supply Chains) (not public)",
-     "url": "procedures/csa2.html",
-     "top": true
-    },
-    {
      "date": "2026-11-30",
      "act": "Cyber Resilience Act",
-     "text": "6 standardisation projects moved on, e.g. EN 304 635: Approval Stage – EC assessment before WNV received",
+     "text": "4 standardisation projects moved on, e.g. EN 304 635: Approval Stage – EC assessment before WNV received",
      "url": "acts/cra.html#standardisation",
-     "top": true
-    },
-    {
-     "date": "2026-11-25",
-     "act": "Artificial Intelligence Act",
-     "text": "Standardisation: prEN ISO/IEC 23282: Under Approval",
-     "url": "acts/ai-act.html#standardisation",
      "top": true
     },
     {
@@ -200,16 +165,16 @@
     {
      "date": "2026-11-30",
      "act": "NIS 2 Directive",
-     "text": "2 new meetings or documents of committees and expert groups",
+     "text": "NIS Cooperation Group: Agenda published: 41st meeting (2026-11-25)",
      "url": "acts/nis2.html#committees",
-     "top": false
+     "top": true
     },
     {
      "date": "2026-11-27",
      "act": "Regulation on European standardisation",
      "text": "Committee on Standards: 33rd meeting of the Committee on standards",
      "url": "procedures/standardisation-regulation.html",
-     "top": false
+     "top": true
     }
    ]
   }
