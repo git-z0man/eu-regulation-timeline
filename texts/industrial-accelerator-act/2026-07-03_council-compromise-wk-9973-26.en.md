@@ -224,7 +224,7 @@ The competent authority may implement support schemes that do not meet the requi
 
 - (b) would incur disproportionate costs. Disproportionate costs shall be presumed to exist where, based on objective, transparent and verifiable data, compliance would increase the cost of the underlying final product or technology by more than 30%.
 
-2b. When designing and implementing a public support scheme covered by Part II of Annex II and Part II of Annex III, the competent authority shall assess the contribution of products and technologies to the overall target laid down therein on the basis of an open, nondiscriminatory and transparent process.
+2b. When designing and implementing a public support scheme covered by Part II of Annex II and Part II of Annex III, the competent authority shall assess the contribution of products and technologies to the overall target laid down therein on the basis of an open, non-discriminatory and transparent process.
 
 <a id="art-10"></a>
 ### Article 10 – [paragraph 1 moved to Article 7a; paragraph 2 moved to Article 15a]
@@ -473,7 +473,7 @@ Those implementing acts shall set out the procedure for the regular monitoring o
 
 3c. The digital tool referred to in Article 25a (3a) shall assist relevant public authorities with the implementation of this Article.
 
-3d When designing and implementing a scheme pursuant to paragraph 1, the authority shall assess the fulfilment of the requirements on the basis of an open, nondiscriminatory and transparent process.
+3d When designing and implementing a scheme pursuant to paragraph 1, the authority shall assess the fulfilment of the requirements on the basis of an open, non-discriminatory and transparent process.
 
 <a id="art-28c"></a>
 ### Article 28c – Origin requirements for Member State support to construction and manufacturing of net-zero technologies

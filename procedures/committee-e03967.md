@@ -56,32 +56,32 @@ Tasks:
 | Country | Authorities | Status |
 | --- | --- | --- |
 | Austria | Office for Strategic Networking and Information Systems Security | Member |
-| Belgium | Belgian Institute for Postal services and Telecommunications; Centre for Cybersecurity Belgium; Federal Public Service Economy, SMEs, Self-employed and Energy | Member |
-| Bulgaria | Ministry of Electronic Governance; Ministry of Economy and Industry | Member |
-| Croatia | Security and Intelligence Agency; Information Systems Security Bureau | Member |
-| Cyprus | Ministry of Research, Innovation and Digital Policy; Digital Security Authority | Member |
+| Belgium | Belgian Institute for Postal services and Telecommunications; Federal Public Service Economy, SMEs, Self-employed and Energy; Centre for Cybersecurity Belgium | Member |
+| Bulgaria | Ministry of Economy and Industry; Ministry of Electronic Governance | Member |
+| Croatia | Information Systems Security Bureau; Security and Intelligence Agency | Member |
+| Cyprus | Digital Security Authority; Ministry of Research, Innovation and Digital Policy | Member |
 | Czech Republic | National Cyber and Information Security Agency | Member |
 | Denmark | Danish Resilience Agency; Ministry of Resilience and Preparedness | Member |
 | Estonia | Ministry of Economic Affairs and Communications | Member |
 | Finland | Ministry of Transport and Communications | Member |
-| France | Agence nationale de la sécurité des systèmes d’information (ANSSI); Ministère de l’économie, des finances et de la souveraineté industrielle et numérique | Member |
+| France | Ministère de l’économie, des finances et de la souveraineté industrielle et numérique; Agence nationale de la sécurité des systèmes d’information (ANSSI) | Member |
 | Germany | Federal Office for Information Security; Federal Ministry of the Interiory | Member |
 | Greece | National Cybersecurity Authority | Member |
 | Hungary | Supervisory Authority for Regulatory Affairs | Member |
 | Ireland | Department of the Environment, Climate and Communications | Member |
 | Italy | National Cybersecurity Agency | Member |
-| Latvia | Consumer Rights Protection Center; European Union Cyber Security Unit | Member |
+| Latvia | European Union Cyber Security Unit; Consumer Rights Protection Center | Member |
 | Lithuania | Ministry of National Defense | Member |
 | Luxembourg | Institute of Standardisation, Accreditation, Safety and Quality of Products and Services | Member |
 | Malta | Digital Innovation Authority | Member |
 | Netherlands | Ministry of Economic Affairs; Authority for Digital Infrastructure | Member |
-| Poland | Research and Academic Computer Network; Ministry of Digital Affairs | Member |
+| Poland | Ministry of Digital Affairs; Research and Academic Computer Network | Member |
 | Portugal | National Cybersecurity Centre (CNCS) | Member |
 | Romania | National Cyber Security Directorate | Member |
 | Slovakia | National Security Authority | Member |
 | Slovenia | Government Information Security Office | Member |
-| Spain | Secretaría de Estado de Digitalización e Inteligencia Artificial; Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales; Instituto Nacional de Ciberseguridad; Centro Criptológico Nacional | Member |
-| Sweden | Swedish Defence Materiel Administration; Swedish Board for Accreditation and Conformity Assessment; Swedish Post and Telecom Authority | Member |
+| Spain | Instituto Nacional de Ciberseguridad; Secretaría de Estado de Telecomunicaciones e Infraestructuras Digitales; Secretaría de Estado de Digitalización e Inteligencia Artificial; Centro Criptológico Nacional | Member |
+| Sweden | Swedish Post and Telecom Authority; Swedish Board for Accreditation and Conformity Assessment; Swedish Defence Materiel Administration | Member |
 
 ### Organisations
 

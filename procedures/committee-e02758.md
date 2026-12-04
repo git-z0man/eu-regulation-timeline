@@ -59,9 +59,9 @@ Tasks:
 
 | Country | Authorities | Status |
 | --- | --- | --- |
-| Austria | Federal Chancellery, I/11; Federal Ministry for Digital and Economic Affairs | Member |
+| Austria | Federal Ministry for Digital and Economic Affairs; Federal Chancellery, I/11 | Member |
 | Belgium | Federal public service for ICT | Member |
-| Bulgaria | Bulgarian Institute for Standardization; Ministry of Economy | Member |
+| Bulgaria | Ministry of Economy; Bulgarian Institute for Standardization | Member |
 | Croatia | Croatian Standards Institute | Member |
 | Cyprus | Ministry Of Finance, Department of Information Technology Services | Member |
 | Czech Republic | Czech Standardization Agency, Electrotechnical Department | Member |
@@ -81,7 +81,7 @@ Tasks:
 | Netherlands | Ministry of Economic Affaires; Ministry of the Interior and Kingdom Relations | Member |
 | Poland | Polish Ministry of Enterprise and Technology | Member |
 | Portugal | IT Service Management Forum | Member |
-| Romania | Permanent representation of Romania to the EU; National Authority for Management and Regulation in Communications (ANCOM) | Member |
+| Romania | National Authority for Management and Regulation in Communications (ANCOM); Permanent representation of Romania to the EU | Member |
 | Slovakia | eGovernment Department Information Society Information Society Division Ministry of Finance of the Slovak Republic | Member |
 | Slovenia | Ministry of Public Administration; Slovenian Institute for Standardization SIST | Member |
 | Spain | Ministry of Territorial Policy and Public Function; Ministry of Finance and Public Administration | Member |

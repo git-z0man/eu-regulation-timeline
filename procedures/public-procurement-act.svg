@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="771" viewBox="0 0 1800 771" font-family='"Source Sans 3", Helvetica, Arial, sans-serif'>
 <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:creator>Steffen Zimmermann</dc:creator><dc:source>https://git-z0man.github.io/eu-regulation-timeline/</dc:source><dc:rights>Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0</dc:rights><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/></cc:Work></rdf:RDF></metadata>
 <rect width="1800" height="771" fill="#ffffff"/>
-<g class="procedure" data-route="" data-state="ongoing" data-as_of="2026-11-27">
+<g class="procedure" data-route="" data-state="ongoing" data-as_of="2026-12-03">
 <text font-size="18" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="28.3">Legislative procedure – Public Procurement Act – COM(2026) 590 (proposal)</tspan></text>
-<text font-size="11" fill="#454c53" text-anchor="start"><tspan x="24.0" y="48.9">Procedure 2026/0265(COD). State as of 27 Nov 2026: steps done and in progress are marked. Upper part: the ordinary legislative procedure (Art. 294 TFEU); lower part: the act&#x27;s procedure over time. Every event cites its source (see public-procurement-act.html).</tspan></text>
+<text font-size="11" fill="#454c53" text-anchor="start"><tspan x="24.0" y="48.9">Procedure 2026/0265(COD). State as of 3 Dec 2026: steps done and in progress are marked. Upper part: the ordinary legislative procedure (Art. 294 TFEU); lower part: the act&#x27;s procedure over time. Every event cites its source (see public-procurement-act.html).</tspan></text>
 <text font-size="13" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="82.5">Ordinary legislative procedure (Art. 294 TFEU)</tspan></text>
 <rect x="1010.0" y="94.0" width="22.0" height="11.0" fill="#e3eeef" stroke="#0f5a63" stroke-width="1.5"/>
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1041.0" y="102.7">route taken / step done</tspan></text>
@@ -73,12 +73,13 @@
 <line x1="1470.0" y1="388.0" x2="1470.0" y2="403.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1480.0" y="398.6">date of this drawing</tspan></text>
 <line x1="210.0" y1="440.0" x2="210.0" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="517.8" y1="440.0" x2="517.8" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
-<text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="517.8" y="435.1">Oct</tspan></text>
-<line x1="835.9" y1="440.0" x2="835.9" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1143.8" y1="440.0" x2="1143.8" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1461.9" y1="440.0" x2="1461.9" y2="687.0" stroke="#b5bac0" stroke-width="1"/>
-<text font-size="9" fill="#454c53" text-anchor="middle" font-weight="bold"><tspan x="1461.9" y="435.1">Jan 2027</tspan></text>
+<line x1="470.2" y1="440.0" x2="470.2" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
+<text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="470.2" y="435.1">Oct</tspan></text>
+<line x1="739.1" y1="440.0" x2="739.1" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="999.3" y1="440.0" x2="999.3" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1268.2" y1="440.0" x2="1268.2" y2="687.0" stroke="#b5bac0" stroke-width="1"/>
+<text font-size="9" fill="#454c53" text-anchor="middle" font-weight="bold"><tspan x="1268.2" y="435.1">Jan 2027</tspan></text>
+<line x1="1537.1" y1="440.0" x2="1537.1" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
 <line x1="1780.0" y1="440.0" x2="1780.0" y2="687.0" stroke="#e3e6e9" stroke-width="1"/>
 <rect x="20.0" y="440.0" width="1760.0" height="50.0" fill="#ffffff" stroke="#eceef0"/>
 <rect x="20.0" y="444.0" width="6.0" height="42.0" fill="#2a78d6" stroke="none"/>
@@ -101,25 +102,25 @@
 <rect x="20.0" y="663.0" width="6.0" height="20.0" fill="#454c53" stroke="none" opacity="0.35"/>
 <text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="676.9">Signature and publication</tspan></text>
 <text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="676.1">no events yet</tspan></text>
-<line x1="1102.7" y1="440.0" x2="1102.7" y2="687.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
-<text font-size="9" fill="#0f5a63" text-anchor="middle" font-weight="bold"><tspan x="1102.7" y="697.1">as of 27 Nov 2026</tspan></text>
-<rect x="288.1" y="453.0" width="253.0" height="12.0" fill="#ffffff"/>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="292.1" y="462.1">09 Sep 2026 · Commission proposal (COM(2026) 590)</tspan></text></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590" target="_blank"><title>9 Sep 2026: Commission proposal – COM(2026) 590</title><polygon points="292.09150326797385,465 300.09150326797385,473 292.09150326797385,481 284.09150326797385,473" fill="#2a78d6" stroke="#14181c" stroke-width="1.5"/></a>
-<rect x="934.6" y="531.0" width="271.2" height="12.0" fill="#ffffff"/>
-<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="938.6" y="540.1">11 Nov 2026 · Referral to committee announced in plenary</tspan></text>
-<rect x="985.9" y="560.0" width="318.2" height="12.0" fill="#ffffff"/>
-<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="989.9" y="569.1">16 Nov 2026 · IMCO rapporteur appointed (Christian Doleschal, PPE)</tspan></text>
-<g><title>11 Nov 2026: Referral to committee announced in plenary</title><polygon points="938.562091503268,545.5 944.062091503268,551 938.562091503268,556.5 933.062091503268,551" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
-<g><title>16 Nov 2026: IMCO rapporteur appointed (Christian Doleschal, PPE)</title><polygon points="989.8692810457517,545.5 995.3692810457517,551 989.8692810457517,556.5 984.3692810457517,551" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
-<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="374.2" y="630.9">Working Party on Competitiveness and Growth: 5 meetings (17 Sep 2026 – 19 Nov 2026; ● each)</tspan></text>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4104-2026-INIT/en/pdf" target="_blank"><title>17 Sep 2026: Working Party on Competitiveness and Growth (Public Procurement) (17 September am - attachés format - no … – CM 4104/26</title><polygon points="374.1830065359477,638.5 377.6830065359477,642 374.1830065359477,645.5 370.6830065359477,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4305-2026-INIT/en/pdf" target="_blank"><title>2 Oct 2026: Working Party on Competitiveness and Growth (Public Procurement): Examination of the proposal – Parts I and … – CM 4305/26</title><polygon points="528.1045751633987,638.5 531.6045751633987,642 528.1045751633987,645.5 524.6045751633987,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4602-2026-INIT/en/pdf" target="_blank"><title>29 Oct 2026: Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination of the … – CM 4602/26</title><polygon points="805.1633986928105,638.5 808.6633986928105,642 805.1633986928105,645.5 801.6633986928105,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4835-2026-REV-2/en/pdf" target="_blank"><title>11 Nov 2026: Working Party on Competitiveness and Growth (Public Procurement) (Attachés format in the morning): … – CM 4835/26 REV 2</title><polygon points="938.562091503268,638.5 942.062091503268,642 938.562091503268,645.5 935.062091503268,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-5033-2026-INIT/en/pdf" target="_blank"><title>19 Nov 2026: Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination of the … – CM 5033/26</title><polygon points="1020.653594771242,638.5 1024.1535947712418,642 1020.653594771242,645.5 1017.153594771242,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<line x1="1016.7" y1="440.0" x2="1016.7" y2="687.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
+<text font-size="9" fill="#0f5a63" text-anchor="middle" font-weight="bold"><tspan x="1016.7" y="697.1">as of 3 Dec 2026</tspan></text>
+<rect x="275.4" y="453.0" width="253.0" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="279.4" y="462.1">09 Sep 2026 · Commission proposal (COM(2026) 590)</tspan></text></a>
+<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590" target="_blank"><title>9 Sep 2026: Commission proposal – COM(2026) 590</title><polygon points="279.3922651933702,465 287.3922651933702,473 279.3922651933702,481 271.3922651933702,473" fill="#2a78d6" stroke="#14181c" stroke-width="1.5"/></a>
+<rect x="821.9" y="531.0" width="271.2" height="12.0" fill="#ffffff"/>
+<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="825.9" y="540.1">11 Nov 2026 · Referral to committee announced in plenary</tspan></text>
+<rect x="865.2" y="560.0" width="318.2" height="12.0" fill="#ffffff"/>
+<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="869.2" y="569.1">16 Nov 2026 · IMCO rapporteur appointed (Christian Doleschal, PPE)</tspan></text>
+<g><title>11 Nov 2026: Referral to committee announced in plenary</title><polygon points="825.8563535911602,545.5 831.3563535911602,551 825.8563535911602,556.5 820.3563535911602,551" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
+<g><title>16 Nov 2026: IMCO rapporteur appointed (Christian Doleschal, PPE)</title><polygon points="869.2265193370165,545.5 874.7265193370165,551 869.2265193370165,556.5 863.7265193370165,551" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
+<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="348.8" y="630.9">Working Party on Competitiveness and Growth: 5 meetings (17 Sep 2026 – 19 Nov 2026; ● each)</tspan></text>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4104-2026-INIT/en/pdf" target="_blank"><title>17 Sep 2026: Working Party on Competitiveness and Growth (Public Procurement) (17 September am - attachés format - no … – CM 4104/26</title><polygon points="348.78453038674036,638.5 352.28453038674036,642 348.78453038674036,645.5 345.28453038674036,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4305-2026-INIT/en/pdf" target="_blank"><title>2 Oct 2026: Working Party on Competitiveness and Growth (Public Procurement): Examination of the proposal – Parts I and … – CM 4305/26</title><polygon points="478.8950276243094,638.5 482.3950276243094,642 478.8950276243094,645.5 475.3950276243094,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4602-2026-INIT/en/pdf" target="_blank"><title>29 Oct 2026: Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination of the … – CM 4602/26</title><polygon points="713.0939226519338,638.5 716.5939226519338,642 713.0939226519338,645.5 709.5939226519338,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4835-2026-REV-2/en/pdf" target="_blank"><title>11 Nov 2026: Working Party on Competitiveness and Growth (Public Procurement) (Attachés format in the morning): … – CM 4835/26 REV 2</title><polygon points="825.8563535911602,638.5 829.3563535911602,642 825.8563535911602,645.5 822.3563535911602,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-5033-2026-INIT/en/pdf" target="_blank"><title>19 Nov 2026: Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination of the … – CM 5033/26</title><polygon points="895.2486187845304,638.5 898.7486187845304,642 895.2486187845304,645.5 891.7486187845304,642" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <text font-size="11" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="718.9">Notes</tspan></text>
 <text font-size="9" fill="#6f757b" text-anchor="start"><tspan x="24.0" y="736.1">Labels are shortened; the procedure page lists every event in full with its document and source. Sources: EP Open Data API (procedure events), Cellar procedure file, Council register documents and agendas, EUR-Lex. Our own compilation, not an official record.</tspan></text>
 </g>
-<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1776.0" y="762.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 27 Nov 2026</tspan></text>
+<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1776.0" y="762.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 3 Dec 2026</tspan></text>
 </svg>

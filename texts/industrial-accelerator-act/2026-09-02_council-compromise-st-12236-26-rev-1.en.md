@@ -948,7 +948,7 @@ The Investment Authority shall communicate such reasoned decisions to the Commis
 
 2. Upon request by the Commission, the Investment Authority shall transmit the investor’s reports submitted pursuant to paragraph 1 to the Commission together with its own assessment on each report.
 
-3. ~~The Investment Authority~~ **Member States** shall establish penalties in case of noncompliance with the provisions of this Chapter, in particular where foreign investors fail to comply with the following requirements:
+3. ~~The Investment Authority~~ **Member States** shall establish penalties in case of non-compliance with the provisions of this Chapter, in particular where foreign investors fail to comply with the following requirements:
 
 - (a) the notification requirements in accordance with Article 17a;
 
@@ -968,7 +968,7 @@ The penalties imposed by the Commission shall not exceed the 5% average daily tu
 
 The penalty payments shall be effective and proportionate to the violations laid down in paragraph 3 ~~, or in the case of the Commission the violations laid down in this paragraph~~.
 
-The Investment Authority shall inform the Commission without undue delay of any noncompliance referred to in paragraph 3 and of the consequential penalties imposed.
+The Investment Authority shall inform the Commission without undue delay of any non-compliance referred to in paragraph 3 and of the consequential penalties imposed.
 
 <a id="art-23"></a>
 ### Article 23 – Monitoring of global manufacturing capacity by the Commission
@@ -1681,7 +1681,7 @@ _____________
 
 ^(3) Joint Communication to the European Parliament and the Council on Strengthening EU economic security (JOIN(2025)977 final).
 
-^(4) With the exception of NACE Code C12, e-liquids used in vaping devices and nicotinecontaining products under C20.59 and manufacture of electronic cigarettes and tobacco heating devices under C32.99 (unless they are authorised as medicinal products or certified as medical devices).
+^(4) With the exception of NACE Code C12, e-liquids used in vaping devices and nicotine-containing products under C20.59 and manufacture of electronic cigarettes and tobacco heating devices under C32.99 (unless they are authorised as medicinal products or certified as medical devices).
 
 ^(5) Communication from the Commission to the European, the Council, the European Economic and Social Committee and the Committee of the Regions, A Strategic Framework for a Competitive and Sustainable EU Bioeconomy (COM(2025)960).
 
@@ -1691,7 +1691,7 @@ _____________
 
 ^(8) Regulation (EU) 2024/1252 of the European Parliament and of the Council of 11 April 2024 establishing a framework for ensuring a secure and sustainable supply of critical raw materials and amending Regulations (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1724 and (EU) 2019/1020 (OJ L, 2024/1252, 3.5.2024, ELI: http://data.europa.eu/eli/reg/2024/1252/oj).
 
-^(9) Proposal for a Regulation of the European Parliament and of the Council on speedingup environmental assessments (COM/2025/984 final, 10.12.2025).
+^(9) Proposal for a Regulation of the European Parliament and of the Council on speeding-up environmental assessments (COM/2025/984 final, 10.12.2025).
 
 ^(10) Proposal for a Regulation of the European Parliament and of the Council on establishing the European Competitiveness Fund ('ECF’), including the specific programme for defence research and innovation activities, repealing Regulations (EU) 2021/522, (EU) 2021/694, (EU) 2021/697, (EU) 2021/783, repealing provisions of
 

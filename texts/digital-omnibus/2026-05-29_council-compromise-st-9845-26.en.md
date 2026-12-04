@@ -270,7 +270,7 @@ Chapter VIIc of this Regulation **establishes a set of minimum rules** **governi
 
   - (45) ‘small mid-cap’ or ‘SMC’ means a small mid-cap enterprise as defined in ~~Article~~ **point** 2 of the Annex to Commission Recommendation (EU) 2025/1099;
 
-  - (46) ‘university’ means ~~a~~ **any** public sector body that provides post-secondaryschool higher education leading to academic degrees;
+  - (46) ‘university’ means ~~a~~ **any** public sector body that provides post-secondary-school higher education leading to academic degrees;
 
   - (47) ‘standard licence’ means a set of predefined re-use conditions in a digital format, preferably compatible with standardised public licences available online;
 
@@ -609,7 +609,7 @@ The registration in the public Union register shall be valid in all Member State
 
 - (3) Where a competent authority finds that a recognised data intermediation services provider or a recognised data altruism organisation does not comply with one or more of the requirements laid down in this Chapter, it shall notify that entity, or its legal representative, of those findings and give it the opportunity to state its views, within 30 days of the receipt of the notification.
 
-- (4) The competent authority shall have the power to require the cessation of the noncompliance referred to in paragraph 3 either immediately or within a reasonable time limit and shall take appropriate and proportionate measures with the aim of ensuring compliance.
+- (4) The competent authority shall have the power to require the cessation of the non-compliance referred to in paragraph 3 either immediately or within a reasonable time limit and shall take appropriate and proportionate measures with the aim of ensuring compliance.
 
 - (5) If a recognised data intermediation services provider or a recognised data altruism organisation does not comply with one or more of the requirements laid down in this Chapter even after having been notified in accordance with paragraph 3, that entity shall:
 
@@ -1076,7 +1076,7 @@ The re-user to whom the right to re-use non-personal data was granted may transf
 
   - (b) providing guidance and technical support on how to best structure and store data to make that those data or documents easily accessible;
 
-  - (c) providing technical support for anonymization, pseudonymisation and state-ofthe-art privacy-preserving methods ~~. not limited to personal data, but also to~~ **,** **and the** commercially confidential information, including trade secrets or content protected by intellectual property rights;
+  - (c) providing technical support for anonymization, pseudonymisation and state-of-the-art privacy-preserving methods ~~. not limited to personal data, but also to~~ **,** **and the** commercially confidential information, including trade secrets or content protected by intellectual property rights;
 
   - (d) assisting the public sector bodies, where relevant, to provide support to re-users in requesting consent for re-use from data subjects or permission from data holders in line with their specific decisions, including on the jurisdiction in which the data processing is intended to take place and assisting the public sector bodies in establishing technical mechanisms that allow the transmission of requests for consent or permission from re-users, where practically feasible;
 
@@ -1089,7 +1089,7 @@ The re-user to whom the right to re-use non-personal data was granted may transf
 
 - (2) The single information point shall be competent to receive enquiries or requests for the re-use of the certain categories of protected data and shall transmit them, where possible and appropriate by automated means, to the competent public sector bodies, or the competent bodies referred to in Paragraph 1 of Article 32z, where relevant.
 
-- (3) The single information point may include a separate, simplified and welldocumented information channel for SMEs, SMCs, start-ups and research establishments addressing their needs and capabilities in requesting the re-use of ~~the~~ **certain** categories of data referred to in Article 2(54).
+- (3) The single information point may include a separate, simplified and well-documented information channel for SMEs, SMCs, start-ups and research establishments addressing their needs and capabilities in requesting the re-use of ~~the~~ **certain** categories of data referred to in Article 2(54).
 
 - (4) The single information point shall make available by electronic means a searchable asset list containing an overview of all available **data and** document resources including, where relevant, those document resources that are available at sectoral, regional or local information points ~~,~~ with relevant information describing the available data or documents, including at least ~~the data format and size and~~ the conditions for their re-use.
 
@@ -1202,7 +1202,7 @@ Role of the EDIB
 
   - (b) advising and assisting the Commission with regard to developing consistent practice of competent authorities in the enforcement of Chapters II, III, V, VII, VIIa and VIIc;
 
-  - (c) facilitating cooperation between competent authorities through capacitybuilding and the exchange of information;
+  - (c) facilitating cooperation between competent authorities through capacity-building and the exchange of information;
 
   - (d) fostering an exchange of experience and good practice between the Member States in the field of re-use of public sector information in collaboration with other relevant governance bodies.;
 

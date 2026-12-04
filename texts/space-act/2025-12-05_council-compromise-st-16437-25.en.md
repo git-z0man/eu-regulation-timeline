@@ -59,7 +59,7 @@ Whereas:
 ## Recitals
 
 <a id="rec-2"></a>
-(2) Space-based data and space services provide invaluable contributions to a vast range of domains, such as internet connectivity, satellite television, navigation management and environmental monitoring. They enable applications for scientific purposes or security and defence operations, like search and rescue missions, communications for command-andcontrol purposes and reconnaissance capabilities. Space-based data and space services increasingly support the implementation of public policies of Member States and advance the Union’s political agenda and its path to the digital and green transitions.
+(2) Space-based data and space services provide invaluable contributions to a vast range of domains, such as internet connectivity, satellite television, navigation management and environmental monitoring. They enable applications for scientific purposes or security and defence operations, like search and rescue missions, communications for command-and-control purposes and reconnaissance capabilities. Space-based data and space services increasingly support the implementation of public policies of Member States and advance the Union’s political agenda and its path to the digital and green transitions.
 
 <a id="rec-3"></a>
 (3) The space sector of the Union has been witnessing structural changes over the past decade. These were partly triggered by an increased demand for space services and access to space becoming more accessible due to technological advancements and reduction of costs. Space activities, previously concentrated in few Member States and dominated by large established industrial players, have gradually opened towards new market entrants. The emergence, across most Member States, of the so-called ‘New Space’ market actors, most of which private companies, has allowed an expansion of the Union space market, while revealing at the same time the inherently cross-border nature of space activities.
@@ -708,7 +708,7 @@ In the case of the Commission, the Agency is designated as the QTB.
 
 - (aa) all satellites of the constellation comply with the requirements laid down in Title IV;
 
-- (b) the launch of all satellites for the space mission is planned to be carried with URSAregistered types of launch vehicle and from the same launch site.
+- (b) the launch of all satellites for the space mission is planned to be carried with URSA-registered types of launch vehicle and from the same launch site.
 
 2. Where a Union space operator intends to carry out a space mission that entails the launch of a satellite constellation, it shall submit to the national competent authority referred to in Article 28 an application, in accordance with Articles 6 and 7, for a single authorisation in respect of all satellites that are part of the constellation.
 
@@ -2913,7 +2913,7 @@ The Union spacecraft operator shall develop a failure response plan that shall i
 
 - (a) the debris control plan referred to in Article 70(2), point (a), shall include an analysis that demonstrate that specific care has been taken to avoid collision with the international space stations for any phase of the space mission;
 
-- (b) a report shall analyse, after one year of operation, the probability of intra and intercollision risks, and compare it with the one calculated at the time of the granting of the authorisation;
+- (b) a report shall analyse, after one year of operation, the probability of intra and inter-collision risks, and compare it with the one calculated at the time of the granting of the authorisation;
 
 - (c) Union spacecraft operators shall, after one year of operation, demonstrate the effectiveness of measures taken to address the light and radio pollution which have been explained in their application for authorisation. If such measures are not effective, Union spacecraft operators shall initiate the development of technical solutions through research to diminish the measured pollution for their next generation spacecraft in the respective constellation;
 
@@ -3015,7 +3015,7 @@ Except for non-reversible ISOS operations, Union ISOS providers shall, for the p
 
 - (f) transparency is ensured regarding the procedure for carrying out technical assessments, for instance by means of publication on the relevant website of a description of such procedures.
 
-A national QTB shall meet the organisational, quality management, resource-related and processrelated requirements necessary to fulfil its tasks.
+A national QTB shall meet the organisational, quality management, resource-related and process-related requirements necessary to fulfil its tasks.
 
 The organisational structure and operation of a national QTB, as well as the allocation of responsibilities and reporting shall be such as to ensure confidence in the performance of tasks and in the results of its technical assessment activities.
 

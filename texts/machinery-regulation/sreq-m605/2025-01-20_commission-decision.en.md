@@ -293,7 +293,7 @@ Phase 1 ^(3) Phase 2 ^(4)
 
 17. S tandards and deliverables on safety aspects of: 20 January 2026 20 January 2034
 
-- - construction machinery for earth-moving, demolition, drilling and foundation, roadconstruction and road maintenance, tunnelboring, concrete preparation and concrete handling;
+- - construction machinery for earth-moving, demolition, drilling and foundation, road-construction and road maintenance, tunnel-boring, concrete preparation and concrete handling;
 
 - - building material machines for the production and treatment of concrete and calcium-silicate, ceramic, cement, lime, and gypsum, including crushing, screening, sizing and recycling;
 
@@ -359,7 +359,7 @@ including automated and remote operation, as well as the methodology for measuri
 
 42. S tandards and deliverables on Pumps 20 January 2026 20 January 2034
 
-43. S tandards and deliverables on safety of machinery and 20 January 2026 20 January 2034 equipment used for paper making, paper finishing, prepress, printing, post-press, print finishing, book binding, paper converting, including machinery for the manufacture and processing of corrugated board, cardboard and tissue; machinery for paper making and paper finishing; machinery for the preparation of raw materials; debarkers and their conveyors; wood grinders; plants for the production of pulp; de-wiring machines for bales and units; pulpers and their loading facilities; stock preparation machinery; digesters; thickeners; wire belt presses; sorters; beaters, chests; disintegrators and refiners; reel slitter; paper, board and cardboard making machines; tissue making machines; fibre board machines; coating machines; winder slitters and rereelers; plying machines; sheet-cutters; calenders in paper making; roll packaging machines as well as logistics and transport equipment in paper production and paper finishing
+43. S tandards and deliverables on safety of machinery and 20 January 2026 20 January 2034 equipment used for paper making, paper finishing, pre-press, printing, post-press, print finishing, book binding, paper converting, including machinery for the manufacture and processing of corrugated board, cardboard and tissue; machinery for paper making and paper finishing; machinery for the preparation of raw materials; debarkers and their conveyors; wood grinders; plants for the production of pulp; de-wiring machines for bales and units; pulpers and their loading facilities; stock preparation machinery; digesters; thickeners; wire belt presses; sorters; beaters, chests; disintegrators and refiners; reel slitter; paper, board and cardboard making machines; tissue making machines; fibre board machines; coating machines; winder slitters and re-reelers; plying machines; sheet-cutters; calenders in paper making; roll packaging machines as well as logistics and transport equipment in paper production and paper finishing
 
 44. S tandards and deliverables in the field of safety of 20 January 2026 20 January 2034 tannery machinery and European standardisation deliverables, covering various and CENELEC or unique product categories and technological fields
 
@@ -549,7 +549,7 @@ Non-exhaustive list ^(7) of reference information concerning specific harmonised
 
 ^(1) Deadline for the priority deliverables in the form of new harmonised standards taking into account the new essential health and safety requirements set out in Regulation (EU) 2023/1230 compared to those set out in Directive 2006/42/EC.
 
-^(2) Deadline for follow-up deliverables aligning new harmonised standards, as identified through a gapanalysis, taking into account inter alia technical progress or other identified standardisation needs.
+^(2) Deadline for follow-up deliverables aligning new harmonised standards, as identified through a gap-analysis, taking into account inter alia technical progress or other identified standardisation needs.
 
 ^(3) Deadline for the priority deliverables aligning existing or potential harmonised standards, as identified through gap-analysis, taking into account the new essential health and safety requirements set out in Regulation (EU) 2023/1230 compared to those set out in Directive 2006/42/EC.
 

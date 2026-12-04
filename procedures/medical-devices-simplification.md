@@ -1,16 +1,16 @@
 # Legislative procedure – Simplification of the medical devices rules – COM(2025) 1023 (proposal)
 
-Procedure 2025/0404(COD), as of 30 Nov 2026.
+Procedure 2025/0404(COD), as of 4 Dec 2026.
 Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg), [medical-devices-simplification.pdf](medical-devices-simplification.pdf) · Web page: [medical-devices-simplification.html](medical-devices-simplification.html)
 
 ## Status and next steps
 
-- **Stage:** Council mandate adopted
-- **Parliament:** draft report 30 Jun 2026
+- **Stage:** Both mandates adopted
+- **Parliament:** mandate 3 Dec 2026
 - **Council:** mandate (ST 16416/26 of 27 Nov 2026)
-- **Latest activity:** 3 Dec 2026 · European Parliament: SANT committee meeting held: agenda item 8 (vote) (OJ-PE798.541)
-- **Next steps:** 3 Dec 2026: SANT committee vote scheduled (EP committee agenda); 18 Jan 2027: Indicative plenary sitting date, 1st reading (EP forecast); EP committee report and mandate; then trilogues
-- **Forecast:** Official Journal around Dec 2027 (median; half of the runs Sep 2027 – Sep 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: EP committee vote, scheduled for 3 Dec 2026 (EP committee agenda). The forecast starts from that day.
+- **Latest activity:** 3 Dec 2026 · European Parliament: Committee adopts report and mandate
+- **Next steps:** 16 Dec 2026: Plenary vote scheduled (EP agenda); Trilogues between EP, Council and Commission
+- **Forecast:** Official Journal around Dec 2027 (median; half of the runs Sep 2027 – Sep 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: Trilogues can start. On track until 11 Mar 2027 (if it came later, the expected publication would move). If it came today: publication around Sep 2027.
 
 ## Events
 
@@ -40,12 +40,13 @@ Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg
 | 2026-11-10 | European Parliament | IMCO opinion adopted | [PE789.887](https://www.europarl.europa.eu/doceo/document/IMCO-AD-789887_EN.pdf) | EP Open Data API, procedure 2025-0404 (COMMITTEE_ADOPTING_OPINION) |
 | 2026-11-12 | Council | Working Party on Pharmaceuticals and Medical Devices: = Exchange of views on the fourth compromise proposed … | [CM 4831/26](https://data.consilium.europa.eu/doc/document/CM-4831-2026-INIT/en/pdf) | Council register, CM 4831/26 (notice of meeting and provisional agenda) |
 | 2026-11-27 | Council | General approach | [ST 16416/26](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf) · [en.md](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) | Parliament of Austria, EU database (interinstitutional file 2025/0404(COD)) |
+| 2026-12-03 | European Parliament | Committee adopts report and mandate | [EP procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404%28COD%29) | EP Open Data API, procedure 2025-0404 (COMMITTEE_ADOPTING_REPORT) |
 
 ## European Parliament committees
 
 | Committee | Role | Rapporteur | Shadow rapporteurs |
 | --- | --- | --- | --- |
-| SANT – Public Health | Responsible | [Oliver Schenk](https://www.europarl.europa.eu/meps/en/256979) (EPP), appointed 13 Feb 2026 | [Tiemo Wölken](https://www.europarl.europa.eu/meps/en/185619) (S&D), [Laurent Castillo](https://www.europarl.europa.eu/meps/en/256921) (PfE), [Ruggero Razza](https://www.europarl.europa.eu/meps/en/257104) (ECR), [Andreas Glück](https://www.europarl.europa.eu/meps/en/197443) (Renew), [Ignazio Roberto Marino](https://www.europarl.europa.eu/meps/en/257132) (Greens/EFA), [Valentina Palmisano](https://www.europarl.europa.eu/meps/en/257135) (The Left), [Christine Anderson](https://www.europarl.europa.eu/meps/en/197475) (ESN) |
+| SANT – Public Health | Responsible | [Oliver Schenk](https://www.europarl.europa.eu/meps/en/256979) (EPP), appointed 13 Feb 2026 | [Tiemo Wölken](https://www.europarl.europa.eu/meps/en/185619) (S&D), [Marie-Luce Brasier-clain](https://www.europarl.europa.eu/meps/en/256878) (PfE), [Ruggero Razza](https://www.europarl.europa.eu/meps/en/257104) (ECR), [Andreas Glück](https://www.europarl.europa.eu/meps/en/197443) (Renew), [Ignazio Roberto Marino](https://www.europarl.europa.eu/meps/en/257132) (Greens/EFA), [Valentina Palmisano](https://www.europarl.europa.eu/meps/en/257135) (The Left), [Christine Anderson](https://www.europarl.europa.eu/meps/en/197475) (ESN) |
 | IMCO – Internal Market and Consumer Protection | Opinion | [Anna Cavazzini](https://www.europarl.europa.eu/meps/en/86793) (Greens/EFA), appointed 15 Oct 2026 | [Henrik Dahl](https://www.europarl.europa.eu/meps/en/257028) (EPP), [Marlena Maląg](https://www.europarl.europa.eu/meps/en/257077) (ECR), [Cynthia Ní Mhurchú](https://www.europarl.europa.eu/meps/en/257301) (Renew), [Kim Van Sparrentak](https://www.europarl.europa.eu/meps/en/197870) (Greens/EFA) |
 | BUDG – Budgets | Budgetary assessment | [Hélder Sousa Silva](https://www.europarl.europa.eu/meps/en/257068) (EPP), appointed 8 Apr 2026 | [Nicolae Ștefănuță](https://www.europarl.europa.eu/meps/en/58766) (Greens/EFA) |
 
@@ -130,7 +131,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-10-09 | [ST 12919/26](https://data.consilium.europa.eu/doc/document/ST-12919-2026-INIT/en/pdf) | council-note | Regulation to simplify rules on medical and in vitro diagnostic medical devices - Guidance for future work | public | – | 2026-11-24 | – |
 | 2026-10-16 | [ST 13649/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/98477) | council-note | Exchange of views | not public\* | – | – | – |
 | 2026-10-16 | ST 13649/26 ADD 1 | council-note | Exchange of views | not public\* | – | – | – |
-| 2026-10-20 | [WK 16194/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/99013) | council-note | Meeting of the Working Party on Pharmaceuticals and Medical Devices - Flash from the Presidency | not public\* | – | – | – |
+| 2026-10-20 | [WK 16194/26](https://data.consilium.europa.eu/doc/document/WK-16194-2026-INIT/en/pdf) | council-note | Meeting of the Working Party on Pharmaceuticals and Medical Devices - Flash from the Presidency | public | – | 2026-12-03 | – |
 | 2026-10-30 | [WK 16611/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/100829) | council-note | Meeting of the attachés of the Working Party on Pharmaceuticals and Medical Devices - Flash from the Presidency | not public\* | – | – | – |
 | 2026-11-05 | [PE788.813](https://www.europarl.europa.eu/doceo/document/BUDG-AD-788813_EN.pdf) | ep-opinion | BUDGETARY ASSESSMENT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as … | public | – | – | – |
 | 2026-11-05 | [ST 14673/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/101904) | council-note | Exchange of views | not public\* | – | – | – |
@@ -145,7 +146,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-20 | ST 15342/26 ADD 2 | council-position | General approach | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2015342%2F2026%20ADD%202%20%28Simplification%20of%20the%20medical%20devices%20rules%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2015342%2F2026%20ADD%202%20of%2020%20November%202026%3A%20General%20approach%0A%20%20%28interinstitutional%20file%202025%2F0404%28COD%29%2C%20Simplification%20of%20the%20medical%20devices%20rules%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-15342-2026-ADD-2) | – | – |
 | 2026-11-27 | [ST 16416/26](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf) | council-position | General approach<br>*Our summary:* Note of the General Secretariat of the Council of 27 November 2026 inviting the Council to reach a general approach on the proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations, as recommended by Coreper on 25 November 2026; the compromise text itself is in the addenda ADD 1 and ADD 2, and it can still change in the negotiations with the European Parliament. The note describes the Irish Presidency's compromise: sectoral rules for AI-enabled devices after the move of the medical devices rules to Section B of Annex I AI Act, with a mandate for the Commission to specify requirements for certain AI-enabled devices by July 2028; a mandate to specify technical cybersecurity requirements and the reporting of cyber incidents within the vigilance system, with timelines consistent with the Cyber Resilience Act; and, unlike the Commission proposal, a five-year initial certificate validity with a one-time re-assessment for higher-risk devices. It also reports that empowerments for delegated acts were deleted or strictly framed.<br>*Updated 2026-12-02:* Decided point applied (rule, r2): "Open points", not in the repository: ST 9801/26, the progress report cited in footnote 10, is now described as listed in the Council register, text not fetched. Summary unchanged. (source: [ST 16416/26](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf))<br>*Updated 2026-12-02:* Review of the applied point: "Open points", not in the repository: ST 9801/26 is the progress report of 5 June 2026 that the Council took note of on 16 June 2026 (point 7), not a report of 16 June 2026. Summary unchanged. (source: [ST 9801/26](https://data.consilium.europa.eu/doc/document/ST-9801-2026-INIT/en/pdf)) | public | – | – | [en](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-11-30.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-04.
 
 ## Texts as Markdown
 

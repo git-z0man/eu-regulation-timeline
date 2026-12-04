@@ -162,7 +162,7 @@ All texts of this act as one file: [cloud-ai-development-act.zip](downloads/clou
 | 2026-06-03_com-proposal | com-proposal | 52026PC0502 | [en](cloud-ai-development-act/2026-06-03_com-proposal.en.md) | [de](cloud-ai-development-act/2026-06-03_com-proposal.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/cloud-ai-development-act/2026-06-03_com-proposal.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52026PC0502) |
 | 2026-10-30_council-compromise-st-14918-26 | council-compromise | ST 14918/26 | [en](cloud-ai-development-act/2026-10-30_council-compromise-st-14918-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/cloud-ai-development-act/2026-10-30_council-compromise-st-14918-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-14918-2026-INIT/en/pdf) |
 | 2026-11-13_council-progress-report-st-15300-26 | council-progress-report | ST 15300/26 | [en](cloud-ai-development-act/2026-11-13_council-progress-report-st-15300-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/cloud-ai-development-act/2026-11-13_council-progress-report-st-15300-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf) |
-| 2026-11-17_ep-draft-report-pe797-430 | ep-draft-report | PE797.430 | [en](cloud-ai-development-act/2026-11-17_ep-draft-report-pe797-430.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/cloud-ai-development-act/2026-11-17_ep-draft-report-pe797-430.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iCmRp-Dft/CJ18-PR-797430/CJ18-PR-797430_en.docx) |
+| 2026-11-17_ep-draft-report-pe797-430 | ep-draft-report | PE797.430 | [en](cloud-ai-development-act/2026-11-17_ep-draft-report-pe797-430.en.md) | [de](cloud-ai-development-act/2026-11-17_ep-draft-report-pe797-430.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/cloud-ai-development-act/2026-11-17_ep-draft-report-pe797-430.de.md) | [source](https://data.europarl.europa.eu/distribution/reds_iCmRp-Dft/CJ18-PR-797430/CJ18-PR-797430_de.docx) |
 | 2026-11-26_council-progress-report-st-16007-26 | council-progress-report | ST 16007/26 | [en](cloud-ai-development-act/2026-11-26_council-progress-report-st-16007-26.en.md) | [de](cloud-ai-development-act/2026-11-26_council-progress-report-st-16007-26.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/cloud-ai-development-act/2026-11-26_council-progress-report-st-16007-26.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf) |
 
 ## ECF
@@ -390,6 +390,7 @@ All texts of this act as one file: [digital-omnibus.zip](downloads/digital-omnib
 | 2026-10-01_council-note-wk-15043-26 | council-note | WK 15043/26 | [en](digital-omnibus/2026-10-01_council-note-wk-15043-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/digital-omnibus/2026-10-01_council-note-wk-15043-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/WK-15043-2026-INIT/en/pdf) |
 | 2026-10-02_council-position-st-13886-26 | council-position | ST 13886/26 | [en](digital-omnibus/2026-10-02_council-position-st-13886-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/digital-omnibus/2026-10-02_council-position-st-13886-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-13886-2026-INIT/en/pdf) |
 | 2026-10-05_council-position-st-13886-26-rev-1 | council-position | ST 13886/26 REV 1 | [en](digital-omnibus/2026-10-05_council-position-st-13886-26-rev-1.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/digital-omnibus/2026-10-05_council-position-st-13886-26-rev-1.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-13886-2026-REV-1/en/pdf) |
+| 2026-10-19_council-position-st-14532-26 | council-position | ST 14532/26 | [en](digital-omnibus/2026-10-19_council-position-st-14532-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/digital-omnibus/2026-10-19_council-position-st-14532-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-14532-2026-INIT/en/pdf) |
 | 2026-10-22_council-position-st-14756-26 | council-position | ST 14756/26 | [en](digital-omnibus/2026-10-22_council-position-st-14756-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/digital-omnibus/2026-10-22_council-position-st-14756-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-14756-2026-INIT/en/pdf) |
 
 ## Digital Omnibus on AI
@@ -419,7 +420,7 @@ All texts of this act as one file: [dna.zip](downloads/dna.zip)
 | 2026-10-16_council-compromise-st-14468-26 | council-compromise | ST 14468/26 | [en](dna/2026-10-16_council-compromise-st-14468-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/dna/2026-10-16_council-compromise-st-14468-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-14468-2026-INIT/en/pdf) |
 | 2026-10-20_ep-draft-report-pe791-994 | ep-draft-report | PE791.994 | [en](dna/2026-10-20_ep-draft-report-pe791-994.en.md) | [de](dna/2026-10-20_ep-draft-report-pe791-994.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/dna/2026-10-20_ep-draft-report-pe791-994.de.md) | [source](https://data.europarl.europa.eu/distribution/reds_iCmRp-Dft/ITRE-PR-791994/ITRE-PR-791994_de.docx) |
 | 2026-11-13_council-progress-report-st-15128-26 | council-progress-report | ST 15128/26 | [en](dna/2026-11-13_council-progress-report-st-15128-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/dna/2026-11-13_council-progress-report-st-15128-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-15128-2026-INIT/en/pdf) |
-| 2026-11-24_council-progress-report-st-15968-26 | council-progress-report | ST 15968/26 | [en](dna/2026-11-24_council-progress-report-st-15968-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/dna/2026-11-24_council-progress-report-st-15968-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-15968-2026-INIT/en/pdf) |
+| 2026-11-24_council-progress-report-st-15968-26 | council-progress-report | ST 15968/26 | [en](dna/2026-11-24_council-progress-report-st-15968-26.en.md) | [de](dna/2026-11-24_council-progress-report-st-15968-26.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/dna/2026-11-24_council-progress-report-st-15968-26.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-15968-2026-INIT/de/pdf) |
 
 ## ECCC Regulation
 
@@ -460,6 +461,16 @@ All texts of this act as one file: [ehds.zip](downloads/ehds.zip)
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-10-16_hys-draft | hys-draft | Ares(2026)9764418 | [en](ehds/hys-16712/2026-10-16_hys-draft.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ehds/hys-16712/2026-10-16_hys-draft.en.md) | [source](https://ec.europa.eu/info/law/better-regulation/brpapi/download/090166e535516da1) |
+
+## European Health Data Space – Data Quality and Utility Label
+
+`ehds/hys-18853` – COMMISSION IMPLEMENTING REGULATION (EU) …/... setting out the visual characteristics and technical specifications of the data quality and utility label pursuant to Regulation (EU) 2025/327 of the European Parliament and of the Council
+
+All texts of this act as one file: [ehds.zip](downloads/ehds.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-02_hys-draft | hys-draft | Ares(2026)11261333 | [en](ehds/hys-18853/2026-12-02_hys-draft.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ehds/hys-18853/2026-12-02_hys-draft.en.md) | [source](https://ec.europa.eu/info/law/better-regulation/brpapi/download/090166e537ec0c62) |
 
 ## EMC Directive
 
@@ -1941,6 +1952,28 @@ All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidan
 | 2026-09-16_question | question | – | [en](guidance/commission/pq-e-10-2026-003691/2026-09-16_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003691/2026-09-16_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-003691/E-10-2026-003691_en.docx) |
 | 2026-10-29_final | final | – | [en](guidance/commission/pq-e-10-2026-003691/2026-10-29_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003691/2026-10-29_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-003691-ASW/E-10-2026-003691-ASW_en.docx) |
 
+## PQ E-003725/2026
+
+`guidance/commission/pq-e-10-2026-003725` – Question E-003725/2026 and the Commission's answer: Standardisation of battery interfaces for power tools and garden equipment
+
+All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidance-commission-pq.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-09-16_question | question | – | [en](guidance/commission/pq-e-10-2026-003725/2026-09-16_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003725/2026-09-16_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-003725/E-10-2026-003725_en.docx) |
+| 2026-11-30_final | final | – | [en](guidance/commission/pq-e-10-2026-003725/2026-11-30_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003725/2026-11-30_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-003725-ASW/E-10-2026-003725-ASW_en.docx) |
+
+## PQ E-003949/2026
+
+`guidance/commission/pq-e-10-2026-003949` – Question E-003949/2026 and the Commission's answer: Loophole in liability for safety of toys sold via online platforms
+
+All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidance-commission-pq.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-09-30_question | question | – | [en](guidance/commission/pq-e-10-2026-003949/2026-09-30_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003949/2026-09-30_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-003949/E-10-2026-003949_en.docx) |
+| 2026-11-30_final | final | – | [en](guidance/commission/pq-e-10-2026-003949/2026-11-30_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003949/2026-11-30_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-003949-ASW/E-10-2026-003949-ASW_en.docx) |
+
 ## PQ E-003986/2026
 
 `guidance/commission/pq-e-10-2026-003986` – Question E-003986/2026 and the Commission's answer: Public food procurement – nutritional criteria and limiting ultra-processed food in school and hospital canteens
@@ -1951,6 +1984,28 @@ All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidan
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-10-02_question | question | – | [en](guidance/commission/pq-e-10-2026-003986/2026-10-02_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003986/2026-10-02_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-003986/E-10-2026-003986_en.docx) |
 | 2026-11-20_final | final | – | [en](guidance/commission/pq-e-10-2026-003986/2026-11-20_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003986/2026-11-20_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-003986-ASW/E-10-2026-003986-ASW_en.docx) |
+
+## PQ E-004084/2026
+
+`guidance/commission/pq-e-10-2026-004084` – Question E-004084/2026 and the Commission's answer: Follow-up on microfibre shedding from synthetic textiles — timeline and scope of the Joint Research Centre preparatory study and impact assessment
+
+All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidance-commission-pq.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-10-08_question | question | – | [en](guidance/commission/pq-e-10-2026-004084/2026-10-08_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-004084/2026-10-08_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-004084/E-10-2026-004084_en.docx) |
+| 2026-12-02_final | final | – | [en](guidance/commission/pq-e-10-2026-004084/2026-12-02_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-004084/2026-12-02_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-004084-ASW/E-10-2026-004084-ASW_en.docx) |
+
+## PQ E-004137/2026
+
+`guidance/commission/pq-e-10-2026-004137` – Question E-004137/2026 and the Commission's answer: Simplifying online consent mechanisms and strengthening digital privacy across the EU
+
+All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidance-commission-pq.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-10-13_question | question | – | [en](guidance/commission/pq-e-10-2026-004137/2026-10-13_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-004137/2026-10-13_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-004137/E-10-2026-004137_en.docx) |
+| 2026-12-03_final | final | – | [en](guidance/commission/pq-e-10-2026-004137/2026-12-03_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-004137/2026-12-03_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-004137-ASW/E-10-2026-004137-ASW_en.docx) |
 
 ## PQ P-001967/2025
 
@@ -3357,6 +3412,7 @@ All texts of this act as one file: [quantum-act.zip](downloads/quantum-act.zip)
 
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-25_com-proposal | com-proposal | 52026PC0965 | [en](quantum-act/2026-11-25_com-proposal.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/quantum-act/2026-11-25_com-proposal.en.md) | [source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0965) |
 | 2026-11-25_com-proposal-st-16438-26 | com-proposal | – | [en](quantum-act/2026-11-25_com-proposal-st-16438-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/quantum-act/2026-11-25_com-proposal-st-16438-26.en.md) | [source](http://publications.europa.eu/resource/cellar/a4c2f277-e8b5-11f1-b745-01aa75ed71a1.0001.02/DOC_1) |
 
 ## RED
@@ -3489,6 +3545,7 @@ All texts of this act as one file: [space-act.zip](downloads/space-act.zip)
 | 2026-11-04_council-compromise-wk-17096-26 | council-compromise | WK 17096/26 | [en](space-act/2026-11-04_council-compromise-wk-17096-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/space-act/2026-11-04_council-compromise-wk-17096-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/WK-17096-2026-INIT/en/pdf) |
 | 2026-11-13_council-progress-report-st-15547-26 | council-progress-report | ST 15547/26 | [en](space-act/2026-11-13_council-progress-report-st-15547-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/space-act/2026-11-13_council-progress-report-st-15547-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-15547-2026-INIT/en/pdf) |
 | 2026-11-20_ep-report-a10-0314-2026 | ep-report | A10-0314/2026 | [en](space-act/2026-11-20_ep-report-a10-0314-2026.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/space-act/2026-11-20_ep-report-a10-0314-2026.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0314/A-10-2026-0314_en.docx) |
+| 2026-11-23_council-progress-report-st-15547-26-rev-1 | council-progress-report | ST 15547/26 REV 1 | [en](space-act/2026-11-23_council-progress-report-st-15547-26-rev-1.en.md) | [de](space-act/2026-11-23_council-progress-report-st-15547-26-rev-1.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/space-act/2026-11-23_council-progress-report-st-15547-26-rev-1.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-15547-2026-REV-1/de/pdf) |
 
 ## Reg. 2022/2480
 

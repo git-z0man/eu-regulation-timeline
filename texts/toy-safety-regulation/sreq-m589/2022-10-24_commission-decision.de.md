@@ -505,7 +505,7 @@ CEN und Cenelec teilen der Kommission unverzüglich alle wesentlichen Bedenken i
 
 ^(1) Guidelines for performance criteria and validation procedures of analytical methods used in controls of food contact materials (Leitlinien für Leistungskriterien und Validierungsverfahren für Analysemethoden zur Kontrolle von Lebensmittelkontaktmaterialien). JRC Scientific and Technical Report EUR 24105 (2009).
 
-^(2) JRC Working Document, EURL-FA. Guide: Protocol for verification studies of singlelaboratory/in- house validated methods (Protokoll für Verifikationsstudien von auf ein Labor beschränkten oder internen Validierungsmethoden) (2014).
+^(2) JRC Working Document, EURL-FA. Guide: Protocol for verification studies of single-laboratory/in- house validated methods (Protokoll für Verifikationsstudien von auf ein Labor beschränkten oder internen Validierungsmethoden) (2014).
 
 ^(3) Technischer Bericht des IUPAC: Harmonized Guidelines for Single-laboratory Validation of Methods of Analysis (Harmonisierte Leitlinien für auf ein Labor beschränkte Validierungen von Analysemethoden). Pure Appl Chem (2002) 74/5, S. 835–855.
 

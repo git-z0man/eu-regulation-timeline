@@ -511,7 +511,7 @@ CEN and Cenelec shall promptly report to the Commission any major concerns relat
 
 ^(1) Guidelines for performance criteria and validation procedures of analytical methods used in controls of food contact materials. JRC Scientific and Technical Report EUR 24105 (2009).
 
-^(2) JRC Working Document, EURL-FA. Guide: Protocol for verification studies of singlelaboratory/in- house validated methods (2014).
+^(2) JRC Working Document, EURL-FA. Guide: Protocol for verification studies of single-laboratory/in- house validated methods (2014).
 
 ^(3) IUPAC Technical Report: Harmonized Guidelines for Single-laboratory Validation of Methods of Analysis. Pure Appl Chem (2002) 74/5, p. 835 – 855.
 

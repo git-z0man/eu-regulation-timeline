@@ -752,7 +752,7 @@ In addition, a third-country spacecraft operator providing operational space ser
 
 1. Before providing operational space services in the Union, or enabling the provision of space-based data in the Union in accordance with Article 23a, a third-country space operator shall designate in writing one or more natural or legal persons in one of the Member States to act as its legal representative in the Union and inform the Agency thereof in accordance with Article 17 or Article 17a, as applicable.
 
-2. The legal representative in the Union shall be mandated by the third-country space operator as the contact point to be addressed in addition to, or instead of, the third countryspace operator by the national competent authorities, the Commission or the Agency on any issue related to compliance with this Regulation. It shall have all necessary powers and resources to guarantee efficient and timely cooperation with those authorities.
+2. The legal representative in the Union shall be mandated by the third-country space operator as the contact point to be addressed in addition to, or instead of, the third country-space operator by the national competent authorities, the Commission or the Agency on any issue related to compliance with this Regulation. It shall have all necessary powers and resources to guarantee efficient and timely cooperation with those authorities.
 
 <a id="art-17"></a>
 ### Article 17 – EUSA verification process for third-country space operators
@@ -1381,7 +1381,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 
 1. Union spacecraft operators shall ensure that a spacecraft is trackable, either by possessing the necessary technical means or by relying on external sources, and shall ensure the precise determination of its orbital position, taking into account the orbital region concerned and size of the object, in accordance with the implementing acts referred to in paragraph 2.
 
-1a. As soon as possible and no later than three days after injection of a spacecraft into space, the Union spacecraft operator concerned shall transmit to the EU-SST CA entity the up-todate information needed to monitor the risks of collision between that spacecraft and catalogued space objects. That information shall include at least ephemerides, including all planned manoeuvres and covariances.
+1a. As soon as possible and no later than three days after injection of a spacecraft into space, the Union spacecraft operator concerned shall transmit to the EU-SST CA entity the up-to-date information needed to monitor the risks of collision between that spacecraft and catalogued space objects. That information shall include at least ephemerides, including all planned manoeuvres and covariances.
 
 1b. Union spacecraft operators shall ensure that systems, including software, at the ground segment, are able to provide daily orbital forecasts, including planned manoeuvres for the spacecraft, and process data in an existing recognised data format, in accordance with Annex III.
 
@@ -1405,13 +1405,13 @@ The implementing acts referred to in the first subparagraph shall build, to the 
 <a id="art-64"></a>
 ### Article 64 – Collision avoidance
 
-1. Union spacecraft operators shall subscribe to the collision avoidance services provided for free by the CA provider in charge of the Space Surveillance and Tracking (SST) subcomponent referred to in Article 58(2) of Regulation (EU) 2021/696 (the ‘EU-SST CA entity’). This is without prejudice to any subscription by Union spacecraft operators to other governmental or commercial collision avoidance services.
+1. Union spacecraft operators shall subscribe to the collision avoidance services provided for free by the CA provider in charge of the Space Surveillance and Tracking (SST) sub-component referred to in Article 58(2) of Regulation (EU) 2021/696 (the ‘EU-SST CA entity’). This is without prejudice to any subscription by Union spacecraft operators to other governmental or commercial collision avoidance services.
 
 2. The subscription referred to in paragraph 1 shall cover all phases of a space mission following injection into space, including orbit raising, the receipt of ISOS and the end of life, with the exception of the re-entry phase.
 
 2a. Spacecraft with collision avoidance capability shall be designed and operated so as to have their collision avoidance capability available as soon as possible and at the latest five days after injection into space.
 
-3. During operation, Union spacecraft operators shall inform without delay the EU-SST CA entity and any relevant national competent authority of any change to the operation that may affect a spacecraft’s collision risk, manoeuvrability, orbit, disposal phase or end-oflife phase, and of any other change in the spacecraft’s ability to respond to a high-interest event alert.
+3. During operation, Union spacecraft operators shall inform without delay the EU-SST CA entity and any relevant national competent authority of any change to the operation that may affect a spacecraft’s collision risk, manoeuvrability, orbit, disposal phase or end-of-life phase, and of any other change in the spacecraft’s ability to respond to a high-interest event alert.
 
 3a. Union spacecraft operators shall inform the EU-SST CA entity and any relevant national competent authority of the decision to start the disposal phase and to initiate the end-of-life phase, by providing the relevant information at least three months before the start of the procedure, or without delay in the event of an anomaly requiring an urgent start of the disposal phase.
 
@@ -2370,7 +2370,7 @@ The Union spacecraft operator shall develop a failure response plan that shall i
 
 - (a) the debris control plan referred to in Article 70(2), point (a), shall include an analysis that demonstrate that specific care has been taken to avoid collision with the international space stations for any phase of the space mission;
 
-- (b) a report shall analyse, after one year of operation, the probability of intra and intercollision risks, and compare it with the one calculated at the time of the granting of the EUSA certification;
+- (b) a report shall analyse, after one year of operation, the probability of intra and inter-collision risks, and compare it with the one calculated at the time of the granting of the EUSA certification;
 
 - (c) Union spacecraft operators shall, after one year of operation, demonstrate the effectiveness of measures taken to address the optical and electromagnetical interference which have been explained in their application for EUSA certification. If such measures are not effective, Union spacecraft operators shall initiate the development of technical solutions through research to diminish the measured consequences for their next generation spacecraft in the respective constellation;
 

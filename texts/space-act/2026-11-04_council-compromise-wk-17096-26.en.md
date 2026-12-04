@@ -320,7 +320,7 @@ Article Heading Comments 51 On-site **Art.51(6)**: technical or linguistic edits
 
 **Art.51a(2)**: ‘in a Member State’ added to avoid any impression that a third-country court would be purportedly covered by Art.51a(2) in the event that the Commission sought judicial authority for an inspection outside the Union under Art.52.
 
-52 On-site **Art.52(1)**: addition of ‘without prejudice to national inspections export control legislation’. outside the Union **Art.52(2)**: technical edits to avoid duplicative crossreferences.
+52 On-site **Art.52(1)**: addition of ‘without prejudice to national inspections export control legislation’. outside the Union **Art.52(2)**: technical edits to avoid duplicative cross-references.
 
 55 Supervisory Technical changes in **Art.55(1)** include: measures of the - the insertion of an express reference to the Commission right to be heard;
 
@@ -374,7 +374,7 @@ Article Heading Comments 61a Positioning in orbit **Art.61a(1)**: Merged the for
 
 **Art.64(2a**): insertion of an obligation for operators to prioritise the development of collision avoidance capabilities after injection into space.
 
-Article Heading Comments **Art.64(3**): restructured the text so that to capture the changes in operation that need to be notified to the EU-SST CA entity in the first paragraph, and create a separate para 3a regarding informing of the decision to start the disposal phase and to initiate the end-oflife phase.
+Article Heading Comments **Art.64(3**): restructured the text so that to capture the changes in operation that need to be notified to the EU-SST CA entity in the first paragraph, and create a separate para 3a regarding informing of the decision to start the disposal phase and to initiate the end-of-life phase.
 
 65 Re-entry of Merged the former **Art.65(-1)** with **Art.65(1)**. spacecraft **Art.65(2**): clarification that the obligation on the Union entity in charge of re-entry service referred to in paragraph 1 is to support rather than ensure the necessary coordination with the relevant national competent authorities.
 
@@ -408,7 +408,7 @@ Article Heading Comments **Art.70(3), point (bb)**: more detail on the method to
 
 **Art.73(2), point (c)**: clarified that the threshold for probability of successful disposal is above that set out in the IA.
 
-**Art.73(4)**: specifies thresholds to be identified through Implementing Acts in order to specify the risk of intraconstellation collision
+**Art.73(4)**: specifies thresholds to be identified through Implementing Acts in order to specify the risk of intra-constellation collision
 
 Chapter II – Resilience of Space Infrastructure
 

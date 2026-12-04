@@ -26,7 +26,7 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **I.** ++**BACKGROUND**++
 
-1. The Commission put forward a fourth Omnibus package (‘Omnibus IV’) on 21 May 2025. It contains two proposals aiming to extend certain mitigating measures for small and mediumsized enterprises (SMEs) to small mid-cap enterprises (SMCs), two proposals regarding digitalisation and alignment of common specifications, and a ‘stop-the-clock’ proposal on certain obligations regarding battery due diligence. This note concerns the proposal for a Regulation and a Directive on digitalisation and common specifications.
+1. The Commission put forward a fourth Omnibus package (‘Omnibus IV’) on 21 May 2025. It contains two proposals aiming to extend certain mitigating measures for small and medium-sized enterprises (SMEs) to small mid-cap enterprises (SMCs), two proposals regarding digitalisation and alignment of common specifications, and a ‘stop-the-clock’ proposal on certain obligations regarding battery due diligence. This note concerns the proposal for a Regulation and a Directive on digitalisation and common specifications.
 
 2. On digitalisation, the proposal follows up on a broader strategy to prioritise digital formats with the aim of eliminating paper-based requirements in product legislation. In particular, the proposal foresees the digitalisation of the EU declaration of conformity, as well as the exchanges between competent national authorities and economic operators. The proposal additionally gives the possibility for manufacturers to provide instructions for use to end users in digital format in lieu of paper; it also foresees the insertion of a ‘digital contact’ in the manufacturer's information to be indicated on products placed on the market.
 
@@ -34,7 +34,7 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **II.** ++**STATE OF PLAY**++
 
-4. The Antici Group on Simplification (AGS) met on 28 May, 4, 10, 16 and 25 June, 24 July and 1 and 11 September to examine the Commission proposals and prepare Presidency compromise texts. Following a swift procedure applied with the utmost priority by both colegislators, the ‘stop-the-clock’ text on certain battery due diligence obligations was adopted by the Council on 18 July 2025 ^(1).
+4. The Antici Group on Simplification (AGS) met on 28 May, 4, 10, 16 and 25 June, 24 July and 1 and 11 September to examine the Commission proposals and prepare Presidency compromise texts. Following a swift procedure applied with the utmost priority by both co-legislators, the ‘stop-the-clock’ text on certain battery due diligence obligations was adopted by the Council on 18 July 2025 ^(1).
 
 **III.** ++**KEY COMPROMISE ELEMENTS**++
 
@@ -977,7 +977,7 @@ Annexes II, III, V, VII, VIII, and IX to Regulation (EU) 2016/425 are amended as
 
     - (ii) point (b) is replaced by the following:
 
-‘(b) confirmation that there has been no modification to the approved type as referred to in point 7.2, including materials, sub-components or subassemblies, nor to the relevant harmonised standards or common specifications or other technical specifications applied;;’
+‘(b) confirmation that there has been no modification to the approved type as referred to in point 7.2, including materials, sub-components or sub-assemblies, nor to the relevant harmonised standards or common specifications or other technical specifications applied;;’
 
 - – (4) Annex VII is amended as follows:
 
@@ -3220,6 +3220,24 @@ Annexes II, III and IV to Directive 2014/30/EU are amended as follows:
 
 ‘6. References to the relevant harmonised standards or common specifications used, including the date of the standard or common specification, or references to the other technical specifications, including the date of the specification, in relation to which conformity is declared:.’
 
+^(1) Opinion of... (not yet published in the Official Journal).
+
+^(12) Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC (OJ L 153, 22.5.2014, p. 62, ELI: http://data.europa.eu/eli/dir/2014/53/oj).
+
+^(13) Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (OJ L 189, 27.6.2014, p. 164, ELI: http://data.europa.eu/eli/dir/2014/68/oj).
+
+^(14) Directive 2014/90/EU of the European Parliament and of the Council of 23 July 2014 on marine equipment and repealing Council Directive 96/98/EC (OJ L 257, 28.8.2014, p. 146, ELI: http://data.europa.eu/eli/dir/2014/90/oj).
+
+^(15) Decision No 768/2008/EC of the European Parliament and of the Council of 9 July 2008 on a common framework for the marketing of products, and repealing Council Decision 93/465/EEC (OJ L 218, 13.8.2008, p. 82, ELI: http://data.europa.eu/eli/dec/2008/768(1)/oj).
+
+^(16) Regulation (EU) 2019/1020 of the European Parliament and of the Council of 20 June 2019 on market surveillance and compliance of products and amending Directive 2004/42/EC and Regulations (EC) No 765/2008 and (EU) No 305/2011 (OJ L 169, 25.6.2019, p. 1, ELI: http://data.europa.eu/eli/reg/2019/1020/oj).
+
+^(17) Directive (EU) 2019/882 of the European Parliament and of the Council of 17 April 2019 on the accessibility requirements for products and services (OJ L 151, 7.6.2019, p. 70, ELI: http://data.europa.eu/eli/dir/2019/882/oj).
+
+^(18) Regulation (EU) 2023/988 of the European Parliament and of the Council of 10 May 2023 on general product safety, amending Regulation (EU) No 1025/2012 of the European Parliament and of the Council and Directive (EU) 2020/1828 of the European Parliament and the Council, and repealing Directive 2001/95/EC of the European Parliament and of the Council and Council Directive 87/357/EEC (OJ L 135, 23.5.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/988/oj).
+
+^(19) Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).
+
 <a id="annex-vi"></a>
 ## Annex VI
 
@@ -4118,21 +4136,3 @@ Annex II to Directive 2014/90/EU is amended as follows:
 ^(17) Regulation (EU) 2023/988 of the European Parliament and of the Council of 10 May 2023 on general product safety, amending Regulation (EU) No 1025/2012 of the European Parliament and of the Council and Directive (EU) 2020/1828 of the European Parliament and the Council, and repealing Directive 2001/95/EC of the European Parliament and of the Council and Council Directive 87/357/EEC (OJ L 135, 23.5.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/988/oj).
 
 ^(18) Regulation (EU) No 1025/2012 of the European Parliament and of the Council of 25 October 2012 on European standardisation, amending Council Directives 89/686/EEC and 93/15/EEC and Directives 94/9/EC, 94/25/EC, 95/16/EC, 97/23/EC, 98/34/EC, 2004/22/EC, 2007/23/EC, 2009/23/EC and 2009/105/EC of the European Parliament and of the Council and repealing Council Decision 87/95/EEC and Decision No 1673/2006/EC of the European
-
-^(1) Opinion of... (not yet published in the Official Journal).
-
-^(12) Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment and repealing Directive 1999/5/EC (OJ L 153, 22.5.2014, p. 62, ELI: http://data.europa.eu/eli/dir/2014/53/oj).
-
-^(13) Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment (OJ L 189, 27.6.2014, p. 164, ELI: http://data.europa.eu/eli/dir/2014/68/oj).
-
-^(14) Directive 2014/90/EU of the European Parliament and of the Council of 23 July 2014 on marine equipment and repealing Council Directive 96/98/EC (OJ L 257, 28.8.2014, p. 146, ELI: http://data.europa.eu/eli/dir/2014/90/oj).
-
-^(15) Decision No 768/2008/EC of the European Parliament and of the Council of 9 July 2008 on a common framework for the marketing of products, and repealing Council Decision 93/465/EEC (OJ L 218, 13.8.2008, p. 82, ELI: http://data.europa.eu/eli/dec/2008/768(1)/oj).
-
-^(16) Regulation (EU) 2019/1020 of the European Parliament and of the Council of 20 June 2019 on market surveillance and compliance of products and amending Directive 2004/42/EC and Regulations (EC) No 765/2008 and (EU) No 305/2011 (OJ L 169, 25.6.2019, p. 1, ELI: http://data.europa.eu/eli/reg/2019/1020/oj).
-
-^(17) Directive (EU) 2019/882 of the European Parliament and of the Council of 17 April 2019 on the accessibility requirements for products and services (OJ L 151, 7.6.2019, p. 70, ELI: http://data.europa.eu/eli/dir/2019/882/oj).
-
-^(18) Regulation (EU) 2023/988 of the European Parliament and of the Council of 10 May 2023 on general product safety, amending Regulation (EU) No 1025/2012 of the European Parliament and of the Council and Directive (EU) 2020/1828 of the European Parliament and the Council, and repealing Directive 2001/95/EC of the European Parliament and of the Council and Council Directive 87/357/EEC (OJ L 135, 23.5.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/988/oj).
-
-^(19) Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).

@@ -1,6 +1,6 @@
 # Legislative procedure – Quantum Act – COM(2026) 965 (proposal)
 
-Procedure 2026/0365(COD), as of 27 Nov 2026.
+Procedure 2026/0365(COD), as of 1 Dec 2026.
 Drawing: [quantum-act.svg](quantum-act.svg), [quantum-act.pdf](quantum-act.pdf) · Web page: [quantum-act.html](quantum-act.html)
 
 ## Status and next steps
@@ -10,13 +10,13 @@ Drawing: [quantum-act.svg](quantum-act.svg), [quantum-act.pdf](quantum-act.pdf) 
 - **Council:** working party, latest document 25 Nov 2026
 - **Latest activity:** 25 Nov 2026 · European Commission: Commission proposal (COM(2026) 965)
 - **Next steps:** Referral to an EP committee; Council working party
-- **Forecast:** Official Journal around Dec 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2028.
+- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2028.
 
 ## Events
 
 | Date | Actor | Event | Document | Source |
 | --- | --- | --- | --- | --- |
-| 2026-11-25 | European Commission | Commission proposal (Art. 294(2) TFEU) | [COM(2026) 965](http://publications.europa.eu/resource/cellar/a4c2f277-e8b5-11f1-b745-01aa75ed71a1.0001.02/DOC_1) · [en.md](../texts/quantum-act/2026-11-25_com-proposal-st-16438-26.en.md) | Commission's copy in Cellar |
+| 2026-11-25 | European Commission | Commission proposal (Art. 294(2) TFEU) | [COM(2026) 965](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0965) · [en.md](../texts/quantum-act/2026-11-25_com-proposal.en.md) | Cellar (CELEX 52026PC0965) |
 
 ## Documents
 
@@ -33,5 +33,6 @@ Unofficial Markdown conversions for reading, searching and project folders; only
 | Date | Stage | Document | Markdown | Read |
 | --- | --- | --- | --- | --- |
 | 2026-11-25 | com-proposal | [2026-11-25_com-proposal-st-16438-26](http://publications.europa.eu/resource/cellar/a4c2f277-e8b5-11f1-b745-01aa75ed71a1.0001.02/DOC_1) | [en](../texts/quantum-act/2026-11-25_com-proposal-st-16438-26.en.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/quantum-act/2026-11-25_com-proposal-st-16438-26.en.md) |
+| 2026-11-25 | com-proposal | [CELEX 52026PC0965](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0965) | [en](../texts/quantum-act/2026-11-25_com-proposal.en.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/quantum-act/2026-11-25_com-proposal.en.md) |
 
 Built from public sources only: the EP Open Data API, the Cellar procedure file of the Publications Office, documents the Council register releases, the Comitology Register, the Register of Commission expert groups, eNorm, the Register of Commission documents and the work programmes of CEN-CENELEC and ETSI. Documents that are not public are listed with their state only, never their text. Our own compilation, not an official record and not legal advice. Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). If you quote, summarise or adapt it, also with or as an AI system, credit it as: Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0. EU documents keep the credit of their institution, given in their `reuse` line.

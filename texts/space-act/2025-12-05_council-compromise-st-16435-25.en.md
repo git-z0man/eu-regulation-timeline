@@ -64,7 +64,7 @@ Whereas:
 (1) ~~Space-based data and space services have become an important part of the Union’s~~ ~~economy and the daily life of citizens. They are used in sectors which are key for the~~ ~~functioning of the internal market, including those covered by Directive (EU) 2022/2557~~ ~~of the European Parliament and of the Council ^(3) on the resilience of critical entities and~~ ~~Directive (EU) 2022/2555 of the European Parliament and of the Council ^(4) on measures for~~ ~~a high common level of cybersecurity across the Union.~~
 
 <a id="rec-2"></a>
-(2) Space-based data and space services provide invaluable contributions to a vast range of domains, such as internet connectivity, satellite television, navigation management and environmental monitoring. They enable applications for scientific purposes or security and defence operations, like search and rescue missions, communications for command-andcontrol purposes and reconnaissance capabilities. Space-based data and space services increasingly support the implementation of public policies of Member States and advance the Union’s political agenda and its path to the digital and green transitions.
+(2) Space-based data and space services provide invaluable contributions to a vast range of domains, such as internet connectivity, satellite television, navigation management and environmental monitoring. They enable applications for scientific purposes or security and defence operations, like search and rescue missions, communications for command-and-control purposes and reconnaissance capabilities. Space-based data and space services increasingly support the implementation of public policies of Member States and advance the Union’s political agenda and its path to the digital and green transitions.
 
 <a id="rec-3"></a>
 (3) The space sector of the Union has been witnessing structural changes over the past decade. These were partly triggered by an increased demand for space services and access to space becoming more accessible due to technological advancements and reduction of costs. Space activities, previously concentrated in few Member States and dominated by large established industrial players, have gradually opened towards new market entrants. The emergence, across most Member States, of the so-called ‘New Space’ market actors, most of which private companies, has allowed an expansion of the Union space market, while revealing at the same time the inherently cross-border nature of space activities.
@@ -385,7 +385,7 @@ Whereas:
 (92) ~~Union space operators should exchange such information through information sharing~~ ~~arrangements that duly protect the potentially sensitive nature of the information shared~~ ~~and are governed by specific rules of conduct, in full respect of business confidentiality, of~~ ~~rules on the protection of personal data, in accordance with Regulation (EU) 2016/679 of~~ ~~the European Parliament and of the Council ^(16), and of competition policy. The Commission~~ ~~should play an active role in facilitating such arrangements, by supporting and promoting~~ ~~the establishment of an EU Space Information Sharing and Analysis Centre also building~~ ~~on the experience of other sectors.~~
 
 <a id="rec-93"></a>
-(93) Harmonised rules on environmental ~~sustainability~~ **footprint** should be laid down to achieve the internal market potential and promote the environmental sustainability in the space sector, preventing market fragmentation and advancing the transition to a just, climateneutral, resource-efficient and circular economy. **It should also create a level playing** **field for companies and suppliers across the sector and reduce costs and support** **sustainable innovation.**
+(93) Harmonised rules on environmental ~~sustainability~~ **footprint** should be laid down to achieve the internal market potential and promote the environmental sustainability in the space sector, preventing market fragmentation and advancing the transition to a just, climate-neutral, resource-efficient and circular economy. **It should also create a level playing** **field for companies and suppliers across the sector and reduce costs and support** **sustainable innovation.**
 
 <a id="rec-93a"></a>
 (93a) **Acknowledging that space activities occur both on Earth and in space, this Regulation** **should mandate a comprehensive environmental footprint assessment covering the** **entire life cycle of space activities. Recognising that resource utilisation occurs both** **on Earth and in space during mission operations (e.g. the amount and type of** **propellant used in orbital manoeuvres) and at its end-of-life phase (e.g. re-entry or** **graveyard orbit), alongside potential orbital consequences like orbit congestion, these** **factors must be integrated into space activities environmental footprint calculations.** **By minimising adverse effects on Earth and in orbit, this Regulation should promote** **sustainable practices that protect all environmental domains, reinforcing the** **commitment to improving the environmental performance of space activities.**
@@ -3521,7 +3521,7 @@ In accordance with ~~the requirements in terms of duration and threshold establi
 
 - (a) ~~launcher~~ **launch vehicle** elements and launched objects;
 
-- (b) ~~launcher~~ **launch vehicle** elements and existing space objects in orbit (crewed, uncrewed and debris).
+- (b) ~~launcher~~ **launch vehicle** elements and existing space objects in orbit (crewed, un-crewed and debris).
 
 2. End of life disposal
 
@@ -3739,7 +3739,7 @@ The recommended time interval shall be once per day, per GEO spacecraft, and onc
 
 - (b) within 24 hours, on a 24h/7 days basis for MEO and GEO.
 
-2.6. The Union spacecraft operator shall provide the Union CA ~~space services provider referred~~ ~~to in Article 64(1)~~ **entity** with the radius of the sphere englobing its spacecraft, or an upperbound estimation.
+2.6. The Union spacecraft operator shall provide the Union CA ~~space services provider referred~~ ~~to in Article 64(1)~~ **entity** with the radius of the sphere englobing its spacecraft, or an upper-bound estimation.
 
 2.7. Union spacecraft operators and the Union CA ~~space services provider referred to in Article~~ ~~64(1)~~ **entity** shall define at the time of spacecraft service registration:
 
@@ -4085,7 +4085,7 @@ The Union spacecraft operator shall develop a failure response plan that shall i
 
 - (a) the debris control plan referred to in Article 70(2), point (a), shall include an analysis that demonstrate that specific care has been taken to avoid collision with the international space stations for any phase of the space mission;
 
-- (b) a report shall analyse, after one year of operation, the probability of intra and intercollision risks, and compare it with the one calculated at the time of the granting of the authorisation;
+- (b) a report shall analyse, after one year of operation, the probability of intra and inter-collision risks, and compare it with the one calculated at the time of the granting of the authorisation;
 
 - (c) Union spacecraft operators shall, after one year of operation, demonstrate the effectiveness of measures taken to address the light and radio pollution which have been explained in their application for authorisation. If such measures are not effective, Union spacecraft operators shall initiate the development of technical solutions through research to diminish the measured pollution for their next generation spacecraft in the respective constellation;
 

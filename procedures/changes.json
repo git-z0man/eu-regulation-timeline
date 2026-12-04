@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-04",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 635",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 625",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 619 – Cybersecurity requirements for software that searches for, removes, or quarantines malicio: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 619",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
    "date": "2026-12-03",
    "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
    "actor": "European Parliament",
@@ -9,59 +33,35 @@
    "page": "medical-devices-simplification.html"
   },
   {
-   "date": "2026-12-01",
-   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
-   "actor": "European Parliament",
-   "label": "CJ18 (IMCO, ITRE) committee meeting held: agenda item 3",
-   "doc": "OJ-PE798.538",
-   "page": "cloud-ai-development-act.html"
+   "date": "2026-12-03",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-10-20 (Meeting of the Working Party on Pharmaceuticals and Medical Devices - Flash from the …), listed as not public since 2026-10-21",
+   "doc": "WK 16194/26",
+   "page": "medical-devices-simplification.html"
   },
   {
-   "date": "2026-12-01",
-   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "date": "2026-12-03",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
    "actor": "European Parliament",
-   "label": "ITRE committee meeting held: agenda item 11",
-   "doc": "OJ-PE798.539",
-   "page": "chips-act-2.html"
+   "label": "Committee adopts report and mandate",
+   "doc": "EP procedure file",
+   "page": "medical-devices-simplification.html"
   },
   {
-   "date": "2026-12-01",
-   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
-   "actor": "European Parliament",
-   "label": "IMCO committee meeting held: agenda item 11",
-   "doc": "OJ-PE797.741",
-   "page": "chips-act-2.html"
-  },
-  {
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "title": "RED",
-   "actor": "ERM WGMEDICAL",
-   "label": "EN 304 661 – Low Power Hearing Implant (LP-HI) systems operating in the frequency ranges 2000-3000 kHz : Drafting Stage – Stable draft",
-   "doc": "EN 304 661",
+   "actor": "SES SCN",
+   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Early draft",
+   "doc": "EN 304 122",
    "page": "committees.html"
   },
   {
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "title": "RED",
-   "actor": "ERM WGMEDICAL",
-   "label": "EN 304 118 – Medical implantable Wireless Power Transmission (WPT) equipment; Harmonised Standard for a: Drafting Stage – Final draft",
-   "doc": "EN 304 118",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "RED",
-   "actor": "ERM WGMEDICAL",
-   "label": "EN 302 510 – Ultra Low Power Active Medical Membrane Implants (ULP-AMI-M) and Peripherals (ULP-AMI-M-P): Drafting Stage – Stable draft",
-   "doc": "EN 302 510",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "RED",
-   "actor": "ERM WGEMC",
-   "label": "EN 301 489-57 – ElectroMagnetic Compatibility (EMC) standard for radio equipment and services; Part 57: Sp: Drafting Stage – Early draft",
-   "doc": "EN 301 489-57",
+   "actor": "SES HARM",
+   "label": "EN 302 574-3 – Satellite Earth Stations and Systems (SES); Mobile Earth Stations (MES) operating in the 1: Approval Stage – Deliverable approval procedure initiated",
+   "doc": "EN 302 574-3",
    "page": "committees.html"
   }
  ]

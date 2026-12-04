@@ -929,7 +929,7 @@ Annexes II, III, V, VII, VIII, and IX to Regulation (EU) 2016/425 are amended as
 
     - (ii) point (b) is replaced by the following:
 
-‘(b) confirmation that there has been no modification to the approved type as referred to in point 7.2, including materials, sub-components or subassemblies, nor to the relevant harmonised standards or common specifications or other technical specifications applied;;’
+‘(b) confirmation that there has been no modification to the approved type as referred to in point 7.2, including materials, sub-components or sub-assemblies, nor to the relevant harmonised standards or common specifications or other technical specifications applied;;’
 
 - (4) Annex VII is amended as follows:
 

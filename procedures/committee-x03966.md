@@ -56,12 +56,12 @@ Tasks:
 
 | Country | Authorities | Status |
 | --- | --- | --- |
-| Austria | Federal Chancellery of Austria; University of Technology | Member |
+| Austria | University of Technology; Federal Chancellery of Austria | Member |
 | Belgium | Ministry of Economy | Member |
 | Bulgaria | Ministry of Electronic Governance | Member |
 | Croatia | Ministry of Justice, Public Administration and Digital Transformation | Member |
 | Cyprus | Ministry of Research Innovation and Digital Policy | Member |
-| Czech Republic | Office of the Government of the Czech Republic; Ministry of Industry and Trade | Member |
+| Czech Republic | Ministry of Industry and Trade; Office of the Government of the Czech Republic | Member |
 | Denmark | Agency for Digital Government | Member |
 | Estonia | Estonian Ministry of Economic Affairs and Communications | Member |
 | Finland | Ministry of Transport and Communications | Member |
