@@ -167,6 +167,13 @@ svg .b50 { fill: var(--s1); opacity: .9; } svg .b80 { fill: var(--b80); } svg .m
 svg .ini { fill: var(--s-accent-tint); stroke: var(--s-operate); stroke-width: 1; } svg .ini80 { fill: var(--s-monitor); }
 svg .inim { stroke: var(--s-operate); stroke-width: 2; }
 .lg-ini { width: 22px; height: 8px; background: var(--s-accent-tint); border: 1px solid var(--s-operate); }
+svg .nb { stroke: var(--wall-t); stroke-width: 1.2; }
+.etoggle { display: inline-flex; gap: 6px 18px; margin: 4px 0; flex-wrap: wrap; }
+.etoggle button { font: inherit; font-size: 15px; color: var(--muted); background: none; border: 0;
+  border-bottom: 2px solid transparent; padding: 2px 0; cursor: pointer; }
+.etoggle button:hover { color: var(--ink); border-bottom-color: var(--line); }
+.etoggle button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.etoggle button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 svg .fx { fill: var(--ink); } svg .c1 { stroke: var(--s1); } svg .c2 { stroke: var(--s2); stroke-dasharray: 7 4; }
 svg a text, svg .lnk a { fill: var(--accent); } svg a:hover { text-decoration: underline; }
 /* a switch of scenarios: underlined text, as on the start page */
@@ -395,7 +402,7 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
 <text x="337.9" y="110" text-anchor="middle" font-size="10" class="mu">OJ ~Aug 2028</text>
 <a href="epa.html"><title>European Product Act (not proposed yet)</title><text x="433.7" y="52" text-anchor="middle" font-size="11" font-weight="600" class="ink"><tspan x="433.7" dy="0">European</tspan><tspan x="433.7" dy="14">Product Act</tspan></text></a>
 <text x="433.7" y="96" text-anchor="middle" font-size="10" class="mu">not proposed</text>
-<text x="433.7" y="110" text-anchor="middle" font-size="10" class="mu">OJ ~Jan 2029</text>
+<text x="433.7" y="110" text-anchor="middle" font-size="10" class="mu">OJ ~Feb 2029</text>
 <a href="product-digitalisation-regulation.html"><title>Proposal for a Regulation amending Regulations (EU) No 765/2008, (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications</title><text x="529.5" y="52" text-anchor="middle" font-size="11" font-weight="600" class="ink"><tspan x="529.5" dy="0">Omnibus IV</tspan><tspan x="529.5" dy="14">regulation</tspan></text></a>
 <text x="529.5" y="96" text-anchor="middle" font-size="10" class="mu">EP voted</text>
 <text x="529.5" y="110" text-anchor="middle" font-size="10" class="mu">OJ ~Jan 2027</text>
@@ -625,6 +632,12 @@ document.querySelectorAll('.toggle').forEach(g => g.addEventListener('click', e 
   const b = e.target.closest('button'); if (!b) return;
   g.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
   document.querySelectorAll('[data-scn]').forEach(el => { el.hidden = el.dataset.scn !== b.dataset.show; });
+}));
+/* with and without the 2029 elections: one switch for every drawing of the page */
+document.querySelectorAll('.etoggle button').forEach(b => b.addEventListener('click', () => {
+  const v = b.dataset.elec;
+  document.querySelectorAll('.etoggle button').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.elec === v)));
+  document.querySelectorAll('[data-elec-view]').forEach(el => { el.hidden = el.dataset.elecView !== v; });
 }));
 document.querySelectorAll('[data-set]').forEach(b=>b.addEventListener('click',()=>{const l=b.dataset.set,d=document.documentElement;d.dataset.lang=l;document.querySelectorAll('[data-set]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.set===l)));try{localStorage.setItem('desk-lang',l)}catch(e){}}));document.querySelectorAll('[data-set]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.set===(document.documentElement.dataset.lang==='de'?'de':'en'))));</script><script>
 document.querySelectorAll("button.showmore").forEach(function (b) {

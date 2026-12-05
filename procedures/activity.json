@@ -11006,45 +11006,6 @@
    "page": "ehds",
    "type": "Committees",
    "hub": null
-  },
-  {
-   "date": "2025-12-04",
-   "act": "space-act",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
-   "actor": "Consultative bodies",
-   "label": "EESC opinion",
-   "doc": "CELEX 52024AE0225",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52024AE0225",
-   "key": "CELEX 52024AE0225",
-   "page": "space-act",
-   "type": "Legislation"
-  },
-  {
-   "date": "2025-12-04",
-   "act": "ai-act",
-   "title": "AI Act",
-   "actor": "European Artificial Intelligence Board",
-   "label": "Sixth meeting of the European Artificial Intelligence Board",
-   "doc": "agenda, minutes, other document",
-   "url": "https://ec.europa.eu/transparency/expert-groups-register/screen/expert-groups/consult?lang=en&groupId=3966",
-   "key": "X03966-64662",
-   "links": [
-    [
-     "agenda",
-     "https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/124475/download"
-    ],
-    [
-     "minutes",
-     "https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/125620/download"
-    ],
-    [
-     "other document",
-     "https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/124476/download"
-    ]
-   ],
-   "page": "ai-act",
-   "type": "Committees",
-   "hub": "committees"
   }
  ]
 }

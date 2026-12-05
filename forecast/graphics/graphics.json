@@ -6,6 +6,12 @@
     "page": "index.html"
   },
   {
+    "name": "forecast-overview-no-election",
+    "title": "Forecast without the 2029 elections",
+    "note": "The open procedures as if Parliament worked through its break around the elections: the drawing to set beside the forecast.",
+    "page": "index.html"
+  },
+  {
     "name": "forecast-epa",
     "title": "Forecast: European Product Act, step by step",
     "note": "Proposal assumed in December 2026; one act.",
@@ -216,6 +222,13 @@
     "note": "Tenths of the reference class against the log-normal formula, with acts we follow.",
     "page": "method.html",
     "de": "method-rule-of-thumb-de"
+  },
+  {
+    "name": "method-rule-of-thumb-elections",
+    "title": "Rule of thumb with the elections: position of the proposal in Parliament's term",
+    "note": "The formula per position in the term, each a factor relative to the average proposal; not used by the forecast.",
+    "page": "method.html",
+    "de": "method-rule-of-thumb-elections-de"
   },
   {
     "name": "method-candidates",

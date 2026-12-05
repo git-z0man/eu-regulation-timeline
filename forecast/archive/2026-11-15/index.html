@@ -167,6 +167,13 @@ svg .b50 { fill: var(--s1); opacity: .9; } svg .b80 { fill: var(--b80); } svg .m
 svg .ini { fill: var(--s-accent-tint); stroke: var(--s-operate); stroke-width: 1; } svg .ini80 { fill: var(--s-monitor); }
 svg .inim { stroke: var(--s-operate); stroke-width: 2; }
 .lg-ini { width: 22px; height: 8px; background: var(--s-accent-tint); border: 1px solid var(--s-operate); }
+svg .nb { stroke: var(--wall-t); stroke-width: 1.2; }
+.etoggle { display: inline-flex; gap: 6px 18px; margin: 4px 0; flex-wrap: wrap; }
+.etoggle button { font: inherit; font-size: 15px; color: var(--muted); background: none; border: 0;
+  border-bottom: 2px solid transparent; padding: 2px 0; cursor: pointer; }
+.etoggle button:hover { color: var(--ink); border-bottom-color: var(--line); }
+.etoggle button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.etoggle button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 svg .fx { fill: var(--ink); } svg .c1 { stroke: var(--s1); } svg .c2 { stroke: var(--s2); stroke-dasharray: 7 4; }
 svg a text, svg .lnk a { fill: var(--accent); } svg a:hover { text-decoration: underline; }
 /* a switch of scenarios: underlined text, as on the start page */
