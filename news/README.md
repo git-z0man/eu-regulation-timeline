@@ -1,6 +1,6 @@
 # Regulation Desk
 
-Edition of 2026-12-05: the stories of the last 14 days, most important first. Every story links to its official source. Drafts are not law. New since the edition of 2026-12-04: marked *new*.
+Edition of 2026-12-06: the stories of the last 14 days, most important first. Every story links to its official source. Drafts are not law. New since the edition of 2026-12-05: marked *new*.
 
 - 2026-11-25 · Legislation · Quantum Act: [Commission proposal: Quantum Act](../acts/quantum-act.html). Quantum Act (COM(2026) 965).
 - 2026-11-26 · Legislation · New Standardisation Regulation: [New Standardisation Regulation: Referral to committee announced in plenary](../procedures/standardisation-revision.html). European Parliament.

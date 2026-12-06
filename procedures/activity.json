@@ -10959,53 +10959,6 @@
    "page": "toy-safety-regulation",
    "type": "Standardisation",
    "hub": null
-  },
-  {
-   "date": "2025-12-05",
-   "act": "space-act",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
-   "actor": "Council",
-   "label": "Regulation on the safety, resilience and sustainability of space activities in the Union …",
-   "doc": "ST 16435/25",
-   "url": "https://data.consilium.europa.eu/doc/document/ST-16435-2025-INIT/en/pdf",
-   "key": "ST 16435/25",
-   "page": "space-act",
-   "type": "Legislation"
-  },
-  {
-   "date": "2025-12-05",
-   "act": "space-act",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
-   "actor": "Council",
-   "label": "Regulation on the safety, resilience and sustainability of space activities in the Union …",
-   "doc": "ST 16437/25",
-   "url": "https://data.consilium.europa.eu/doc/document/ST-16437-2025-INIT/en/pdf",
-   "key": "ST 16437/25",
-   "page": "space-act",
-   "type": "Legislation"
-  },
-  {
-   "date": "2025-12-05",
-   "act": "ehds",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "4th meeting: Committee on the European Health Data Space (EHDS)",
-   "doc": "agenda, summary record",
-   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2025)2042/consult",
-   "key": "C131500-CMTD(2025)2042",
-   "links": [
-    [
-     "agenda",
-     "https://ec.europa.eu/transparency/comitology-register/screen/documents/112104/1/consult"
-    ],
-    [
-     "summary record",
-     "https://ec.europa.eu/transparency/comitology-register/screen/documents/112105/1/consult"
-    ]
-   ],
-   "page": "ehds",
-   "type": "Committees",
-   "hub": null
   }
  ]
 }
