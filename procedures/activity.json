@@ -1,6 +1,32 @@
 {
  "items": [
   {
+   "date": "2026-12-07",
+   "act": "cloud-ai-development-act",
+   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
+   "actor": "European Parliament",
+   "label": "LIBE committee meeting held: agenda item 9",
+   "doc": "OJ-PE798.636",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/LIBE/OJ/2026/12-07/1356087EN.pdf",
+   "key": "emeeting-LIBE(2026)1207_1-2026-12-07",
+   "page": "cloud-ai-development-act",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
+   "date": "2026-12-07",
+   "act": "chips-act-2",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "European Parliament",
+   "label": "JURI committee meeting held: agenda item 14",
+   "doc": "OJ-PE798.490",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/JURI/OJ/2026/12-07/1355101EN.pdf",
+   "key": "emeeting-JURI(2026)1207_1-2026-12-07",
+   "page": "chips-act-2",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
    "date": "2026-12-04",
    "act": "cra",
    "title": "CRA",

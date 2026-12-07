@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "date": "2026-12-07",
+   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
+   "actor": "European Parliament",
+   "label": "LIBE committee meeting held: agenda item 9",
+   "doc": "OJ-PE798.636",
+   "page": "cloud-ai-development-act.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "European Parliament",
+   "label": "JURI committee meeting held: agenda item 14",
+   "doc": "OJ-PE798.490",
+   "page": "chips-act-2.html"
+  },
+  {
    "date": "2026-12-04",
    "title": "CRA",
    "actor": "CYBER EUSR",
@@ -47,22 +63,6 @@
    "label": "Committee adopts report and mandate",
    "doc": "EP procedure file",
    "page": "medical-devices-simplification.html"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "RED",
-   "actor": "SES SCN",
-   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Early draft",
-   "doc": "EN 304 122",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 302 574-3 – Satellite Earth Stations and Systems (SES); Mobile Earth Stations (MES) operating in the 1: Approval Stage – Deliverable approval procedure initiated",
-   "doc": "EN 302 574-3",
-   "page": "committees.html"
   }
  ]
 }

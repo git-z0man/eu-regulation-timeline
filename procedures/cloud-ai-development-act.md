@@ -8,7 +8,7 @@ Drawing: [cloud-ai-development-act.svg](cloud-ai-development-act.svg), [cloud-ai
 - **Stage:** EP committee stage
 - **Parliament:** draft report 17 Nov 2026
 - **Council:** working party, latest document 26 Nov 2026
-- **Latest activity:** 1 Dec 2026 · European Parliament: CJ18 (IMCO, ITRE) committee meeting held: agenda item 3 (OJ-PE798.538)
+- **Latest activity:** 7 Dec 2026 · European Parliament: LIBE committee meeting held: agenda item 9 (OJ-PE798.636)
 - **Next steps:** 7 Dec 2026: LIBE committee meeting (EP committee agenda); 10 Dec 2026: Deadline for tabling amendments: 10 December 2026, 12.00 (CJ18 (IMCO, ITRE)) (EP committee agenda); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
 - **Forecast:** Official Journal around Sep 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/cloud-ai-development-act.html). Next step: EP committee vote. On track until 2 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 

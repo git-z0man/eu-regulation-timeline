@@ -4,6 +4,8 @@ New documents and events of the legislative procedures, committees and expert gr
 
 | Date | Type | Act | Actor | Event | Document |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-07 | Legislation | [Cloud and AI Development Act – COM(2026) 502 (proposal)](cloud-ai-development-act.md) | European Parliament | LIBE committee meeting held: agenda item 9 | [OJ-PE798.636](https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/LIBE/OJ/2026/12-07/1356087EN.pdf) |
+| 2026-12-07 | Legislation | [Chips Act 2.0 – COM(2026) 504 (proposal)](chips-act-2.md) | European Parliament | JURI committee meeting held: agenda item 14 | [OJ-PE798.490](https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/JURI/OJ/2026/12-07/1355101EN.pdf) |
 | 2026-12-04 | Standardisation | [CRA](../acts/cra.html) | CYBER EUSR | EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE | [EN 304 635](https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858) |
 | 2026-12-04 | Standardisation | [CRA](../acts/cra.html) | CYBER EUSR | EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE | [EN 304 625](https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860) |
 | 2026-12-04 | Standardisation | [CRA](../acts/cra.html) | CYBER EUSR | EN 304 619 – Cybersecurity requirements for software that searches for, removes, or quarantines malicio: Approval Stage – Draft Review after PE | [EN 304 619](https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411) |

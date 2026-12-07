@@ -8,7 +8,7 @@ Drawing: [chips-act-2.svg](chips-act-2.svg), [chips-act-2.pdf](chips-act-2.pdf) 
 - **Stage:** EP committee stage
 - **Parliament:** draft report 9 Nov 2026
 - **Council:** working party, latest document 2 Dec 2026
-- **Latest activity:** 2 Dec 2026 · Council: Attendance of a third party at the Working Party on Competitiveness and Growth (Industry) … (ST 16806/26)
+- **Latest activity:** 7 Dec 2026 · European Parliament: JURI committee meeting held: agenda item 14 (OJ-PE798.490)
 - **Next steps:** 7 Dec 2026: JURI committee meeting (EP committee agenda); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
 - **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/chips-act-2.html). Next step: EP committee vote. On track until 13 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
