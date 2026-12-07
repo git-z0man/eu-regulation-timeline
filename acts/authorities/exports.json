@@ -12,7 +12,7 @@
   "eccc-countries": {
     "pdf": "eccc-countries.pdf",
     "png": "eccc-countries.png",
-    "svg_sha256": "23ee17871b70410147a5f60dc2cc54153a59db9a004adf152fb4e595be8810fb"
+    "svg_sha256": "9c4ab792f564ef465547e23b2559071b9656f3047db622bf3ab3b5a7e83c0a95"
   },
   "eccc-execution": {
     "pdf": "eccc-execution.pdf",
@@ -22,7 +22,7 @@
   "eccc-grants": {
     "pdf": "eccc-grants.pdf",
     "png": "eccc-grants.png",
-    "svg_sha256": "4b9ded3d997836ed0ac597b23499a7d505417383a597d7623eaf1f228a0baf3d"
+    "svg_sha256": "663fc30a5f34fa57d3a4b1bd5811671df65a2c3e9c6f72ca4b4cddd8efe41eff"
   },
   "eccc-staff": {
     "pdf": "eccc-staff.pdf",

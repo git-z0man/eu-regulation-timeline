@@ -25,7 +25,7 @@ The legislative procedures still under negotiation: where each stands, what happ
 | 4 Jan 2027 | [EHDS](ehds.md) | Feedback closes: Draft implementing regulation, European Health Data Space – Data Quality and Utility Label | European Commission, "Have your say" |
 | 29 Jan 2027 | [NSR](standardisation-revision.md) | Feedback closes: Proposal for a regulation, Revision of the Standardisation Regulation | European Commission, "Have your say" |
 | 31 Jan 2027 | [CRA](../acts/cra.html) | M/606: deadline for the ESOs to adopt the requested standards (items 16–41), extended from 2026-10-30 by M/606 Amd 1 (subject to the ESOs' acceptance) | Amending decision C(2026)7861, Annex (deadlines) |
-| 8 Feb 2027 | [CRA](../acts/cra.html) | Formal vote forecast by CEN-CENELEC: EN IEC 62443-3-3:2019/prAA, EN IEC 62443-4-2:2019/prAA:2026 | CEN-CENELEC work programme |
+| 8 Feb 2027 | [CRA](../acts/cra.html) | Formal vote forecast by CEN-CENELEC: EN IEC 62443-3-3:2019/prAA | CEN-CENELEC work programme |
 | 23 Feb 2027 | [CRA](../acts/cra.html) | Formal vote forecast by CEN-CENELEC: EN IEC 62443-4-1:2018/prAA:2026 | CEN-CENELEC work programme |
 | 28 Feb 2027 | [ESPR](espr.md) | Feedback closes: Call for evidence (impact assessment), Ecodesign requirements on product repairability | European Commission, "Have your say" |
 | 28 Feb 2027 | [ESPR](espr.md) | Feedback closes: Public consultation, Ecodesign requirements on product repairability | European Commission, "Have your say" |

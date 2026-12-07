@@ -2,6 +2,22 @@
  "items": [
   {
    "date": "2026-12-07",
+   "title": "RED",
+   "actor": "ERM WGAERO",
+   "label": "EN 303 489 – Wide Area Multilateration (WAM) systems operating at 1 030 MHz and 1 090 MHz; Harmonised S: Drafting Stage – Early draft",
+   "doc": "EN 303 489",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "RED",
+   "actor": "ERM WGUWB",
+   "label": "EN 302 065-2-6 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard for : Drafting Stage – Early draft",
+   "doc": "EN 302 065-2-6",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-07",
    "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
    "actor": "European Parliament",
    "label": "LIBE committee meeting held: agenda item 9",
@@ -17,23 +33,23 @@
    "page": "chips-act-2.html"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 635",
+   "actor": "CLC/TC 65X",
+   "label": "EN IEC 62443-4-2:2019/prAA:2026 – Security for industrial automation and control systems - Part 4-2: Technical security requ: Under Approval",
+   "doc": "EN IEC 62443-4-2:2019/prAA:2026",
    "page": "../acts/cra.html#standardisation"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "title": "CRA",
    "actor": "CYBER EUSR",
-   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 625",
+   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 621",
    "page": "../acts/cra.html#standardisation"
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "title": "CRA",
    "actor": "CYBER EUSR",
    "label": "EN 304 619 – Cybersecurity requirements for software that searches for, removes, or quarantines malicio: Approval Stage – Draft Review after PE",
@@ -41,28 +57,12 @@
    "page": "../acts/cra.html#standardisation"
   },
   {
-   "date": "2026-12-03",
-   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
-   "actor": "European Parliament",
-   "label": "SANT committee meeting held: agenda item 8 (vote)",
-   "doc": "OJ-PE798.541",
-   "page": "medical-devices-simplification.html"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
-   "actor": "Council",
-   "label": "Released: Council note of 2026-10-20 (Meeting of the Working Party on Pharmaceuticals and Medical Devices - Flash from the …), listed as not public since 2026-10-21",
-   "doc": "WK 16194/26",
-   "page": "medical-devices-simplification.html"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
-   "actor": "European Parliament",
-   "label": "Committee adopts report and mandate",
-   "doc": "EP procedure file",
-   "page": "medical-devices-simplification.html"
+   "date": "2026-12-04",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 635",
+   "page": "../acts/cra.html#standardisation"
   }
  ]
 }

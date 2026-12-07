@@ -105,6 +105,44 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 Votes by political group; no Member's vote is shown. A group counts as in favour where more of its Members voted for than against. Groups are those the Members belonged to on the day of the sitting (from their memberships, b471); a Member without a group membership that day is in the totals but in no group. Source: European Parliament Open Data Portal, vote results and decisions of the sitting. The outcome of a single amendment, and the vote on the proposal as amended, are not law; Parliament's first-reading position exists only where it closes the reading without a referral back.
 
 
+## Meetings with interest representatives
+
+79 meetings published by 24 Members between 26 Apr 2023 and 18 Feb 2026: 91 contacts with organisations, among them 19 distinct organisations in the Transparency Register.
+
+- **By year:** 2023: 45, 2024: 22, 2025: 11, 2026: 1
+- **By the Member's role:** Rapporteur 33, Other member 20, Shadow rapporteur 15, Shadow rapporteur for opinion 7, Rapporteur for opinion 4
+- **By kind of contact:** Trade and business associations 24, Companies & groups 19, Organisations without register link on the MEP's list 16, Non-governmental organisations, platforms and networks and similar 12, Not matched to the register 9, Public bodies (not in the register) 9, Natural persons (not named) 2
+- **European Commission:** 2 meetings with 1 registered organisation whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Toy Industries of Europe (016371114093-01) | Trade and business associations | 11 |
+| Amazon Europe Core SARL (366117914426-10) | Companies & groups | 7 |
+| The LEGO Group (236869539281-13) | Companies & groups | 7 |
+| Deutscher Verband der Spielwarenindustrie e.V. (396504646520-35) | Trade and business associations | 4 |
+| Bureau Européen des Unions de Consommateurs (9505781573-45) | Non-governmental organisations, platforms and networks and similar | 3 |
+| 5Rights Foundation (373653640889-82) | Non-governmental organisations, platforms and networks and similar | 2 |
+| Börsenverein des Deutschen Buchhandels e.V. (561591132115-34) | Trade and business associations | 2 |
+| Child Rights International Network (392002349435-58) | Non-governmental organisations, platforms and networks and similar | 2 |
+| EuroCommerce (84973761187-60) | Trade and business associations | 2 |
+| European Balloon and Party Council (831057748513-73) | Trade and business associations | 2 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [WALSMANN Marion](https://www.europarl.europa.eu/meps/en/197429) | Other member, Rapporteur | 34 |
+| [BENIFEI Brando](https://www.europarl.europa.eu/meps/en/124867) | Shadow rapporteur | 5 |
+| [CERDAS Sara](https://www.europarl.europa.eu/meps/en/197641) | Rapporteur for opinion, Shadow rapporteur for opinion | 5 |
+| [KULJA András Tivadar](https://www.europarl.europa.eu/meps/en/256864) | Shadow rapporteur for opinion | 5 |
+| [BOTOŞ Vlad-Marius](https://www.europarl.europa.eu/meps/en/197668) | Rapporteur, Shadow rapporteur | 4 |
+| [BALLARÍN CEREZA Laura](https://www.europarl.europa.eu/meps/en/247735) | Other member | 3 |
+| [VANDENKENDELAERE Tom](https://www.europarl.europa.eu/meps/en/129164) | Other member | 3 |
+| [DE LANGE Esther](https://www.europarl.europa.eu/meps/en/38398) | Shadow rapporteur | 2 |
+| [MÜLLER Piotr](https://www.europarl.europa.eu/meps/en/257080) | Shadow rapporteur | 2 |
+| [STÜRGKH Anna](https://www.europarl.europa.eu/meps/en/256839) | Shadow rapporteur | 2 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0290%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

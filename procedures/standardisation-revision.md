@@ -31,6 +31,33 @@ Drawing: [standardisation-revision.svg](standardisation-revision.svg), [standard
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+6 meetings published by 4 Members between 9 Oct 2026 and 3 Dec 2026: 8 contacts with organisations, among them 5 distinct organisations in the Transparency Register.
+
+- **By year:** 2026: 6
+- **By the Member's role:** Other member 3, Shadow rapporteur 3
+- **By kind of contact:** Non-governmental organisations, platforms and networks and similar 4, Companies & groups 1, Organisations without register link on the MEP's list 1, Other organisations, public or mixed entities 1, Trade unions and professional associations 1
+- **European Commission:** 39 meetings with 25 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| European Committee for Electrotechnical Standardization (58258552517-56) | Non-governmental organisations, platforms and networks and similar | 2 |
+| European Committee for Standardization (63623305522-13) | Non-governmental organisations, platforms and networks and similar | 2 |
+| DIN Deutsches Institut für Normung e. V. (989808524267-58) | Other organisations, public or mixed entities | 1 |
+| Dolby Laboratories, Inc. (221501246133-04) | Companies & groups | 1 |
+| EUROPEAN TRADE UNION CONFEDERATION (06698681039-26) | Trade unions and professional associations | 1 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [CORMAND David](https://www.europarl.europa.eu/meps/en/197503) | Shadow rapporteur | 3 |
+| [BARLEY Katarina](https://www.europarl.europa.eu/meps/en/197433) | Other member | 1 |
+| [GOTINK Dirk](https://www.europarl.europa.eu/meps/en/97399) | Other member | 1 |
+| [MÜLLER Piotr](https://www.europarl.europa.eu/meps/en/257080) | Other member | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0307%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

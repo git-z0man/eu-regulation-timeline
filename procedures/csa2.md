@@ -68,6 +68,44 @@ Drawing: [csa2.svg](csa2.svg), [csa2.pdf](csa2.pdf) · Web page: [csa2.html](csa
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+271 meetings published by 13 Members between 28 Jan 2026 and 26 Nov 2026: 288 contacts with organisations, among them 138 distinct organisations in the Transparency Register.
+
+- **By year:** 2026: 271
+- **By the Member's role:** Rapporteur 126, Shadow rapporteur 117, Rapporteur for opinion 18, Other member 9, Shadow rapporteur for opinion 1
+- **By kind of contact:** Companies & groups 154, Trade and business associations 72, Organisations without register link on the MEP's list 17, Non-governmental organisations, platforms and networks and similar 11, Public bodies (not in the register) 11, Professional consultancies 10, Trade unions and professional associations 7, Not matched to the register 2, Other organisations, public or mixed entities 2, Think tanks and research institutions 2
+- **European Commission:** 25 meetings with 24 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Ericsson (02021363105-42) | Companies & groups | 8 |
+| Nokia (35167875358-33) | Companies & groups | 8 |
+| Connect Europe (08957111909-85) | Trade and business associations | 7 |
+| Computer and Communications Industry Association (281864052407-46) | Trade and business associations | 6 |
+| ITI - The Information Technology Industry Council (061601915428-87) | Trade and business associations | 6 |
+| Samsung Electronics Europe (40471017282-57) | Companies & groups | 6 |
+| Siemens Energy AG (974875639237-65) | Companies & groups | 6 |
+| Telefonica, S.A. (52431421-12) | Companies & groups | 6 |
+| Vestas Wind Systems A/S (769186224869-06) | Companies & groups | 5 |
+| Deutsche Telekom (60052162589-72) | Companies & groups | 4 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [GREGOROVÁ Markéta](https://www.europarl.europa.eu/meps/en/197549) | Rapporteur | 126 |
+| [GROOTHUIS Bart](https://www.europarl.europa.eu/meps/en/197780) | Other member, Shadow rapporteur | 49 |
+| [SOLIER Diego](https://www.europarl.europa.eu/meps/en/257021) | Shadow rapporteur | 33 |
+| [TOBÉ Tomas](https://www.europarl.europa.eu/meps/en/197402) | Shadow rapporteur | 23 |
+| [GUZENINA Maria](https://www.europarl.europa.eu/meps/en/256803) | Rapporteur for opinion, Shadow rapporteur for opinion | 18 |
+| [GEIER Jens](https://www.europarl.europa.eu/meps/en/96833) | Shadow rapporteur | 14 |
+| [WINZIG Angelika](https://www.europarl.europa.eu/meps/en/197652) | Other member | 2 |
+| [ARIAS ECHEVERRÍA Pablo](https://www.europarl.europa.eu/meps/en/96808) | Other member | 1 |
+| [CEPEDA José](https://www.europarl.europa.eu/meps/en/257002) | Other member | 1 |
+| [GORI Giorgio](https://www.europarl.europa.eu/meps/en/257102) | Other member | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0011%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Notes
 
 - Status as of 25 Sep 2026: first reading, committee stage in the EP; no Council mandate for negotiations (not public). No trilogue has taken place.

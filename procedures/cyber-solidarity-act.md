@@ -48,6 +48,36 @@ Drawing: [cyber-solidarity-act.svg](cyber-solidarity-act.svg), [cyber-solidarity
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+23 meetings published by 4 Members between 6 Jun 2023 and 18 Jul 2024: 23 contacts with organisations, among them 8 distinct organisations in the Transparency Register.
+
+- **By year:** 2023: 20, 2024: 3
+- **By the Member's role:** Rapporteur 12, Shadow rapporteur 10, Shadow rapporteur for opinion 1
+- **By kind of contact:** Companies & groups 6, Public bodies (not in the register) 4, No longer in the register 3, Organisations without register link on the MEP's list 3, Natural persons (not named) 2, Non-governmental organisations, platforms and networks and similar 2, Not matched to the register 2, Think tanks and research institutions 1
+- **European Commission:** no meeting found whose subject names this act
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| CrowdStrike (659664851434-16) | Companies & groups | 2 |
+| CyberPeace Institute (0133531102882-82) | Non-governmental organisations, platforms and networks and similar | 1 |
+| ESET, spol. s r.o. (910718933141-09) | Companies & groups | 1 |
+| ISACA (374119228970-51) | Non-governmental organisations, platforms and networks and similar | 1 |
+| Microsoft Corporation (0801162959-21) | Companies & groups | 1 |
+| Netherlands Organisation for Applied Scientific Research TNO (40524063921-20) | Think tanks and research institutions | 1 |
+| Palo Alto Networks Inc. (263314723145-29) | Companies & groups | 1 |
+| Trellix (552192950745-80) | Companies & groups | 1 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [GÁLVEZ Lina](https://www.europarl.europa.eu/meps/en/197702) | Rapporteur, Shadow rapporteur | 13 |
+| [GROOTHUIS Bart](https://www.europarl.europa.eu/meps/en/197780) | Shadow rapporteur | 6 |
+| [NIINISTÖ Ville](https://www.europarl.europa.eu/meps/en/197802) | Shadow rapporteur | 3 |
+| [ALAMETSÄ Alviina](https://www.europarl.europa.eu/meps/en/204335) | Shadow rapporteur for opinion | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0109%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

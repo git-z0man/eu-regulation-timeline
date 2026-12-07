@@ -32,6 +32,36 @@ Drawing: [standardisation-amendment-2022.svg](standardisation-amendment-2022.svg
 Votes by political group; no Member's vote is shown. A group counts as in favour where more of its Members voted for than against. Groups are those the Members belonged to on the day of the sitting (from their memberships, b471); a Member without a group membership that day is in the totals but in no group. Source: European Parliament Open Data Portal, vote results and decisions of the sitting. The outcome of a single amendment, and the vote on the proposal as amended, are not law; Parliament's first-reading position exists only where it closes the reading without a referral back.
 
 
+## Meetings with interest representatives
+
+12 meetings published by 3 Members between 26 Apr 2022 and 29 Sep 2022: 19 contacts with organisations, among them 9 distinct organisations in the Transparency Register.
+
+- **By year:** 2022: 12
+- **By the Member's role:** Shadow rapporteur 9, Rapporteur 3
+- **By kind of contact:** Non-governmental organisations, platforms and networks and similar 6, Trade and business associations 4, Other organisations, public or mixed entities 3, Organisations without register link on the MEP's list 2, Trade unions and professional associations 2, Companies & groups 1, No longer in the register 1
+- **European Commission:** no meeting found whose subject names this act
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| DIN Deutsches Institut für Normung e. V. (989808524267-58) | Other organisations, public or mixed entities | 3 |
+| Bundesverband der Deutschen Industrie e.V. (1771817758-48) | Trade and business associations | 2 |
+| EUROPEAN TRADE UNION CONFEDERATION (06698681039-26) | Trade unions and professional associations | 2 |
+| Environmental Coalition on Standards (96668093651-33) | Non-governmental organisations, platforms and networks and similar | 2 |
+| Small Business Standards (653009713663-08) | Trade and business associations | 2 |
+| The European Consumer Voice in Standardisation (507800799-30) | Non-governmental organisations, platforms and networks and similar | 2 |
+| European Committee for Electrotechnical Standardization (58258552517-56) | Non-governmental organisations, platforms and networks and similar | 1 |
+| European Telecommunications Standards Institute (603938091767-23) | Non-governmental organisations, platforms and networks and similar | 1 |
+| Vorwerk SE & Co. KG (9034794234-28) | Companies & groups | 1 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [GALLÉE Malte](https://www.europarl.europa.eu/meps/en/229352) | Shadow rapporteur | 7 |
+| [HAHN Svenja](https://www.europarl.europa.eu/meps/en/197444) | Rapporteur | 3 |
+| [CAROPPO Andrea](https://www.europarl.europa.eu/meps/en/197797) | Shadow rapporteur | 2 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0021%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

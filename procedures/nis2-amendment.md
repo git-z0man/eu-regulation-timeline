@@ -38,6 +38,41 @@ Drawing: [nis2-amendment.svg](nis2-amendment.svg), [nis2-amendment.pdf](nis2-ame
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+24 meetings published by 7 Members between 10 Feb 2026 and 8 Sep 2026: 30 contacts with organisations, among them 24 distinct organisations in the Transparency Register.
+
+- **By year:** 2026: 24
+- **By the Member's role:** Shadow rapporteur 11, Rapporteur for opinion 7, Other member 6
+- **By kind of contact:** Companies & groups 19, Trade and business associations 9, Law firms 1, Not matched to the register 1
+- **European Commission:** no meeting found whose subject names this act
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Computer and Communications Industry Association (281864052407-46) | Trade and business associations | 3 |
+| Ericsson (02021363105-42) | Companies & groups | 2 |
+| KK Group (377580496287-61) | Companies & groups | 2 |
+| The Danish Chamber of Commerce (0330934426-12) | Trade and business associations | 2 |
+| American Chamber of Commerce to the European Union (5265780509-97) | Trade and business associations | 1 |
+| Broadcom (240029014014-18) | Companies & groups | 1 |
+| Business Software Alliance (75039383277-48) | Trade and business associations | 1 |
+| Confederation of Danish Industry (5749958415-41) | Trade and business associations | 1 |
+| DIGITALEUROPE (64270747023-20) | Trade and business associations | 1 |
+| DLA Piper UK LLP - Belgium (038826514581-56) | Law firms | 1 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [DAHL Henrik](https://www.europarl.europa.eu/meps/en/257028) | Rapporteur for opinion | 7 |
+| [GEIER Jens](https://www.europarl.europa.eu/meps/en/96833) | Shadow rapporteur | 6 |
+| [LØKKEGAARD Morten](https://www.europarl.europa.eu/meps/en/96709) | Shadow rapporteur | 5 |
+| [GORI Giorgio](https://www.europarl.europa.eu/meps/en/257102) | Other member | 3 |
+| [VIVALDINI Mariateresa](https://www.europarl.europa.eu/meps/en/257143) | Other member | 1 |
+| [WINZIG Angelika](https://www.europarl.europa.eu/meps/en/197652) | Other member | 1 |
+| [ZIJLSTRA Auke](https://www.europarl.europa.eu/meps/en/103246) | Other member | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

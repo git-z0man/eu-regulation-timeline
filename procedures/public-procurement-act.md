@@ -42,6 +42,44 @@ Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procu
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+54 meetings published by 17 Members between 8 Sep 2026 and 19 Nov 2027: 56 contacts with organisations, among them 34 distinct organisations in the Transparency Register.
+
+- **By year:** 2026: 53, 2027: 1
+- **By the Member's role:** Other member 21, Shadow rapporteur 17, Shadow rapporteur for opinion 9, Rapporteur for opinion 7
+- **By kind of contact:** Trade unions and professional associations 19, Trade and business associations 8, Non-governmental organisations, platforms and networks and similar 7, Organisations without register link on the MEP's list 7, Associations and networks of public authorities 4, Other organisations, public or mixed entities 3, Natural persons (not named) 2, Public bodies (not in the register) 2, Companies & groups 1, Not matched to the register 1, Professional consultancies 1, Think tanks and research institutions 1
+- **European Commission:** 39 meetings with 40 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| UNI Europa (43785827982-59) | Trade unions and professional associations | 4 |
+| EUROPEAN TRADE UNION CONFEDERATION (06698681039-26) | Trade unions and professional associations | 3 |
+| Association des Assureurs Mutualistes (452593424919-55) | Trade unions and professional associations | 2 |
+| Confederation of Danish Employers (11503381325-76) | Trade and business associations | 2 |
+| Fagbevægelsens Hovedorganisation (18082924076-29) | Trade unions and professional associations | 2 |
+| Fagligt Fælles Forbund (790395022789-84) | Trade unions and professional associations | 2 |
+| ICLEI - Local Governments for Sustainability European Secretariat (064034733055-88) | Associations and networks of public authorities | 2 |
+| Acumen Public Affairs (85679286747-21) | Professional consultancies | 1 |
+| Brussels Office of the Swedish Trade Unions (69927546143-06) | Trade unions and professional associations | 1 |
+| Bundesverband Öffentliche Dienstleistungen e.V. (211696652664-02) | Associations and networks of public authorities | 1 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [CLAUSEN Per](https://www.europarl.europa.eu/meps/en/257023) | Other member, Rapporteur for opinion, Shadow rapporteur for opinion | 13 |
+| [GUZENINA Maria](https://www.europarl.europa.eu/meps/en/256803) | Shadow rapporteur | 7 |
+| [GEDIN Hanna](https://www.europarl.europa.eu/meps/en/257092) | Shadow rapporteur | 6 |
+| [MATTHIEU Sara](https://www.europarl.europa.eu/meps/en/208722) | Rapporteur for opinion | 5 |
+| [DIBRANI Adnan](https://www.europarl.europa.eu/meps/en/257087) | Other member | 3 |
+| [GOTINK Dirk](https://www.europarl.europa.eu/meps/en/97399) | Other member | 3 |
+| [MÜLLER Piotr](https://www.europarl.europa.eu/meps/en/257080) | Shadow rapporteur | 3 |
+| [BARLEY Katarina](https://www.europarl.europa.eu/meps/en/197433) | Other member | 2 |
+| [DAUCHY Marie](https://www.europarl.europa.eu/meps/en/236050) | Shadow rapporteur for opinion | 2 |
+| [VAN DEN BERG Brigitte](https://www.europarl.europa.eu/meps/en/256976) | Shadow rapporteur for opinion | 2 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

@@ -76,6 +76,44 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 Votes by political group; no Member's vote is shown. A group counts as in favour where more of its Members voted for than against. Groups are those the Members belonged to on the day of the sitting (from their memberships, b471); a Member without a group membership that day is in the totals but in no group. Source: European Parliament Open Data Portal, vote results and decisions of the sitting. The outcome of a single amendment, and the vote on the proposal as amended, are not law; Parliament's first-reading position exists only where it closes the reading without a referral back.
 
 
+## Meetings with interest representatives
+
+185 meetings published by 23 Members between 16 May 2022 and 26 Mar 2024: 188 contacts with organisations, among them 62 distinct organisations in the Transparency Register.
+
+- **By year:** 2022: 58, 2023: 117, 2024: 10
+- **By the Member's role:** Rapporteur 80, Shadow rapporteur 68, Other member 26, Shadow rapporteur for opinion 6, Rapporteur for opinion 5
+- **By kind of contact:** Companies & groups 44, Non-governmental organisations, platforms and networks and similar 33, Organisations without register link on the MEP's list 28, Trade and business associations 23, Natural persons (not named) 13, Trade unions and professional associations 12, Not matched to the register 11, Public bodies (not in the register) 9, No longer in the register 4, Other organisations, public or mixed entities 4, Think tanks and research institutions 4, Professional consultancies 2, Associations and networks of public authorities 1
+- **European Commission:** 12 meetings with 13 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| MedTech Europe (433743725252-26) | Trade and business associations | 7 |
+| Bureau Européen des Unions de Consommateurs (9505781573-45) | Non-governmental organisations, platforms and networks and similar | 6 |
+| Doctolib (315468747528-34) | Companies & groups | 5 |
+| European Patients' Forum (EPF) (61911227368-75) | Non-governmental organisations, platforms and networks and similar | 5 |
+| Merck Sharp & Dohme Europe Belgium SRL (09824113589-92) | Companies & groups | 5 |
+| EUROPEAN ORGANISATION FOR RARE DISEASES (93272076510-87) | Non-governmental organisations, platforms and networks and similar | 4 |
+| European Society of Cardiology (01150446981-34) | Non-governmental organisations, platforms and networks and similar | 4 |
+| Johnson & Johnson (75617941310-89) | Companies & groups | 4 |
+| Standing Committee of European Doctors (9276943405-41) | Trade unions and professional associations | 4 |
+| Bayer AG (3523776801-85) | Companies & groups | 3 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [SOKOL Tomislav](https://www.europarl.europa.eu/meps/en/197417) | Rapporteur | 78 |
+| [CERDAS Sara](https://www.europarl.europa.eu/meps/en/197641) | Shadow rapporteur | 20 |
+| [METZ Tilly](https://www.europarl.europa.eu/meps/en/193292) | Shadow rapporteur | 14 |
+| [SOLÍS PÉREZ Susana](https://www.europarl.europa.eu/meps/en/197784) | Shadow rapporteur | 13 |
+| [WÖLKEN Tiemo](https://www.europarl.europa.eu/meps/en/185619) | Other member | 12 |
+| [VITANOV Petar](https://www.europarl.europa.eu/meps/en/197844) | Shadow rapporteur | 7 |
+| [SIPPEL Birgit](https://www.europarl.europa.eu/meps/en/96932) | Other member | 6 |
+| [ZARZALEJOS Javier](https://www.europarl.europa.eu/meps/en/197606) | Shadow rapporteur | 5 |
+| [GEESE Alexandra](https://www.europarl.europa.eu/meps/en/183916) | Shadow rapporteur | 4 |
+| [KOVATCHEV Andrey](https://www.europarl.europa.eu/meps/en/97968) | Rapporteur for opinion | 4 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0140%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).
@@ -151,7 +189,7 @@ Comitology committee C131500, SANTE; examination procedure (Art. 5, 6 and 7 of R
 
 | Date | Meeting | Documents |
 | --- | --- | --- |
-| 2026-10-22 | [11th meeting: Committee on the European Health Data Space (EHDS) - 22/10/2026](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1615/consult) | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/118309/1/consult) · [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/119130/1/consult) |
+| 2026-10-22 | [11th meeting: Committee on the European Health Data Space (EHDS)](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1615/consult) | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/118309/1/consult) · [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/119130/1/consult) |
 | 2026-09-30 | [10th meeting: Committee on the European Health Data Space (EHDS) - 30.09.2026](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)94/consult) | [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/118652/1/consult) |
 | 2026-06-23 | [9th meeting: Committee on the European Health Data Space (EHDS)](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)93/consult) | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/116505/1/consult) · [draft implementing act](https://ec.europa.eu/transparency/comitology-register/screen/documents/116698/1/consult) · [draft implementing act](https://ec.europa.eu/transparency/comitology-register/screen/documents/116759/1/consult) · [draft implementing act](https://ec.europa.eu/transparency/comitology-register/screen/documents/116761/1/consult) · [voting sheet](https://ec.europa.eu/transparency/comitology-register/screen/documents/116899/1/consult) · [voting sheet](https://ec.europa.eu/transparency/comitology-register/screen/documents/116900/1/consult) · [voting sheet](https://ec.europa.eu/transparency/comitology-register/screen/documents/116908/1/consult) · [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/117154/1/consult) |
 | 2026-05-28 | [8th meeting: Committee on the European Health Data Space (EHDS)](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)92/consult) | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/116503/1/consult) · [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/116504/1/consult) |

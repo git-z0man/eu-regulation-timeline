@@ -38,6 +38,33 @@ Drawing: [nis2.svg](nis2.svg), [nis2.pdf](nis2.pdf) · Web page: [nis2.html](nis
 Votes by political group; no Member's vote is shown. A group counts as in favour where more of its Members voted for than against. Groups are those the Members belonged to on the day of the sitting (from their memberships, b471); a Member without a group membership that day is in the totals but in no group. Source: European Parliament Open Data Portal, vote results and decisions of the sitting. The outcome of a single amendment, and the vote on the proposal as amended, are not law; Parliament's first-reading position exists only where it closes the reading without a referral back.
 
 
+## Meetings with interest representatives
+
+11 meetings published by 2 Members between 11 Nov 2021 and 21 Jun 2022: 11 contacts with organisations, among them 7 distinct organisations in the Transparency Register.
+
+- **By year:** 2021: 1, 2022: 10
+- **By the Member's role:** Rapporteur 10, Other member 1
+- **By kind of contact:** Non-governmental organisations, platforms and networks and similar 3, Companies & groups 2, Professional consultancies 2, Trade and business associations 2, Natural persons (not named) 1, Organisations without register link on the MEP's list 1
+- **European Commission:** 5 meetings with 5 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| The Internet Corporation for Assigned Names and Numbers (644565946733-23) | Non-governmental organisations, platforms and networks and similar | 3 |
+| BUSINESSEUROPE (3978240953-79) | Trade and business associations | 1 |
+| Broadcom (240029014014-18) | Companies & groups | 1 |
+| Considerati Brussels B.V. (37160717622-18) | Professional consultancies | 1 |
+| DIGITALEUROPE (64270747023-20) | Trade and business associations | 1 |
+| Hanbury Strategy and Communications Limited (884060637263-03) | Professional consultancies | 1 |
+| Palo Alto Networks Inc. (263314723145-29) | Companies & groups | 1 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [GROOTHUIS Bart](https://www.europarl.europa.eu/meps/en/197780) | Rapporteur | 10 |
+| [PETERSEN Morten](https://www.europarl.europa.eu/meps/en/124872) | Other member | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2020/0359%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

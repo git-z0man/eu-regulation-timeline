@@ -54,6 +54,42 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 Votes by political group; no Member's vote is shown. A group counts as in favour where more of its Members voted for than against. Groups are those the Members belonged to on the day of the sitting (from their memberships, b471); a Member without a group membership that day is in the totals but in no group. Source: European Parliament Open Data Portal, vote results and decisions of the sitting. The outcome of a single amendment, and the vote on the proposal as amended, are not law; Parliament's first-reading position exists only where it closes the reading without a referral back.
 
 
+## Meetings with interest representatives
+
+96 meetings published by 8 Members between 7 Dec 2022 and 24 Oct 2023: 111 contacts with organisations, among them 41 distinct organisations in the Transparency Register.
+
+- **By year:** 2022: 1, 2023: 95
+- **By the Member's role:** Rapporteur 48, Shadow rapporteur 47, Committee chair 1
+- **By kind of contact:** Trade and business associations 47, Companies & groups 22, Non-governmental organisations, platforms and networks and similar 16, Organisations without register link on the MEP's list 8, Public bodies (not in the register) 8, Not matched to the register 4, No longer in the register 3, Other organisations, public or mixed entities 2, Professional consultancies 1
+- **European Commission:** no meeting found whose subject names this act
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Bureau Européen des Unions de Consommateurs (9505781573-45) | Non-governmental organisations, platforms and networks and similar | 8 |
+| Google Ireland Limited and its affiliates (03181945560-59) | Companies & groups | 6 |
+| Independent Retail Europe (formerly UGAL - Union of Groups of Independent Retailers of Europe) (034546859-02) | Trade and business associations | 5 |
+| Business Software Alliance (75039383277-48) | Trade and business associations | 4 |
+| MedTech Europe (433743725252-26) | Trade and business associations | 4 |
+| Video Games Europe (20586492362-11) | Trade and business associations | 4 |
+| Association Mieux Prescrire (982539711698-79) | Non-governmental organisations, platforms and networks and similar | 3 |
+| Back Market (699006341748-20) | Companies & groups | 3 |
+| Bitkom e.V. (5351830264-31) | Trade and business associations | 3 |
+| DIGITALEUROPE (64270747023-20) | Trade and business associations | 3 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [ARIMONT Pascal](https://www.europarl.europa.eu/meps/en/24922) | Rapporteur | 35 |
+| [REPASI René](https://www.europarl.europa.eu/meps/en/229839) | Shadow rapporteur | 16 |
+| [LEITÃO-MARQUES Maria-Manuel](https://www.europarl.europa.eu/meps/en/197635) | Shadow rapporteur | 15 |
+| [BOTOŞ Vlad-Marius](https://www.europarl.europa.eu/meps/en/197668) | Rapporteur | 13 |
+| [HETMAN Krzysztof](https://www.europarl.europa.eu/meps/en/124895) | Shadow rapporteur | 9 |
+| [KOLAJA Marcel](https://www.europarl.europa.eu/meps/en/197546) | Shadow rapporteur | 4 |
+| [LAGODINSKY Sergey](https://www.europarl.europa.eu/meps/en/197460) | Shadow rapporteur | 3 |
+| [CAVAZZINI Anna](https://www.europarl.europa.eu/meps/en/86793) | Committee chair | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0302%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

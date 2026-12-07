@@ -46,6 +46,44 @@ Drawing: [cloud-ai-development-act.svg](cloud-ai-development-act.svg), [cloud-ai
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+245 meetings published by 20 Members between 12 May 2026 and 9 Dec 2026: 284 contacts with organisations, among them 143 distinct organisations in the Transparency Register.
+
+- **By year:** 2026: 245
+- **By the Member's role:** Rapporteur 133, Shadow rapporteur 64, Shadow rapporteur for opinion 24, Other member 19, Rapporteur for opinion 5
+- **By kind of contact:** Companies & groups 153, Trade and business associations 37, Not matched to the register 30, Organisations without register link on the MEP's list 18, Non-governmental organisations, platforms and networks and similar 17, Professional consultancies 11, Natural persons (not named) 6, Think tanks and research institutions 6, Public bodies (not in the register) 4, Other organisations, public or mixed entities 1, Trade unions and professional associations 1
+- **European Commission:** 88 meetings with 74 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Mistral AI (539437350687-42) | Companies & groups | 10 |
+| Google Ireland Limited and its affiliates (03181945560-59) | Companies & groups | 6 |
+| Microsoft Corporation (0801162959-21) | Companies & groups | 6 |
+| Domyn SpA (665323793806-08) | Companies & groups | 5 |
+| DeepL (6345048102188-81) | Companies & groups | 4 |
+| L'Association Professionnelle Européenne du Logiciel Libre (765379449482-59) | Trade and business associations | 4 |
+| OVH Groupe (281155638075-51) | Companies & groups | 4 |
+| SUSE Software Solutions Germany GmbH (229319892767-86) | Companies & groups | 4 |
+| A2A (409032241540-04) | Companies & groups | 3 |
+| Accenture PLC (34424201320-69) | Companies & groups | 3 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [SOLIER Diego](https://www.europarl.europa.eu/meps/en/257021) | Rapporteur | 72 |
+| [VAN LANSCHOT Reinier](https://www.europarl.europa.eu/meps/en/256978) | Rapporteur | 60 |
+| [LAGODINSKY Sergey](https://www.europarl.europa.eu/meps/en/197460) | Rapporteur for opinion, Shadow rapporteur for opinion | 27 |
+| [SCHWAB Andreas](https://www.europarl.europa.eu/meps/en/28223) | Other member, Shadow rapporteur | 18 |
+| [DIBRANI Adnan](https://www.europarl.europa.eu/meps/en/257087) | Shadow rapporteur | 15 |
+| [GEESE Alexandra](https://www.europarl.europa.eu/meps/en/183916) | Shadow rapporteur | 14 |
+| [ZINGARETTI Nicola](https://www.europarl.europa.eu/meps/en/28419) | Shadow rapporteur | 13 |
+| [CHAIBI Leila](https://www.europarl.europa.eu/meps/en/197529) | Shadow rapporteur | 5 |
+| [DÁVID Dóra](https://www.europarl.europa.eu/meps/en/256862) | Other member | 5 |
+| [ARIAS ECHEVERRÍA Pablo](https://www.europarl.europa.eu/meps/en/96808) | Other member | 3 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

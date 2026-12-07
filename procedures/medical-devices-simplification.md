@@ -53,6 +53,44 @@ Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+216 meetings published by 23 Members between 14 Nov 2025 and 18 Nov 2026: 230 contacts with organisations, among them 87 distinct organisations in the Transparency Register.
+
+- **By year:** 2025: 1, 2026: 215
+- **By the Member's role:** Shadow rapporteur 109, Other member 37, Rapporteur 30, Rapporteur for opinion 23, Shadow rapporteur for opinion 12, Committee chair 5
+- **By kind of contact:** Trade and business associations 80, Companies & groups 75, Non-governmental organisations, platforms and networks and similar 19, Organisations without register link on the MEP's list 18, Trade unions and professional associations 14, Law firms 5, Public bodies (not in the register) 5, Professional consultancies 4, Natural persons (not named) 3, Other organisations, public or mixed entities 3, Academic institutions 2, Associations and networks of public authorities 1, No longer in the register 1
+- **European Commission:** 5 meetings with 5 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| MedTech Europe (433743725252-26) | Trade and business associations | 21 |
+| European Coordination Committee of the Radiological, Electromedical and healthcare IT Industry (05366537746-69) | Trade and business associations | 8 |
+| Edwards Lifesciences (908457634413-95) | Companies & groups | 6 |
+| Scarlet NB B.V. (7646428102526-62) | Companies & groups | 6 |
+| Alber & Geiger (67820416722-09) | Law firms | 5 |
+| Bundesverband Medizintechnologie (103122495301-83) | Trade and business associations | 5 |
+| Mölnlycke Health Care AB (150331249562-81) | Companies & groups | 5 |
+| Standing Committee of European Doctors (9276943405-41) | Trade unions and professional associations | 5 |
+| Blood Transfusion Association (882567936674-26) | Trade and business associations | 4 |
+| Bundesverband der Deutschen Industrie e.V. (1771817758-48) | Trade and business associations | 4 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [WÖLKEN Tiemo](https://www.europarl.europa.eu/meps/en/185619) | Other member, Rapporteur, Shadow rapporteur | 57 |
+| [GLÜCK Andreas](https://www.europarl.europa.eu/meps/en/197443) | Shadow rapporteur | 40 |
+| [SCHENK Oliver](https://www.europarl.europa.eu/meps/en/256979) | Rapporteur | 29 |
+| [GUZENINA Maria](https://www.europarl.europa.eu/meps/en/256803) | Rapporteur for opinion | 22 |
+| [NEVADO DEL CAMPO Elena](https://www.europarl.europa.eu/meps/en/257039) | Other member | 10 |
+| [DAHL Henrik](https://www.europarl.europa.eu/meps/en/257028) | Shadow rapporteur for opinion | 8 |
+| [CASTILLO Laurent](https://www.europarl.europa.eu/meps/en/256921) | Shadow rapporteur | 7 |
+| [NÍ MHURCHÚ Cynthia](https://www.europarl.europa.eu/meps/en/257301) | Rapporteur for opinion, Shadow rapporteur, Shadow rapporteur for opinion | 6 |
+| [SOKOL Tomislav](https://www.europarl.europa.eu/meps/en/197417) | Other member | 6 |
+| [JARUBAS Adam](https://www.europarl.europa.eu/meps/en/197517) | Committee chair | 5 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

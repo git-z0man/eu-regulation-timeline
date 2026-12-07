@@ -58,6 +58,44 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 Votes by political group; no Member's vote is shown. A group counts as in favour where more of its Members voted for than against. Groups are those the Members belonged to on the day of the sitting (from their memberships, b471); a Member without a group membership that day is in the totals but in no group. Source: European Parliament Open Data Portal, vote results and decisions of the sitting. The outcome of a single amendment, and the vote on the proposal as amended, are not law; Parliament's first-reading position exists only where it closes the reading without a referral back.
 
 
+## Meetings with interest representatives
+
+67 meetings published by 11 Members between 8 Dec 2022 and 20 Feb 2024: 126 contacts with organisations, among them 63 distinct organisations in the Transparency Register.
+
+- **By year:** 2022: 1, 2023: 64, 2024: 2
+- **By the Member's role:** Shadow rapporteur 31, Rapporteur 18, Shadow rapporteur for opinion 12, Other member 5, Rapporteur for opinion 1
+- **By kind of contact:** Companies & groups 42, Trade and business associations 37, Non-governmental organisations, platforms and networks and similar 15, Organisations without register link on the MEP's list 9, Not matched to the register 7, Think tanks and research institutions 5, No longer in the register 4, Public bodies (not in the register) 3, Trade unions and professional associations 2, Natural persons (not named) 1, Professional consultancies 1
+- **European Commission:** 9 meetings with 12 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Apple Inc. (588327811384-96) | Companies & groups | 5 |
+| DIGITALEUROPE (64270747023-20) | Trade and business associations | 5 |
+| Eclipse Foundation AISBL (583649748541-53) | Non-governmental organisations, platforms and networks and similar | 4 |
+| Microsoft Corporation (0801162959-21) | Companies & groups | 4 |
+| OpenForum Europe (324755991524-44) | Think tanks and research institutions | 4 |
+| BUSINESSEUROPE (3978240953-79) | Trade and business associations | 3 |
+| DEKRA e.V. (52624015528-97) | Companies & groups | 3 |
+| Ericsson (02021363105-42) | Companies & groups | 3 |
+| Google Ireland Limited and its affiliates (03181945560-59) | Companies & groups | 3 |
+| Red Hat Limited (741186216712-07) | Companies & groups | 3 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [VIRKKUNEN Henna](https://www.europarl.europa.eu/meps/en/124726) | Shadow rapporteur | 25 |
+| [DANTI Nicola](https://www.europarl.europa.eu/meps/en/124821) | Rapporteur | 18 |
+| [COVASSI Beatrice](https://www.europarl.europa.eu/meps/en/240478) | Shadow rapporteur | 6 |
+| [MALDONADO LÓPEZ Adriana](https://www.europarl.europa.eu/meps/en/197735) | Shadow rapporteur for opinion | 5 |
+| [KOLAJA Marcel](https://www.europarl.europa.eu/meps/en/197546) | Shadow rapporteur for opinion | 4 |
+| [KOKALARI Arba](https://www.europarl.europa.eu/meps/en/197406) | Shadow rapporteur for opinion | 3 |
+| [MELCHIOR Karen](https://www.europarl.europa.eu/meps/en/197567) | Other member | 2 |
+| [FUGLSANG Niels](https://www.europarl.europa.eu/meps/en/101585) | Other member | 1 |
+| [KALJURAND Marina](https://www.europarl.europa.eu/meps/en/197491) | Other member | 1 |
+| [LØKKEGAARD Morten](https://www.europarl.europa.eu/meps/en/96709) | Rapporteur for opinion | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0272%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Notes
 
 - The Council vote approving the EP position (Art. 294(4) TFEU) took place after the I/A item note of 27 Sep 2024 and before the signature on 23 Oct 2024; its exact date is not in the sources used.

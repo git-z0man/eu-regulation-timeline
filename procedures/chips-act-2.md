@@ -44,6 +44,42 @@ Drawing: [chips-act-2.svg](chips-act-2.svg), [chips-act-2.pdf](chips-act-2.pdf) 
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+52 meetings published by 8 Members between 3 Jun 2026 and 18 Nov 2026: 117 contacts with organisations, among them 61 distinct organisations in the Transparency Register.
+
+- **By year:** 2026: 52
+- **By the Member's role:** Rapporteur 30, Shadow rapporteur 12, Other member 9, Rapporteur for opinion 1
+- **By kind of contact:** Companies & groups 64, Organisations without register link on the MEP's list 18, Trade and business associations 17, Not matched to the register 8, Think tanks and research institutions 4, Other organisations, public or mixed entities 3, Professional consultancies 2, Academic institutions 1
+- **European Commission:** 15 meetings with 12 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Infineon Technologies AG (10751968675-85) | Companies & groups | 6 |
+| ASML Netherlands B.V. (052269393423-46) | Companies & groups | 4 |
+| IMEC (2602751105236-51) | Companies & groups | 4 |
+| SEMI Europe GmbH (597361847853-70) | Trade and business associations | 4 |
+| Ferroelectric Memory GmbH (866278799860-71) | Companies & groups | 3 |
+| GLOBALFOUNDRIES Management Services Limited Liability Company & CO. KG (493333193565-46) | Companies & groups | 3 |
+| Applied Materials (583393138546-76) | Companies & groups | 2 |
+| DIGITALEUROPE (64270747023-20) | Trade and business associations | 2 |
+| Helsinki EU Office (796380111637-72) | Other organisations, public or mixed entities | 2 |
+| Institut Montaigne (865680722572-18) | Think tanks and research institutions | 2 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [SCHENK Oliver](https://www.europarl.europa.eu/meps/en/256979) | Other member, Rapporteur | 36 |
+| [GROOTHUIS Bart](https://www.europarl.europa.eu/meps/en/197780) | Shadow rapporteur | 7 |
+| [TORSELLI Francesco](https://www.europarl.europa.eu/meps/en/257163) | Other member, Shadow rapporteur | 3 |
+| [SINKEVIČIUS Virginijus](https://www.europarl.europa.eu/meps/en/201945) | Shadow rapporteur | 2 |
+| [ABADÍA JOVER Maravillas](https://www.europarl.europa.eu/meps/en/257043) | Rapporteur for opinion | 1 |
+| [BALLARÍN CEREZA Laura](https://www.europarl.europa.eu/meps/en/247735) | Other member | 1 |
+| [SYPNIEWSKI Marcin](https://www.europarl.europa.eu/meps/en/257070) | Shadow rapporteur | 1 |
+| [VAN DIJCK Kris](https://www.europarl.europa.eu/meps/en/256884) | Other member | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

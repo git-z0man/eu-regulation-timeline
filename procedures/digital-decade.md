@@ -44,6 +44,39 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 Votes by political group; no Member's vote is shown. A group counts as in favour where more of its Members voted for than against. Groups are those the Members belonged to on the day of the sitting (from their memberships, b471); a Member without a group membership that day is in the totals but in no group. Source: European Parliament Open Data Portal, vote results and decisions of the sitting. The outcome of a single amendment, and the vote on the proposal as amended, are not law; Parliament's first-reading position exists only where it closes the reading without a referral back.
 
 
+## Meetings with interest representatives
+
+17 meetings published by 5 Members between 10 Nov 2021 and 10 Oct 2022: 17 contacts with organisations, among them 13 distinct organisations in the Transparency Register.
+
+- **By year:** 2021: 2, 2022: 15
+- **By the Member's role:** Shadow rapporteur 16, Other member 1
+- **By kind of contact:** Trade and business associations 6, Companies & groups 5, Professional consultancies 2, No longer in the register 1, Organisations without register link on the MEP's list 1, Public bodies (not in the register) 1, Trade unions and professional associations 1
+- **European Commission:** no meeting found whose subject names this act
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Connect Europe (08957111909-85) | Trade and business associations | 2 |
+| Access Partnership (467615113800-87) | Professional consultancies | 1 |
+| BUSINESSEUROPE (3978240953-79) | Trade and business associations | 1 |
+| EUROCHAMBRES – Association of European Chambers of Commerce and Industry (0014082722-83) | Trade and business associations | 1 |
+| European DIGITAL SME Alliance (082698126468-52) | Trade and business associations | 1 |
+| GSMA Europe (30988577529-37) | Trade unions and professional associations | 1 |
+| ITI - The Information Technology Industry Council (061601915428-87) | Trade and business associations | 1 |
+| Meta Platforms Ireland Limited and its various subsidiaries (28666427835-74) | Companies & groups | 1 |
+| Orange (76704342721-41) | Companies & groups | 1 |
+| Rud Pedersen Brussels (165838227131-07) | Professional consultancies | 1 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [CUTAJAR Josianne](https://www.europarl.europa.eu/meps/en/197394) | Shadow rapporteur | 11 |
+| [SOLÉ Jordi](https://www.europarl.europa.eu/meps/en/185974) | Shadow rapporteur | 3 |
+| [GARCÍA DEL BLANCO Ibán](https://www.europarl.europa.eu/meps/en/197717) | Other member | 1 |
+| [MITUȚA Alin](https://www.europarl.europa.eu/meps/en/212855) | Shadow rapporteur | 1 |
+| [ŠTEFANEC Ivan](https://www.europarl.europa.eu/meps/en/124929) | Shadow rapporteur | 1 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021/0293%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

@@ -68,6 +68,44 @@ Drawing: [digital-omnibus.svg](digital-omnibus.svg), [digital-omnibus.pdf](digit
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+494 meetings published by 51 Members between 17 Dec 2025 and 2 Dec 2026: 630 contacts with organisations, among them 198 distinct organisations in the Transparency Register.
+
+- **By year:** 2025: 1, 2026: 493
+- **By the Member's role:** Shadow rapporteur 238, Rapporteur 140, Other member 82, Shadow rapporteur for opinion 21, Rapporteur for opinion 13
+- **By kind of contact:** Trade and business associations 208, Companies & groups 164, Non-governmental organisations, platforms and networks and similar 64, Organisations without register link on the MEP's list 61, Public bodies (not in the register) 35, Not matched to the register 33, Trade unions and professional associations 23, Natural persons (not named) 19, Professional consultancies 7, Academic institutions 6, Think tanks and research institutions 6, Other organisations, public or mixed entities 2, Associations and networks of public authorities 1, Law firms 1
+- **European Commission:** 49 meetings with 49 registered organisations whose subject names this act (lower bound)
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| European Tech Alliance (189607519323-76) | Trade and business associations | 17 |
+| Google Ireland Limited and its affiliates (03181945560-59) | Companies & groups | 16 |
+| noyb - European Center for Digital Rights (488900342587-15) | Non-governmental organisations, platforms and networks and similar | 16 |
+| Shopify Inc. (104142342214-75) | Companies & groups | 11 |
+| Audience Measurement Coalition (681747495728-42) | Trade and business associations | 10 |
+| AMADEUS IT GROUP S.A. (193056815367-44) | Companies & groups | 9 |
+| Bureau Européen des Unions de Consommateurs (9505781573-45) | Non-governmental organisations, platforms and networks and similar | 9 |
+| European Digital Rights (16311905144-06) | Non-governmental organisations, platforms and networks and similar | 9 |
+| Sanoma Media Finland Oy (440600622097-82) | Companies & groups | 9 |
+| MedTech Europe (433743725252-26) | Trade and business associations | 8 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [TYNKKYNEN Sebastian](https://www.europarl.europa.eu/meps/en/256806) | Shadow rapporteur | 84 |
+| [SALLA Aura](https://www.europarl.europa.eu/meps/en/98219) | Rapporteur | 79 |
+| [KALJURAND Marina](https://www.europarl.europa.eu/meps/en/197491) | Rapporteur | 56 |
+| [GREGOROVÁ Markéta](https://www.europarl.europa.eu/meps/en/197549) | Shadow rapporteur | 30 |
+| [MCNAMARA Michael](https://www.europarl.europa.eu/meps/en/257300) | Rapporteur, Shadow rapporteur | 27 |
+| [SCHENK Oliver](https://www.europarl.europa.eu/meps/en/256979) | Shadow rapporteur | 26 |
+| [SANCHO MURILLO Elena](https://www.europarl.europa.eu/meps/en/257001) | Shadow rapporteur | 24 |
+| [SIPPEL Birgit](https://www.europarl.europa.eu/meps/en/96932) | Other member | 20 |
+| [JOVEVA Irena](https://www.europarl.europa.eu/meps/en/197447) | Shadow rapporteur | 17 |
+| [SOLIER Diego](https://www.europarl.europa.eu/meps/en/257021) | Shadow rapporteur | 17 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).

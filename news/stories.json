@@ -172,6 +172,69 @@
    "added": "2026-12-04"
   },
   {
+   "id": "digital-omnibus/forecast/close/committee/2026-12-07",
+   "kind": "forecast-close",
+   "desk": "Analysis",
+   "date": "2026-12-07",
+   "act": "digital-omnibus",
+   "kicker": "Digital Omnibus",
+   "kicker_de": "Digital-Omnibus",
+   "headline": "Digital Omnibus: EP committee vote close to the end of its window",
+   "deck": "The forecast expects it around 11 Feb 2027. It keeps its median of publication only if the step comes by 4 Jan 2027; on 7 Dec 2026 that left 28 days.",
+   "headline_de": "Digital-Omnibus: Abstimmung im Ausschuss des Parlaments kurz vor dem Ende des Fensters",
+   "deck_de": "Die Prognose erwartet den Schritt um den 11. Feb. 2027. Sie hält ihren Median der Veröffentlichung nur, wenn der Schritt bis 4. Jan. 2027 kommt; am 7. Dez. 2026 blieben 28 Tage.",
+   "facts": [
+    "Next step: EP committee vote",
+    "Window until 4 Jan 2027",
+    "Tolerance 14 days"
+   ],
+   "facts_de": [
+    "Nächster Schritt: Abstimmung im Ausschuss des Parlaments",
+    "Fenster bis 4. Jan. 2027",
+    "Toleranz 14 Tage"
+   ],
+   "links": [
+    [
+     "Forecast",
+     "../forecast/digital-omnibus.html"
+    ],
+    [
+     "Procedure",
+     "../acts/digital-omnibus.html"
+    ]
+   ],
+   "items": [],
+   "brief": {
+    "status": "rule",
+    "en": "Until 4 Jan 2027 the median of publication in the Official Journal stays within 14 days of 4 Jan 2028, the median of 19 Jan 2026, when the procedure reached its current step; later, it moves later with every week. If the step came on 4 Dec 2026, the median would be 12 Dec 2027.",
+    "de": "Bis 4. Jan. 2027 bleibt der Median der Veröffentlichung im Amtsblatt innerhalb von 14 Tagen um den 4. Jan. 2028, den Median vom 19. Jan. 2026, als das Verfahren seinen jetzigen Schritt erreichte; danach rückt er mit jeder Woche später. Käme der Schritt am 4. Dez. 2026, läge der Median beim 12. Dez. 2027."
+   },
+   "score": 60,
+   "ladder": {
+    "place": {
+     "en": [
+      "Forecast"
+     ],
+     "de": [
+      "Prognose"
+     ]
+    }
+   },
+   "crumbs": {
+    "en": [
+     "Digital Omnibus",
+     "Analysis",
+     "Forecast"
+    ],
+    "de": [
+     "Digital-Omnibus",
+     "Analyse",
+     "Prognose"
+    ]
+   },
+   "added": "2026-12-07"
+  },
+  {
    "id": "csa2/compromise/WK-18521-26",
    "kind": "compromise",
    "desk": "Legislation",
@@ -408,9 +471,9 @@
    "kicker": "Radio Equipment Directive",
    "kicker_de": "Funkanlagenrichtlinie",
    "headline": "Radio Equipment Directive: 3 standards a step further in week 49",
-   "deck": "3 in the public enquiry on the draft, 7 in drafting. Standardisation request M/536.",
+   "deck": "3 in the public enquiry on the draft, 6 in drafting. Standardisation request M/536.",
    "headline_de": "Funkanlagenrichtlinie: 3 Normen in KW 49 einen Schritt weiter",
-   "deck_de": "3 in der Umfrage zum Entwurf, 7 in der Ausarbeitung. Normungsauftrag M/536.",
+   "deck_de": "3 in der Umfrage zum Entwurf, 6 in der Ausarbeitung. Normungsauftrag M/536.",
    "facts": [
     "M/536"
    ],
@@ -445,10 +508,6 @@
      "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74313"
     },
     {
-     "label": "EN 302 065-2-6: Drafting Stage – Work item adopted",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79425"
-    },
-    {
      "label": "EN 300 386: Drafting Stage – Work item adopted",
      "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79462"
     },
@@ -471,8 +530,8 @@
    ],
    "brief": {
     "status": "rule",
-    "en": "A step further: EN 302 574-3 to Voting prEN; EN 302 574-2 to Voting prEN; EN 302 574-1 to Voting prEN; 4 only changed status within their step (Drafting prEN); 4 without an earlier status on record (EN 302 186, EN 302 065-2-6, EN 300 386 …).",
-    "de": "Einen Schritt weiter: EN 302 574-3 auf Umfrage prEN; EN 302 574-2 auf Umfrage prEN; EN 302 574-1 auf Umfrage prEN; 4 nur mit neuem Status im selben Schritt (Entwurf prEN); 4 ohne früheren Stand in den Daten (EN 302 186, EN 302 065-2-6, EN 300 386 …)."
+    "en": "A step further: EN 302 574-3 to Voting prEN; EN 302 574-2 to Voting prEN; EN 302 574-1 to Voting prEN; 4 only changed status within their step (Drafting prEN); 3 without an earlier status on record (EN 302 186, EN 300 386, EN 304 118).",
+    "de": "Einen Schritt weiter: EN 302 574-3 auf Umfrage prEN; EN 302 574-2 auf Umfrage prEN; EN 302 574-1 auf Umfrage prEN; 4 nur mit neuem Status im selben Schritt (Entwurf prEN); 3 ohne früheren Stand in den Daten (EN 302 186, EN 300 386, EN 304 118)."
    },
    "score": 47,
    "tree": {
@@ -563,26 +622,6 @@
         "prev": [
          5,
          true,
-         true
-        ],
-        "also": []
-       }
-      ],
-      "ERM WGUWB": [
-       {
-        "project": "EN 302 065-2-6",
-        "title": "Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard for access to radio spectrum; Part 2: Ultra Wide Band location tracking devices; Sub-part 6: Requirements for Location tracking application for emergency and disaster situations (LAES) operating within 1,0 GHz to 10,6 GHz. LAES",
-        "now": "Drafting Stage – Work item adopted",
-        "date": "2026-12-01",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79425",
-        "step": [
-         1,
-         false,
-         true
-        ],
-        "prev": [
-         4,
-         false,
          true
         ],
         "also": []
@@ -791,6 +830,122 @@
    "added": "2026-11-26"
   },
   {
+   "id": "cra/standards/M606/2026-W50",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-07",
+   "act": "cra",
+   "kicker": "Cyber Resilience Act",
+   "kicker_de": "CRA",
+   "headline": "Cyber Resilience Act: 1 CEN-CENELEC and 2 ETSI standards with a new status this week",
+   "deck": "1 in drafting of the final text. Standardisation request M/606.",
+   "headline_de": "CRA: 1 CEN-CENELEC- und 2 ETSI-Normen mit neuem Status diese Woche",
+   "deck_de": "1 in der Ausarbeitung des Endtexts. Normungsauftrag M/606.",
+   "facts": [
+    "M/606",
+    "Request expires 30 Nov 2027"
+   ],
+   "facts_de": [
+    "M/606",
+    "Auftrag läuft aus 30. Nov. 2027"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../acts/cra.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "EN IEC 62443-4-2:2019/prAA:2026: Under Approval",
+     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77"
+    },
+    {
+     "label": "EN 304 621: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412"
+    },
+    {
+     "label": "EN 304 619: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411"
+    }
+   ],
+   "brief": null,
+   "score": 43,
+   "tree": {
+    "other": {
+     "CEN-CENELEC": {
+      "CLC/TC 65X": [
+       {
+        "project": "EN IEC 62443-4-2:2019/prAA:2026",
+        "title": "Security for industrial automation and control systems - Part 4-2: Technical security requirements for ACS components",
+        "now": "Under Approval",
+        "date": "2026-12-07",
+        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77",
+        "step": [
+         3,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       }
+      ]
+     }
+    },
+    "vertical": {
+     "ETSI": {
+      "CYBER EUSR": [
+       {
+        "project": "EN 304 621",
+        "title": "Cybersecurity requirements for Network Management systems",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-07",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 619",
+        "title": "Cybersecurity requirements for software that searches for, removes, or quarantines malicious software",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-07",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
+        "step": null,
+        "prev": [
+         2,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/606",
+    "org": null
+   },
+   "crumbs": {
+    "en": [
+     "Cyber Resilience Act",
+     "Standards",
+     "M/606"
+    ],
+    "de": [
+     "CRA",
+     "Normen",
+     "M/606"
+    ]
+   },
+   "added": "2026-12-07"
+  },
+  {
    "id": "ehds/hys-18853-26913",
    "kind": "consultation",
    "desk": "Legislation",
@@ -834,194 +989,6 @@
     ]
    },
    "added": "2026-12-04"
-  },
-  {
-   "id": "cra/standards/M606/2026-W49",
-   "kind": "standard",
-   "desk": "Standards",
-   "date": "2026-12-04",
-   "act": "cra",
-   "kicker": "Cyber Resilience Act",
-   "kicker_de": "CRA",
-   "headline": "Cyber Resilience Act: 6 ETSI and 1 CEN-CENELEC standards with a new status in week 49",
-   "deck": "2 in the public enquiry on the draft, 1 in drafting. Standardisation request M/606.",
-   "headline_de": "CRA: 6 ETSI- und 1 CEN-CENELEC-Normen mit neuem Status in KW 49",
-   "deck_de": "2 in der Umfrage zum Entwurf, 1 in der Ausarbeitung. Normungsauftrag M/606.",
-   "facts": [
-    "M/606",
-    "Request expires 30 Nov 2027"
-   ],
-   "facts_de": [
-    "M/606",
-    "Auftrag läuft aus 30. Nov. 2027"
-   ],
-   "links": [
-    [
-     "Standards on the act page",
-     "../acts/cra.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "EN 304 635: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858"
-    },
-    {
-     "label": "EN 304 625: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860"
-    },
-    {
-     "label": "EN 304 619: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411"
-    },
-    {
-     "label": "EN 304 623: Approval Stage – EC assessment before WNV requested",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414"
-    },
-    {
-     "label": "EN 304 622: Approval Stage – EC assessment before WNV requested",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413"
-    },
-    {
-     "label": "prEN 50770-1-1: Under Drafting",
-     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562"
-    },
-    {
-     "label": "EN 304 621: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412"
-    }
-   ],
-   "brief": null,
-   "score": 40,
-   "tree": {
-    "vertical": {
-     "ETSI": {
-      "CYBER EUSR": [
-       {
-        "project": "EN 304 635",
-        "title": "Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Execution Stack (CES), including hypervisors and container runtime systems",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-04",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
-        "step": null,
-        "prev": [
-         2,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 625",
-        "title": "Cybersecurity requirements for physical and virtual network interfaces",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-04",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 619",
-        "title": "Cybersecurity requirements for software that searches for, removes, or quarantines malicious software",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-04",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
-        "step": null,
-        "prev": [
-         2,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 623",
-        "title": "Cybersecurity requirements for boot managers",
-        "now": "Approval Stage – EC assessment before WNV requested",
-        "date": "2026-12-02",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": null,
-        "also": []
-       },
-       {
-        "project": "EN 304 622",
-        "title": "Cybersecurity requirements for Security information and event management (SIEM) systems",
-        "now": "Approval Stage – EC assessment before WNV requested",
-        "date": "2026-12-02",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": null,
-        "also": []
-       },
-       {
-        "project": "EN 304 621",
-        "title": "Cybersecurity requirements for Network Management systems",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-11-30",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    },
-    "other": {
-     "CEN-CENELEC": {
-      "CLC/TC 65X": [
-       {
-        "project": "prEN 50770-1-1",
-        "title": "Security for Operational Technologies - Part 1: Security Profile for firewalls and intrusion detection and prevention systems (based on EN IEC 62443)",
-        "now": "Under Drafting",
-        "date": "2026-12-01",
-        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
-        "step": [
-         1,
-         false,
-         true
-        ],
-        "prev": null,
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/606",
-    "org": null
-   },
-   "crumbs": {
-    "en": [
-     "Cyber Resilience Act",
-     "Standards",
-     "M/606"
-    ],
-    "de": [
-     "CRA",
-     "Normen",
-     "M/606"
-    ]
-   },
-   "added": "2026-12-01"
   },
   {
    "id": "ai-act/enisa-as-llms-evolve-from-prompt-based-tools",
@@ -1116,6 +1083,158 @@
     ]
    },
    "added": "2026-11-25"
+  },
+  {
+   "id": "cra/standards/M606/2026-W49",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-04",
+   "act": "cra",
+   "kicker": "Cyber Resilience Act",
+   "kicker_de": "CRA",
+   "headline": "Cyber Resilience Act: 4 ETSI and 1 CEN-CENELEC standards with a new status in week 49",
+   "deck": "2 in the public enquiry on the draft, 1 in drafting. Standardisation request M/606.",
+   "headline_de": "CRA: 4 ETSI- und 1 CEN-CENELEC-Normen mit neuem Status in KW 49",
+   "deck_de": "2 in der Umfrage zum Entwurf, 1 in der Ausarbeitung. Normungsauftrag M/606.",
+   "facts": [
+    "M/606",
+    "Request expires 30 Nov 2027"
+   ],
+   "facts_de": [
+    "M/606",
+    "Auftrag läuft aus 30. Nov. 2027"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../acts/cra.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "EN 304 635: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858"
+    },
+    {
+     "label": "EN 304 625: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860"
+    },
+    {
+     "label": "EN 304 623: Approval Stage – EC assessment before WNV requested",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414"
+    },
+    {
+     "label": "EN 304 622: Approval Stage – EC assessment before WNV requested",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413"
+    },
+    {
+     "label": "prEN 50770-1-1: Under Drafting",
+     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562"
+    }
+   ],
+   "brief": null,
+   "score": 39,
+   "tree": {
+    "vertical": {
+     "ETSI": {
+      "CYBER EUSR": [
+       {
+        "project": "EN 304 635",
+        "title": "Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Execution Stack (CES), including hypervisors and container runtime systems",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-04",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
+        "step": null,
+        "prev": [
+         2,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 625",
+        "title": "Cybersecurity requirements for physical and virtual network interfaces",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-04",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 623",
+        "title": "Cybersecurity requirements for boot managers",
+        "now": "Approval Stage – EC assessment before WNV requested",
+        "date": "2026-12-02",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "EN 304 622",
+        "title": "Cybersecurity requirements for Security information and event management (SIEM) systems",
+        "now": "Approval Stage – EC assessment before WNV requested",
+        "date": "2026-12-02",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       }
+      ]
+     }
+    },
+    "other": {
+     "CEN-CENELEC": {
+      "CLC/TC 65X": [
+       {
+        "project": "prEN 50770-1-1",
+        "title": "Security for Operational Technologies - Part 1: Security Profile for firewalls and intrusion detection and prevention systems (based on EN IEC 62443)",
+        "now": "Under Drafting",
+        "date": "2026-12-01",
+        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/606",
+    "org": null
+   },
+   "crumbs": {
+    "en": [
+     "Cyber Resilience Act",
+     "Standards",
+     "M/606"
+    ],
+    "de": [
+     "CRA",
+     "Normen",
+     "M/606"
+    ]
+   },
+   "added": "2026-12-01"
   },
   {
    "id": "red/standards/M536/2026-W48",
@@ -2151,6 +2270,112 @@
     ]
    },
    "added": "2026-11-24"
+  },
+  {
+   "id": "red/standards/M536/2026-W50",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-07",
+   "act": "red",
+   "kicker": "Radio Equipment Directive",
+   "kicker_de": "Funkanlagenrichtlinie",
+   "headline": "Radio Equipment Directive: 2 ETSI standards with a new status this week",
+   "deck": "2 in drafting. Standardisation request M/536.",
+   "headline_de": "Funkanlagenrichtlinie: 2 ETSI-Normen mit neuem Status diese Woche",
+   "deck_de": "2 in der Ausarbeitung. Normungsauftrag M/536.",
+   "facts": [
+    "M/536"
+   ],
+   "facts_de": [
+    "M/536"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../procedures/standardisation.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "EN 303 489: Drafting Stage – Early draft",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79353"
+    },
+    {
+     "label": "EN 302 065-2-6: Drafting Stage – Early draft",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79425"
+    }
+   ],
+   "brief": {
+    "status": "rule",
+    "en": "No project is a step further: 2 only changed status within their step (Drafting prEN).",
+    "de": "Kein Projekt ist einen Schritt weiter: 2 nur mit neuem Status im selben Schritt (Entwurf prEN)."
+   },
+   "score": 27,
+   "tree": {
+    "": {
+     "ETSI": {
+      "ERM WGAERO": [
+       {
+        "project": "EN 303 489",
+        "title": "Wide Area Multilateration (WAM) systems operating at 1 030 MHz and 1 090 MHz; Harmonised Standard for access to radio spectrum",
+        "now": "Drafting Stage – Early draft",
+        "date": "2026-12-07",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79353",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ],
+      "ERM WGUWB": [
+       {
+        "project": "EN 302 065-2-6",
+        "title": "Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard for access to radio spectrum; Part 2: Ultra Wide Band location tracking devices; Sub-part 6: Requirements for Location tracking application for emergency and disaster situations (LAES) operating within 1,0 GHz to 10,6 GHz. LAES",
+        "now": "Drafting Stage – Early draft",
+        "date": "2026-12-07",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79425",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/536",
+    "org": "ETSI"
+   },
+   "crumbs": {
+    "en": [
+     "Radio Equipment Directive",
+     "Standards",
+     "M/536",
+     "ETSI"
+    ],
+    "de": [
+     "Funkanlagenrichtlinie",
+     "Normen",
+     "M/536",
+     "ETSI"
+    ]
+   },
+   "added": "2026-12-07"
   },
   {
    "id": "ai-act/standards/M613/2026-W48",
