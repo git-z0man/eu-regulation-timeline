@@ -27,6 +27,22 @@
   {
    "date": "2026-12-07",
    "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-10-20 (Explanatory Note on the first Presidency compromise text of the proposal for a Regulation …), listed as not public since 2026-10-21",
+   "doc": "WK 16215/26",
+   "page": "chips-act-2.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "Council",
+   "label": "Released: Council compromise of 2026-10-20 (Presidency compromise text), listed as not public since 2026-10-21",
+   "doc": "ST 13545/26 REV 1",
+   "page": "chips-act-2.html"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
    "actor": "European Parliament",
    "label": "JURI committee meeting held: agenda item 14",
    "doc": "OJ-PE798.490",
@@ -46,22 +62,6 @@
    "actor": "CYBER EUSR",
    "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
    "doc": "EN 304 621",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 619 – Cybersecurity requirements for software that searches for, removes, or quarantines malicio: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 619",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 635",
    "page": "../acts/cra.html#standardisation"
   }
  ]

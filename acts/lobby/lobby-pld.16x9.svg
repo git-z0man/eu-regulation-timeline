@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Source Sans 3&quot;, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" role="img" aria-label="Product Liability Directive: meetings with interest representatives" x="48" y="48" width="1824" height="984" viewBox="0 0 960 420" preserveAspectRatio="xMidYMid meet">
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:title>Product Liability Directive: meetings with interest representatives</dc:title><dc:creator>Steffen Zimmermann</dc:creator><dc:source>https://git-z0man.github.io/eu-regulation-timeline/</dc:source><dc:rights>Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0</dc:rights><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/></cc:Work></rdf:RDF></metadata>
+<rect width="960" height="420" fill="#fff"/>
+<text x="56" y="30" font-size="19" font-weight="600" fill="#1d2327">Product Liability Directive: meetings with interest representatives</text>
+<text x="56" y="52" font-size="13" fill="#4a5258">96 meetings published by 8 Members of the European Parliament, per month, with the steps of the procedure</text>
+<line x1="56" x2="936" y1="330.0" y2="330.0" stroke="#c9cdd1"/>
+<text x="48" y="334.0" font-size="11" text-anchor="end" fill="#4a5258">0</text>
+<line x1="56" x2="936" y1="260.0" y2="260.0" stroke="#e6e8ea"/>
+<text x="48" y="264.0" font-size="11" text-anchor="end" fill="#4a5258">20</text>
+<line x1="56" x2="936" y1="190.0" y2="190.0" stroke="#e6e8ea"/>
+<text x="48" y="194.0" font-size="11" text-anchor="end" fill="#4a5258">40</text>
+<line x1="56" x2="936" y1="120.0" y2="120.0" stroke="#e6e8ea"/>
+<text x="48" y="124.0" font-size="11" text-anchor="end" fill="#4a5258">60</text>
+<rect x="148.0" y="326.5" width="28.3" height="3.5" rx="2.0" fill="#0b4f57"><title>2022-12: 1 meetings</title></rect>
+<rect x="178.4" y="316.0" width="28.3" height="14.0" rx="2.0" fill="#0b4f57"><title>2023-01: 4 meetings</title></rect>
+<rect x="208.7" y="309.0" width="28.3" height="21.0" rx="2.0" fill="#0b4f57"><title>2023-02: 6 meetings</title></rect>
+<rect x="239.1" y="186.5" width="28.3" height="143.5" rx="2.0" fill="#0b4f57"><title>2023-03: 41 meetings</title></rect>
+<rect x="269.4" y="218.0" width="28.3" height="112.0" rx="2.0" fill="#0b4f57"><title>2023-04: 32 meetings</title></rect>
+<rect x="299.8" y="323.0" width="28.3" height="7.0" rx="2.0" fill="#0b4f57"><title>2023-05: 2 meetings</title></rect>
+<rect x="330.1" y="309.0" width="28.3" height="21.0" rx="2.0" fill="#0b4f57"><title>2023-06: 6 meetings</title></rect>
+<rect x="421.1" y="319.5" width="28.3" height="10.5" rx="2.0" fill="#0b4f57"><title>2023-09: 3 meetings</title></rect>
+<rect x="451.5" y="326.5" width="28.3" height="3.5" rx="2.0" fill="#0b4f57"><title>2023-10: 1 meetings</title></rect>
+<line x1="56.0" x2="56.0" y1="330" y2="335" stroke="#4a5258"/>
+<text x="59.0" y="348" font-size="11" fill="#4a5258">2022</text>
+<line x1="177.4" x2="177.4" y1="330" y2="335" stroke="#4a5258"/>
+<text x="180.4" y="348" font-size="11" fill="#4a5258">2023</text>
+<line x1="541.5" x2="541.5" y1="330" y2="335" stroke="#4a5258"/>
+<text x="544.5" y="348" font-size="11" fill="#4a5258">2024</text>
+<line x1="905.7" x2="905.7" y1="330" y2="335" stroke="#4a5258"/>
+<text x="908.7" y="348" font-size="11" fill="#4a5258">2025</text>
+<line x1="82.4" x2="82.4" y1="78" y2="330" stroke="#6b7177" stroke-dasharray="3 3"/>
+<text x="85.4" y="74" font-size="11" text-anchor="start" fill="#1d2327">Proposal<title>Proposal: 2022-09-28</title></text>
+<line x1="272.3" x2="272.3" y1="78" y2="330" stroke="#6b7177" stroke-dasharray="3 3"/>
+<text x="275.3" y="74" font-size="11" text-anchor="start" fill="#1d2327">Draft report<title>Draft report: 2023-04-05</title></text>
+<line x1="342.8" x2="342.8" y1="92" y2="330" stroke="#6b7177" stroke-dasharray="3 3"/>
+<text x="345.8" y="88" font-size="11" text-anchor="start" fill="#1d2327">Council mandate<title>Council mandate: 2023-06-15</title></text>
+<line x1="458.3" x2="458.3" y1="78" y2="330" stroke="#6b7177" stroke-dasharray="3 3"/>
+<text x="461.3" y="74" font-size="11" text-anchor="start" fill="#1d2327">Committee vote<title>Committee vote: 2023-10-09</title></text>
+<line x1="592.4" x2="592.4" y1="78" y2="330" stroke="#6b7177" stroke-dasharray="3 3"/>
+<text x="595.4" y="74" font-size="11" text-anchor="start" fill="#1d2327">Agreement endorsed<title>Agreement endorsed: 2024-02-22</title></text>
+<line x1="613.0" x2="613.0" y1="92" y2="330" stroke="#6b7177" stroke-dasharray="3 3"/>
+<text x="616.0" y="88" font-size="11" text-anchor="start" fill="#1d2327">EP position<title>EP position: 2024-03-12</title></text>
+<line x1="861.6" x2="861.6" y1="78" y2="330" stroke="#6b7177" stroke-dasharray="3 3"/>
+<text x="864.6" y="74" font-size="11" text-anchor="start" fill="#1d2327">Published<title>Published: 2024-11-18</title></text>
+<text x="56" y="376" font-size="11" fill="#5b646b">Source: European Parliament, Legislative Observatory (Transparency section of the procedure file), read 2026-12-05; procedure steps from the EP and</text>
+<text x="56" y="392" font-size="11" fill="#5b646b">Council registers. A count of meetings measures access, not influence.</text><text x="56" y="408" font-size="11" fill="#5b646b">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 5 Dec 2026</text>
+</svg>
+
+</svg>

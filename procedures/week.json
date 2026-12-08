@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "views": [
   {
    "key": "all",
@@ -57,13 +57,6 @@
      "top": false
     },
     {
-     "date": "2026-11-30",
-     "act": "Public Procurement Act",
-     "text": "European Parliament: INTA committee meeting held: agenda item 6",
-     "url": "procedures/public-procurement-act.html",
-     "top": false
-    },
-    {
      "date": "2026-12-02",
      "act": "Cybersecurity Act 2",
      "text": "Council: Presidency compromise text (not public)",
@@ -75,6 +68,13 @@
      "act": "Digital Omnibus",
      "text": "Council released 1 document listed as not public, incl. Mandate for negotiations with the European Parliament",
      "url": "procedures/digital-omnibus.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-07",
+     "act": "Chips Act 2.0",
+     "text": "Council released 2 documents listed as not public, incl. Explanatory Note on the first Presidency compromise …",
+     "url": "procedures/chips-act-2.html",
      "top": false
     },
     {
@@ -101,7 +101,7 @@
     {
      "date": "2026-12-07",
      "act": "Radio Equipment Directive",
-     "text": "12 standardisation projects moved on, e.g. EN 302 574-3: Approval Stage – Deliverable approval procedure …",
+     "text": "8 standardisation projects moved on, e.g. EN 302 574-3: Approval Stage – Deliverable approval procedure …",
      "url": "procedures/index.html",
      "top": false
     },
@@ -117,13 +117,6 @@
      "act": "Industrial Accelerator Act",
      "text": "Council released 1 document listed as not public",
      "url": "procedures/industrial-accelerator-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-11-30",
-     "act": "NIS 2 Directive",
-     "text": "NIS Cooperation Group: Agenda published: 41st meeting (2026-11-25)",
-     "url": "acts/nis2.html#committees",
      "top": false
     },
     {
@@ -182,13 +175,6 @@
      "text": "Council released 1 document listed as not public",
      "url": "procedures/standardisation-revision.html",
      "top": true
-    },
-    {
-     "date": "2026-11-30",
-     "act": "NIS 2 Directive",
-     "text": "NIS Cooperation Group: Agenda published: 41st meeting (2026-11-25)",
-     "url": "acts/nis2.html#committees",
-     "top": false
     },
     {
      "date": "2026-12-02",

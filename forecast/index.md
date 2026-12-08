@@ -1,28 +1,24 @@
 # Forecast
 
-When the open procedures are likely to reach the Official Journal. Data of 2026-12-04; our own assessment from public sources, CC BY 4.0.
+When the open procedures are likely to reach the Official Journal. Data of 2026-12-07; our own assessment from public sources, CC BY 4.0.
 
 | Act | Where it stands | Official Journal, median | Half of the runs | Eight in ten | Before the 2029 elections | Delayed by the elections | Without the elections: eight in ten | Next step on track until |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Omnibus IV – Digitalisation and common specifications (Regulation)](product-digitalisation-regulation.html) | Parliament voted since 24 Nov 2026 | Jan 2027 | Jan 2027 – Oct 2027 | Dec 2026 – Oct 2028 | 95 % | 5 % of the runs, +1 % on average | Dec 2026 – Oct 2028 | 2027-01-05 (on track; next: Council adoption) |
-| [Omnibus IV – Digitalisation and common specifications (Directive)](product-digitalisation-directive.html) | Parliament voted since 24 Nov 2026 | Jan 2027 | Jan 2027 – Jan 2028 | Dec 2026 – Nov 2028 | 94 % | 6 % of the runs, +1 % on average | Dec 2026 – Nov 2028 | 2027-01-05 (on track; next: Council adoption) |
-| [EU Space Act](space-act.html) | in trilogues since 25 Nov 2026 | Sep 2027 | Jul 2027 – Jan 2028 | Apr 2027 – Jun 2028 | 91 % | 9 % of the runs, +2 % on average | Apr 2027 – Jun 2028 | 2027-06-16 (on track; next: Provisional agreement) |
-| [MDR/IVDR simplification](medical-devices-simplification.html) | EP committee voted since 3 Dec 2026 | Dec 2027 | Sep 2027 – Sep 2028 | Jun 2027 – Nov 2029 | 89 % | 11 % of the runs, +2 % on average | Jun 2027 – Jun 2029 | 2027-03-11 (on track; next: Trilogues can start) |
-| [NIS-2 amendment](nis2-amendment.html) | referred to committee since 25 Mar 2026 | Feb 2028 | Oct 2027 – Sep 2028 | Aug 2027 – Feb 2030 | 84 % | 16 % of the runs, +3 % on average | Aug 2027 – Sep 2029 | 2026-12-16 (close; next: EP committee vote) |
-| [Digital Omnibus](digital-omnibus.html) | referred to committee since 19 Jan 2026 | Apr 2028 | Feb 2028 – Jan 2029 | Nov 2027 – Oct 2030 | 77 % | 23 % of the runs, +3 % on average | Nov 2027 – Apr 2030 | 2027-01-04 (on track; next: EP committee vote) |
-| [Cybersecurity Act 2](csa2.html) | referred to committee since 25 Mar 2026 | May 2028 | Jan 2028 – Jan 2029 | Sep 2027 – Oct 2030 | 82 % | 18 % of the runs, +3 % on average | Sep 2027 – Apr 2030 | 2027-04-07 (on track; next: EP committee vote) |
-| [Industrial Accelerator Act](industrial-accelerator-act.html) | referred to committee since 30 Apr 2026 | Jun 2028 | Dec 2027 – Dec 2028 | Sep 2027 – Jul 2030 | 80 % | 20 % of the runs, +3 % on average | Sep 2027 – Feb 2030 | 2027-04-01 (on track; next: EP committee vote) |
-| [Digital Networks Act](dna.html) | referred to committee since 27 Apr 2026 | Jun 2028 | Dec 2027 – Nov 2028 | Sep 2027 – Jul 2030 | 81 % | 19 % of the runs, +3 % on average | Sep 2027 – Jan 2030 | 2027-04-26 (on track; next: EP committee vote) |
+| [Omnibus IV – Digitalisation and common specifications (Regulation)](product-digitalisation-regulation.html) | Parliament voted since 24 Nov 2026 | Jan 2027 | Jan 2027 – Feb 2028 | Dec 2026 – Nov 2028 | 94 % | 6 % of the runs, +1 % on average | Dec 2026 – Nov 2028 | 2027-01-05 (on track; next: Council adoption) |
+| [Omnibus IV – Digitalisation and common specifications (Directive)](product-digitalisation-directive.html) | Parliament voted since 24 Nov 2026 | Feb 2027 | Jan 2027 – Feb 2028 | Dec 2026 – Nov 2028 | 93 % | 7 % of the runs, +1 % on average | Dec 2026 – Nov 2028 | 2027-01-05 (on track; next: Council adoption) |
+| [EU Space Act](space-act.html) | in trilogues since 25 Nov 2026 | Sep 2027 | Jul 2027 – Jan 2028 | May 2027 – Jun 2028 | 92 % | 8 % of the runs, +2 % on average | May 2027 – Jun 2028 | 2027-06-16 (on track; next: Provisional agreement) |
+| [MDR/IVDR simplification](medical-devices-simplification.html) | EP committee voted since 3 Dec 2026 | Dec 2027 | Sep 2027 – Oct 2028 | Jun 2027 – Jan 2030 | 89 % | 11 % of the runs, +2 % on average | Jun 2027 – Jul 2029 | 2027-03-11 (on track; next: Trilogues can start) |
+| [NIS-2 amendment](nis2-amendment.html) | referred to committee since 25 Mar 2026 | Feb 2028 | Oct 2027 – Oct 2028 | Aug 2027 – Feb 2030 | 83 % | 17 % of the runs, +3 % on average | Aug 2027 – Sep 2029 | 2026-12-16 (close; next: EP committee vote) |
+| [Digital Omnibus](digital-omnibus.html) | referred to committee since 19 Jan 2026 | Apr 2028 | Feb 2028 – Jan 2029 | Nov 2027 – Oct 2030 | 77 % | 23 % of the runs, +3 % on average | Nov 2027 – Apr 2030 | 2027-01-04 (close; next: EP committee vote) |
+| [Cybersecurity Act 2](csa2.html) | referred to committee since 25 Mar 2026 | May 2028 | Jan 2028 – Jan 2029 | Sep 2027 – Oct 2030 | 81 % | 19 % of the runs, +3 % on average | Sep 2027 – Apr 2030 | 2027-04-07 (on track; next: EP committee vote) |
+| [Digital Networks Act](dna.html) | referred to committee since 27 Apr 2026 | Jun 2028 | Dec 2027 – Nov 2028 | Oct 2027 – Jul 2030 | 81 % | 19 % of the runs, +3 % on average | Oct 2027 – Feb 2030 | 2027-04-26 (on track; next: EP committee vote) |
+| [Industrial Accelerator Act](industrial-accelerator-act.html) | referred to committee since 30 Apr 2026 | Jun 2028 | Dec 2027 – Dec 2028 | Oct 2027 – Jul 2030 | 80 % | 20 % of the runs, +3 % on average | Oct 2027 – Feb 2030 | 2027-04-01 (on track; next: EP committee vote) |
 | [New Standardisation Regulation](standardisation-revision.html) | referred to committee since 26 Nov 2026 | Sep 2028 | Apr 2028 – Oct 2029 | Nov 2027 – Oct 2030 | 73 % | 27 % of the runs, +5 % on average | Nov 2027 – May 2030 | 2027-10-07 (on track; next: EP committee vote) |
 | [Cloud and AI Development Act](cloud-ai-development-act.html) | referred to committee since 17 Sep 2026 | Sep 2028 | Mar 2028 – Apr 2029 | Oct 2027 – Dec 2030 | 78 % | 22 % of the runs, +4 % on average | Oct 2027 – Jun 2030 | 2027-09-02 (on track; next: EP committee vote) |
-| [Chips Act 2.0](chips-act-2.html) | referred to committee since 14 Sep 2026 | Oct 2028 | Mar 2028 – Apr 2029 | Nov 2027 – Nov 2030 | 77 % | 23 % of the runs, +4 % on average | Nov 2027 – Jun 2030 | 2027-09-13 (on track; next: EP committee vote) |
-| [Public Procurement Act](public-procurement-act.html) | referred to committee since 11 Nov 2026 | Nov 2028 | Apr 2028 – Nov 2029 | Nov 2027 – Oct 2030 | 71 % | 29 % of the runs, +5 % on average | Nov 2027 – May 2030 | 2027-11-17 (on track; next: EP committee vote) |
-| [Quantum Act](quantum-act.html) | proposal since 25 Nov 2026 | Nov 2028 | Jun 2028 – Dec 2029 | Jan 2028 – Mar 2031 | 68 % | 32 % of the runs, +6 % on average | Jan 2028 – Sep 2030 | 2027-02-03 (on track; next: Referral to EP committee) |
+| [Chips Act 2.0](chips-act-2.html) | referred to committee since 14 Sep 2026 | Oct 2028 | Mar 2028 – Apr 2029 | Nov 2027 – Nov 2030 | 76 % | 24 % of the runs, +4 % on average | Nov 2027 – Jun 2030 | 2027-09-13 (on track; next: EP committee vote) |
+| [Public Procurement Act](public-procurement-act.html) | referred to committee since 11 Nov 2026 | Nov 2028 | Apr 2028 – Nov 2029 | Dec 2027 – Oct 2030 | 70 % | 30 % of the runs, +6 % on average | Dec 2027 – May 2030 | 2027-11-17 (on track; next: EP committee vote) |
+| [Quantum Act](quantum-act.html) | proposal since 25 Nov 2026 | Dec 2028 | Jun 2028 – Dec 2029 | Jan 2028 – Mar 2031 | 67 % | 33 % of the runs, +6 % on average | Jan 2028 – Sep 2030 | 2027-02-03 (on track; next: Referral to EP committee) |
 | [European Product Act](epa.html) | proposal assumed Dec 2026 | Feb 2029 | Jun 2028 – Jan 2030 | Jan 2028 – Feb 2031 | 60 % | 40 % of the runs, +8 % on average | Jan 2028 – Sep 2030 | – |
-
-## European Product Act: scenarios
-
-- **Package of two acts**: Two acts negotiated side by side, the New Standardisation Regulation (proposed on 6 October 2026) and one act on market surveillance and the New Legislative Framework. The package is complete when both are published. Official Journal: median Oct 2029, half of the runs Dec 2028 – Jul 2030; before the 2029 elections 44 %.
 
 ## Method
 

@@ -45,6 +45,8 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 13 meetings published by 3 Members between 5 Jul 2023 and 14 Nov 2023: 13 contacts with organisations, among them 4 distinct organisations in the Transparency Register.
 
+![Meetings with interest representatives per month](../acts/lobby/lobby-csa-managed-security-services.svg)
+
 - **By year:** 2023: 13
 - **By the Member's role:** Rapporteur 11, Other member 1, Shadow rapporteur 1
 - **By kind of contact:** Organisations without register link on the MEP's list 6, Public bodies (not in the register) 3, Companies & groups 2, Trade and business associations 2
@@ -68,7 +70,7 @@ Source: the Transparency section of the procedure file in the [Legislative Obser
 
 ## Documents
 
-Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).
+Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; Released on request after n days links the AsktheEU request that got a document released, counted from the day it was sent to the day of the reply; – means nothing to ask for (public, or no position text).
 
 | Date | Document | Kind | Subject | Status | Access | Released | Text |
 | --- | --- | --- | --- | --- | --- | --- | --- |

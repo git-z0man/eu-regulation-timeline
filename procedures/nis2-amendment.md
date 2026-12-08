@@ -10,7 +10,7 @@ Drawing: [nis2-amendment.svg](nis2-amendment.svg), [nis2-amendment.pdf](nis2-ame
 - **Council:** working party, latest document 23 Nov 2026
 - **Latest activity:** 23 Nov 2026 · Council: Presentation by the Presidency (WK 18127/26)
 - **Next steps:** 8 Mar 2027: Indicative plenary sitting date, 1st reading (EP forecast); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Feb 2028 (median; half of the runs Oct 2027 – Sep 2028), [forecast page](../forecast/nis2-amendment.html). Next step: EP committee vote. On track until 16 Dec 2026, 12 days from the data date (if it came later, the expected publication would move). If it came today: publication around Aug 2027.
+- **Forecast:** Official Journal around Feb 2028 (median; half of the runs Oct 2027 – Oct 2028), [forecast page](../forecast/nis2-amendment.html). Next step: EP committee vote. On track until 16 Dec 2026, 9 days from the data date (if it came later, the expected publication would move). If it came today: publication around Sep 2027.
 
 ## Events
 
@@ -41,6 +41,8 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 ## Meetings with interest representatives
 
 24 meetings published by 7 Members between 10 Feb 2026 and 8 Sep 2026: 30 contacts with organisations, among them 24 distinct organisations in the Transparency Register.
+
+![Meetings with interest representatives per month](../acts/lobby/lobby-nis2-amendment.svg)
 
 - **By year:** 2026: 24
 - **By the Member's role:** Shadow rapporteur 11, Rapporteur for opinion 7, Other member 6
@@ -75,7 +77,7 @@ Source: the Transparency section of the procedure file in the [Legislative Obser
 
 ## Documents
 
-Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).
+Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; Released on request after n days links the AsktheEU request that got a document released, counted from the day it was sent to the day of the reply; – means nothing to ask for (public, or no position text).
 
 | Date | Document | Kind | Subject | Status | Access | Released | Text |
 | --- | --- | --- | --- | --- | --- | --- | --- |

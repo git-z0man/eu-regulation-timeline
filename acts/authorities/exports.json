@@ -22,7 +22,7 @@
   "eccc-grants": {
     "pdf": "eccc-grants.pdf",
     "png": "eccc-grants.png",
-    "svg_sha256": "663fc30a5f34fa57d3a4b1bd5811671df65a2c3e9c6f72ca4b4cddd8efe41eff"
+    "svg_sha256": "01e9cdfb7e3b9ccacc594cc50a66907110512109e1ed5ee34bb5dd9bc1ece2fa"
   },
   "eccc-staff": {
     "pdf": "eccc-staff.pdf",
@@ -32,7 +32,7 @@
   "enisa-agreements": {
     "pdf": "enisa-agreements.pdf",
     "png": "enisa-agreements.png",
-    "svg_sha256": "2cf96e8131ee8175584d43212a938957d60645f09b1b41f35dd076b82ae5dc98"
+    "svg_sha256": "9387c6117e0228646801af6699f2389b102b5afee7c5c4bffc6c307b6953bdfc"
   },
   "enisa-outlook": {
     "pdf": "enisa-outlook.pdf",

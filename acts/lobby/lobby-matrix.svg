@@ -1,0 +1,1201 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="864" viewBox="0 0 1340 864" font-family="&quot;Source Sans 3&quot;, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" role="img" aria-label="Organisations met in the most procedures">
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:title>Organisations met in the most procedures</dc:title><dc:creator>Steffen Zimmermann</dc:creator><dc:source>https://git-z0man.github.io/eu-regulation-timeline/</dc:source><dc:rights>Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0</dc:rights><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/></cc:Work></rdf:RDF></metadata>
+<rect width="1340" height="864" fill="#fff"/>
+<text x="24" y="30" font-size="19" font-weight="600" fill="#1d2327">Organisations met in the most procedures</text>
+<text x="24" y="52" font-size="13" fill="#4a5258">Meetings Members published with each of the 30 organisations, per procedure</text>
+<text x="24" y="80" font-size="12" fill="#4a5258">Meetings:</text>
+<rect x="86" y="70" width="14" height="12" rx="2" fill="#e3eef0"/>
+<text x="105" y="80" font-size="12" fill="#1d2327">1</text>
+<rect x="128" y="70" width="14" height="12" rx="2" fill="#b9d6d9"/>
+<text x="147" y="80" font-size="12" fill="#1d2327">2–3</text>
+<rect x="184" y="70" width="14" height="12" rx="2" fill="#5b9aa0"/>
+<text x="203" y="80" font-size="12" fill="#1d2327">4–6</text>
+<rect x="240" y="70" width="14" height="12" rx="2" fill="#0b4f57"/>
+<text x="259" y="80" font-size="12" fill="#1d2327">7 or more</text>
+<text transform="translate(319.0,202) rotate(-50)" font-size="11" fill="#1d2327">Artificial Intelligence Act</text>
+<text transform="translate(349.0,202) rotate(-50)" font-size="11" fill="#1d2327">Digital Omnibus</text>
+<text transform="translate(379.0,202) rotate(-50)" font-size="11" fill="#1d2327">Digital Networks Act</text>
+<text transform="translate(409.0,202) rotate(-50)" font-size="11" fill="#1d2327">Digital Omnibus on AI</text>
+<text transform="translate(439.0,202) rotate(-50)" font-size="11" fill="#1d2327">Cybersecurity Act 2</text>
+<text transform="translate(469.0,202) rotate(-50)" font-size="11" fill="#1d2327">Product Liability Directive</text>
+<text transform="translate(499.0,202) rotate(-50)" font-size="11" fill="#1d2327">Industrial Accelerator Act</text>
+<text transform="translate(529.0,202) rotate(-50)" font-size="11" fill="#1d2327">Cloud and AI Development Act</text>
+<text transform="translate(559.0,202) rotate(-50)" font-size="11" fill="#1d2327">Ecodesign for Sustainable Prod…</text>
+<text transform="translate(589.0,202) rotate(-50)" font-size="11" fill="#1d2327">MDR/IVDR simplification</text>
+<text transform="translate(619.0,202) rotate(-50)" font-size="11" fill="#1d2327">Cyber Resilience Act</text>
+<text transform="translate(649.0,202) rotate(-50)" font-size="11" fill="#1d2327">EU Space Act</text>
+<text transform="translate(679.0,202) rotate(-50)" font-size="11" fill="#1d2327">European Health Data Space Reg…</text>
+<text transform="translate(709.0,202) rotate(-50)" font-size="11" fill="#1d2327">NIS-2 amendment</text>
+<text transform="translate(739.0,202) rotate(-50)" font-size="11" fill="#1d2327">Toy Safety Regulation</text>
+<text transform="translate(769.0,202) rotate(-50)" font-size="11" fill="#1d2327">Chips Act 2.0</text>
+<text transform="translate(799.0,202) rotate(-50)" font-size="11" fill="#1d2327">Digital Decade Policy Programm…</text>
+<text transform="translate(829.0,202) rotate(-50)" font-size="11" fill="#1d2327">Net Zero Industry Act</text>
+<text transform="translate(859.0,202) rotate(-50)" font-size="11" fill="#1d2327">Machinery Regulation</text>
+<text transform="translate(889.0,202) rotate(-50)" font-size="11" fill="#1d2327">Reg. 2022/2480</text>
+<text transform="translate(919.0,202) rotate(-50)" font-size="11" fill="#1d2327">Internal Market Emergency and …</text>
+<text transform="translate(949.0,202) rotate(-50)" font-size="11" fill="#1d2327">NIS 2 Directive</text>
+<text transform="translate(979.0,202) rotate(-50)" font-size="11" fill="#1d2327">Public Procurement Act</text>
+<text transform="translate(1009.0,202) rotate(-50)" font-size="11" fill="#1d2327">Cyber Solidarity Act</text>
+<text transform="translate(1039.0,202) rotate(-50)" font-size="11" fill="#1d2327">Digitalisation and common spec…</text>
+<text transform="translate(1069.0,202) rotate(-50)" font-size="11" fill="#1d2327">CSA amendment 2025/37</text>
+<text transform="translate(1099.0,202) rotate(-50)" font-size="11" fill="#1d2327">Digitalisation and common spec…</text>
+<text transform="translate(1129.0,202) rotate(-50)" font-size="11" fill="#1d2327">General Product Safety Regulat…</text>
+<text transform="translate(1159.0,202) rotate(-50)" font-size="11" fill="#1d2327">New Standardisation Regulation</text>
+<text x="292" y="224" font-size="11" text-anchor="end" fill="#1d2327">Bureau Européen des Unions de Consommateurs<title>Bureau Européen des Unions de Consommateurs</title></text>
+<rect x="301" y="211" width="28" height="18" rx="2" fill="#5b9aa0"><title>Bureau Européen des Unions de Consommateurs, Artificial Intelligence Act: 6 meetings</title></rect>
+<text x="315.0" y="224" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="331" y="211" width="28" height="18" rx="2" fill="#0b4f57"><title>Bureau Européen des Unions de Consommateurs, Digital Omnibus: 9 meetings</title></rect>
+<text x="345.0" y="224" font-size="10" text-anchor="middle" fill="#fff">9</text>
+<rect x="361" y="211" width="28" height="18" rx="2" fill="#5b9aa0"><title>Bureau Européen des Unions de Consommateurs, Digital Networks Act: 6 meetings</title></rect>
+<text x="375.0" y="224" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="391" y="211" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bureau Européen des Unions de Consommateurs, Digital Omnibus on AI: 2 meetings</title></rect>
+<text x="405.0" y="224" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="421" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="451" y="211" width="28" height="18" rx="2" fill="#0b4f57"><title>Bureau Européen des Unions de Consommateurs, Product Liability Directive: 8 meetings</title></rect>
+<text x="465.0" y="224" font-size="10" text-anchor="middle" fill="#fff">8</text>
+<rect x="481" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="211" width="28" height="18" rx="2" fill="#0b4f57"><title>Bureau Européen des Unions de Consommateurs, Ecodesign for Sustainable Products Regulation: 8 meetings</title></rect>
+<text x="555.0" y="224" font-size="10" text-anchor="middle" fill="#fff">8</text>
+<rect x="571" y="211" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bureau Européen des Unions de Consommateurs, Simplification of the medical devices rules: 2 meetings</title></rect>
+<text x="585.0" y="224" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="601" y="211" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bureau Européen des Unions de Consommateurs, Cyber Resilience Act: 2 meetings</title></rect>
+<text x="615.0" y="224" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="631" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="211" width="28" height="18" rx="2" fill="#5b9aa0"><title>Bureau Européen des Unions de Consommateurs, European Health Data Space Regulation: 6 meetings</title></rect>
+<text x="675.0" y="224" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="691" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="211" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bureau Européen des Unions de Consommateurs, Toy Safety Regulation: 3 meetings</title></rect>
+<text x="735.0" y="224" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="751" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="211" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bureau Européen des Unions de Consommateurs, Omnibus IV – Digitalisation and common specifications (Regulation): 2 meetings</title></rect>
+<text x="1035.0" y="224" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="1051" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="211" width="28" height="18" rx="2" fill="#e3eef0"><title>Bureau Européen des Unions de Consommateurs, Omnibus IV – Digitalisation and common specifications (Directive): 1 meetings</title></rect>
+<text x="1095.0" y="224" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="1111" y="211" width="28" height="18" rx="2" fill="#e3eef0"><title>Bureau Européen des Unions de Consommateurs, General Product Safety Regulation: 1 meetings</title></rect>
+<text x="1125.0" y="224" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="1141" y="211" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="244" font-size="11" text-anchor="end" fill="#1d2327">DIGITALEUROPE<title>DIGITALEUROPE</title></text>
+<rect x="301" y="231" width="28" height="18" rx="2" fill="#5b9aa0"><title>DIGITALEUROPE, Artificial Intelligence Act: 6 meetings</title></rect>
+<text x="315.0" y="244" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="331" y="231" width="28" height="18" rx="2" fill="#0b4f57"><title>DIGITALEUROPE, Digital Omnibus: 7 meetings</title></rect>
+<text x="345.0" y="244" font-size="10" text-anchor="middle" fill="#fff">7</text>
+<rect x="361" y="231" width="28" height="18" rx="2" fill="#b9d6d9"><title>DIGITALEUROPE, Digital Networks Act: 2 meetings</title></rect>
+<text x="375.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="391" y="231" width="28" height="18" rx="2" fill="#5b9aa0"><title>DIGITALEUROPE, Digital Omnibus on AI: 4 meetings</title></rect>
+<text x="405.0" y="244" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="421" y="231" width="28" height="18" rx="2" fill="#b9d6d9"><title>DIGITALEUROPE, Cybersecurity Act 2: 2 meetings</title></rect>
+<text x="435.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="451" y="231" width="28" height="18" rx="2" fill="#b9d6d9"><title>DIGITALEUROPE, Product Liability Directive: 3 meetings</title></rect>
+<text x="465.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="481" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="231" width="28" height="18" rx="2" fill="#b9d6d9"><title>DIGITALEUROPE, Ecodesign for Sustainable Products Regulation: 3 meetings</title></rect>
+<text x="555.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="571" y="231" width="28" height="18" rx="2" fill="#b9d6d9"><title>DIGITALEUROPE, Simplification of the medical devices rules: 3 meetings</title></rect>
+<text x="585.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="601" y="231" width="28" height="18" rx="2" fill="#5b9aa0"><title>DIGITALEUROPE, Cyber Resilience Act: 5 meetings</title></rect>
+<text x="615.0" y="244" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="631" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="231" width="28" height="18" rx="2" fill="#e3eef0"><title>DIGITALEUROPE, Targeted amendment of NIS-2 (simplification, alignment with CSA2): 1 meetings</title></rect>
+<text x="705.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="721" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="231" width="28" height="18" rx="2" fill="#b9d6d9"><title>DIGITALEUROPE, Chips Act 2.0: 2 meetings</title></rect>
+<text x="765.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="781" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="231" width="28" height="18" rx="2" fill="#e3eef0"><title>DIGITALEUROPE, NIS 2 Directive: 1 meetings</title></rect>
+<text x="945.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="961" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="231" width="28" height="18" rx="2" fill="#e3eef0"><title>DIGITALEUROPE, Cybersecurity Act amendment on managed security services: 1 meetings</title></rect>
+<text x="1065.0" y="244" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="1081" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="231" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="264" font-size="11" text-anchor="end" fill="#1d2327">Amazon Europe Core SARL<title>Amazon Europe Core SARL</title></text>
+<rect x="301" y="251" width="28" height="18" rx="2" fill="#5b9aa0"><title>Amazon Europe Core SARL, Artificial Intelligence Act: 4 meetings</title></rect>
+<text x="315.0" y="264" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="331" y="251" width="28" height="18" rx="2" fill="#b9d6d9"><title>Amazon Europe Core SARL, Digital Omnibus: 2 meetings</title></rect>
+<text x="345.0" y="264" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="361" y="251" width="28" height="18" rx="2" fill="#5b9aa0"><title>Amazon Europe Core SARL, Digital Networks Act: 4 meetings</title></rect>
+<text x="375.0" y="264" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="391" y="251" width="28" height="18" rx="2" fill="#b9d6d9"><title>Amazon Europe Core SARL, Digital Omnibus on AI: 2 meetings</title></rect>
+<text x="405.0" y="264" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="421" y="251" width="28" height="18" rx="2" fill="#b9d6d9"><title>Amazon Europe Core SARL, Cybersecurity Act 2: 2 meetings</title></rect>
+<text x="435.0" y="264" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="451" y="251" width="28" height="18" rx="2" fill="#b9d6d9"><title>Amazon Europe Core SARL, Product Liability Directive: 2 meetings</title></rect>
+<text x="465.0" y="264" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="481" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="251" width="28" height="18" rx="2" fill="#b9d6d9"><title>Amazon Europe Core SARL, Cloud and AI Development Act: 2 meetings</title></rect>
+<text x="525.0" y="264" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="541" y="251" width="28" height="18" rx="2" fill="#e3eef0"><title>Amazon Europe Core SARL, Ecodesign for Sustainable Products Regulation: 1 meetings</title></rect>
+<text x="555.0" y="264" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="571" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="251" width="28" height="18" rx="2" fill="#0b4f57"><title>Amazon Europe Core SARL, EU Space Act: 10 meetings</title></rect>
+<text x="645.0" y="264" font-size="10" text-anchor="middle" fill="#fff">10</text>
+<rect x="661" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="251" width="28" height="18" rx="2" fill="#0b4f57"><title>Amazon Europe Core SARL, Toy Safety Regulation: 7 meetings</title></rect>
+<text x="735.0" y="264" font-size="10" text-anchor="middle" fill="#fff">7</text>
+<rect x="751" y="251" width="28" height="18" rx="2" fill="#e3eef0"><title>Amazon Europe Core SARL, Chips Act 2.0: 1 meetings</title></rect>
+<text x="765.0" y="264" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="781" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="251" width="28" height="18" rx="2" fill="#e3eef0"><title>Amazon Europe Core SARL, Machinery Regulation: 1 meetings</title></rect>
+<text x="855.0" y="264" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="871" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="251" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="284" font-size="11" text-anchor="end" fill="#1d2327">American Chamber of Commerce to the European…<title>American Chamber of Commerce to the European Union</title></text>
+<rect x="301" y="271" width="28" height="18" rx="2" fill="#0b4f57"><title>American Chamber of Commerce to the European Union, Artificial Intelligence Act: 11 meetings</title></rect>
+<text x="315.0" y="284" font-size="10" text-anchor="middle" fill="#fff">11</text>
+<rect x="331" y="271" width="28" height="18" rx="2" fill="#b9d6d9"><title>American Chamber of Commerce to the European Union, Digital Omnibus: 3 meetings</title></rect>
+<text x="345.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="361" y="271" width="28" height="18" rx="2" fill="#e3eef0"><title>American Chamber of Commerce to the European Union, Digital Networks Act: 1 meetings</title></rect>
+<text x="375.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="391" y="271" width="28" height="18" rx="2" fill="#b9d6d9"><title>American Chamber of Commerce to the European Union, Digital Omnibus on AI: 3 meetings</title></rect>
+<text x="405.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="421" y="271" width="28" height="18" rx="2" fill="#e3eef0"><title>American Chamber of Commerce to the European Union, Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="271" width="28" height="18" rx="2" fill="#e3eef0"><title>American Chamber of Commerce to the European Union, Product Liability Directive: 1 meetings</title></rect>
+<text x="465.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="481" y="271" width="28" height="18" rx="2" fill="#e3eef0"><title>American Chamber of Commerce to the European Union, Industrial Accelerator Act: 1 meetings</title></rect>
+<text x="495.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="511" y="271" width="28" height="18" rx="2" fill="#e3eef0"><title>American Chamber of Commerce to the European Union, Cloud and AI Development Act: 1 meetings</title></rect>
+<text x="525.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="541" y="271" width="28" height="18" rx="2" fill="#b9d6d9"><title>American Chamber of Commerce to the European Union, Ecodesign for Sustainable Products Regulation: 2 meetings</title></rect>
+<text x="555.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="571" y="271" width="28" height="18" rx="2" fill="#e3eef0"><title>American Chamber of Commerce to the European Union, Simplification of the medical devices rules: 1 meetings</title></rect>
+<text x="585.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="601" y="271" width="28" height="18" rx="2" fill="#e3eef0"><title>American Chamber of Commerce to the European Union, Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="271" width="28" height="18" rx="2" fill="#e3eef0"><title>American Chamber of Commerce to the European Union, Targeted amendment of NIS-2 (simplification, alignment with CSA2): 1 meetings</title></rect>
+<text x="705.0" y="284" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="721" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="271" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="304" font-size="11" text-anchor="end" fill="#1d2327">Bundesverband der Deutschen Industrie e.V.<title>Bundesverband der Deutschen Industrie e.V.</title></text>
+<rect x="301" y="291" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bundesverband der Deutschen Industrie e.V., Artificial Intelligence Act: 2 meetings</title></rect>
+<text x="315.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="331" y="291" width="28" height="18" rx="2" fill="#e3eef0"><title>Bundesverband der Deutschen Industrie e.V., Digital Omnibus: 1 meetings</title></rect>
+<text x="345.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="361" y="291" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bundesverband der Deutschen Industrie e.V., Digital Networks Act: 2 meetings</title></rect>
+<text x="375.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="391" y="291" width="28" height="18" rx="2" fill="#e3eef0"><title>Bundesverband der Deutschen Industrie e.V., Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="291" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bundesverband der Deutschen Industrie e.V., Cybersecurity Act 2: 3 meetings</title></rect>
+<text x="435.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="451" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="291" width="28" height="18" rx="2" fill="#5b9aa0"><title>Bundesverband der Deutschen Industrie e.V., Industrial Accelerator Act: 5 meetings</title></rect>
+<text x="495.0" y="304" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="511" y="291" width="28" height="18" rx="2" fill="#e3eef0"><title>Bundesverband der Deutschen Industrie e.V., Cloud and AI Development Act: 1 meetings</title></rect>
+<text x="525.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="541" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="291" width="28" height="18" rx="2" fill="#5b9aa0"><title>Bundesverband der Deutschen Industrie e.V., Simplification of the medical devices rules: 4 meetings</title></rect>
+<text x="585.0" y="304" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="601" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="291" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bundesverband der Deutschen Industrie e.V., EU Space Act: 2 meetings</title></rect>
+<text x="645.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="661" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="291" width="28" height="18" rx="2" fill="#e3eef0"><title>Bundesverband der Deutschen Industrie e.V., Chips Act 2.0: 1 meetings</title></rect>
+<text x="765.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="781" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="291" width="28" height="18" rx="2" fill="#e3eef0"><title>Bundesverband der Deutschen Industrie e.V., Net Zero Industry Act: 1 meetings</title></rect>
+<text x="825.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="841" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="291" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bundesverband der Deutschen Industrie e.V., Amendment of the Standardisation Regulation (decisions of the ESOs): 2 meetings</title></rect>
+<text x="885.0" y="304" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="901" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="291" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="324" font-size="11" text-anchor="end" fill="#1d2327">Microsoft Corporation<title>Microsoft Corporation</title></text>
+<rect x="301" y="311" width="28" height="18" rx="2" fill="#0b4f57"><title>Microsoft Corporation, Artificial Intelligence Act: 18 meetings</title></rect>
+<text x="315.0" y="324" font-size="10" text-anchor="middle" fill="#fff">18</text>
+<rect x="331" y="311" width="28" height="18" rx="2" fill="#5b9aa0"><title>Microsoft Corporation, Digital Omnibus: 6 meetings</title></rect>
+<text x="345.0" y="324" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="361" y="311" width="28" height="18" rx="2" fill="#e3eef0"><title>Microsoft Corporation, Digital Networks Act: 1 meetings</title></rect>
+<text x="375.0" y="324" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="391" y="311" width="28" height="18" rx="2" fill="#5b9aa0"><title>Microsoft Corporation, Digital Omnibus on AI: 6 meetings</title></rect>
+<text x="405.0" y="324" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="421" y="311" width="28" height="18" rx="2" fill="#5b9aa0"><title>Microsoft Corporation, Cybersecurity Act 2: 4 meetings</title></rect>
+<text x="435.0" y="324" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="451" y="311" width="28" height="18" rx="2" fill="#e3eef0"><title>Microsoft Corporation, Product Liability Directive: 1 meetings</title></rect>
+<text x="465.0" y="324" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="481" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="311" width="28" height="18" rx="2" fill="#5b9aa0"><title>Microsoft Corporation, Cloud and AI Development Act: 6 meetings</title></rect>
+<text x="525.0" y="324" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="541" y="311" width="28" height="18" rx="2" fill="#e3eef0"><title>Microsoft Corporation, Ecodesign for Sustainable Products Regulation: 1 meetings</title></rect>
+<text x="555.0" y="324" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="571" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="311" width="28" height="18" rx="2" fill="#5b9aa0"><title>Microsoft Corporation, Cyber Resilience Act: 4 meetings</title></rect>
+<text x="615.0" y="324" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="631" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="311" width="28" height="18" rx="2" fill="#e3eef0"><title>Microsoft Corporation, Cyber Solidarity Act: 1 meetings</title></rect>
+<text x="1005.0" y="324" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="1021" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="311" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="344" font-size="11" text-anchor="end" fill="#1d2327">BUSINESSEUROPE<title>BUSINESSEUROPE</title></text>
+<rect x="301" y="331" width="28" height="18" rx="2" fill="#b9d6d9"><title>BUSINESSEUROPE, Artificial Intelligence Act: 2 meetings</title></rect>
+<text x="315.0" y="344" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="331" y="331" width="28" height="18" rx="2" fill="#5b9aa0"><title>BUSINESSEUROPE, Digital Omnibus: 5 meetings</title></rect>
+<text x="345.0" y="344" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="361" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="421" y="331" width="28" height="18" rx="2" fill="#b9d6d9"><title>BUSINESSEUROPE, Cybersecurity Act 2: 2 meetings</title></rect>
+<text x="435.0" y="344" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="451" y="331" width="28" height="18" rx="2" fill="#e3eef0"><title>BUSINESSEUROPE, Product Liability Directive: 1 meetings</title></rect>
+<text x="465.0" y="344" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="481" y="331" width="28" height="18" rx="2" fill="#5b9aa0"><title>BUSINESSEUROPE, Industrial Accelerator Act: 5 meetings</title></rect>
+<text x="495.0" y="344" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="511" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="331" width="28" height="18" rx="2" fill="#b9d6d9"><title>BUSINESSEUROPE, Ecodesign for Sustainable Products Regulation: 2 meetings</title></rect>
+<text x="555.0" y="344" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="571" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="331" width="28" height="18" rx="2" fill="#b9d6d9"><title>BUSINESSEUROPE, Cyber Resilience Act: 3 meetings</title></rect>
+<text x="615.0" y="344" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="631" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="331" width="28" height="18" rx="2" fill="#e3eef0"><title>BUSINESSEUROPE, Digital Decade Policy Programme 2030: 1 meetings</title></rect>
+<text x="795.0" y="344" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="811" y="331" width="28" height="18" rx="2" fill="#b9d6d9"><title>BUSINESSEUROPE, Net Zero Industry Act: 2 meetings</title></rect>
+<text x="825.0" y="344" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="841" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="331" width="28" height="18" rx="2" fill="#e3eef0"><title>BUSINESSEUROPE, NIS 2 Directive: 1 meetings</title></rect>
+<text x="945.0" y="344" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="961" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="331" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="364" font-size="11" text-anchor="end" fill="#1d2327">Google Ireland Limited and its affiliates<title>Google Ireland Limited and its affiliates</title></text>
+<rect x="301" y="351" width="28" height="18" rx="2" fill="#0b4f57"><title>Google Ireland Limited and its affiliates, Artificial Intelligence Act: 20 meetings</title></rect>
+<text x="315.0" y="364" font-size="10" text-anchor="middle" fill="#fff">20</text>
+<rect x="331" y="351" width="28" height="18" rx="2" fill="#0b4f57"><title>Google Ireland Limited and its affiliates, Digital Omnibus: 16 meetings</title></rect>
+<text x="345.0" y="364" font-size="10" text-anchor="middle" fill="#fff">16</text>
+<rect x="361" y="351" width="28" height="18" rx="2" fill="#0b4f57"><title>Google Ireland Limited and its affiliates, Digital Networks Act: 8 meetings</title></rect>
+<text x="375.0" y="364" font-size="10" text-anchor="middle" fill="#fff">8</text>
+<rect x="391" y="351" width="28" height="18" rx="2" fill="#0b4f57"><title>Google Ireland Limited and its affiliates, Digital Omnibus on AI: 7 meetings</title></rect>
+<text x="405.0" y="364" font-size="10" text-anchor="middle" fill="#fff">7</text>
+<rect x="421" y="351" width="28" height="18" rx="2" fill="#5b9aa0"><title>Google Ireland Limited and its affiliates, Cybersecurity Act 2: 4 meetings</title></rect>
+<text x="435.0" y="364" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="451" y="351" width="28" height="18" rx="2" fill="#5b9aa0"><title>Google Ireland Limited and its affiliates, Product Liability Directive: 6 meetings</title></rect>
+<text x="465.0" y="364" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="481" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="351" width="28" height="18" rx="2" fill="#5b9aa0"><title>Google Ireland Limited and its affiliates, Cloud and AI Development Act: 6 meetings</title></rect>
+<text x="525.0" y="364" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="541" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="351" width="28" height="18" rx="2" fill="#b9d6d9"><title>Google Ireland Limited and its affiliates, Cyber Resilience Act: 3 meetings</title></rect>
+<text x="615.0" y="364" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="631" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="351" width="28" height="18" rx="2" fill="#e3eef0"><title>Google Ireland Limited and its affiliates, Targeted amendment of NIS-2 (simplification, alignment with CSA2): 1 meetings</title></rect>
+<text x="705.0" y="364" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="721" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="351" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="384" font-size="11" text-anchor="end" fill="#1d2327">Orgalim – Europe&#x27;s Technology Industries<title>Orgalim – Europe&#x27;s Technology Industries</title></text>
+<rect x="301" y="371" width="28" height="18" rx="2" fill="#b9d6d9"><title>Orgalim – Europe&#x27;s Technology Industries, Artificial Intelligence Act: 3 meetings</title></rect>
+<text x="315.0" y="384" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="331" y="371" width="28" height="18" rx="2" fill="#5b9aa0"><title>Orgalim – Europe&#x27;s Technology Industries, Digital Omnibus: 4 meetings</title></rect>
+<text x="345.0" y="384" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="361" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="371" width="28" height="18" rx="2" fill="#5b9aa0"><title>Orgalim – Europe&#x27;s Technology Industries, Digital Omnibus on AI: 4 meetings</title></rect>
+<text x="405.0" y="384" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="421" y="371" width="28" height="18" rx="2" fill="#b9d6d9"><title>Orgalim – Europe&#x27;s Technology Industries, Cybersecurity Act 2: 3 meetings</title></rect>
+<text x="435.0" y="384" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="451" y="371" width="28" height="18" rx="2" fill="#b9d6d9"><title>Orgalim – Europe&#x27;s Technology Industries, Product Liability Directive: 2 meetings</title></rect>
+<text x="465.0" y="384" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="481" y="371" width="28" height="18" rx="2" fill="#5b9aa0"><title>Orgalim – Europe&#x27;s Technology Industries, Industrial Accelerator Act: 4 meetings</title></rect>
+<text x="495.0" y="384" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="511" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="371" width="28" height="18" rx="2" fill="#b9d6d9"><title>Orgalim – Europe&#x27;s Technology Industries, Ecodesign for Sustainable Products Regulation: 2 meetings</title></rect>
+<text x="555.0" y="384" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="571" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="371" width="28" height="18" rx="2" fill="#e3eef0"><title>Orgalim – Europe&#x27;s Technology Industries, Net Zero Industry Act: 1 meetings</title></rect>
+<text x="825.0" y="384" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="841" y="371" width="28" height="18" rx="2" fill="#b9d6d9"><title>Orgalim – Europe&#x27;s Technology Industries, Machinery Regulation: 2 meetings</title></rect>
+<text x="855.0" y="384" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="871" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="371" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="404" font-size="11" text-anchor="end" fill="#1d2327">Bitkom e.V.<title>Bitkom e.V.</title></text>
+<rect x="301" y="391" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bitkom e.V., Artificial Intelligence Act: 2 meetings</title></rect>
+<text x="315.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="331" y="391" width="28" height="18" rx="2" fill="#e3eef0"><title>Bitkom e.V., Digital Omnibus: 1 meetings</title></rect>
+<text x="345.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="361" y="391" width="28" height="18" rx="2" fill="#e3eef0"><title>Bitkom e.V., Digital Networks Act: 1 meetings</title></rect>
+<text x="375.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="391" y="391" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bitkom e.V., Digital Omnibus on AI: 3 meetings</title></rect>
+<text x="405.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="421" y="391" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bitkom e.V., Cybersecurity Act 2: 2 meetings</title></rect>
+<text x="435.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="451" y="391" width="28" height="18" rx="2" fill="#b9d6d9"><title>Bitkom e.V., Product Liability Directive: 3 meetings</title></rect>
+<text x="465.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="481" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="391" width="28" height="18" rx="2" fill="#e3eef0"><title>Bitkom e.V., Cloud and AI Development Act: 1 meetings</title></rect>
+<text x="525.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="541" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="391" width="28" height="18" rx="2" fill="#e3eef0"><title>Bitkom e.V., Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="391" width="28" height="18" rx="2" fill="#e3eef0"><title>Bitkom e.V., Chips Act 2.0: 1 meetings</title></rect>
+<text x="765.0" y="404" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="781" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="391" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="424" font-size="11" text-anchor="end" fill="#1d2327">Koninklijke Philips<title>Koninklijke Philips</title></text>
+<rect x="301" y="411" width="28" height="18" rx="2" fill="#e3eef0"><title>Koninklijke Philips, Artificial Intelligence Act: 1 meetings</title></rect>
+<text x="315.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="331" y="411" width="28" height="18" rx="2" fill="#b9d6d9"><title>Koninklijke Philips, Digital Omnibus: 2 meetings</title></rect>
+<text x="345.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="361" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="411" width="28" height="18" rx="2" fill="#e3eef0"><title>Koninklijke Philips, Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="411" width="28" height="18" rx="2" fill="#e3eef0"><title>Koninklijke Philips, Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="411" width="28" height="18" rx="2" fill="#e3eef0"><title>Koninklijke Philips, Industrial Accelerator Act: 1 meetings</title></rect>
+<text x="495.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="511" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="411" width="28" height="18" rx="2" fill="#e3eef0"><title>Koninklijke Philips, Ecodesign for Sustainable Products Regulation: 1 meetings</title></rect>
+<text x="555.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="571" y="411" width="28" height="18" rx="2" fill="#b9d6d9"><title>Koninklijke Philips, Simplification of the medical devices rules: 2 meetings</title></rect>
+<text x="585.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="601" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="411" width="28" height="18" rx="2" fill="#b9d6d9"><title>Koninklijke Philips, European Health Data Space Regulation: 2 meetings</title></rect>
+<text x="675.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="691" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="411" width="28" height="18" rx="2" fill="#e3eef0"><title>Koninklijke Philips, Chips Act 2.0: 1 meetings</title></rect>
+<text x="765.0" y="424" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="781" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="411" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="444" font-size="11" text-anchor="end" fill="#1d2327">Ericsson<title>Ericsson</title></text>
+<rect x="301" y="431" width="28" height="18" rx="2" fill="#e3eef0"><title>Ericsson, Artificial Intelligence Act: 1 meetings</title></rect>
+<text x="315.0" y="444" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="331" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="361" y="431" width="28" height="18" rx="2" fill="#0b4f57"><title>Ericsson, Digital Networks Act: 8 meetings</title></rect>
+<text x="375.0" y="444" font-size="10" text-anchor="middle" fill="#fff">8</text>
+<rect x="391" y="431" width="28" height="18" rx="2" fill="#b9d6d9"><title>Ericsson, Digital Omnibus on AI: 2 meetings</title></rect>
+<text x="405.0" y="444" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="421" y="431" width="28" height="18" rx="2" fill="#0b4f57"><title>Ericsson, Cybersecurity Act 2: 8 meetings</title></rect>
+<text x="435.0" y="444" font-size="10" text-anchor="middle" fill="#fff">8</text>
+<rect x="451" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="431" width="28" height="18" rx="2" fill="#e3eef0"><title>Ericsson, Cloud and AI Development Act: 1 meetings</title></rect>
+<text x="525.0" y="444" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="541" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="431" width="28" height="18" rx="2" fill="#b9d6d9"><title>Ericsson, Cyber Resilience Act: 3 meetings</title></rect>
+<text x="615.0" y="444" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="631" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="431" width="28" height="18" rx="2" fill="#b9d6d9"><title>Ericsson, Targeted amendment of NIS-2 (simplification, alignment with CSA2): 2 meetings</title></rect>
+<text x="705.0" y="444" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="721" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="431" width="28" height="18" rx="2" fill="#e3eef0"><title>Ericsson, Chips Act 2.0: 1 meetings</title></rect>
+<text x="765.0" y="444" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="781" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="431" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="464" font-size="11" text-anchor="end" fill="#1d2327">ITI - The Information Technology Industry Co…<title>ITI - The Information Technology Industry Council</title></text>
+<rect x="301" y="451" width="28" height="18" rx="2" fill="#0b4f57"><title>ITI - The Information Technology Industry Council, Artificial Intelligence Act: 7 meetings</title></rect>
+<text x="315.0" y="464" font-size="10" text-anchor="middle" fill="#fff">7</text>
+<rect x="331" y="451" width="28" height="18" rx="2" fill="#b9d6d9"><title>ITI - The Information Technology Industry Council, Digital Omnibus: 2 meetings</title></rect>
+<text x="345.0" y="464" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="361" y="451" width="28" height="18" rx="2" fill="#5b9aa0"><title>ITI - The Information Technology Industry Council, Digital Networks Act: 5 meetings</title></rect>
+<text x="375.0" y="464" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="391" y="451" width="28" height="18" rx="2" fill="#b9d6d9"><title>ITI - The Information Technology Industry Council, Digital Omnibus on AI: 2 meetings</title></rect>
+<text x="405.0" y="464" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="421" y="451" width="28" height="18" rx="2" fill="#5b9aa0"><title>ITI - The Information Technology Industry Council, Cybersecurity Act 2: 6 meetings</title></rect>
+<text x="435.0" y="464" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="451" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="451" width="28" height="18" rx="2" fill="#b9d6d9"><title>ITI - The Information Technology Industry Council, Cloud and AI Development Act: 2 meetings</title></rect>
+<text x="525.0" y="464" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="541" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="451" width="28" height="18" rx="2" fill="#e3eef0"><title>ITI - The Information Technology Industry Council, Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="464" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="451" width="28" height="18" rx="2" fill="#e3eef0"><title>ITI - The Information Technology Industry Council, Digital Decade Policy Programme 2030: 1 meetings</title></rect>
+<text x="795.0" y="464" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="811" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="451" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="484" font-size="11" text-anchor="end" fill="#1d2327">Vodafone GmbH<title>Vodafone GmbH</title></text>
+<rect x="301" y="471" width="28" height="18" rx="2" fill="#e3eef0"><title>Vodafone GmbH, Artificial Intelligence Act: 1 meetings</title></rect>
+<text x="315.0" y="484" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="331" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="361" y="471" width="28" height="18" rx="2" fill="#5b9aa0"><title>Vodafone GmbH, Digital Networks Act: 4 meetings</title></rect>
+<text x="375.0" y="484" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="391" y="471" width="28" height="18" rx="2" fill="#e3eef0"><title>Vodafone GmbH, Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="484" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="471" width="28" height="18" rx="2" fill="#e3eef0"><title>Vodafone GmbH, Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="484" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="471" width="28" height="18" rx="2" fill="#e3eef0"><title>Vodafone GmbH, Cloud and AI Development Act: 1 meetings</title></rect>
+<text x="525.0" y="484" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="541" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="471" width="28" height="18" rx="2" fill="#b9d6d9"><title>Vodafone GmbH, EU Space Act: 2 meetings</title></rect>
+<text x="645.0" y="484" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="661" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="471" width="28" height="18" rx="2" fill="#e3eef0"><title>Vodafone GmbH, Targeted amendment of NIS-2 (simplification, alignment with CSA2): 1 meetings</title></rect>
+<text x="705.0" y="484" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="721" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="471" width="28" height="18" rx="2" fill="#e3eef0"><title>Vodafone GmbH, Digital Decade Policy Programme 2030: 1 meetings</title></rect>
+<text x="795.0" y="484" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="811" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="471" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="504" font-size="11" text-anchor="end" fill="#1d2327">VDMA e.V.<title>VDMA e.V.</title></text>
+<rect x="301" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="331" y="491" width="28" height="18" rx="2" fill="#b9d6d9"><title>VDMA e.V., Digital Omnibus: 2 meetings</title></rect>
+<text x="345.0" y="504" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="361" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="491" width="28" height="18" rx="2" fill="#b9d6d9"><title>VDMA e.V., Digital Omnibus on AI: 2 meetings</title></rect>
+<text x="405.0" y="504" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="421" y="491" width="28" height="18" rx="2" fill="#e3eef0"><title>VDMA e.V., Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="504" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="491" width="28" height="18" rx="2" fill="#e3eef0"><title>VDMA e.V., Product Liability Directive: 1 meetings</title></rect>
+<text x="465.0" y="504" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="481" y="491" width="28" height="18" rx="2" fill="#b9d6d9"><title>VDMA e.V., Industrial Accelerator Act: 2 meetings</title></rect>
+<text x="495.0" y="504" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="511" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="491" width="28" height="18" rx="2" fill="#e3eef0"><title>VDMA e.V., Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="504" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="491" width="28" height="18" rx="2" fill="#e3eef0"><title>VDMA e.V., Chips Act 2.0: 1 meetings</title></rect>
+<text x="765.0" y="504" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="781" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="491" width="28" height="18" rx="2" fill="#e3eef0"><title>VDMA e.V., Net Zero Industry Act: 1 meetings</title></rect>
+<text x="825.0" y="504" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="841" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="491" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="524" font-size="11" text-anchor="end" fill="#1d2327">The Danish Chamber of Commerce<title>The Danish Chamber of Commerce</title></text>
+<rect x="301" y="511" width="28" height="18" rx="2" fill="#e3eef0"><title>The Danish Chamber of Commerce, Artificial Intelligence Act: 1 meetings</title></rect>
+<text x="315.0" y="524" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="331" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="361" y="511" width="28" height="18" rx="2" fill="#e3eef0"><title>The Danish Chamber of Commerce, Digital Networks Act: 1 meetings</title></rect>
+<text x="375.0" y="524" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="391" y="511" width="28" height="18" rx="2" fill="#e3eef0"><title>The Danish Chamber of Commerce, Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="524" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="511" width="28" height="18" rx="2" fill="#e3eef0"><title>The Danish Chamber of Commerce, Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="524" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="511" width="28" height="18" rx="2" fill="#b9d6d9"><title>The Danish Chamber of Commerce, Industrial Accelerator Act: 2 meetings</title></rect>
+<text x="495.0" y="524" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="511" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="511" width="28" height="18" rx="2" fill="#e3eef0"><title>The Danish Chamber of Commerce, Simplification of the medical devices rules: 1 meetings</title></rect>
+<text x="585.0" y="524" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="601" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="511" width="28" height="18" rx="2" fill="#b9d6d9"><title>The Danish Chamber of Commerce, Targeted amendment of NIS-2 (simplification, alignment with CSA2): 2 meetings</title></rect>
+<text x="705.0" y="524" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="721" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="511" width="28" height="18" rx="2" fill="#e3eef0"><title>The Danish Chamber of Commerce, Internal Market Emergency and Resilience Act: 1 meetings</title></rect>
+<text x="915.0" y="524" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="931" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="511" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="544" font-size="11" text-anchor="end" fill="#1d2327">MedTech Europe<title>MedTech Europe</title></text>
+<rect x="301" y="531" width="28" height="18" rx="2" fill="#5b9aa0"><title>MedTech Europe, Artificial Intelligence Act: 5 meetings</title></rect>
+<text x="315.0" y="544" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="331" y="531" width="28" height="18" rx="2" fill="#0b4f57"><title>MedTech Europe, Digital Omnibus: 8 meetings</title></rect>
+<text x="345.0" y="544" font-size="10" text-anchor="middle" fill="#fff">8</text>
+<rect x="361" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="531" width="28" height="18" rx="2" fill="#e3eef0"><title>MedTech Europe, Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="544" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="531" width="28" height="18" rx="2" fill="#e3eef0"><title>MedTech Europe, Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="544" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="531" width="28" height="18" rx="2" fill="#5b9aa0"><title>MedTech Europe, Product Liability Directive: 4 meetings</title></rect>
+<text x="465.0" y="544" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="481" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="531" width="28" height="18" rx="2" fill="#0b4f57"><title>MedTech Europe, Simplification of the medical devices rules: 21 meetings</title></rect>
+<text x="585.0" y="544" font-size="10" text-anchor="middle" fill="#fff">21</text>
+<rect x="601" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="531" width="28" height="18" rx="2" fill="#0b4f57"><title>MedTech Europe, European Health Data Space Regulation: 7 meetings</title></rect>
+<text x="675.0" y="544" font-size="10" text-anchor="middle" fill="#fff">7</text>
+<rect x="691" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="531" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="564" font-size="11" text-anchor="end" fill="#1d2327">Connect Europe<title>Connect Europe</title></text>
+<rect x="301" y="551" width="28" height="18" rx="2" fill="#e3eef0"><title>Connect Europe, Artificial Intelligence Act: 1 meetings</title></rect>
+<text x="315.0" y="564" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="331" y="551" width="28" height="18" rx="2" fill="#e3eef0"><title>Connect Europe, Digital Omnibus: 1 meetings</title></rect>
+<text x="345.0" y="564" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="361" y="551" width="28" height="18" rx="2" fill="#0b4f57"><title>Connect Europe, Digital Networks Act: 14 meetings</title></rect>
+<text x="375.0" y="564" font-size="10" text-anchor="middle" fill="#fff">14</text>
+<rect x="391" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="421" y="551" width="28" height="18" rx="2" fill="#0b4f57"><title>Connect Europe, Cybersecurity Act 2: 7 meetings</title></rect>
+<text x="435.0" y="564" font-size="10" text-anchor="middle" fill="#fff">7</text>
+<rect x="451" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="551" width="28" height="18" rx="2" fill="#e3eef0"><title>Connect Europe, Cloud and AI Development Act: 1 meetings</title></rect>
+<text x="525.0" y="564" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="541" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="551" width="28" height="18" rx="2" fill="#b9d6d9"><title>Connect Europe, Cyber Resilience Act: 2 meetings</title></rect>
+<text x="615.0" y="564" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="631" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="551" width="28" height="18" rx="2" fill="#b9d6d9"><title>Connect Europe, Digital Decade Policy Programme 2030: 2 meetings</title></rect>
+<text x="795.0" y="564" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="811" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="551" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="584" font-size="11" text-anchor="end" fill="#1d2327">Computer and Communications Industry Associa…<title>Computer and Communications Industry Association</title></text>
+<rect x="301" y="571" width="28" height="18" rx="2" fill="#5b9aa0"><title>Computer and Communications Industry Association, Artificial Intelligence Act: 4 meetings</title></rect>
+<text x="315.0" y="584" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="331" y="571" width="28" height="18" rx="2" fill="#e3eef0"><title>Computer and Communications Industry Association, Digital Omnibus: 1 meetings</title></rect>
+<text x="345.0" y="584" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="361" y="571" width="28" height="18" rx="2" fill="#5b9aa0"><title>Computer and Communications Industry Association, Digital Networks Act: 6 meetings</title></rect>
+<text x="375.0" y="584" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="391" y="571" width="28" height="18" rx="2" fill="#5b9aa0"><title>Computer and Communications Industry Association, Digital Omnibus on AI: 4 meetings</title></rect>
+<text x="405.0" y="584" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="421" y="571" width="28" height="18" rx="2" fill="#5b9aa0"><title>Computer and Communications Industry Association, Cybersecurity Act 2: 6 meetings</title></rect>
+<text x="435.0" y="584" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="451" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="571" width="28" height="18" rx="2" fill="#b9d6d9"><title>Computer and Communications Industry Association, Cloud and AI Development Act: 3 meetings</title></rect>
+<text x="525.0" y="584" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="541" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="571" width="28" height="18" rx="2" fill="#b9d6d9"><title>Computer and Communications Industry Association, Targeted amendment of NIS-2 (simplification, alignment with CSA2): 3 meetings</title></rect>
+<text x="705.0" y="584" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="721" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="571" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="604" font-size="11" text-anchor="end" fill="#1d2327">Meta Platforms Ireland Limited and its vario…<title>Meta Platforms Ireland Limited and its various subsidiaries</title></text>
+<rect x="301" y="591" width="28" height="18" rx="2" fill="#0b4f57"><title>Meta Platforms Ireland Limited and its various subsidiaries, Artificial Intelligence Act: 9 meetings</title></rect>
+<text x="315.0" y="604" font-size="10" text-anchor="middle" fill="#fff">9</text>
+<rect x="331" y="591" width="28" height="18" rx="2" fill="#5b9aa0"><title>Meta Platforms Ireland Limited and its various subsidiaries, Digital Omnibus: 5 meetings</title></rect>
+<text x="345.0" y="604" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="361" y="591" width="28" height="18" rx="2" fill="#5b9aa0"><title>Meta Platforms Ireland Limited and its various subsidiaries, Digital Networks Act: 5 meetings</title></rect>
+<text x="375.0" y="604" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="391" y="591" width="28" height="18" rx="2" fill="#5b9aa0"><title>Meta Platforms Ireland Limited and its various subsidiaries, Digital Omnibus on AI: 4 meetings</title></rect>
+<text x="405.0" y="604" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="421" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="451" y="591" width="28" height="18" rx="2" fill="#e3eef0"><title>Meta Platforms Ireland Limited and its various subsidiaries, Product Liability Directive: 1 meetings</title></rect>
+<text x="465.0" y="604" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="481" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="591" width="28" height="18" rx="2" fill="#e3eef0"><title>Meta Platforms Ireland Limited and its various subsidiaries, Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="604" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="591" width="28" height="18" rx="2" fill="#e3eef0"><title>Meta Platforms Ireland Limited and its various subsidiaries, Digital Decade Policy Programme 2030: 1 meetings</title></rect>
+<text x="795.0" y="604" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="811" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="591" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="624" font-size="11" text-anchor="end" fill="#1d2327">Confederation of Swedish Enterprise<title>Confederation of Swedish Enterprise</title></text>
+<rect x="301" y="611" width="28" height="18" rx="2" fill="#b9d6d9"><title>Confederation of Swedish Enterprise, Artificial Intelligence Act: 2 meetings</title></rect>
+<text x="315.0" y="624" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="331" y="611" width="28" height="18" rx="2" fill="#b9d6d9"><title>Confederation of Swedish Enterprise, Digital Omnibus: 2 meetings</title></rect>
+<text x="345.0" y="624" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="361" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="611" width="28" height="18" rx="2" fill="#e3eef0"><title>Confederation of Swedish Enterprise, Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="624" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="611" width="28" height="18" rx="2" fill="#e3eef0"><title>Confederation of Swedish Enterprise, Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="624" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="611" width="28" height="18" rx="2" fill="#5b9aa0"><title>Confederation of Swedish Enterprise, Industrial Accelerator Act: 4 meetings</title></rect>
+<text x="495.0" y="624" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="511" y="611" width="28" height="18" rx="2" fill="#b9d6d9"><title>Confederation of Swedish Enterprise, Cloud and AI Development Act: 3 meetings</title></rect>
+<text x="525.0" y="624" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="541" y="611" width="28" height="18" rx="2" fill="#0b4f57"><title>Confederation of Swedish Enterprise, Ecodesign for Sustainable Products Regulation: 7 meetings</title></rect>
+<text x="555.0" y="624" font-size="10" text-anchor="middle" fill="#fff">7</text>
+<rect x="571" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="611" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="644" font-size="11" text-anchor="end" fill="#1d2327">EUROPEAN TRADE UNION CONFEDERATION<title>EUROPEAN TRADE UNION CONFEDERATION</title></text>
+<rect x="301" y="631" width="28" height="18" rx="2" fill="#5b9aa0"><title>EUROPEAN TRADE UNION CONFEDERATION, Artificial Intelligence Act: 5 meetings</title></rect>
+<text x="315.0" y="644" font-size="10" text-anchor="middle" fill="#fff">5</text>
+<rect x="331" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="361" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="631" width="28" height="18" rx="2" fill="#e3eef0"><title>EUROPEAN TRADE UNION CONFEDERATION, Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="644" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="451" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="631" width="28" height="18" rx="2" fill="#5b9aa0"><title>EUROPEAN TRADE UNION CONFEDERATION, Industrial Accelerator Act: 6 meetings</title></rect>
+<text x="495.0" y="644" font-size="10" text-anchor="middle" fill="#fff">6</text>
+<rect x="511" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="631" width="28" height="18" rx="2" fill="#b9d6d9"><title>EUROPEAN TRADE UNION CONFEDERATION, Amendment of the Standardisation Regulation (decisions of the ESOs): 2 meetings</title></rect>
+<text x="885.0" y="644" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="901" y="631" width="28" height="18" rx="2" fill="#e3eef0"><title>EUROPEAN TRADE UNION CONFEDERATION, Internal Market Emergency and Resilience Act: 1 meetings</title></rect>
+<text x="915.0" y="644" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="931" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="631" width="28" height="18" rx="2" fill="#b9d6d9"><title>EUROPEAN TRADE UNION CONFEDERATION, Public Procurement Act: 3 meetings</title></rect>
+<text x="975.0" y="644" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="991" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="631" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="631" width="28" height="18" rx="2" fill="#e3eef0"><title>EUROPEAN TRADE UNION CONFEDERATION, New Standardisation Regulation: 1 meetings</title></rect>
+<text x="1155.0" y="644" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<text x="292" y="664" font-size="11" text-anchor="end" fill="#1d2327">Business Software Alliance<title>Business Software Alliance</title></text>
+<rect x="301" y="651" width="28" height="18" rx="2" fill="#5b9aa0"><title>Business Software Alliance, Artificial Intelligence Act: 4 meetings</title></rect>
+<text x="315.0" y="664" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="331" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="361" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="651" width="28" height="18" rx="2" fill="#b9d6d9"><title>Business Software Alliance, Digital Omnibus on AI: 2 meetings</title></rect>
+<text x="405.0" y="664" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="421" y="651" width="28" height="18" rx="2" fill="#b9d6d9"><title>Business Software Alliance, Cybersecurity Act 2: 2 meetings</title></rect>
+<text x="435.0" y="664" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="451" y="651" width="28" height="18" rx="2" fill="#5b9aa0"><title>Business Software Alliance, Product Liability Directive: 4 meetings</title></rect>
+<text x="465.0" y="664" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="481" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="651" width="28" height="18" rx="2" fill="#b9d6d9"><title>Business Software Alliance, Cloud and AI Development Act: 2 meetings</title></rect>
+<text x="525.0" y="664" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="541" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="651" width="28" height="18" rx="2" fill="#e3eef0"><title>Business Software Alliance, Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="664" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="651" width="28" height="18" rx="2" fill="#e3eef0"><title>Business Software Alliance, Targeted amendment of NIS-2 (simplification, alignment with CSA2): 1 meetings</title></rect>
+<text x="705.0" y="664" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="721" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="651" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="684" font-size="11" text-anchor="end" fill="#1d2327">APPLiA (Home Appliance Europe)<title>APPLiA (Home Appliance Europe)</title></text>
+<rect x="301" y="671" width="28" height="18" rx="2" fill="#e3eef0"><title>APPLiA (Home Appliance Europe), Artificial Intelligence Act: 1 meetings</title></rect>
+<text x="315.0" y="684" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="331" y="671" width="28" height="18" rx="2" fill="#e3eef0"><title>APPLiA (Home Appliance Europe), Digital Omnibus: 1 meetings</title></rect>
+<text x="345.0" y="684" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="361" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="671" width="28" height="18" rx="2" fill="#b9d6d9"><title>APPLiA (Home Appliance Europe), Digital Omnibus on AI: 3 meetings</title></rect>
+<text x="405.0" y="684" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="421" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="451" y="671" width="28" height="18" rx="2" fill="#e3eef0"><title>APPLiA (Home Appliance Europe), Product Liability Directive: 1 meetings</title></rect>
+<text x="465.0" y="684" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="481" y="671" width="28" height="18" rx="2" fill="#5b9aa0"><title>APPLiA (Home Appliance Europe), Industrial Accelerator Act: 4 meetings</title></rect>
+<text x="495.0" y="684" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="511" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="671" width="28" height="18" rx="2" fill="#5b9aa0"><title>APPLiA (Home Appliance Europe), Ecodesign for Sustainable Products Regulation: 4 meetings</title></rect>
+<text x="555.0" y="684" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="571" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="671" width="28" height="18" rx="2" fill="#e3eef0"><title>APPLiA (Home Appliance Europe), Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="684" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="671" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="704" font-size="11" text-anchor="end" fill="#1d2327">Siemens AG<title>Siemens AG</title></text>
+<rect x="301" y="691" width="28" height="18" rx="2" fill="#b9d6d9"><title>Siemens AG, Artificial Intelligence Act: 2 meetings</title></rect>
+<text x="315.0" y="704" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="331" y="691" width="28" height="18" rx="2" fill="#5b9aa0"><title>Siemens AG, Digital Omnibus: 4 meetings</title></rect>
+<text x="345.0" y="704" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="361" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="691" width="28" height="18" rx="2" fill="#b9d6d9"><title>Siemens AG, Digital Omnibus on AI: 3 meetings</title></rect>
+<text x="405.0" y="704" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="421" y="691" width="28" height="18" rx="2" fill="#e3eef0"><title>Siemens AG, Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="704" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="691" width="28" height="18" rx="2" fill="#e3eef0"><title>Siemens AG, Cloud and AI Development Act: 1 meetings</title></rect>
+<text x="525.0" y="704" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="541" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="691" width="28" height="18" rx="2" fill="#b9d6d9"><title>Siemens AG, Cyber Resilience Act: 3 meetings</title></rect>
+<text x="615.0" y="704" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="631" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="691" width="28" height="18" rx="2" fill="#e3eef0"><title>Siemens AG, European Health Data Space Regulation: 1 meetings</title></rect>
+<text x="675.0" y="704" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="691" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="691" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="724" font-size="11" text-anchor="end" fill="#1d2327">Video Games Europe<title>Video Games Europe</title></text>
+<rect x="301" y="711" width="28" height="18" rx="2" fill="#e3eef0"><title>Video Games Europe, Artificial Intelligence Act: 1 meetings</title></rect>
+<text x="315.0" y="724" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="331" y="711" width="28" height="18" rx="2" fill="#b9d6d9"><title>Video Games Europe, Digital Omnibus: 3 meetings</title></rect>
+<text x="345.0" y="724" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="361" y="711" width="28" height="18" rx="2" fill="#b9d6d9"><title>Video Games Europe, Digital Networks Act: 3 meetings</title></rect>
+<text x="375.0" y="724" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="391" y="711" width="28" height="18" rx="2" fill="#e3eef0"><title>Video Games Europe, Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="724" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="451" y="711" width="28" height="18" rx="2" fill="#5b9aa0"><title>Video Games Europe, Product Liability Directive: 4 meetings</title></rect>
+<text x="465.0" y="724" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="481" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="711" width="28" height="18" rx="2" fill="#e3eef0"><title>Video Games Europe, Ecodesign for Sustainable Products Regulation: 1 meetings</title></rect>
+<text x="555.0" y="724" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="571" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="711" width="28" height="18" rx="2" fill="#e3eef0"><title>Video Games Europe, Toy Safety Regulation: 1 meetings</title></rect>
+<text x="735.0" y="724" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="751" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="711" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="744" font-size="11" text-anchor="end" fill="#1d2327">Palo Alto Networks Inc.<title>Palo Alto Networks Inc.</title></text>
+<rect x="301" y="731" width="28" height="18" rx="2" fill="#b9d6d9"><title>Palo Alto Networks Inc., Artificial Intelligence Act: 2 meetings</title></rect>
+<text x="315.0" y="744" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="331" y="731" width="28" height="18" rx="2" fill="#b9d6d9"><title>Palo Alto Networks Inc., Digital Omnibus: 3 meetings</title></rect>
+<text x="345.0" y="744" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="361" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="421" y="731" width="28" height="18" rx="2" fill="#b9d6d9"><title>Palo Alto Networks Inc., Cybersecurity Act 2: 3 meetings</title></rect>
+<text x="435.0" y="744" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="451" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="731" width="28" height="18" rx="2" fill="#b9d6d9"><title>Palo Alto Networks Inc., Cloud and AI Development Act: 2 meetings</title></rect>
+<text x="525.0" y="744" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="541" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="731" width="28" height="18" rx="2" fill="#e3eef0"><title>Palo Alto Networks Inc., Targeted amendment of NIS-2 (simplification, alignment with CSA2): 1 meetings</title></rect>
+<text x="705.0" y="744" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="721" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="731" width="28" height="18" rx="2" fill="#e3eef0"><title>Palo Alto Networks Inc., NIS 2 Directive: 1 meetings</title></rect>
+<text x="945.0" y="744" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="961" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="731" width="28" height="18" rx="2" fill="#e3eef0"><title>Palo Alto Networks Inc., Cyber Solidarity Act: 1 meetings</title></rect>
+<text x="1005.0" y="744" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="1021" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="731" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="764" font-size="11" text-anchor="end" fill="#1d2327">Confederazione Generale dell&#x27;Industria Itali…<title>Confederazione Generale dell&#x27;Industria Italiana</title></text>
+<rect x="301" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="331" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="361" y="751" width="28" height="18" rx="2" fill="#e3eef0"><title>Confederazione Generale dell&#x27;Industria Italiana, Digital Networks Act: 1 meetings</title></rect>
+<text x="375.0" y="764" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="391" y="751" width="28" height="18" rx="2" fill="#e3eef0"><title>Confederazione Generale dell&#x27;Industria Italiana, Digital Omnibus on AI: 1 meetings</title></rect>
+<text x="405.0" y="764" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="421" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="451" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="481" y="751" width="28" height="18" rx="2" fill="#b9d6d9"><title>Confederazione Generale dell&#x27;Industria Italiana, Industrial Accelerator Act: 3 meetings</title></rect>
+<text x="495.0" y="764" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="511" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="751" width="28" height="18" rx="2" fill="#e3eef0"><title>Confederazione Generale dell&#x27;Industria Italiana, Ecodesign for Sustainable Products Regulation: 1 meetings</title></rect>
+<text x="555.0" y="764" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="571" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="751" width="28" height="18" rx="2" fill="#e3eef0"><title>Confederazione Generale dell&#x27;Industria Italiana, Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="764" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="751" width="28" height="18" rx="2" fill="#5b9aa0"><title>Confederazione Generale dell&#x27;Industria Italiana, EU Space Act: 4 meetings</title></rect>
+<text x="645.0" y="764" font-size="10" text-anchor="middle" fill="#fff">4</text>
+<rect x="661" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="751" width="28" height="18" rx="2" fill="#e3eef0"><title>Confederazione Generale dell&#x27;Industria Italiana, Machinery Regulation: 1 meetings</title></rect>
+<text x="855.0" y="764" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="871" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="751" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="784" font-size="11" text-anchor="end" fill="#1d2327">Cisco Systems Inc.<title>Cisco Systems Inc.</title></text>
+<rect x="301" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="331" y="771" width="28" height="18" rx="2" fill="#e3eef0"><title>Cisco Systems Inc., Digital Omnibus: 1 meetings</title></rect>
+<text x="345.0" y="784" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="361" y="771" width="28" height="18" rx="2" fill="#b9d6d9"><title>Cisco Systems Inc., Digital Networks Act: 3 meetings</title></rect>
+<text x="375.0" y="784" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="391" y="771" width="28" height="18" rx="2" fill="#b9d6d9"><title>Cisco Systems Inc., Digital Omnibus on AI: 2 meetings</title></rect>
+<text x="405.0" y="784" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="421" y="771" width="28" height="18" rx="2" fill="#e3eef0"><title>Cisco Systems Inc., Cybersecurity Act 2: 1 meetings</title></rect>
+<text x="435.0" y="784" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="451" y="771" width="28" height="18" rx="2" fill="#e3eef0"><title>Cisco Systems Inc., Product Liability Directive: 1 meetings</title></rect>
+<text x="465.0" y="784" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="481" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="511" y="771" width="28" height="18" rx="2" fill="#b9d6d9"><title>Cisco Systems Inc., Cloud and AI Development Act: 2 meetings</title></rect>
+<text x="525.0" y="784" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="541" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="571" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="601" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="631" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="771" width="28" height="18" rx="2" fill="#e3eef0"><title>Cisco Systems Inc., Chips Act 2.0: 1 meetings</title></rect>
+<text x="765.0" y="784" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="781" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="931" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="771" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="292" y="804" font-size="11" text-anchor="end" fill="#1d2327">SMEunited aisbl<title>SMEunited aisbl</title></text>
+<rect x="301" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="331" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="361" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="391" y="791" width="28" height="18" rx="2" fill="#b9d6d9"><title>SMEunited aisbl, Digital Omnibus on AI: 2 meetings</title></rect>
+<text x="405.0" y="804" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="421" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="451" y="791" width="28" height="18" rx="2" fill="#e3eef0"><title>SMEunited aisbl, Product Liability Directive: 1 meetings</title></rect>
+<text x="465.0" y="804" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="481" y="791" width="28" height="18" rx="2" fill="#b9d6d9"><title>SMEunited aisbl, Industrial Accelerator Act: 3 meetings</title></rect>
+<text x="495.0" y="804" font-size="10" text-anchor="middle" fill="#1d2327">3</text>
+<rect x="511" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="541" y="791" width="28" height="18" rx="2" fill="#b9d6d9"><title>SMEunited aisbl, Ecodesign for Sustainable Products Regulation: 2 meetings</title></rect>
+<text x="555.0" y="804" font-size="10" text-anchor="middle" fill="#1d2327">2</text>
+<rect x="571" y="791" width="28" height="18" rx="2" fill="#e3eef0"><title>SMEunited aisbl, Simplification of the medical devices rules: 1 meetings</title></rect>
+<text x="585.0" y="804" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="601" y="791" width="28" height="18" rx="2" fill="#e3eef0"><title>SMEunited aisbl, Cyber Resilience Act: 1 meetings</title></rect>
+<text x="615.0" y="804" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="631" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="661" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="691" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="721" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="751" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="781" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="811" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="841" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="871" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="901" y="791" width="28" height="18" rx="2" fill="#e3eef0"><title>SMEunited aisbl, Internal Market Emergency and Resilience Act: 1 meetings</title></rect>
+<text x="915.0" y="804" font-size="10" text-anchor="middle" fill="#1d2327">1</text>
+<rect x="931" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="961" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="991" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1021" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1051" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1081" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1111" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<rect x="1141" y="791" width="28" height="18" fill="none" stroke="#e6e8ea"/>
+<text x="24" y="836" font-size="11" fill="#5b646b">Source: European Parliament, Legislative Observatory (Transparency section), read 2026-12-05; organisations as named in the EU Transparency Register (export of 2026-12-04).</text><text x="24" y="852" font-size="11" fill="#5b646b">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 5 Dec 2026</text>
+</svg>

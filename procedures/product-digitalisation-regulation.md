@@ -10,7 +10,7 @@ Drawing: [product-digitalisation-regulation.svg](product-digitalisation-regulati
 - **Council:** mandate (ST 13232/25 of 26 Sep 2025)
 - **Latest activity:** 27 Nov 2026 · Council: Outcome of the European Parliament’s first reading (Strasbourg, 23 to 26 November 2026) (ST 16470/26)
 - **Next steps:** Council approves the EP position (Art. 294(4) TFEU); signature and publication in the OJ
-- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Oct 2027), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
+- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Feb 2028), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
 
 ## Events
 
@@ -80,6 +80,8 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 
 6 meetings published by 5 Members between 7 Oct 2025 and 9 Sep 2026: 7 contacts with organisations, among them 4 distinct organisations in the Transparency Register.
 
+![Meetings with interest representatives per month](../acts/lobby/lobby-product-digitalisation-regulation.svg)
+
 - **By year:** 2025: 4, 2026: 2
 - **By the Member's role:** Other member 4, Rapporteur 2
 - **By kind of contact:** Non-governmental organisations, platforms and networks and similar 2, Organisations without register link on the MEP's list 2, Trade and business associations 2, Companies & groups 1
@@ -105,7 +107,7 @@ Source: the Transparency section of the procedure file in the [Legislative Obser
 
 ## Documents
 
-Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).
+Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; Released on request after n days links the AsktheEU request that got a document released, counted from the day it was sent to the day of the reply; – means nothing to ask for (public, or no position text).
 
 | Date | Document | Kind | Subject | Status | Access | Released | Text |
 | --- | --- | --- | --- | --- | --- | --- | --- |

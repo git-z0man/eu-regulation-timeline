@@ -10,7 +10,7 @@ Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg
 - **Council:** mandate (ST 16416/26 of 27 Nov 2026)
 - **Latest activity:** 3 Dec 2026 · European Parliament: Committee adopts report and mandate
 - **Next steps:** 16 Dec 2026: Plenary vote scheduled (EP agenda); Trilogues between EP, Council and Commission
-- **Forecast:** Official Journal around Dec 2027 (median; half of the runs Sep 2027 – Sep 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: Trilogues can start. On track until 11 Mar 2027 (if it came later, the expected publication would move). If it came today: publication around Sep 2027.
+- **Forecast:** Official Journal around Dec 2027 (median; half of the runs Sep 2027 – Oct 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: Trilogues can start. On track until 11 Mar 2027 (if it came later, the expected publication would move). If it came today: publication around Sep 2027.
 
 ## Events
 
@@ -57,6 +57,8 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 216 meetings published by 23 Members between 14 Nov 2025 and 18 Nov 2026: 230 contacts with organisations, among them 87 distinct organisations in the Transparency Register.
 
+![Meetings with interest representatives per month](../acts/lobby/lobby-medical-devices-simplification.svg)
+
 - **By year:** 2025: 1, 2026: 215
 - **By the Member's role:** Shadow rapporteur 109, Other member 37, Rapporteur 30, Rapporteur for opinion 23, Shadow rapporteur for opinion 12, Committee chair 5
 - **By kind of contact:** Trade and business associations 80, Companies & groups 75, Non-governmental organisations, platforms and networks and similar 19, Organisations without register link on the MEP's list 18, Trade unions and professional associations 14, Law firms 5, Public bodies (not in the register) 5, Professional consultancies 4, Natural persons (not named) 3, Other organisations, public or mixed entities 3, Academic institutions 2, Associations and networks of public authorities 1, No longer in the register 1
@@ -93,7 +95,7 @@ Source: the Transparency section of the procedure file in the [Legislative Obser
 
 ## Documents
 
-Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; – means nothing to ask for (public, or no position text).
+Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; Released on request after n days links the AsktheEU request that got a document released, counted from the day it was sent to the day of the reply; – means nothing to ask for (public, or no position text).
 
 | Date | Document | Kind | Subject | Status | Access | Released | Text |
 | --- | --- | --- | --- | --- | --- | --- | --- |

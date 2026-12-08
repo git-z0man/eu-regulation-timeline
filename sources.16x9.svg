@@ -201,7 +201,7 @@
 <text font-size="10.5" fill="#222222" text-anchor="start"><tspan x="998.0" y="832.7">Authority pages: contracts awarded</tspan></text>
 <line x1="1350.0" y1="829.0" x2="1370.0" y2="829.0" stroke="#14181c" stroke-width="1.2"/>
 <rect x="600.0" y="860.0" width="270.0" height="46.0" fill="#ffffff" stroke="#14181c"/>
-<text font-size="12" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="608.0" y="876.2">lobbymeetings.py</tspan></text>
+<text font-size="12" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="608.0" y="876.2">lobbymeetings.py · lobbycharts.py</tspan></text>
 <text font-size="10" fill="#454c53" text-anchor="start"><tspan x="608.0" y="895.5">Saturdays</tspan></text>
 <polyline points="870.0,883.0 990.0,883.0" fill="none" stroke="#14181c" stroke-width="1.2"/><polygon points="990.0,883.0 981.0,887.5 981.0,878.5" fill="#14181c"/>
 <rect x="990.0" y="860.0" width="360.0" height="46.0" fill="#fafaf8" stroke="#c9ccc6"/>
@@ -254,7 +254,7 @@
 <text font-size="10" fill="#454c53" text-anchor="start"><tspan x="608.0" y="1475.5">weekdays (--track)</tspan></text>
 <polyline points="870.0,1463.0 990.0,1463.0" fill="none" stroke="#14181c" stroke-width="1.2"/><polygon points="990.0,1463.0 981.0,1467.5 981.0,1458.5" fill="#14181c"/>
 <rect x="990.0" y="1440.0" width="360.0" height="46.0" fill="#fafaf8" stroke="#c9ccc6"/>
-<text font-size="10.5" fill="#222222" text-anchor="start"><tspan x="998.0" y="1460.1">Procedure pages: the column Access (request, request running,</tspan><tspan x="998.0" y="1473.2">release expected)</tspan></text>
+<text font-size="10.5" fill="#222222" text-anchor="start"><tspan x="998.0" y="1460.1">Procedure pages: the column Access (request, request running,</tspan><tspan x="998.0" y="1473.2">release expected, released on request after n days)</tspan></text>
 <line x1="1350.0" y1="1463.0" x2="1370.0" y2="1463.0" stroke="#14181c" stroke-width="1.2"/>
 <rect x="577.0" y="283.0" width="6.0" height="8.0" fill="#ffffff" stroke="none"/>
 <line x1="576.0" y1="287.0" x2="584.0" y2="287.0" stroke="#8a96a3" stroke-width="1.2"/>
