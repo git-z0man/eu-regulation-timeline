@@ -1704,7 +1704,7 @@ The controller shall bear the burden of demonstrating ++**that there are reasona
 
 - ~~(5)~~ **~~This Article shall apply from [OP: please insert the date = 6 months following~~** **~~the date of entry into force of this Regulation]~~**
 
-<a id="art-88b"></a>
+<a id="ins-art-88b"></a>
 ### Article 88b – ~~Automated and machine-readable indications of data subject’s choices with respect to processing of personal data in the terminal equipment of natural persons~~
 
 - ~~(1)~~ **~~Controllers shall ensure that their online interfaces allow data subjects to:~~**
@@ -1731,7 +1731,7 @@ The controller shall bear the burden of demonstrating ++**that there are reasona
 
 ++~~7a.~~++
 
-<a id="art-88c"></a>
+<a id="ins-art-88c"></a>
 ### Article 88c – 88 bis
 
 Processing in the context of the development and operation of AI

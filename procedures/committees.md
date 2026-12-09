@@ -294,10 +294,11 @@ Council working parties examine the Commission's proposals in the ordinary legis
 
 ### Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0)
 
-2 meetings on the acts we follow.
+3 meetings on the acts we follow.
 
 | Date | Act | Agenda item | Agenda |
 | --- | --- | --- | --- |
+| 2026-12-07 | [Chips Act 2.0](chips-act-2.md) | Examination of the Presidency compromise text – Doc. ([16380/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106574)) | [CM 5214/26](https://data.consilium.europa.eu/doc/document/CM-5214-2026-INIT/en/pdf) |
 | 2026-10-29 | [Chips Act 2.0](chips-act-2.md) | Examination of the Presidency compromise text – Doc.  REV1(to follow) ([13545/26](https://data.consilium.europa.eu/doc/document/ST-13545-2026-INIT/en/pdf)) | [CM 4566/26](https://data.consilium.europa.eu/doc/document/CM-4566-2026-INIT/en/pdf) |
 | 2026-10-12 | [Chips Act 2.0](chips-act-2.md) | Examination of the Presidency compromise text – Doc. ([13545/26](https://data.consilium.europa.eu/doc/document/ST-13545-2026-INIT/en/pdf)) | [CM 4509/26](https://data.consilium.europa.eu/doc/document/CM-4509-2026-INIT/en/pdf) |
 

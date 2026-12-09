@@ -1358,7 +1358,7 @@ Regulation (EU) 2024/1735 is amended as follows:
 
   - (27) **‘auction” means a mechanism for competitive tendering procedures to support** **the production or consumption of energy from renewable sources, or the** **deployment, operation or procurement of net-zero technologies exclusively, that** **does not fall under Directive 2009/81/EC of the European Parliament and of the** **Council or Directive 2014/23/EU, 2014/24/EU or 2014/25/EU;**
 
-  - (34) ‘industrial battery’ means an industrial battery as defined in Article 3(1), point (13), of Regulation (EU) 2023/1542 of the European Parliament and the Council*;’
+  - (34) ‘industrial battery’ means an industrial battery as defined in Article 3(1), point (13), of Regulation (EU) 2023/1542 of the European Parliament and the Council\*;’
 
   - (35) ‘stationary battery energy storage system’ means a stationary battery energy storage system as defined in Article 3(1), point (15), of Regulation (EU) 2023/1542;’
 
@@ -1366,7 +1366,7 @@ Regulation (EU) 2024/1735 is amended as follows:
 
 ___
 
-* Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).;’
+\* Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).;’
 
 - (2) in Article 9, the following paragraph (14) is added:
 
@@ -1404,7 +1404,7 @@ Union origin
 
 2. The origin of products and components shall be determined in accordance with **Article 60 of** Regulation (EU) No 952/2013 of the European Parliament **and of the** **Council**.
 
-<a id="art-28da"></a>
+<a id="ins-art-28da"></a>
 ### Article 28da – Partner origin
 
 **1. For the purposes of Articles 25a, 26 and 28a, content of partner origin refers to** **content originating in:**
@@ -1429,7 +1429,7 @@ Union origin
 
 **4. Those implementing acts shall set out the procedure for the regular monitoring** **of the criteria set out in paragraphs 2 and 3. The first implementing act that** **establishes the lists of countries that provide content of partner origin shall be** **adopted within [OP: Please insert the date = 6 months after entry into force of** **this Regulation].**
 
-<a id="art-25a"></a>
+<a id="ins-art-25a"></a>
 ### Article 25a – Origin requirements for public procurement procedures
 
 ~~2~~ **1a**. For public procurement procedures referred to in Annex II, contracting authorities and contracting entities shall apply the Union origin requirements laid down therein. Requirements relating to ~~specific~~ **individual** main specific components shall only apply to the extent that those components are included in the final product.
@@ -1542,7 +1542,7 @@ Article ~~28a, content originating in third countries with which the Union has~~
 
 ~~2.~~ **3d** When designing and implementing a scheme pursuant to paragraph 1, the authority shall assess the fulfilment of the requirements on the basis of an open, non-discriminatory and transparent process.
 
-<a id="art-28b"></a>
+<a id="ins-art-28b"></a>
 ### Article 28b – ~~Limitations to high-risk suppliers for other forms of public intervention~~
 
 ~~For support schemes within the scope of Articles 28 and 28a that include control~~ ~~systems, management control systems, supervisory control and data acquisition~~ ~~systems, remote access systems or firewalls, Member States shall design those~~ ~~schemes in such a way as to ensure that beneficiaries shall be eligible to the scheme~~ ~~only where suppliers identified as high-risk suppliers in accordance with Regulation~~ ~~xxxx/xxxx [CSA2] are not be involved in the following processes:~~
@@ -1555,7 +1555,7 @@ Article ~~28a, content originating in third countries with which the Union has~~
 
 - ~~(d) the development, maintenance, operation, or updating of their software.~~
 
-<a id="art-28c"></a>
+<a id="ins-art-28c"></a>
 ### Article 28c – ~~Union~~ Origin requirements for Member State support to construction and manufacturing of net-zero technologies
 
 1. Without prejudice to Articles 107 and 108 TFEU and in accordance with the Union’s international commitments, when supporting the construction or manufacturing of net-zero technology final products referred to in Annex II of this Regulation, Member States shall ensure that the Union origin requirements laid down in that Annex are met. Requirements relating to ~~specific~~ **individual** main specific components shall only apply to the extent that those components are included in the final product.
@@ -1598,14 +1598,14 @@ Limitations to high-risk suppliers ~~for other forms of public intervention~~
 
 - (d) the development, maintenance, operation, or updating of their software.
 
-<a id="art-28d"></a>
+<a id="ins-art-28d"></a>
 ### Article 28d – ~~Union origin~~
 
 ~~1. For the purposes of Articles 25a, 26 and 28a and 28c, content of Union origin refers~~ ~~to content originating in the Union.~~
 
 ~~2. The origin of products and components shall be determined in accordance with~~ ~~Regulation (EU) No 952/2013 of the European Parliament.~~
 
-<a id="art-28e"></a>
+<a id="ins-art-28e"></a>
 ### Article 28e – ~~Content equivalent to Union origin in public procurement~~ [moved to Article 28d]
 
 ~~1. With respect to the Union origin requirements referred to in Article 25a, content~~ ~~originating in third countries with which the Union has concluded an agreement~~ ~~establishing a free trade area or a customs union, or that are parties to the Agreement~~ ~~on Government Procurement, where relevant obligations of the Union exist under~~ ~~that agreement, shall be deemed to be of Union origin.~~
@@ -1618,7 +1618,7 @@ Limitations to high-risk suppliers ~~for other forms of public intervention~~
 
 - ~~(c) such exclusion is justified under any other exception under the applicable~~ ~~agreement.~~
 
-<a id="art-28f"></a>
+<a id="ins-art-28f"></a>
 ### Article 28f – ~~Content equivalent to Union origin in auctions~~ [moved to Article 34(5) points da and db = amendments to Article 26 NZIA]
 
 ~~1. With respect to the Union origin requirements referred to in Article 26, content~~ ~~originating in third countries with which the Union has concluded an agreement~~ ~~establishing a free trade area or a customs union shall be deemed to be of Union~~ ~~origin.~~
@@ -1631,7 +1631,7 @@ Limitations to high-risk suppliers ~~for other forms of public intervention~~
 
 - ~~(c) such exclusion is justified under any other exception under the applicable~~ ~~agreement.~~
 
-<a id="art-28g"></a>
+<a id="ins-art-28g"></a>
 ### Article 28g – ~~Content equivalent to Union origin in other forms of public intervention~~ [moved to Article 28a (3) and (4)]
 
 ~~1. With respect the Union origin requirements set out in Article 28a, content originating~~ ~~in third countries with which the Union has concluded an agreement establishing a~~ ~~free trade area or a customs union shall be deemed to be of Union origin.~~
@@ -1644,7 +1644,7 @@ Limitations to high-risk suppliers ~~for other forms of public intervention~~
 
 - ~~(c) such exclusion is justified under any other exception under the applicable~~ ~~agreement.~~
 
-<a id="art-28h"></a>
+<a id="ins-art-28h"></a>
 ### Article 28h – Delegation of power
 
 1. **In order to contribute to the decarbonisation and competitiveness of the Union’s** **economy, while increasing the Union’s resilience and security of supply in the** **field of net-zero technologies,** the Commission is empowered to adopt delegated acts in accordance with Article 44 to amend the Union origin requirements laid down in Annex II **by amending the list and/or number of main specific components** **subject to Union origin requirements**, taking into account the following criteria:

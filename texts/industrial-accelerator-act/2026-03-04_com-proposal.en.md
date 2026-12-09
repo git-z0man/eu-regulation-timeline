@@ -1219,7 +1219,8 @@ Member States shall take the following measures, where appropriate, to facilitat
 
 - (4) The following Article 25a is inserted:
 
-**‘Article 25a – Origin requirements for public procurement procedures**
+<a id="ins-art-25a"></a>
+### ‘Article 25a – Origin requirements for public procurement procedures
 
 1. For public procurement procedures referred to in Annex II, contracting authorities and contracting entities shall exclude from access to such procurement procedures tenders submitted by economic operators owned or controlled by an entity established in third countries which have not concluded an international agreement with the Union guaranteeing such access.
 

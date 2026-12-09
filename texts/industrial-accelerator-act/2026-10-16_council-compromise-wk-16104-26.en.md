@@ -1024,13 +1024,13 @@ Regulation (EU) 2024/1735 is amended as follows:
 
   - (27) ‘auction” means a mechanism for competitive tendering procedures to support the production or consumption of energy from renewable sources, or the deployment, operation or procurement of net-zero technologies exclusively, that does not fall under Directive 2009/81/EC of the European Parliament and of the Council or Directive 2014/23/EU, 2014/24/EU or 2014/25/EU, except for capacity mechanisms, as defined in Article 2(22) of Regulation (EU) 2019/943 on the internal market for electricity;
 
-  - (34) ‘industrial battery’ means an industrial battery as defined in Article 3(1), point (13), of Regulation (EU) 2023/1542 of the European Parliament and the Council*;’
+  - (34) ‘industrial battery’ means an industrial battery as defined in Article 3(1), point (13), of Regulation (EU) 2023/1542 of the European Parliament and the Council\*;’
 
   - (35) ‘stationary battery energy storage system’ means a stationary battery energy storage system as defined in Article 3(1), point (15), of Regulation (EU) 2023/1542;’
 
   - (36) ‘hydronic heat pump’ means a heat generator of any capacity, intended for residential, commercial or industrial applications, with a heat pump cycle to capture ambient heat from air, water or ground sources, and/or waste heat and to generate heat for space heating, or for water heating, or for the heating of industrial processes, delivering the heat through a water circuit.
 
-___ * Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).;’
+___ \* Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).;’
 
 - (2) in Article 9, the following paragraph (14) is added:
 
@@ -1102,7 +1102,7 @@ Such assessments shall be based on substantive, objective and verifiable data.
 
 9. Where the implementing acts establishing the lists of countries that provide products of partner origin referred to in paragraph 4 have not entered into force six months after entry into force of this Regulation, the application of the Union origin requirements set out in Annex II shall be postponed until six months after the entry into force of those implementing acts.
 
-<a id="art-25a"></a>
+<a id="ins-art-25a"></a>
 ### Article 25a – Origin requirements for public procurement procedures
 
 1a. For public procurement procedures referred to in Annex II, contracting authorities and contracting entities shall apply the Union origin requirements laid down therein. Requirements relating to individual main specific components shall only apply to the extent that those components are included in the final product.
@@ -1179,7 +1179,7 @@ Origin requirements for other forms of public intervention
 
 3d When designing and implementing a scheme pursuant to paragraph 1, the authority shall assess the fulfilment of the requirements on the basis of an open, non-discriminatory and transparent process.
 
-<a id="art-28c"></a>
+<a id="ins-art-28c"></a>
 ### Article 28c – Origin requirements for Member State support to construction and manufacturing of net-zero technologies
 
 1. Without prejudice to Articles 107 and 108 TFEU and in accordance with the Union’s international commitments, when supporting the construction or manufacturing of net-zero technology final products referred to in Annex II of this Regulation, Member States shall ensure that the Union origin requirements laid down in that Annex are met. Requirements relating to individual main specific components shall only apply to the extent that those components are included in the final product.
@@ -1194,7 +1194,7 @@ Origin requirements for other forms of public intervention
 
 - (c) their application would jeopardise the project or lead to significant delays to the delivery of the project due to the unavailability of the required components or final products. Delays in excess of seven months, based on objective, transparent and verifiable data, may be presumed to be significant.
 
-<a id="art-28b"></a>
+<a id="ins-art-28b"></a>
 ### Article 28b – Limitations to high-risk suppliers
 
 3a. When designing auctions referred to in Article 26, Member States shall include the pre-qualification criterion referred to in paragraph 3d.
@@ -1213,7 +1213,7 @@ Origin requirements for other forms of public intervention
 
 - (d) the development, maintenance, operation, or updating of their software.
 
-<a id="art-28h"></a>
+<a id="ins-art-28h"></a>
 ### Article 28h – Delegation of power
 
 1. In order to contribute to the decarbonisation and competitiveness of the Union’s economy, while increasing the Union’s resilience and security of supply in the field of net-zero technologies, the Commission is empowered to adopt delegated acts in accordance with Article 44 to amend the Union origin requirements laid down in Annex II by amending the list and/or number of main specific components under the following conditions:

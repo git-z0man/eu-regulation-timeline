@@ -1,16 +1,16 @@
 # Legislative procedure – Quantum Act – COM(2026) 965 (proposal)
 
-Procedure 2026/0365(COD), as of 1 Dec 2026.
+Procedure 2026/0365(COD), as of 8 Dec 2026.
 Drawing: [quantum-act.svg](quantum-act.svg), [quantum-act.pdf](quantum-act.pdf) · Web page: [quantum-act.html](quantum-act.html)
 
 ## Status and next steps
 
 - **Stage:** Commission proposal
 - **Parliament:** not yet referred to committee
-- **Council:** working party, latest document 25 Nov 2026
-- **Latest activity:** 25 Nov 2026 · European Commission: Commission proposal (COM(2026) 965)
+- **Council:** working party, latest document 4 Dec 2026
+- **Latest activity:** 4 Dec 2026 · Council: Impact Assessment indicative check list (WK 18837/26)
 - **Next steps:** Referral to an EP committee; Council working party
-- **Forecast:** Official Journal around Dec 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2028.
+- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2028.
 
 ## Events
 
@@ -32,6 +32,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | Date | Document | Kind | Subject | Status | Access | Released | Text |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-25 | [ST 16438/26](https://data.consilium.europa.eu/doc/document/ST-16438-2026-INIT/en/pdf) | council-note | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union's quantum ecosystem (Quantum Act) | public | – | – | – |
+| 2026-12-04 | [WK 18837/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107984) | council-note | Impact Assessment indicative check list | not public\* | – | – | – |
+
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-09.
 
 ## Texts as Markdown
 

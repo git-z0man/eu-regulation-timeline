@@ -1,67 +1,67 @@
 {
  "items": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "title": "RED",
-   "actor": "ERM WGAERO",
-   "label": "EN 303 489 – Wide Area Multilateration (WAM) systems operating at 1 030 MHz and 1 090 MHz; Harmonised S: Drafting Stage – Early draft",
-   "doc": "EN 303 489",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 304 660 – Low Power Active Medical Implants (LP-AMI) and associated Peripherals (LP-AMI-P), Low Powe: Drafting Stage – Early draft",
+   "doc": "EN 304 660",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-07",
-   "title": "RED",
-   "actor": "ERM WGUWB",
-   "label": "EN 302 065-2-6 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard for : Drafting Stage – Early draft",
-   "doc": "EN 302 065-2-6",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
-   "actor": "European Parliament",
-   "label": "LIBE committee meeting held: agenda item 9",
-   "doc": "OJ-PE798.636",
-   "page": "cloud-ai-development-act.html"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
-   "actor": "Council",
-   "label": "Released: Council note of 2026-10-20 (Explanatory Note on the first Presidency compromise text of the proposal for a Regulation …), listed as not public since 2026-10-21",
-   "doc": "WK 16215/26",
-   "page": "chips-act-2.html"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
-   "actor": "Council",
-   "label": "Released: Council compromise of 2026-10-20 (Presidency compromise text), listed as not public since 2026-10-21",
-   "doc": "ST 13545/26 REV 1",
-   "page": "chips-act-2.html"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
-   "actor": "European Parliament",
-   "label": "JURI committee meeting held: agenda item 14",
-   "doc": "OJ-PE798.490",
-   "page": "chips-act-2.html"
-  },
-  {
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "title": "CRA",
    "actor": "CLC/TC 65X",
-   "label": "EN IEC 62443-4-2:2019/prAA:2026 – Security for industrial automation and control systems - Part 4-2: Technical security requ: Under Approval",
-   "doc": "EN IEC 62443-4-2:2019/prAA:2026",
+   "label": "EN IEC 62443-4-1:2018/prAA:2026 – Security for industrial automation and control systems - Part 4-1: Secure product developm: Under Approval",
+   "doc": "EN IEC 62443-4-1:2018/prAA:2026",
    "page": "../acts/cra.html#standardisation"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
+   "title": "Standardisation Regulation",
+   "actor": "Committee on Standards",
+   "label": "Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
+   "doc": "summary record",
+   "page": "standardisation-regulation.html"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "EU Space Act – COM(2025) 335 (proposal)",
+   "actor": "Council",
+   "label": "Revised Presidency compromise text (not public)",
+   "doc": "ST 16985/26",
+   "page": "space-act.html"
+  },
+  {
+   "date": "2026-12-08",
    "title": "CRA",
    "actor": "CYBER EUSR",
-   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 621",
+   "label": "EN 304 636 – Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 636",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 627 – Cybersecurity requirements for routers, modems intended for the connection to the internet: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 627",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 626 – Cybersecurity requirements for operating systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 626",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 625",
    "page": "../acts/cra.html#standardisation"
   }
  ]

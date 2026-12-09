@@ -1219,7 +1219,8 @@ Die Mitgliedstaaten ergreifen gegebenenfalls folgende Maßnahmen, um die Entwick
 
 - 4. Folgender Artikel 25a wird eingefügt:
 
-**„Artikel 25a – Ursprungsanforderungen bei Verfahren zur Vergabe öffentlicher Aufträge**
+<a id="ins-art-25a"></a>
+### „Artikel 25a – Ursprungsanforderungen bei Verfahren zur Vergabe öffentlicher Aufträge
 
 (1) Was die in Anhang II genannten Verfahren zur Vergabe öffentlicher Aufträge betrifft, so schließen öffentliche Auftraggeber und Auftraggeber solche Angebote von diesen Vergabeverfahren aus, die von Wirtschaftsteilnehmern eingereicht werden, die im Eigentum oder unter der Kontrolle einer Einrichtung stehen, die in einem Drittland niedergelassen ist, das kein internationales Abkommen mit der Union geschlossen hat, das den Zugang zu diesen Vergabeverfahren garantiert.
 
@@ -1275,7 +1276,8 @@ Die Mitgliedstaaten ergreifen gegebenenfalls folgende Maßnahmen, um die Entwick
 
 - 6. Die folgenden Artikel 28a bis 28h werden eingefügt:
 
-**„Artikel 28a – Ursprungsanforderungen bei anderen Formen der öffentlichen Intervention**
+<a id="ins-art-28a"></a>
+### „Artikel 28a – Ursprungsanforderungen bei anderen Formen der öffentlichen Intervention
 
 (1) Unbeschadet der Artikel 107 und 108 AEUV umfassen die in Anhang II genannten Förderregelungen die dort festgelegten Anforderungen. Die Anforderungen in Bezug auf bestimmte wichtigste spezifische Bauteile gelten nur insoweit, als diese Bauteile im Endprodukt enthalten sind.
 

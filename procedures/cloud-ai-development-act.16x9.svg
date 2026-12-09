@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#ffffff"/>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family='"Source Sans 3", Helvetica, Arial, sans-serif' x="48" y="48" width="1824" height="984" viewBox="0 0 1800 836" preserveAspectRatio="xMidYMid meet">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family='"Source Sans 3", Helvetica, Arial, sans-serif' x="48" y="48" width="1824" height="984" viewBox="0 0 1800 858" preserveAspectRatio="xMidYMid meet">
 <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:creator>Steffen Zimmermann</dc:creator><dc:source>https://git-z0man.github.io/eu-regulation-timeline/</dc:source><dc:rights>Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0</dc:rights><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/></cc:Work></rdf:RDF></metadata>
-<rect width="1800" height="836" fill="#ffffff"/>
-<g class="procedure" data-route="" data-state="ongoing" data-as_of="2026-12-04">
+<rect width="1800" height="858" fill="#ffffff"/>
+<g class="procedure" data-route="" data-state="ongoing" data-as_of="2026-12-09">
 <text font-size="18" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="28.3">Legislative procedure – Cloud and AI Development Act – COM(2026) 502 (proposal)</tspan></text>
-<text font-size="11" fill="#454c53" text-anchor="start"><tspan x="24.0" y="48.9">Procedure 2026/0138(COD). State as of 4 Dec 2026: steps done and in progress are marked. Upper part: the ordinary legislative procedure (Art. 294 TFEU); lower part: the act&#x27;s procedure over time. Every event cites its source (see cloud-ai-development-act.html).</tspan></text>
+<text font-size="11" fill="#454c53" text-anchor="start"><tspan x="24.0" y="48.9">Procedure 2026/0138(COD). State as of 9 Dec 2026: steps done and in progress are marked. Upper part: the ordinary legislative procedure (Art. 294 TFEU); lower part: the act&#x27;s procedure over time. Every event cites its source (see cloud-ai-development-act.html).</tspan></text>
 <text font-size="13" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="82.5">Ordinary legislative procedure (Art. 294 TFEU)</tspan></text>
 <rect x="1010.0" y="94.0" width="22.0" height="11.0" fill="#e3eeef" stroke="#0f5a63" stroke-width="1.5"/>
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1041.0" y="102.7">route taken / step done</tspan></text>
@@ -75,83 +75,85 @@
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1424.0" y="398.6">phase</tspan></text>
 <line x1="1470.0" y1="388.0" x2="1470.0" y2="403.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1480.0" y="398.6">date of this drawing</tspan></text>
-<line x1="210.0" y1="440.0" x2="210.0" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="382.5" y1="440.0" x2="382.5" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="210.0" y1="440.0" x2="210.0" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="382.5" y1="440.0" x2="382.5" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="382.5" y="435.1">Jul</tspan></text>
-<line x1="560.8" y1="440.0" x2="560.8" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="739.1" y1="440.0" x2="739.1" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="911.6" y1="440.0" x2="911.6" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="560.8" y1="440.0" x2="560.8" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="739.1" y1="440.0" x2="739.1" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="911.6" y1="440.0" x2="911.6" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="911.6" y="435.1">Oct</tspan></text>
-<line x1="1089.9" y1="440.0" x2="1089.9" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1262.4" y1="440.0" x2="1262.4" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1440.7" y1="440.0" x2="1440.7" y2="752.0" stroke="#b5bac0" stroke-width="1"/>
+<line x1="1089.9" y1="440.0" x2="1089.9" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1262.4" y1="440.0" x2="1262.4" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1440.7" y1="440.0" x2="1440.7" y2="774.0" stroke="#b5bac0" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle" font-weight="bold"><tspan x="1440.7" y="435.1">Jan 2027</tspan></text>
-<line x1="1619.0" y1="440.0" x2="1619.0" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1780.0" y1="440.0" x2="1780.0" y2="752.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1619.0" y1="440.0" x2="1619.0" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1780.0" y1="440.0" x2="1780.0" y2="774.0" stroke="#e3e6e9" stroke-width="1"/>
 <rect x="20.0" y="440.0" width="1760.0" height="50.0" fill="#ffffff" stroke="#eceef0"/>
 <rect x="20.0" y="444.0" width="6.0" height="42.0" fill="#2a78d6" stroke="none"/>
 <text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="468.9">European Commission</tspan></text>
-<rect x="20.0" y="490.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
-<rect x="20.0" y="494.0" width="6.0" height="20.0" fill="#7b8794" stroke="none" opacity="0.35"/>
-<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="507.9">Consultative bodies</tspan></text>
-<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="507.1">no events yet</tspan></text>
-<rect x="20.0" y="518.0" width="1760.0" height="63.0" fill="#ffffff" stroke="#eceef0"/>
-<rect x="20.0" y="522.0" width="6.0" height="55.0" fill="#1baf7a" stroke="none"/>
-<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="553.4">European Parliament</tspan></text>
-<rect x="20.0" y="581.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
-<rect x="20.0" y="585.0" width="6.0" height="20.0" fill="#eda100" stroke="none" opacity="0.35"/>
-<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="598.9">Trilogues (informal)</tspan></text>
-<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="598.1">no events yet</tspan></text>
-<rect x="20.0" y="609.0" width="1760.0" height="115.0" fill="#ffffff" stroke="#eceef0"/>
-<rect x="20.0" y="613.0" width="6.0" height="107.0" fill="#4a3aa7" stroke="none"/>
-<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="670.4">Council</tspan></text>
-<rect x="20.0" y="724.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
-<rect x="20.0" y="728.0" width="6.0" height="20.0" fill="#454c53" stroke="none" opacity="0.35"/>
-<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="741.9">Signature and publication</tspan></text>
-<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="741.1">no events yet</tspan></text>
-<line x1="1279.7" y1="440.0" x2="1279.7" y2="752.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
-<text font-size="9" fill="#0f5a63" text-anchor="middle" font-weight="bold"><tspan x="1279.7" y="762.1">as of 4 Dec 2026</tspan></text>
+<rect x="20.0" y="490.0" width="1760.0" height="50.0" fill="#fafbfc" stroke="#eceef0"/>
+<rect x="20.0" y="494.0" width="6.0" height="42.0" fill="#7b8794" stroke="none"/>
+<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="518.9">Consultative bodies</tspan></text>
+<rect x="20.0" y="540.0" width="1760.0" height="63.0" fill="#ffffff" stroke="#eceef0"/>
+<rect x="20.0" y="544.0" width="6.0" height="55.0" fill="#1baf7a" stroke="none"/>
+<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="575.4">European Parliament</tspan></text>
+<rect x="20.0" y="603.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
+<rect x="20.0" y="607.0" width="6.0" height="20.0" fill="#eda100" stroke="none" opacity="0.35"/>
+<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="620.9">Trilogues (informal)</tspan></text>
+<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="620.1">no events yet</tspan></text>
+<rect x="20.0" y="631.0" width="1760.0" height="115.0" fill="#ffffff" stroke="#eceef0"/>
+<rect x="20.0" y="635.0" width="6.0" height="107.0" fill="#4a3aa7" stroke="none"/>
+<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="692.4">Council</tspan></text>
+<rect x="20.0" y="746.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
+<rect x="20.0" y="750.0" width="6.0" height="20.0" fill="#454c53" stroke="none" opacity="0.35"/>
+<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="763.9">Signature and publication</tspan></text>
+<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="763.1">no events yet</tspan></text>
+<line x1="1308.4" y1="440.0" x2="1308.4" y2="774.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
+<text font-size="9" fill="#0f5a63" text-anchor="middle" font-weight="bold"><tspan x="1308.4" y="784.1">as of 9 Dec 2026</tspan></text>
 <rect x="217.5" y="453.0" width="253.0" height="12.0" fill="#ffffff"/>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0502" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="221.5" y="462.1">03 Jun 2026 · Commission proposal (COM(2026) 502)</tspan></text></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0502" target="_blank"><title>3 Jun 2026: Commission proposal – COM(2026) 502</title><polygon points="221.5018315018315,465 229.5018315018315,473 221.5018315018315,481 213.5018315018315,473" fill="#2a78d6" stroke="#14181c" stroke-width="1.5"/></a>
-<rect x="338.3" y="531.0" width="285.3" height="12.0" fill="#ffffff"/>
-<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="342.3" y="540.1">24 Jun 2026 · ITRE rapporteur appointed (Diego Solier, ECR)</tspan></text>
-<rect x="338.3" y="560.0" width="351.1" height="12.0" fill="#ffffff"/>
-<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="342.3" y="569.1">24 Jun 2026 · IMCO rapporteur appointed (Reinier Van Lanschot, VERTS-ALE)</tspan></text>
-<rect x="827.1" y="531.0" width="271.2" height="12.0" fill="#ffffff"/>
-<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="831.1" y="540.1">17 Sep 2026 · Referral to committee announced in plenary</tspan></text>
-<rect x="1177.9" y="531.0" width="210.1" height="12.0" fill="#ffffff"/>
-<a xlink:href="https://www.europarl.europa.eu/doceo/document/CJ18-PR-797430_EN.pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1181.9" y="540.1">17 Nov 2026 · CJ18 draft report (PE797.430)</tspan></text></a>
-<g><title>24 Jun 2026: ITRE rapporteur appointed (Diego Solier, ECR)</title><polygon points="342.2710622710623,545.5 347.7710622710623,551 342.2710622710623,556.5 336.7710622710623,551" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
-<g><title>24 Jun 2026: IMCO rapporteur appointed (Reinier Van Lanschot, VERTS-ALE)</title><polygon points="342.2710622710623,545.5 347.7710622710623,551 342.2710622710623,556.5 336.7710622710623,551" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
-<g><title>17 Sep 2026: Referral to committee announced in plenary</title><polygon points="831.098901098901,545.5 836.598901098901,551 831.098901098901,556.5 825.598901098901,551" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
-<a xlink:href="https://www.europarl.europa.eu/doceo/document/CJ18-PR-797430_EN.pdf" target="_blank"><title>17 Nov 2026: CJ18 draft report – PE797.430</title><polygon points="1181.904761904762,545.5 1187.404761904762,551 1181.904761904762,556.5 1176.404761904762,551" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></a>
-<line x1="1233.7" y1="648.0" x2="1233.7" y2="662.0" stroke="#c3c8cd" stroke-width="1"/>
-<rect x="1074.4" y="648.0" width="261.8" height="12.0" fill="#ffffff"/>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-14918-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1078.4" y="657.1">30 Oct 2026 · Presidency compromise text (ST 14918/26)</tspan></text></a>
-<rect x="1154.9" y="677.0" width="210.1" height="12.0" fill="#ffffff"/>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1158.9" y="686.1">13 Nov 2026 · Progress report (ST 15300/26)</tspan></text></a>
-<rect x="1229.7" y="635.0" width="210.1" height="12.0" fill="#ffffff"/>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1233.7" y="644.1">26 Nov 2026 · Progress report (ST 16007/26)</tspan></text></a>
-<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="296.3" y="656.9">Working Party on Telecommunications and Information Society: 5 meetings (16 Jun 2026 – 10 Nov 2026; ● each)</tspan></text>
-<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="779.3" y="698.9">Working Party on Telecommunications Ans Information Society: 1 meeting (8 Sep 2026 – 8 Sep 2026; ● each)</tspan></text>
-<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="940.4" y="630.9">Attaches of the Working Party on Telecommunications and Information Society: 1 meeting (6 Oct 2026 – 6 Oct 2026; ● each)</tspan></text>
-<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="1026.6" y="711.9">Trade Policy Committee: 1 meeting (21 Oct 2026 – 21 Oct 2026; ● each)</tspan></text>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3196-2026-REV-1/en/pdf" target="_blank"><title>16 Jun 2026: Working Party on Telecommunications and Information Society: 2. Third EU-India Trade and Technology Council … – CM 3196/26 REV 1</title><polygon points="296.2637362637363,664.5 299.7637362637363,668 296.2637362637363,671.5 292.7637362637363,668" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3483-2026-INIT/en/pdf" target="_blank"><title>7 Jul 2026: Working Party on Telecommunications and Information Society: Cloud and AI Development Act (CADA) Title IV: … – CM 3483/26</title><polygon points="417.032967032967,664.5 420.532967032967,668 417.032967032967,671.5 413.532967032967,668" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3901-2026-INIT/en/pdf" target="_blank"><title>8 Sep 2026: Working Party on Telecommunications Ans Information Society: Cloud and AI Development Act (CADA) – Public … – CM 3901/26</title><polygon points="779.3406593406593,664.5 782.8406593406593,668 779.3406593406593,671.5 775.8406593406593,668" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3965-2026-INIT/en/pdf" target="_blank"><title>22 Sep 2026: Working Party on Telecommunications and Information Society: Cloud and AI Development Act (CADA) – Pillar 3 … – CM 3965/26</title><polygon points="859.8534798534798,664.5 863.3534798534798,668 859.8534798534798,671.5 856.3534798534798,668" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4246-2026-INIT/en/pdf" target="_blank"><title>29 Sep 2026: Working Party on Telecommunications and Information Society: Cloud and AI Development Act (CADA) – Pillar 1 … – CM 4246/26</title><polygon points="900.1098901098901,664.5 903.6098901098901,668 900.1098901098901,671.5 896.6098901098901,668" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4449-2026-INIT/en/pdf" target="_blank"><title>6 Oct 2026: Attaches of the Working Party on Telecommunications and Information Society: Cloud and AI Development Act … – CM 4449/26</title><polygon points="940.3663003663004,664.5 943.8663003663004,668 940.3663003663004,671.5 936.8663003663004,668" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4611-2026-REV-1/en/pdf" target="_blank"><title>21 Oct 2026: Trade Policy Committee (Experts - Services and Investment): AOB 5.1 EU Cloud and AI Development ACT (CADA) CM … – CM 4611/26 REV 1</title><polygon points="1026.6300366300366,664.5 1030.1300366300366,668 1026.6300366300366,671.5 1023.1300366300366,668" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-14918-2026-INIT/en/pdf" target="_blank"><title>30 Oct 2026: Presidency compromise text – ST 14918/26</title><polygon points="1078.3882783882784,662.5 1083.8882783882784,668 1078.3882783882784,673.5 1072.8882783882784,668" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4811-2026-INIT/en/pdf" target="_blank"><title>10 Nov 2026: Working Party on Telecommunications and Information Society: Cloud and AI Development Act (CADA) – first … – CM 4811/26</title><polygon points="1141.6483516483518,664.5 1145.1483516483518,668 1141.6483516483518,671.5 1138.1483516483518,668" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf" target="_blank"><title>13 Nov 2026: Progress report – ST 15300/26</title><polygon points="1158.901098901099,662.5 1164.401098901099,668 1158.901098901099,673.5 1153.401098901099,668" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf" target="_blank"><title>26 Nov 2026: Progress report – ST 16007/26</title><polygon points="1233.6630036630036,662.5 1239.1630036630036,668 1233.6630036630036,673.5 1228.1630036630036,668" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<text font-size="11" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="783.9">Notes</tspan></text>
-<text font-size="9" fill="#6f757b" text-anchor="start"><tspan x="24.0" y="801.1">Labels are shortened; the procedure page lists every event in full with its document and source. Sources: EP Open Data API (procedure events), Cellar procedure file, Council register documents and agendas, EUR-Lex. Our own compilation, not an official record.</tspan></text>
+<rect x="861.6" y="503.0" width="224.2" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026AE1043" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="865.6" y="512.1">23 Sep 2026 · EESC opinion (CELEX 52026AE1043)</tspan></text></a>
+<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026AE1043" target="_blank"><title>23 Sep 2026: EESC opinion – CELEX 52026AE1043</title><polygon points="865.6043956043957,517.5 871.1043956043957,523 865.6043956043957,528.5 860.1043956043957,523" fill="#ffffff" stroke="#7b8794" stroke-width="1.5"/></a>
+<rect x="338.3" y="553.0" width="285.3" height="12.0" fill="#ffffff"/>
+<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="342.3" y="562.1">24 Jun 2026 · ITRE rapporteur appointed (Diego Solier, ECR)</tspan></text>
+<rect x="338.3" y="582.0" width="351.1" height="12.0" fill="#ffffff"/>
+<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="342.3" y="591.1">24 Jun 2026 · IMCO rapporteur appointed (Reinier Van Lanschot, VERTS-ALE)</tspan></text>
+<rect x="827.1" y="553.0" width="271.2" height="12.0" fill="#ffffff"/>
+<text font-size="9" fill="#14181c" text-anchor="start"><tspan x="831.1" y="562.1">17 Sep 2026 · Referral to committee announced in plenary</tspan></text>
+<rect x="1177.9" y="553.0" width="210.1" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://www.europarl.europa.eu/doceo/document/CJ18-PR-797430_EN.pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1181.9" y="562.1">17 Nov 2026 · CJ18 draft report (PE797.430)</tspan></text></a>
+<g><title>24 Jun 2026: ITRE rapporteur appointed (Diego Solier, ECR)</title><polygon points="342.2710622710623,567.5 347.7710622710623,573 342.2710622710623,578.5 336.7710622710623,573" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
+<g><title>24 Jun 2026: IMCO rapporteur appointed (Reinier Van Lanschot, VERTS-ALE)</title><polygon points="342.2710622710623,567.5 347.7710622710623,573 342.2710622710623,578.5 336.7710622710623,573" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
+<g><title>17 Sep 2026: Referral to committee announced in plenary</title><polygon points="831.098901098901,567.5 836.598901098901,573 831.098901098901,578.5 825.598901098901,573" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
+<a xlink:href="https://www.europarl.europa.eu/doceo/document/CJ18-PR-797430_EN.pdf" target="_blank"><title>17 Nov 2026: CJ18 draft report – PE797.430</title><polygon points="1181.904761904762,567.5 1187.404761904762,573 1181.904761904762,578.5 1176.404761904762,573" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></a>
+<line x1="1233.7" y1="670.0" x2="1233.7" y2="684.0" stroke="#c3c8cd" stroke-width="1"/>
+<rect x="1074.4" y="670.0" width="261.8" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-14918-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1078.4" y="679.1">30 Oct 2026 · Presidency compromise text (ST 14918/26)</tspan></text></a>
+<rect x="1154.9" y="699.0" width="210.1" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1158.9" y="708.1">13 Nov 2026 · Progress report (ST 15300/26)</tspan></text></a>
+<rect x="1229.7" y="657.0" width="210.1" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1233.7" y="666.1">26 Nov 2026 · Progress report (ST 16007/26)</tspan></text></a>
+<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="296.3" y="678.9">Working Party on Telecommunications and Information Society: 5 meetings (16 Jun 2026 – 10 Nov 2026; ● each)</tspan></text>
+<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="779.3" y="720.9">Working Party on Telecommunications Ans Information Society: 1 meeting (8 Sep 2026 – 8 Sep 2026; ● each)</tspan></text>
+<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="940.4" y="652.9">Attaches of the Working Party on Telecommunications and Information Society: 1 meeting (6 Oct 2026 – 6 Oct 2026; ● each)</tspan></text>
+<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="1026.6" y="733.9">Trade Policy Committee: 1 meeting (21 Oct 2026 – 21 Oct 2026; ● each)</tspan></text>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3196-2026-REV-1/en/pdf" target="_blank"><title>16 Jun 2026: Working Party on Telecommunications and Information Society: 2. Third EU-India Trade and Technology Council … – CM 3196/26 REV 1</title><polygon points="296.2637362637363,686.5 299.7637362637363,690 296.2637362637363,693.5 292.7637362637363,690" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3483-2026-INIT/en/pdf" target="_blank"><title>7 Jul 2026: Working Party on Telecommunications and Information Society: Cloud and AI Development Act (CADA) Title IV: … – CM 3483/26</title><polygon points="417.032967032967,686.5 420.532967032967,690 417.032967032967,693.5 413.532967032967,690" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3901-2026-INIT/en/pdf" target="_blank"><title>8 Sep 2026: Working Party on Telecommunications Ans Information Society: Cloud and AI Development Act (CADA) – Public … – CM 3901/26</title><polygon points="779.3406593406593,686.5 782.8406593406593,690 779.3406593406593,693.5 775.8406593406593,690" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3965-2026-INIT/en/pdf" target="_blank"><title>22 Sep 2026: Working Party on Telecommunications and Information Society: Cloud and AI Development Act (CADA) – Pillar 3 … – CM 3965/26</title><polygon points="859.8534798534798,686.5 863.3534798534798,690 859.8534798534798,693.5 856.3534798534798,690" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4246-2026-INIT/en/pdf" target="_blank"><title>29 Sep 2026: Working Party on Telecommunications and Information Society: Cloud and AI Development Act (CADA) – Pillar 1 … – CM 4246/26</title><polygon points="900.1098901098901,686.5 903.6098901098901,690 900.1098901098901,693.5 896.6098901098901,690" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4449-2026-INIT/en/pdf" target="_blank"><title>6 Oct 2026: Attaches of the Working Party on Telecommunications and Information Society: Cloud and AI Development Act … – CM 4449/26</title><polygon points="940.3663003663004,686.5 943.8663003663004,690 940.3663003663004,693.5 936.8663003663004,690" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4611-2026-REV-1/en/pdf" target="_blank"><title>21 Oct 2026: Trade Policy Committee (Experts - Services and Investment): AOB 5.1 EU Cloud and AI Development ACT (CADA) CM … – CM 4611/26 REV 1</title><polygon points="1026.6300366300366,686.5 1030.1300366300366,690 1026.6300366300366,693.5 1023.1300366300366,690" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-14918-2026-INIT/en/pdf" target="_blank"><title>30 Oct 2026: Presidency compromise text – ST 14918/26</title><polygon points="1078.3882783882784,684.5 1083.8882783882784,690 1078.3882783882784,695.5 1072.8882783882784,690" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4811-2026-INIT/en/pdf" target="_blank"><title>10 Nov 2026: Working Party on Telecommunications and Information Society: Cloud and AI Development Act (CADA) – first … – CM 4811/26</title><polygon points="1141.6483516483518,686.5 1145.1483516483518,690 1141.6483516483518,693.5 1138.1483516483518,690" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-15300-2026-INIT/en/pdf" target="_blank"><title>13 Nov 2026: Progress report – ST 15300/26</title><polygon points="1158.901098901099,684.5 1164.401098901099,690 1158.901098901099,695.5 1153.401098901099,690" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf" target="_blank"><title>26 Nov 2026: Progress report – ST 16007/26</title><polygon points="1233.6630036630036,684.5 1239.1630036630036,690 1233.6630036630036,695.5 1228.1630036630036,690" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<text font-size="11" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="805.9">Notes</tspan></text>
+<text font-size="9" fill="#6f757b" text-anchor="start"><tspan x="24.0" y="823.1">Labels are shortened; the procedure page lists every event in full with its document and source. Sources: EP Open Data API (procedure events), Cellar procedure file, Council register documents and agendas, EUR-Lex. Our own compilation, not an official record.</tspan></text>
 </g>
-<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1776.0" y="827.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 4 Dec 2026</tspan></text>
+<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1776.0" y="849.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 9 Dec 2026</tspan></text>
 </svg>
 
 </svg>

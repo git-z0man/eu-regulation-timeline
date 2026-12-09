@@ -540,7 +540,8 @@ Die Verordnung (EU) 2017/745 wird wie folgt geändert:
 
 - 3. Die Artikel 3 und 4 erhalten folgende Fassung:
 
-**„Artikel 3**
+<a id="ins-art-3"></a>
+### „Artikel 3
 
 Änderung und Anwendung bestimmter Begriffsbestimmungen
 
@@ -567,7 +568,8 @@ Die Verordnung (EU) 2017/745 wird wie folgt geändert:
 
 - 4. Folgender Artikel 4a wird eingefügt:
 
-**„Artikel 4a**
+<a id="ins-art-4a"></a>
+### „Artikel 4a
 
 Stellungnahme zum und Feststellung des rechtlichen Status eines Produkts
 
@@ -739,7 +741,8 @@ Stellungnahme zum und Feststellung des rechtlichen Status eines Produkts
 
 - 15. Artikel 17 erhält folgende Fassung:
 
-**„Artikel 17**
+<a id="ins-art-17"></a>
+### „Artikel 17
 
 Einmalprodukte und Aufbereitung von nicht zur einmaligen Verwendung bestimmten Produkten
 
@@ -825,7 +828,8 @@ Einmalprodukte und Aufbereitung von nicht zur einmaligen Verwendung bestimmten P
 
 - 21. Artikel 29 erhält folgende Fassung:
 
-**„Artikel 29**
+<a id="ins-art-29"></a>
+### „Artikel 29
 
 Registrierung von Produkten und Systemen oder Behandlungseinheiten
 
@@ -951,7 +955,8 @@ Registrierung von Produkten und Systemen oder Behandlungseinheiten
 
 - 30. Artikel 39 erhält folgende Fassung:
 
-**„Artikel 39**
+<a id="ins-art-39"></a>
+### „Artikel 39
 
 Bewertung des Antrags
 
@@ -1029,7 +1034,8 @@ Bewertung des Antrags
 
 - 32. Folgender Artikel 40a wird eingefügt:
 
-**„Artikel 40a**
+<a id="ins-art-40a"></a>
+### „Artikel 40a
 
 Finanzierung der Tätigkeiten im Zusammenhang mit der Benennung und Überwachung der Benannten Stellen
 
@@ -1155,7 +1161,8 @@ Finanzierung der Tätigkeiten im Zusammenhang mit der Benennung und Überwachung
 
 - 40. Die Artikel 49 und 50 erhalten folgende Fassung:
 
-**„Artikel 49**
+<a id="ins-art-49"></a>
+### „Artikel 49
 
 Koordinierung der Benannten Stellen
 
@@ -1212,7 +1219,8 @@ Koordinierung der Benannten Stellen
 
 - 42. Die folgenden Artikel 51a und 51b werden eingefügt:
 
-**„Artikel 51a**
+<a id="ins-art-51a"></a>
+### „Artikel 51a
 
 Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter Stelle
 
@@ -1291,7 +1299,8 @@ Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter St
 
 - 44. Die folgenden Artikel 52a und 52b werden eingefügt:
 
-**„Artikel 52a**
+<a id="ins-art-52a"></a>
+### „Artikel 52a
 
 Konformitätsbewertung von bahnbrechenden Medizinprodukten und Medizinprodukten für seltene Erkrankungen
 
@@ -1350,7 +1359,8 @@ Konformitätsbewertung von bahnbrechenden Medizinprodukten und Medizinprodukten 
 
 - 46. Die Artikel 54 und 55 erhalten folgende Fassung:
 
-**„Artikel 54**
+<a id="ins-art-54"></a>
+### „Artikel 54
 
 Konsultationsverfahren zur klinischen Bewertung bestimmter Hochrisikoprodukte
 
@@ -1447,7 +1457,8 @@ Konsultationsverfahren zur klinischen Bewertung bestimmter Hochrisikoprodukte
 
 - 50. Folgende Artikel 59a, 59b und 59c werden eingefügt:
 
-**„Artikel 59a**
+<a id="ins-art-59a"></a>
+### „Artikel 59a
 
 Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzüberschreitenden Gesundheitsgefahr, einer Katastrophe oder einer Krise
 
@@ -1644,7 +1655,8 @@ Reallabore der Union
 
 - 63. Folgender Artikel 79a wird eingefügt:
 
-**„Artikel 79a**
+<a id="ins-art-79a"></a>
+### „Artikel 79a
 
 Klinische Prüfungen in kombinierten Studien
 
@@ -1698,7 +1710,8 @@ Klinische Prüfungen in kombinierten Studien
 
 - 69. Folgender Artikel 87a wird eingefügt:
 
-**„Artikel 87a**
+<a id="ins-art-87a"></a>
+### „Artikel 87a
 
 Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfälle im Zusammenhang mit Produkten
 
@@ -1782,7 +1795,8 @@ Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfäl
 
 - 75. Artikel 94 erhält folgende Fassung:
 
-**„Artikel 94**
+<a id="ins-art-94"></a>
+### „Artikel 94
 
 Bewertung von Produkten, die mutmaßlich ein unannehmbares Risiko darstellen oder anderweitig nicht konform sind
 
@@ -1848,7 +1862,8 @@ Kooperation zwischen den Mitgliedstaaten, der Koordinierungsgruppe Medizinproduk
 
 - 82. Artikel 101 erhält folgende Fassung:
 
-**„Artikel 101**
+<a id="ins-art-101"></a>
+### „Artikel 101
 
 Zuständige Behörden
 
@@ -1874,7 +1889,8 @@ Zuständige Behörden
 
 - 86. Die Artikel 105 und 106 erhalten folgende Fassung:
 
-**„Artikel 105**
+<a id="ins-art-105"></a>
+### „Artikel 105
 
 Aufgaben der Koordinierungsgruppe Medizinprodukte
 
@@ -1921,7 +1937,8 @@ Aufgaben der Koordinierungsgruppe Medizinprodukte
 
 - 87. Die folgenden Artikel 106a und 106b werden eingefügt:
 
-**„Artikel 106a**
+<a id="ins-art-106a"></a>
+### „Artikel 106a
 
 Fachlaboratorien
 
@@ -2040,7 +2057,8 @@ Kapazitätsaufbau sowie technische Hilfe
 
 - 91. Folgender Artikel 110a wird angefügt:
 
-**„Artikel 110a**
+<a id="ins-art-110a"></a>
+### „Artikel 110a
 
 Übermittlung von Informationen oder Unterlagen
 
@@ -2080,7 +2098,8 @@ Kapazitätsaufbau sowie technische Hilfe
 
 - 96. Artikel 121 erhält folgende Fassung:
 
-**„Artikel 121**
+<a id="ins-art-121"></a>
+### „Artikel 121
 
 Bewertung
 
@@ -2153,7 +2172,8 @@ Rechtlicher Status von Produkten
 
 - 4. es wird folgender Artikel 3a eingefügt:
 
-**„Artikel 3a**
+<a id="ins-art-3a"></a>
+### „Artikel 3a
 
 Stellungnahme zum und Feststellung des rechtlichen Status von Produkten auf Unionsebene
 
@@ -2353,7 +2373,8 @@ Stellungnahme zum und Feststellung des rechtlichen Status von Produkten auf Unio
 
 - 16. Es wird folgender Artikel 19a eingefügt:
 
-**„Artikel 19a**
+<a id="ins-art-19a"></a>
+### „Artikel 19a
 
 Kits
 
@@ -2401,7 +2422,8 @@ Kits
 
 - 19. Artikel 26 erhält folgende Fassung:
 
-**„Artikel 26**
+<a id="ins-art-26"></a>
+### „Artikel 26
 
 Registrierung von Produkten
 
@@ -2457,7 +2479,8 @@ Registrierung von Produkten
 
 - 24. Artikel 31 erhält folgende Fassung:
 
-**„Artikel 31**
+<a id="ins-art-31"></a>
+### „Artikel 31
 
 Anwendung von Kapitel IV der Verordnung (EU) 2017/745
 
@@ -2515,7 +2538,8 @@ Anwendung von Kapitel IV der Verordnung (EU) 2017/745
 
 - 28. Es werden folgende Artikel 47a und 47b eingefügt:
 
-**„Artikel 47a**
+<a id="ins-art-47a"></a>
+### „Artikel 47a
 
 Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter Stelle
 
@@ -2599,7 +2623,8 @@ Anfechtung der Klassifizierung CE-gekennzeichneter Produkte
 
 - 30. Es werden folgende Artikel 48a und 48b eingefügt:
 
-**„Artikel 48a**
+<a id="ins-art-48a"></a>
+### „Artikel 48a
 
 Konformitätsbewertung von bahnbrechenden Produkten und Produkten für seltene Erkrankungen
 
@@ -2729,7 +2754,8 @@ Mechanismus zur Kontrolle von Konformitätsbewertungen
 
 - 36. Folgende Artikel 54a, 54b und 54c werden eingefügt:
 
-**„Artikel 54a**
+<a id="ins-art-54a"></a>
+### „Artikel 54a
 
 Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzüberschreitenden Gesundheitsgefahr, einer Katastrophe oder einer Krise
 
@@ -2833,7 +2859,8 @@ Reallabore der Union
 
 - 39. Folgender Artikel 56a wird eingefügt:
 
-**„Artikel 56a**
+<a id="ins-art-56a"></a>
+### „Artikel 56a
 
 Beratung durch Expertengremien
 
@@ -2921,7 +2948,8 @@ Beratung durch Expertengremien
 
 - 50. Folgender Artikel 75a wird eingefügt:
 
-**„Artikel 75a**
+<a id="ins-art-75a"></a>
+### „Artikel 75a
 
 Leistungsstudien in kombinierten Studien
 
@@ -2963,7 +2991,8 @@ Leistungsstudien in kombinierten Studien
 
 - 55. Folgender Artikel 82a wird eingefügt:
 
-**„Artikel 82a**
+<a id="ins-art-82a"></a>
+### „Artikel 82a
 
 Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfälle im Zusammenhang mit Produkten
 
@@ -3041,7 +3070,8 @@ Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfäl
 
 - 61. Artikel 89 erhält folgende Fassung:
 
-**„Artikel 89**
+<a id="ins-art-89"></a>
+### „Artikel 89
 
 Bewertung von Produkten, die mutmaßlich ein unannehmbares Risiko darstellen oder anderweitig nicht konform sind
 
@@ -3149,7 +3179,8 @@ Bewertung von Produkten, die mutmaßlich ein unannehmbares Risiko darstellen ode
 
 - 73. Folgender Artikel 103a wird eingefügt:
 
-**„Artikel 103a**
+<a id="ins-art-103a"></a>
+### „Artikel 103a
 
 Übermittlung von Informationen oder Unterlagen
 

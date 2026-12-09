@@ -474,6 +474,16 @@ All texts of this act as one file: [ehds.zip](downloads/ehds.zip)
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-02_hys-draft | hys-draft | Ares(2026)11261333 | [en](ehds/hys-18853/2026-12-02_hys-draft.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ehds/hys-18853/2026-12-02_hys-draft.en.md) | [source](https://ec.europa.eu/info/law/better-regulation/brpapi/download/090166e537ec0c62) |
 
+## Implementing Regulation (EU) 2026/2098
+
+`ehds/implementing-regulation-2026-2098` – Commission Implementing Regulation (EU) 2026/2098 of 18 September 2026 laying down the minimum metadata elements and their characteristics to be provided by health data holders for dataset descriptions for the secondary use of electronic health data under Article 77(4) of Regulation (EU) 2025/327 establishing the European Health Data Space
+
+All texts of this act as one file: [ehds.zip](downloads/ehds.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-09-21_oj | oj | 32026R2098 | [en](ehds/implementing-regulation-2026-2098/2026-09-21_oj.en.md) | [de](ehds/implementing-regulation-2026-2098/2026-09-21_oj.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ehds/implementing-regulation-2026-2098/2026-09-21_oj.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2098) |
+
 ## EMC Directive
 
 `emc` – Directive 2014/30/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to electromagnetic compatibility

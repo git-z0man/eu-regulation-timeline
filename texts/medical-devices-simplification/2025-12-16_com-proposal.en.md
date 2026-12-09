@@ -540,7 +540,8 @@ Regulation (EU) 2017/745 is amended as follows:
 
 - (3) Articles 3 and 4 are replaced by the following:
 
-**‘Article 3**
+<a id="ins-art-3"></a>
+### ‘Article 3
 
 Amendment and implementation of certain definitions
 
@@ -567,7 +568,8 @@ Amendment and implementation of certain definitions
 
 - (4) the following Article 4a is inserted:
 
-**‘Article 4a**
+<a id="ins-art-4a"></a>
+### ‘Article 4a
 
 Opinion on and determination of the regulatory status of a product
 
@@ -739,7 +741,8 @@ Opinion on and determination of the regulatory status of a product
 
 - (15) Article 17 is replaced by the following:
 
-**‘Article 17**
+<a id="ins-art-17"></a>
+### ‘Article 17
 
 Single-use devices and reprocessing of devices that are not for single use
 
@@ -825,7 +828,8 @@ Single-use devices and reprocessing of devices that are not for single use
 
 - (21) Article 29 is replaced by the following:
 
-**‘Article 29**
+<a id="ins-art-29"></a>
+### ‘Article 29
 
 Registration of devices and systems or procedure packs
 
@@ -951,7 +955,8 @@ Registration of devices and systems or procedure packs
 
 - (30) Article 39 is replaced by the following:
 
-**‘Article 39**
+<a id="ins-art-39"></a>
+### ‘Article 39
 
 Assessment of the application
 
@@ -1029,7 +1034,8 @@ Assessment of the application
 
 - (32) the following Article 40a is inserted:
 
-**‘Article 40a**
+<a id="ins-art-40a"></a>
+### ‘Article 40a
 
 Funding of activities related to designation and monitoring of notified bodies
 
@@ -1155,7 +1161,8 @@ Funding of activities related to designation and monitoring of notified bodies
 
 - (40) Articles 49 and 50 are replaced by the following:
 
-**‘Article 49**
+<a id="ins-art-49"></a>
+### ‘Article 49
 
 Coordination of notified bodies
 
@@ -1212,7 +1219,8 @@ Coordination of notified bodies
 
 - (42) the following Articles 51a and 51b are inserted:
 
-**‘Article 51a**
+<a id="ins-art-51a"></a>
+### ‘Article 51a
 
 Classification in the event of a dispute between manufacturer and notified body
 
@@ -1291,7 +1299,8 @@ Classification in the event of a dispute between manufacturer and notified body
 
 - (44) the following Articles 52a and 52b are inserted:
 
-**‘Article 52a**
+<a id="ins-art-52a"></a>
+### ‘Article 52a
 
 Conformity assessment of breakthrough devices and of orphan devices
 
@@ -1350,7 +1359,8 @@ Conformity assessment of breakthrough devices and of orphan devices
 
 - (46) Articles 54 and 55 are replaced by the following:
 
-**‘Article 54**
+<a id="ins-art-54"></a>
+### ‘Article 54
 
 Clinical evaluation consultation procedure for certain high-risk devices
 
@@ -1447,7 +1457,8 @@ Clinical evaluation consultation procedure for certain high-risk devices
 
 - (50) the following Articles 59a, 59b and 59c are inserted:
 
-**‘Article 59a**
+<a id="ins-art-59a"></a>
+### ‘Article 59a
 
 Derogations from certain requirements in the event of a serious cross-border threat to health, disaster or crisis
 
@@ -1644,7 +1655,8 @@ Union regulatory sandboxes
 
 - (63) the following Article 79a is inserted:
 
-**‘Article 79a**
+<a id="ins-art-79a"></a>
+### ‘Article 79a
 
 Clinical investigations in combined studies
 
@@ -1698,7 +1710,8 @@ Clinical investigations in combined studies
 
 - (69) the following Article 87a is inserted:
 
-**‘Article 87a**
+<a id="ins-art-87a"></a>
+### ‘Article 87a
 
 Reporting of actively exploited vulnerabilities and severe incidents related to devices
 
@@ -1782,7 +1795,8 @@ Reporting of actively exploited vulnerabilities and severe incidents related to 
 
 - (75) Article 94 is replaced by the following:
 
-**‘Article 94**
+<a id="ins-art-94"></a>
+### ‘Article 94
 
 Evaluation of devices suspected of presenting an unacceptable risk or other non-compliance
 
@@ -1848,7 +1862,8 @@ Cooperation between Member States, the MDCG, expert panels, expert laboratories 
 
 - (82) Article 101 is replaced by the following:
 
-**‘Article 101**
+<a id="ins-art-101"></a>
+### ‘Article 101
 
 Competent authorities
 
@@ -1874,7 +1889,8 @@ Competent authorities
 
 - (86) Articles 105 and 106 are replaced by the following:
 
-**‘Article 105**
+<a id="ins-art-105"></a>
+### ‘Article 105
 
 Tasks of the MDCG
 
@@ -1921,7 +1937,8 @@ Tasks of the MDCG
 
 - (87) the following Articles 106a and 106b are inserted:
 
-**‘Article 106a**
+<a id="ins-art-106a"></a>
+### ‘Article 106a
 
 Expert laboratories
 
@@ -2040,7 +2057,8 @@ Capacity building and technical assistance
 
 - (91) the following Article 110a is added:
 
-**‘Article 110a**
+<a id="ins-art-110a"></a>
+### ‘Article 110a
 
 Submission of information or documents
 
@@ -2080,7 +2098,8 @@ Submission of information or documents
 
 - (96) Article 121 is replaced by the following:
 
-**‘Article 121**
+<a id="ins-art-121"></a>
+### ‘Article 121
 
 Evaluation
 
@@ -2149,7 +2168,8 @@ Regulatory status of products
 
 - (4) the following Article 3a is inserted:
 
-**‘Article 3a**
+<a id="ins-art-3a"></a>
+### ‘Article 3a
 
 Opinion on and determination of the regulatory status of products at Union level
 
@@ -2349,7 +2369,8 @@ Opinion on and determination of the regulatory status of products at Union level
 
 - (16) The following Article 19a is inserted:
 
-**‘Article 19a**
+<a id="ins-art-19a"></a>
+### ‘Article 19a
 
 Kits
 
@@ -2397,7 +2418,8 @@ Kits
 
 - (19) Article 26 is replaced by the following:
 
-**‘Article 26**
+<a id="ins-art-26"></a>
+### ‘Article 26
 
 Registration of devices
 
@@ -2453,7 +2475,8 @@ Registration of devices
 
 - (24) Article 31 is replaced by the following:
 
-**‘Article 31**
+<a id="ins-art-31"></a>
+### ‘Article 31
 
 Application of Chapter IV of Regulation (EU) 2017/745
 
@@ -2511,7 +2534,8 @@ Application of Chapter IV of Regulation (EU) 2017/745
 
 - (28) the following Articles 47a and 47b are inserted:
 
-**‘Article 47a**
+<a id="ins-art-47a"></a>
+### ‘Article 47a
 
 Classification in the event of a dispute between manufacturer and notified body
 
@@ -2595,7 +2619,8 @@ Challenges to the classification of CE marked devices
 
 - (30) the following Articles 48a and 48b are inserted:
 
-**‘Article 48a**
+<a id="ins-art-48a"></a>
+### ‘Article 48a
 
 Conformity assessment of breakthrough devices and of orphan devices
 
@@ -2725,7 +2750,8 @@ Mechanism for scrutiny of conformity assessments
 
 - (36) the following Articles 54a, 54b and 54c are inserted:
 
-**‘Article 54a**
+<a id="ins-art-54a"></a>
+### ‘Article 54a
 
 Derogations from certain requirements in the event of a serious cross-border threat to health, disaster or crisis
 
@@ -2829,7 +2855,8 @@ Union regulatory sandboxes
 
 - (39) the following Article 56a is inserted:
 
-**‘Article 56a**
+<a id="ins-art-56a"></a>
+### ‘Article 56a
 
 Advice from expert panels
 
@@ -2917,7 +2944,8 @@ Advice from expert panels
 
 - (50) the following Article 75a is inserted:
 
-**‘Article 75a**
+<a id="ins-art-75a"></a>
+### ‘Article 75a
 
 Performance studies in combined studies
 
@@ -2959,7 +2987,8 @@ Performance studies in combined studies
 
 - (55) The following Article 82a is inserted:
 
-**‘Article 82a**
+<a id="ins-art-82a"></a>
+### ‘Article 82a
 
 Reporting of actively exploited vulnerabilities and severe incidents related to devices
 
@@ -3037,7 +3066,8 @@ Reporting of actively exploited vulnerabilities and severe incidents related to 
 
 - (61) Article 89 is replaced by the following:
 
-**‘Article 89**
+<a id="ins-art-89"></a>
+### ‘Article 89
 
 Evaluation of devices suspected of presenting an unacceptable risk or other non-compliance
 
@@ -3145,7 +3175,8 @@ Evaluation of devices suspected of presenting an unacceptable risk or other non-
 
 - (73) the following Article 103a is inserted:
 
-**‘Article 103a**
+<a id="ins-art-103a"></a>
+### ‘Article 103a
 
 Submission of information or documents
 

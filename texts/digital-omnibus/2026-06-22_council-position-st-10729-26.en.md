@@ -1702,7 +1702,7 @@ The controller shall bear the burden of demonstrating**, in the light of all the
 
 - ~~(5)~~ **~~This Article shall apply from [OP: please insert the date = 6 months following~~** **~~the date of entry into force of this Regulation]~~**
 
-<a id="art-88b"></a>
+<a id="ins-art-88b"></a>
 ### Article 88b – ~~Automated and machine-readable indications of data subject’s choices with respect to processing of personal data in the terminal equipment of natural persons~~
 
 - ~~(1)~~ **~~Controllers shall ensure that their online interfaces allow data subjects to:~~**
@@ -1729,7 +1729,7 @@ The controller shall bear the burden of demonstrating**, in the light of all the
 
 ~~7a.~~
 
-<a id="art-88c"></a>
+<a id="ins-art-88c"></a>
 ### Article 88c – ~~Processing in the context of the development and operation of AI~~
 
 **~~Where the processing of personal data is necessary for the interests of the~~** **~~controller in the context of the development and operation of an AI system as~~** **~~defined in Article 3, point (1), of Regulation (EU) 2024/1689 or an AI model, such~~** **~~processing may be pursued for legitimate interests within the meaning of Article~~** **~~6(1)(f) of Regulation (EU) 2016/679, where appropriate, except where other Union~~** **~~or national laws explicitly require consent, and where such interests are~~** **~~overridden by the interests, or fundamental rights and freedoms of the data~~** **~~subject which require protection of personal data, in particular where the data~~** **~~subject is a child.~~**

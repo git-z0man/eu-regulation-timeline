@@ -367,7 +367,8 @@ Die Verordnung (EU) 2024/1689 wird wie folgt geändert:
 
 - 4. Artikel 4 erhält folgende Fassung:
 
-**„Artikel 4**
+<a id="ins-art-4"></a>
+### „Artikel 4
 
 KI-Kompetenz
 
@@ -375,7 +376,8 @@ KI-Kompetenz
 
 - 5. In Kapitel I wird folgender Artikel 4a eingefügt:
 
-**„Artikel 4a**
+<a id="ins-art-4a"></a>
+### „Artikel 4a
 
     Verarbeitung besonderer Kategorien personenbezogener Daten zur Erkennung und Korrektur von Verzerrungen
 
@@ -507,7 +509,8 @@ KI-Kompetenz
 
 - 20. Folgender Artikel 60a wird eingefügt:
 
-**„Artikel 60a**
+<a id="ins-art-60a"></a>
+### „Artikel 60a
 
     Tests von Hochrisiko-KI-Systemen, die unter die in Anhang I Abschnitt B aufgeführten Harmonisierungsrechtsvorschriften der Union fallen, unter Realbedingungen außerhalb von KI-Reallaboren
 

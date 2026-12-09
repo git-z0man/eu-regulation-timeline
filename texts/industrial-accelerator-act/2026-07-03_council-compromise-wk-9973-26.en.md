@@ -330,13 +330,13 @@ Regulation (EU) 2024/1735 is amended as follows:
 
 - (1) in Article 3 the following points (34), (35) and (36) are added:
 
-‘(34) ‘industrial battery’ means an industrial battery as defined in Article 3(1), point (13), of Regulation (EU) 2023/1542 of the European Parliament and the Council*;’
+‘(34) ‘industrial battery’ means an industrial battery as defined in Article 3(1), point (13), of Regulation (EU) 2023/1542 of the European Parliament and the Council\*;’
 
   - (35) ‘stationary battery energy storage system’ means a stationary battery energy storage system as defined in Article 3(1), point (15), of Regulation (EU) 2023/1542;’
 
   - (36) ‘hydronic heat pump’ means a space heater using ambient heat from an air source, water source or ground source, and/or waste heat for heat generation and heating space through a water circuit.’ ___
 
-* Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).;’
+\* Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).;’
 
 - (2) in Article 9, the following paragraph (14) is added:
 
@@ -370,7 +370,7 @@ Union origin
 
 2. The origin of products and components shall be determined in accordance with Regulation (EU) No 952/2013 of the European Parliament and of the Council.
 
-<a id="art-25a"></a>
+<a id="ins-art-25a"></a>
 ### Article 25a – Origin requirements for public procurement procedures
 
 1a. For public procurement procedures referred to in Annex II, contracting authorities and contracting entities shall apply the Union origin requirements laid down therein. Requirements relating to particular main specific components shall only apply to the extent that those components are included in the final product.
@@ -475,7 +475,7 @@ Those implementing acts shall set out the procedure for the regular monitoring o
 
 3d When designing and implementing a scheme pursuant to paragraph 1, the authority shall assess the fulfilment of the requirements on the basis of an open, non-discriminatory and transparent process.
 
-<a id="art-28c"></a>
+<a id="ins-art-28c"></a>
 ### Article 28c – Origin requirements for Member State support to construction and manufacturing of net-zero technologies
 
 1. Without prejudice to Articles 107 and 108 TFEU and in accordance with the Union’s international commitments, when supporting the construction or manufacturing of net-zero technology final products referred to in Annex II of this Regulation, Member States shall ensure that the Union origin requirements laid down in that Annex are met. Requirements relating to particular main specific components shall only apply to the extent that those components are included in the final product.
@@ -488,7 +488,7 @@ Those implementing acts shall set out the procedure for the regular monitoring o
 
 - (c) their application would jeopardise the project or lead to significant delays to the delivery of the project due to the unavailability of the required components or final products. Delays in excess of seven months, based on objective, transparent and verifiable data, may be presumed to be significant.
 
-<a id="art-28b"></a>
+<a id="ins-art-28b"></a>
 ### Article 28b – Limitations to high-risk suppliers
 
 3a. When designing auctions referred to in Article 26, Member States shall include the pre-qualification criterion referred to in paragraph 3d.
@@ -511,7 +511,7 @@ Those implementing acts shall set out the procedure for the regular monitoring o
 
 [moved to Article 34(5) points da and db = amendments to Article 26 NZIA] [moved to Article 28a (3) and (4)]
 
-<a id="art-28h"></a>
+<a id="ins-art-28h"></a>
 ### Article 28h – [Delegation of power
 
 …].’

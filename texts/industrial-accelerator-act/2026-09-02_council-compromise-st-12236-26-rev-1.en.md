@@ -1117,7 +1117,7 @@ Regulation (EU) 2024/1735 is amended as follows:
 
   - (27) **‘auction” means a mechanism for competitive tendering procedures to support** **the production or consumption of energy from renewable sources, or the** **deployment, operation or procurement of net-zero technologies exclusively, that** **does not fall under Directive 2009/81/EC of the European Parliament and of the** **Council or Directive 2014/23/EU, 2014/24/EU or 2014/25/EU;**
 
-  - (34) ‘industrial battery’ means an industrial battery as defined in Article 3(1), point (13), of Regulation (EU) 2023/1542 of the European Parliament and the Council*;’
+  - (34) ‘industrial battery’ means an industrial battery as defined in Article 3(1), point (13), of Regulation (EU) 2023/1542 of the European Parliament and the Council\*;’
 
   - (35) ‘stationary battery energy storage system’ means a stationary battery energy storage system as defined in Article 3(1), point (15), of Regulation (EU) 2023/1542;’
 
@@ -1125,7 +1125,7 @@ Regulation (EU) 2024/1735 is amended as follows:
 
 ___
 
-* Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).;’
+\* Regulation (EU) 2023/1542 of the European Parliament and of the Council of 12 July 2023 concerning batteries and waste batteries, amending Directive 2008/98/EC and Regulation (EU) 2019/1020 and repealing Directive 2006/66/EC (OJ L 191, 28.7.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1542/oj).;’
 
 - (2) in Article 9, the following paragraph (14) is added:
 
@@ -1163,7 +1163,7 @@ Union origin
 
 2. The origin of products and components shall be determined in accordance with **Article 60 of** Regulation (EU) No 952/2013 of the European Parliament and of the Council.
 
-<a id="art-28da"></a>
+<a id="ins-art-28da"></a>
 ### Article 28da – Partner origin
 
 **1. For the purposes of Articles 25a, 26 and 28a, content of partner origin refers to** **content originating in:**
@@ -1188,7 +1188,7 @@ Union origin
 
 **4. Those implementing acts shall set out the procedure for the regular monitoring** **of the criteria set out in paragraphs 2 and 3. The first implementing act that** **establishes the lists of countries that provide content of partner origin shall be** **adopted within [OP: Please insert the date = 6 months after entry into force of** **this Regulation].**
 
-<a id="art-25a"></a>
+<a id="ins-art-25a"></a>
 ### Article 25a – Origin requirements for public procurement procedures
 
 1a. For public procurement procedures referred to in Annex II, contracting authorities and contracting entities shall apply the Union origin requirements laid down therein. Requirements relating to ~~particular~~ **individual** main specific components shall only apply to the extent that those components are included in the final product.
@@ -1295,7 +1295,7 @@ Origin requirements for other forms of public intervention
 
 3d When designing and implementing a scheme pursuant to paragraph 1, the authority shall assess the fulfilment of the requirements on the basis of an open, non-discriminatory and transparent process.
 
-<a id="art-28c"></a>
+<a id="ins-art-28c"></a>
 ### Article 28c – Origin requirements for Member State support to construction and manufacturing of net-zero technologies
 
 1. Without prejudice to Articles 107 and 108 TFEU and in accordance with the Union’s international commitments, when supporting the construction or manufacturing of net-zero technology final products referred to in Annex II of this Regulation, Member States shall ensure that the Union origin requirements laid down in that Annex are met. Requirements relating to ~~particular~~ **individual** main specific components shall only apply to the extent that those components are included in the final product.
@@ -1308,7 +1308,7 @@ Origin requirements for other forms of public intervention
 
 - (c) their application would jeopardise the project or lead to significant delays to the delivery of the project due to the unavailability of the required components or final products. Delays in excess of seven months, based on objective, transparent and verifiable data, may be presumed to be significant.
 
-<a id="art-28b"></a>
+<a id="ins-art-28b"></a>
 ### Article 28b – Limitations to high-risk suppliers
 
 3a. When designing auctions referred to in Article 26, Member States shall include the pre-qualification criterion referred to in paragraph 3d.
@@ -1327,7 +1327,7 @@ Origin requirements for other forms of public intervention
 
 - (d) the development, maintenance, operation, or updating of their software.
 
-<a id="art-28h"></a>
+<a id="ins-art-28h"></a>
 ### Article 28h – ~~[~~ Delegation of power
 
 1. **In order to contribute to the decarbonisation and competitiveness of the Union’s** **economy, while increasing the Union’s resilience and security of supply in the** **field of net-zero technologies,** the Commission is empowered to adopt delegated acts in accordance with Article 44 to amend the Union origin requirements laid down in Annex II **by amending the list and/or number of main specific components** **subject to Union origin requirements**, taking into account the following criteria:
