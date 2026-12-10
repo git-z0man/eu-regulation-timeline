@@ -2,6 +2,19 @@
  "items": [
   {
    "date": "2026-12-10",
+   "act": "ehds",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Agenda published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "agenda",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/119954/1/consult",
+   "key": "C131500-A119954/1",
+   "page": "ehds",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-10",
    "act": "dna",
    "title": "Digital Networks Act – COM(2026) 16 (proposal)",
    "actor": "European Parliament",
@@ -53,19 +66,6 @@
    "hub": null
   },
   {
-   "date": "2026-12-09",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "EN IEC 62443-4-1:2018/prAA:2026 – Security for industrial automation and control systems - Part 4-1: Secure product developm: Under Approval",
-   "doc": "EN IEC 62443-4-1:2018/prAA:2026",
-   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC",
-   "key": "eso-EN IEC 62443-4-1:2018/prAA:2026-2026-12-09",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
    "date": "2026-12-08",
    "act": "standardisation-regulation",
    "title": "Standardisation Regulation",
@@ -90,6 +90,38 @@
    "page": "space-act",
    "type": "Legislation",
    "listed": "council-compromise"
+  },
+  {
+   "date": "2026-12-08",
+   "act": "ehds",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "12th meeting: Committee on the European Health Data Space (EHDS)",
+   "doc": "agenda",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1835/consult",
+   "key": "C131500-CMTD(2026)1835",
+   "links": [
+    [
+     "agenda",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/119954/1/consult"
+    ]
+   ],
+   "page": "ehds",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-08",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "EN IEC 62443-4-1:2018/FprAA:2027 – Security for industrial automation and control systems - Part 4-1: Secure product developm: Under Approval",
+   "doc": "EN IEC 62443-4-1:2018/FprAA:2027",
+   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC",
+   "key": "eso-EN IEC 62443-4-1:2018/FprAA:2027-2026-12-08",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
   },
   {
    "date": "2026-12-08",
@@ -819,7 +851,7 @@
    "actor": "Council",
    "label": "General approach",
    "doc": "ST 16416/26",
-   "url": "https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/de/pdf",
    "key": "ST 16416/26",
    "page": "medical-devices-simplification",
    "type": "Legislation"

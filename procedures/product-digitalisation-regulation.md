@@ -10,7 +10,7 @@ Drawing: [product-digitalisation-regulation.svg](product-digitalisation-regulati
 - **Council:** mandate (ST 13232/25 of 26 Sep 2025)
 - **Latest activity:** 4 Dec 2026 · Council: Entwurf einer VERORDNUNG DES EUROPÄISCHEN parlaments und des rates zur Änderung der … (ST 16720/26)
 - **Next steps:** Council approves the EP position (Art. 294(4) TFEU); signature and publication in the OJ
-- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Mar 2028), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2027.
+- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Feb 2028), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2027.
 
 ## Events
 
@@ -169,7 +169,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-27 | [ST 16470/26](https://data.consilium.europa.eu/doc/document/ST-16470-2026-INIT/en/pdf) | council-note | Outcome of the European Parliament’s first reading (Strasbourg, 23 to 26 November 2026) | public | – | – | – |
 | 2026-12-04 | [ST 16720/26](https://data.consilium.europa.eu/doc/document/ST-16720-2026-INIT/en/pdf) | council-note | Entwurf einer VERORDNUNG DES EUROPÄISCHEN parlaments und des rates zur Änderung der Verordnungen (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-09.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-10.
 
 1 document that the official procedure file listed for this procedure earlier is no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

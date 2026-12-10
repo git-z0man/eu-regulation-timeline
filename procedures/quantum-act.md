@@ -34,7 +34,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-25 | [ST 16438/26](https://data.consilium.europa.eu/doc/document/ST-16438-2026-INIT/en/pdf) | council-note | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union's quantum ecosystem (Quantum Act) | public | – | – | – |
 | 2026-12-04 | [WK 18837/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107984) | council-note | Impact Assessment indicative check list | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-09.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-10.
 
 ## Texts as Markdown
 

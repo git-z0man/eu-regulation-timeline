@@ -25,7 +25,7 @@ Comitology committees of Member State representatives give opinions on draft imp
 | [Ecodesign for Sustainable Products Regulation](espr.md) | [Ecodesign for Sustainable Products Committee](committee-c130300.md) | Comitology committee | 5 | 2026-06-30 | – |
 | [Ecodesign for Sustainable Products Regulation](espr.md) | [Ecodesign Forum](committee-e03969.md) | Expert group | 7 | 2026-11-06 | – |
 | [Electromagnetic Compatibility Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0030) – No legislative procedure page; applies from 2016-04-20; [meetings](#electromagnetic-compatibility-directive) | [Committee on Electromagnetic Compatibility](committee-c48300.md) | Comitology committee | 0 | – | – |
-| [European Health Data Space Regulation](ehds.md) | [Committee on the European Health Data Space](committee-c131500.md) | Comitology committee | 11 | 2026-10-22 | – |
+| [European Health Data Space Regulation](ehds.md) | [Committee on the European Health Data Space](committee-c131500.md) | Comitology committee | 12 | 2026-12-08 | – |
 | [General Product Safety Regulation](gpsr.md) | [General Product Safety Regulation Committee](committee-c127600.md) | Comitology committee | 7 | 2024-10-22 | – |
 | [General Product Safety Regulation](gpsr.md) | [CSN](committee-e00935.md) | Expert group | 4 | 2024-11-27 | – |
 | [Internal Market Emergency and Resilience Act](imera.md) | [Internal Market Emergency and Resilience Committee](committee-c131800.md) | Comitology committee | 0 | – | – |

@@ -3,6 +3,53 @@
  "previous": "2026-12-09",
  "stories": [
   {
+   "id": "epa/proposal",
+   "kind": "proposal",
+   "desk": "Legislation",
+   "date": "2026-12-10",
+   "act": "epa",
+   "kicker": "European Product Act",
+   "kicker_de": "EPA",
+   "headline": "Commission proposal: European Product Act",
+   "deck": "European Product Act (COM(2026) 1184).",
+   "headline_de": "Kommissionsvorschlag: EPA",
+   "deck_de": "European Product Act (COM(2026) 1184).",
+   "facts": [
+    "COM(2026) 1184",
+    "2026/0390(COD)",
+    "Draft, not law"
+   ],
+   "facts_de": [
+    "COM(2026) 1184",
+    "2026/0390(COD)",
+    "Entwurf, kein Recht"
+   ],
+   "links": [
+    [
+     "Act page",
+     "../index.html#act=epa"
+    ],
+    [
+     "Proposal (official PDF)",
+     "https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 100,
+   "crumbs": {
+    "en": [
+     "European Product Act",
+     "Legislation"
+    ],
+    "de": [
+     "EPA",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-10"
+  },
+  {
    "id": "chips-act-2/ep-vote/JURI-opinion-adopted-2026-12-07",
    "kind": "ep-vote",
    "desk": "Legislation",
@@ -323,6 +370,230 @@
    "added": "2026-12-07"
   },
   {
+   "id": "cra/standards/M606/2026-W50",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-08",
+   "act": "cra",
+   "kicker": "Cyber Resilience Act",
+   "kicker_de": "CRA",
+   "headline": "Cyber Resilience Act: 2 CEN-CENELEC and 7 ETSI standards with a new status this week",
+   "deck": "1 in adoption, 1 in drafting of the final text. Standardisation request M/606.",
+   "headline_de": "CRA: 2 CEN-CENELEC- und 7 ETSI-Normen mit neuem Status diese Woche",
+   "deck_de": "1 in der Annahme, 1 in der Ausarbeitung des Endtexts. Normungsauftrag M/606.",
+   "facts": [
+    "M/606",
+    "Request expires 30 Nov 2027"
+   ],
+   "facts_de": [
+    "M/606",
+    "Auftrag läuft aus 30. Nov. 2027"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../acts/cra.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "EN IEC 62443-4-1:2018/FprAA:2027: Under Approval",
+     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC"
+    },
+    {
+     "label": "EN 304 636: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859"
+    },
+    {
+     "label": "EN 304 627: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416"
+    },
+    {
+     "label": "EN 304 626: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415"
+    },
+    {
+     "label": "EN 304 625: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860"
+    },
+    {
+     "label": "EN 304 619: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411"
+    },
+    {
+     "label": "EN 304 618: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410"
+    },
+    {
+     "label": "EN IEC 62443-4-2:2019/prAA:2026: Under Approval",
+     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77"
+    },
+    {
+     "label": "EN 304 621: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412"
+    }
+   ],
+   "brief": null,
+   "score": 52,
+   "tree": {
+    "other": {
+     "CEN-CENELEC": {
+      "CLC/TC 65X": [
+       {
+        "project": "EN IEC 62443-4-1:2018/FprAA:2027",
+        "title": "Security for industrial automation and control systems - Part 4-1: Secure product development lifecycle requirements",
+        "now": "Under Approval",
+        "date": "2026-12-08",
+        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC",
+        "step": [
+         5,
+         false,
+         false
+        ],
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "EN IEC 62443-4-2:2019/prAA:2026",
+        "title": "Security for industrial automation and control systems - Part 4-2: Technical security requirements for ACS components",
+        "now": "Under Approval",
+        "date": "2026-12-07",
+        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77",
+        "step": [
+         3,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       }
+      ]
+     }
+    },
+    "vertical": {
+     "ETSI": {
+      "CYBER EUSR": [
+       {
+        "project": "EN 304 636",
+        "title": "Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-08",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 627",
+        "title": "Cybersecurity requirements for routers, modems intended for the connection to the internet, and switches",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-08",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 626",
+        "title": "Cybersecurity requirements for operating systems",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-08",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 625",
+        "title": "Cybersecurity requirements for physical and virtual network interfaces",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-08",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 619",
+        "title": "Cybersecurity requirements for software that searches for, removes, or quarantines malicious software",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-08",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
+        "step": null,
+        "prev": [
+         2,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 618",
+        "title": "Cybersecurity requirements for password managers",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-08",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 621",
+        "title": "Cybersecurity requirements for Network Management systems",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-07",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/606",
+    "org": null
+   },
+   "crumbs": {
+    "en": [
+     "Cyber Resilience Act",
+     "Standards",
+     "M/606"
+    ],
+    "de": [
+     "CRA",
+     "Normen",
+     "M/606"
+    ]
+   },
+   "added": "2026-12-07"
+  },
+  {
    "id": "space-act/compromise/ST-16985-26",
    "kind": "compromise",
    "desk": "Legislation",
@@ -367,6 +638,109 @@
    "added": "2026-12-09"
   },
   {
+   "id": "forecast/method/2026-W50",
+   "kind": "forecast-shift",
+   "desk": "Analysis",
+   "date": "2026-12-10",
+   "act": "site",
+   "kicker": "",
+   "kicker_de": "",
+   "headline": "Forecast method changed: 1 median moved by two months or more",
+   "deck": "After the change of 15 Nov 2026, up to 2 months; the earlier forecasts are kept in the archive.",
+   "headline_de": "Methode der Prognose geändert: 1 Median um zwei Monate oder mehr verschoben",
+   "deck_de": "Nach der Änderung vom 15. Nov. 2026 um bis zu 2 Monate; die früheren Prognosen bleiben im Archiv.",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Forecast",
+     "../forecast/index.html"
+    ],
+    [
+     "Earlier forecasts",
+     "../graphics-archive.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "NIS-2 amendment: Dec 2027 → Feb 2028",
+     "url": "../forecast/nis2-amendment.html"
+    }
+   ],
+   "brief": {
+    "status": "rule",
+    "en": "The procedures did not move: the method of the forecast changed, and with it the median of publication of each act listed.",
+    "de": "Nicht die Verfahren haben sich bewegt, sondern die Methode der Prognose, und mit ihr der Median der Veröffentlichung jedes genannten Rechtsakts."
+   },
+   "score": 50,
+   "ladder": {
+    "place": {
+     "en": [
+      "Forecast"
+     ],
+     "de": [
+      "Prognose"
+     ]
+    }
+   },
+   "crumbs": {
+    "en": [
+     "Analysis",
+     "Forecast"
+    ],
+    "de": [
+     "Analyse",
+     "Prognose"
+    ]
+   },
+   "added": "2026-12-10"
+  },
+  {
+   "id": "ehds/hys-18579-27013",
+   "kind": "consultation",
+   "desk": "Legislation",
+   "date": "2026-12-09",
+   "act": "ehds",
+   "kicker": "European Health Data Space Regulation",
+   "kicker_de": "EHDS",
+   "headline": "European Health Data Space Regulation: draft implementing regulation open for feedback",
+   "deck": "European Health Data Space – common specifications for the harmonised software components of EHR systems: a draft by the Commission services, not adopted; feedback until 20 Jan 2027. The European Health Data Space (EHDS) Regulation mandates electronic health record systems to contain two harmonised software components: an interoperability component and a logging component. The Commission is required to adopt implementing acts to provide common specifications to implement the essential requirements listed in Annex II of the Regulation. The specifications support the implementation of natural persons’ rights and the exchange of electronic health data across the Union. They also contribute to addressing market fragmentation.",
+   "headline_de": "EHDS: Entwurf zur Konsultation",
+   "deck_de": "European Health Data Space – common specifications for the harmonised software components of EHR systems: Entwurf der Kommissionsdienststellen, nicht angenommen; Rückmeldungen bis 20. Jan. 2027. The European Health Data Space (EHDS) Regulation mandates electronic health record systems to contain two harmonised software components: an interoperability component and a logging component. The Commission is required to adopt implementing acts to provide common specifications to implement the essential requirements listed in Annex II of the Regulation. The specifications support the implementation of natural persons’ rights and the exchange of electronic health data across the Union. They also contribute to addressing market fragmentation.",
+   "facts": [
+    "Ares(2026)11533642",
+    "Draft, not law"
+   ],
+   "facts_de": [
+    "Ares(2026)11533642",
+    "Entwurf, kein Recht"
+   ],
+   "links": [
+    [
+     "Act page",
+     "../procedures/ehds.html"
+    ],
+    [
+     "Have your say",
+     "https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/18579_en"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 48,
+   "crumbs": {
+    "en": [
+     "European Health Data Space Regulation",
+     "Legislation"
+    ],
+    "de": [
+     "EHDS",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-10"
+  },
+  {
    "id": "dna/compromise/ST-16669-26",
    "kind": "compromise",
    "desk": "Legislation",
@@ -409,6 +783,58 @@
     ]
    },
    "added": "2026-12-09"
+  },
+  {
+   "id": "ehds/regdel/20787",
+   "kind": "regdel",
+   "desk": "Legislation",
+   "date": "2026-12-10",
+   "act": "ehds",
+   "kicker": "European Health Data Space Regulation",
+   "kicker_de": "EHDS",
+   "headline": "European Health Data Space Regulation: Commission plans an implementing act",
+   "deck": "The European Health Data Space Regulation empowers the Commission to determine, by implementing act, data quality requirements, including in relation to semantics, uniformity, consistency, accuracy and completeness, for the registration of personal electronic health in EHR systems. This complements the interoperability framework for primary use by ensuring that data are not only technically exchangeable, but also consistently registered across the Union.",
+   "headline_de": "EHDS: Kommission plant einen Durchführungsrechtsakt",
+   "deck_de": "The European Health Data Space Regulation empowers the Commission to determine, by implementing act, data quality requirements, including in relation to semantics, uniformity, consistency, accuracy and completeness, for the registration of personal electronic health in EHR systems. This complements the interoperability framework for primary use by ensuring that data are not only technically exchangeable, but also consistently registered across the Union.",
+   "facts": [
+    "Implementing regulation",
+    "PLAN/2026/2786",
+    "adoption planned for Q1 2027"
+   ],
+   "facts_de": [
+    "Durchführungsverordnung",
+    "PLAN/2026/2786",
+    "Annahme geplant für Q1 2027"
+   ],
+   "links": [
+    [
+     "Act page",
+     "../procedures/ehds.html"
+    ],
+    [
+     "Register of delegated acts",
+     "https://webgate.ec.europa.eu/regdel/#/implementingActs/20787"
+    ]
+   ],
+   "items": [],
+   "brief": {
+    "status": "rule",
+    "en": "Formal title: Commission Implementing Regulation on data quality requirements for the registration of personal electronic health data.",
+    "de": "Förmlicher Titel: Commission Implementing Regulation on data quality requirements for the registration of personal electronic health data."
+   },
+   "score": 45,
+   "deck_lang": "en",
+   "crumbs": {
+    "en": [
+     "European Health Data Space Regulation",
+     "Legislation"
+    ],
+    "de": [
+     "EHDS",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-10"
   },
   {
    "id": "csa2/compromise/WK-18521-26",
@@ -479,7 +905,7 @@
     ],
     [
      "Document",
-     "https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf"
+     "https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/de/pdf"
     ]
    ],
    "items": [],
@@ -642,230 +1068,6 @@
     ]
    },
    "added": "2026-12-04"
-  },
-  {
-   "id": "cra/standards/M606/2026-W50",
-   "kind": "standard",
-   "desk": "Standards",
-   "date": "2026-12-09",
-   "act": "cra",
-   "kicker": "Cyber Resilience Act",
-   "kicker_de": "CRA",
-   "headline": "Cyber Resilience Act: 2 CEN-CENELEC and 7 ETSI standards with a new status this week",
-   "deck": "2 in drafting of the final text. Standardisation request M/606.",
-   "headline_de": "CRA: 2 CEN-CENELEC- und 7 ETSI-Normen mit neuem Status diese Woche",
-   "deck_de": "2 in der Ausarbeitung des Endtexts. Normungsauftrag M/606.",
-   "facts": [
-    "M/606",
-    "Request expires 30 Nov 2027"
-   ],
-   "facts_de": [
-    "M/606",
-    "Auftrag läuft aus 30. Nov. 2027"
-   ],
-   "links": [
-    [
-     "Standards on the act page",
-     "../acts/cra.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "EN IEC 62443-4-1:2018/prAA:2026: Under Approval",
-     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC"
-    },
-    {
-     "label": "EN 304 636: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859"
-    },
-    {
-     "label": "EN 304 627: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416"
-    },
-    {
-     "label": "EN 304 626: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415"
-    },
-    {
-     "label": "EN 304 625: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860"
-    },
-    {
-     "label": "EN 304 619: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411"
-    },
-    {
-     "label": "EN 304 618: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410"
-    },
-    {
-     "label": "EN IEC 62443-4-2:2019/prAA:2026: Under Approval",
-     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77"
-    },
-    {
-     "label": "EN 304 621: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412"
-    }
-   ],
-   "brief": null,
-   "score": 44,
-   "tree": {
-    "other": {
-     "CEN-CENELEC": {
-      "CLC/TC 65X": [
-       {
-        "project": "EN IEC 62443-4-1:2018/prAA:2026",
-        "title": "Security for industrial automation and control systems - Part 4-1: Secure product development lifecycle requirements",
-        "now": "Under Approval",
-        "date": "2026-12-09",
-        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC",
-        "step": [
-         3,
-         false,
-         false
-        ],
-        "prev": null,
-        "also": []
-       },
-       {
-        "project": "EN IEC 62443-4-2:2019/prAA:2026",
-        "title": "Security for industrial automation and control systems - Part 4-2: Technical security requirements for ACS components",
-        "now": "Under Approval",
-        "date": "2026-12-07",
-        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77",
-        "step": [
-         3,
-         false,
-         true
-        ],
-        "prev": null,
-        "also": []
-       }
-      ]
-     }
-    },
-    "vertical": {
-     "ETSI": {
-      "CYBER EUSR": [
-       {
-        "project": "EN 304 636",
-        "title": "Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-08",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 627",
-        "title": "Cybersecurity requirements for routers, modems intended for the connection to the internet, and switches",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-08",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 626",
-        "title": "Cybersecurity requirements for operating systems",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-08",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 625",
-        "title": "Cybersecurity requirements for physical and virtual network interfaces",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-08",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 619",
-        "title": "Cybersecurity requirements for software that searches for, removes, or quarantines malicious software",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-08",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
-        "step": null,
-        "prev": [
-         2,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 618",
-        "title": "Cybersecurity requirements for password managers",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-08",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 621",
-        "title": "Cybersecurity requirements for Network Management systems",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-07",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/606",
-    "org": null
-   },
-   "crumbs": {
-    "en": [
-     "Cyber Resilience Act",
-     "Standards",
-     "M/606"
-    ],
-    "de": [
-     "CRA",
-     "Normen",
-     "M/606"
-    ]
-   },
-   "added": "2026-12-07"
   },
   {
    "id": "red/standards/M536/2026-W49",
@@ -2021,6 +2223,41 @@
    "added": "2026-11-23"
   },
   {
+   "id": "ehds/committee/2026-12-10",
+   "kind": "committee",
+   "desk": "Committees",
+   "date": "2026-12-10",
+   "act": "ehds",
+   "kicker": "European Health Data Space Regulation",
+   "kicker_de": "EHDS",
+   "headline": "Agenda published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "deck": "Committee on the European Health Data Space.",
+   "headline_de": "EHDS: Ausschussdokument veröffentlicht",
+   "deck_de": "Committee on the European Health Data Space (Titel im Original): Agenda published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Committee page",
+     "../procedures/ehds.html"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 20,
+   "crumbs": {
+    "en": [
+     "European Health Data Space Regulation",
+     "Committees"
+    ],
+    "de": [
+     "EHDS",
+     "Ausschüsse"
+    ]
+   },
+   "added": "2026-12-10"
+  },
+  {
    "id": "medical-devices-simplification/released/2026-11-27",
    "kind": "released",
    "desk": "Documents",
@@ -2213,6 +2450,41 @@
     ]
    },
    "added": "2026-11-27"
+  },
+  {
+   "id": "ehds/committee/2026-12-08",
+   "kind": "committee",
+   "desk": "Committees",
+   "date": "2026-12-08",
+   "act": "ehds",
+   "kicker": "European Health Data Space Regulation",
+   "kicker_de": "EHDS",
+   "headline": "12th meeting: Committee on the European Health Data Space (EHDS)",
+   "deck": "Committee on the European Health Data Space.",
+   "headline_de": "EHDS: Ausschussdokument veröffentlicht",
+   "deck_de": "Committee on the European Health Data Space (Titel im Original): 12th meeting: Committee on the European Health Data Space (EHDS)",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Committee page",
+     "../procedures/ehds.html"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 16,
+   "crumbs": {
+    "en": [
+     "European Health Data Space Regulation",
+     "Committees"
+    ],
+    "de": [
+     "EHDS",
+     "Ausschüsse"
+    ]
+   },
+   "added": "2026-12-10"
   },
   {
    "id": "standardisation-regulation/committee/2026-12-08",

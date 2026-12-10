@@ -10,7 +10,7 @@ Drawing: [csa2.svg](csa2.svg), [csa2.pdf](csa2.pdf) · Web page: [csa2.html](csa
 - **Council:** working party, latest document 2 Dec 2026
 - **Latest activity:** 2 Dec 2026 · Council: Presidency compromise text (ST 16558/26)
 - **Next steps:** 10 Dec 2026: BUDG committee meeting (EP committee agenda); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around May 2028 (median; half of the runs Jan 2028 – Jan 2029), [forecast page](../forecast/csa2.html). Next step: EP committee vote. On track until 7 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Jun 2028 (median; half of the runs Jan 2028 – Jan 2029), [forecast page](../forecast/csa2.html). Next step: EP committee vote. On track until 7 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 
@@ -207,7 +207,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-27 | [WK 18521/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106607) | council-compromise | Presidency compromise text of the proposal for a Regulation on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification … | not public\* | [Request running ↗](https://www.asktheeu.org/request/council_document_wk_185212026_in) (waiting response) | – | – |
 | 2026-12-02 | [ST 16558/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107523) | council-compromise | Presidency compromise text | not public\* | [Request running ↗](https://www.asktheeu.org/request/council_document_st_165582026_in) (waiting response) | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-09.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-10.
 
 2 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

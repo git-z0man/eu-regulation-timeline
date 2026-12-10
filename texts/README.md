@@ -464,6 +464,16 @@ All texts of this act as one file: [ehds.zip](downloads/ehds.zip)
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-10-16_hys-draft | hys-draft | Ares(2026)9764418 | [en](ehds/hys-16712/2026-10-16_hys-draft.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ehds/hys-16712/2026-10-16_hys-draft.en.md) | [source](https://ec.europa.eu/info/law/better-regulation/brpapi/download/090166e535516da1) |
 
+## European Health Data Space – common specifications for the harmonised software components of EHR systems
+
+`ehds/hys-18579` – COMMISSION IMPLEMENTING REGULATION (EU) …/... on common specifications for the harmonised software components of electronic health record systems in respect of the essential requirements set out in Annex II to Regulation (EU) 2025/327 of the European Parliament and of the Council
+
+All texts of this act as one file: [ehds.zip](downloads/ehds.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09_hys-draft | hys-draft | Ares(2026)11533642 | [en](ehds/hys-18579/2026-12-09_hys-draft.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ehds/hys-18579/2026-12-09_hys-draft.en.md) | [source](https://ec.europa.eu/info/law/better-regulation/brpapi/download/090166e5385f9ba1) |
+
 ## European Health Data Space – Data Quality and Utility Label
 
 `ehds/hys-18853` – COMMISSION IMPLEMENTING REGULATION (EU) …/... setting out the visual characteristics and technical specifications of the data quality and utility label pursuant to Regulation (EU) 2025/327 of the European Parliament and of the Council
@@ -506,13 +516,14 @@ All texts of this act as one file: [emc.zip](downloads/emc.zip)
 
 ## EPA
 
-`epa` – European Product Act
+`epa` – Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL establishing rules for product compliance, accreditation, and market surveillance, amending Regulations (EU) No 305/2011, (EU) 2016/425, (EU) 2016/426, (EU) 2019/1009, (EU) 2023/988, (EU) 2023/1230, (EU) 2023/1542, (EU) 2024/1689, (EU) 2024/1781, (EU) 2024/3015, (EU) 2024/3110, (EU) 2025/2509, (EU) 2026/405 and (EU) 2026/2108, and repealing Decision No 768/2008/EC, and Regulations (EC) No 765/2008 and (EU) 2019/1020
 
 All texts of this act as one file: [epa.zip](downloads/epa.zip)
 
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-10-21_ep-resolution | ep-resolution | 52025IP0242 | [en](epa/2025-10-21_ep-resolution.en.md) | [de](epa/2025-10-21_ep-resolution.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/epa/2025-10-21_ep-resolution.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52025IP0242) |
+| 2026-12-10_com-proposal-pdf | com-proposal | – | [en](epa/2026-12-10_com-proposal-pdf.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/epa/2026-12-10_com-proposal-pdf.en.md) | [source](https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf) |
 
 ## ESPR
 
@@ -3222,9 +3233,10 @@ All texts of this act as one file: [medical-devices-simplification.zip](download
 | 2025-12-16_com-proposal | com-proposal | 52025PC1023 | [en](medical-devices-simplification/2025-12-16_com-proposal.en.md) | [de](medical-devices-simplification/2025-12-16_com-proposal.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52025PC1023) |
 | 2026-05-28_council-progress-report-st-9114-26 | council-progress-report | ST 9114/26 | [en](medical-devices-simplification/2026-05-28_council-progress-report-st-9114-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-05-28_council-progress-report-st-9114-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-9114-2026-INIT/en/pdf) |
 | 2026-06-30_ep-draft-report-pe787-987 | ep-draft-report | PE787.987 | [en](medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.en.md) | [de](medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.de.md) | [source](https://data.europarl.europa.eu/distribution/reds_iCmRp-Dft/SANT-PR-787987/SANT-PR-787987_de.docx) |
-| 2026-11-27_council-position-st-16416-26 | council-position | ST 16416/26 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/en/pdf) |
-| 2026-11-27_council-position-st-16416-26-add-1 | council-position | ST 16416/26 ADD 1 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/en/pdf) |
-| 2026-11-27_council-position-st-16416-26-add-2 | council-position | ST 16416/26 ADD 2 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-2/en/pdf) |
+| 2026-11-27_council-position-st-16416-26 | council-position | ST 16416/26 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) | [de](medical-devices-simplification/2026-11-27_council-position-st-16416-26.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/de/pdf) |
+| 2026-11-27_council-position-st-16416-26-add-1 | council-position | ST 16416/26 ADD 1 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.en.md) | [de](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/de/pdf) |
+| 2026-11-27_council-position-st-16416-26-add-2 | council-position | ST 16416/26 ADD 2 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.en.md) | [de](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-2/de/pdf) |
+| 2026-12-04_ep-report-a10-0326-2026 | ep-report | A10-0326/2026 | [en](medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0326/A-10-2026-0326_en.docx) |
 
 ## NIS-2
 

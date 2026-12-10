@@ -1,6 +1,6 @@
 # Legislative procedure – Chips Act 2.0 – COM(2026) 504 (proposal)
 
-Procedure 2026/0139(COD), as of 9 Dec 2026.
+Procedure 2026/0139(COD), as of 10 Dec 2026.
 Drawing: [chips-act-2.svg](chips-act-2.svg), [chips-act-2.pdf](chips-act-2.pdf) · Web page: [chips-act-2.html](chips-act-2.html)
 
 ## Status and next steps
@@ -132,8 +132,11 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-02 | [ST 16806/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107563) | council-note | Attendance of a third party at the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 - Approval | not public\* | – | – | – |
 | 2026-12-02 | [WK 18690/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107384) | council-note | Presidency flash note for the meetings of the Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0) on 07 and 08 December 2026 | not public\* | – | – | – |
 | 2026-12-04 | [ST 16862/26](https://data.consilium.europa.eu/doc/document/ST-16862-2026-INIT/en/pdf) | council-note | Attendance of third parties at the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 - Approval | public | – | – | – |
+| 2026-12-07 | PE798.662 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
+| 2026-12-07 | PE798.762 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
+| 2026-12-07 | PE798.763 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-09.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-10.
 
 ## Texts as Markdown
 

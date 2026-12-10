@@ -113,9 +113,9 @@
      "top": false
     },
     {
-     "date": "2026-12-09",
+     "date": "2026-12-08",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/prAA:2026: Under Approval",
+     "text": "10 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/FprAA:2027: Under Approval",
      "url": "acts/cra.html#standardisation",
      "top": false
     },
@@ -148,6 +148,13 @@
      "top": false
     },
     {
+     "date": "2026-12-10",
+     "act": "European Health Data Space Regulation",
+     "text": "2 new meetings or documents of committees and expert groups",
+     "url": "procedures/ehds.html",
+     "top": false
+    },
+    {
      "date": "2026-12-08",
      "act": "Regulation on European standardisation",
      "text": "Committee on Standards: Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
@@ -170,9 +177,9 @@
      "top": true
     },
     {
-     "date": "2026-12-09",
+     "date": "2026-12-08",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/prAA:2026: Under Approval",
+     "text": "10 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/FprAA:2027: Under Approval",
      "url": "acts/cra.html#standardisation",
      "top": true
     },

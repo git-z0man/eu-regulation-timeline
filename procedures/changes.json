@@ -2,6 +2,14 @@
  "items": [
   {
    "date": "2026-12-10",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Agenda published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "agenda",
+   "page": "ehds.html"
+  },
+  {
+   "date": "2026-12-10",
    "title": "Digital Networks Act – COM(2026) 16 (proposal)",
    "actor": "European Parliament",
    "label": "IMCO committee meeting held: agenda item 7 (vote)",
@@ -33,14 +41,6 @@
    "page": "committees.html"
   },
   {
-   "date": "2026-12-09",
-   "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "EN IEC 62443-4-1:2018/prAA:2026 – Security for industrial automation and control systems - Part 4-1: Secure product developm: Under Approval",
-   "doc": "EN IEC 62443-4-1:2018/prAA:2026",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
    "date": "2026-12-08",
    "title": "Standardisation Regulation",
    "actor": "Committee on Standards",
@@ -58,11 +58,11 @@
   },
   {
    "date": "2026-12-08",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 636 – Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 636",
-   "page": "../acts/cra.html#standardisation"
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "12th meeting: Committee on the European Health Data Space (EHDS)",
+   "doc": "agenda",
+   "page": "ehds.html"
   }
  ]
 }
