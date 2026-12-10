@@ -722,6 +722,36 @@ All texts of this act as one file: [guidance-bsi-nis2-iso-27001-onepager.zip](do
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-04-01_final | final | – | – | [de](guidance/bsi/nis2-iso-27001-onepager/2026-04-01_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-iso-27001-onepager/2026-04-01_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/NIS-2/nis-2-iso-27000-onepager.pdf?__blob=publicationFile&v=5) |
 
+## BSI checklist multi-factor authentication and secure communication (NIS-2)
+
+`guidance/bsi/nis2-mfa-checkliste` – Anforderungen an Multi-Faktor-Authentisierung und sichere Kommunikation
+
+All texts of this act as one file: [guidance-bsi-nis2-mfa-checkliste.zip](downloads/guidance-bsi-nis2-mfa-checkliste.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-01-13_final | final | – | – | [de](guidance/bsi/nis2-mfa-checkliste/2026-01-13_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-mfa-checkliste/2026-01-13_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/NIS-2/nis-2-mfa-checkliste.pdf?__blob=publicationFile) |
+
+## BSI one-pager multi-factor authentication (NIS-2)
+
+`guidance/bsi/nis2-mfa-onepager` – NIS-2: Multi-Faktor-Authentisierung
+
+All texts of this act as one file: [guidance-bsi-nis2-mfa-onepager.zip](downloads/guidance-bsi-nis2-mfa-onepager.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-01-21_final | final | – | – | [de](guidance/bsi/nis2-mfa-onepager/2026-01-21_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-mfa-onepager/2026-01-21_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/NIS-2/nis-2-mfa-onepager.pdf?__blob=publicationFile) |
+
+## BSI one-pager personnel security, access control and asset management (NIS-2)
+
+`guidance/bsi/nis2-personalsicherheit-onepager` – Konzepte für die Sicherheit des Personals, die Zugriffskontrolle und für die Verwaltung von IKT-Systemen, -Produkten und -Prozessen
+
+All texts of this act as one file: [guidance-bsi-nis2-personalsicherheit-onepager.zip](downloads/guidance-bsi-nis2-personalsicherheit-onepager.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-02-02_final | final | – | – | [de](guidance/bsi/nis2-personalsicherheit-onepager/2026-02-02_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-personalsicherheit-onepager/2026-02-02_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/NIS-2/nis-2-personalsicherheit-onepager.pdf?__blob=publicationFile) |
+
 ## BSI registration procedure (§ 33(6) BSIG)
 
 `guidance/bsi/nis2-registrierungsverfahren` – Festlegung der Einzelheiten zur Ausgestaltung des Registrierungsverfahrens gemäß § 33 Absatz 6 BSIG, Version 1.0, 26.06.2026
@@ -731,6 +761,16 @@ All texts of this act as one file: [guidance-bsi-nis2-registrierungsverfahren.zi
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-06-26_final | final | – | – | [de](guidance/bsi/nis2-registrierungsverfahren/2026-06-26_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-registrierungsverfahren/2026-06-26_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KRITIS/ausgestaltung_registrierungsverfahren.pdf?__blob=publicationFile&v=4) |
+
+## BSI one-pager security measures and vulnerability management (NIS-2)
+
+`guidance/bsi/nis2-sicherheitsmassnahmen-onepager` – Sicherheitsmaßnahmen und Schwachstellenmanagement
+
+All texts of this act as one file: [guidance-bsi-nis2-sicherheitsmassnahmen-onepager.zip](downloads/guidance-bsi-nis2-sicherheitsmassnahmen-onepager.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-02-20_final | final | – | – | [de](guidance/bsi/nis2-sicherheitsmassnahmen-onepager/2026-02-20_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-sicherheitsmassnahmen-onepager/2026-02-20_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/NIS-2/nis-2-sicherheitsmassnahmen-onepager.pdf?__blob=publicationFile) |
 
 ## CJEU C-188/92 TWD Deggendorf
 

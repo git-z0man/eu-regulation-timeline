@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "date": "2026-12-10",
+   "act": "dna",
+   "title": "Digital Networks Act – COM(2026) 16 (proposal)",
+   "actor": "European Parliament",
+   "label": "IMCO committee meeting held: agenda item 7 (vote)",
+   "doc": "OJ-PE798.620",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/IMCO/OJ/2026/12-10/1355683EN.pdf",
+   "key": "emeeting-IMCO(2026)1210_1-2026-12-10",
+   "page": "dna",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
+   "date": "2026-12-10",
+   "act": "csa2",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
+   "actor": "European Parliament",
+   "label": "BUDG committee meeting held: agenda item 7",
+   "doc": "OJ-PE798.736",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/BUDG/OJ/2026/12-10/1356364EN.pdf",
+   "key": "emeeting-BUDG(2026)1210_1-2026-12-10",
+   "page": "csa2",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
+   "date": "2026-12-10",
+   "act": "cloud-ai-development-act",
+   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
+   "actor": "European Parliament",
+   "label": "JURI committee meeting held: agenda item 12",
+   "doc": "OJ-PE798.493",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/JURI/OJ/2026/12-10/1355104EN.pdf",
+   "key": "emeeting-JURI(2026)1210_1-2026-12-10",
+   "page": "cloud-ai-development-act",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
    "date": "2026-12-09",
    "act": "red",
    "title": "RED",
@@ -129,6 +168,22 @@
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-07",
+   "act": "medical-devices-simplification",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-10-16 (Exchange of views), listed as not public since 2026-10-21",
+   "doc": "ST 13649/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-13649-2026-INIT/en/pdf",
+   "key": "ST 13649/26-released",
+   "page": "medical-devices-simplification",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-10-16",
+   "doc_title": "Exchange of views",
+   "withheld_since": "2026-10-21",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)"
   },
   {
    "date": "2026-12-07",
@@ -315,6 +370,18 @@
    "page": "dna",
    "type": "Legislation",
    "listed": "council-compromise"
+  },
+  {
+   "date": "2026-12-04",
+   "act": "medical-devices-simplification",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "European Parliament",
+   "label": "Report tabled for plenary",
+   "doc": "A10-0326/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0326_EN.pdf",
+   "key": "A10-0326/2026",
+   "page": "medical-devices-simplification",
+   "type": "Legislation"
   },
   {
    "date": "2026-12-04",

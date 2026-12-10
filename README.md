@@ -1,4 +1,4 @@
-<!-- as_of: 2026-12-09 -->
+<!-- as_of: 2026-12-10 -->
 # EU regulation timeline
 
 When do EU rules on cybersecurity, AI and products start to apply, and what do they
@@ -7,7 +7,7 @@ criticality rating per company profile.
 
 **Interactive page:** <https://git-z0man.github.io/eu-regulation-timeline/>
 
-As of **09 December 2026**. Dates are taken from the legal texts (links open EUR-Lex).
+As of **10 December 2026**. Dates are taken from the legal texts (links open EUR-Lex).
 Criticality is computed from the dates and is an orientation for planning, not legal
 advice. This repository is generated automatically; please do not open pull requests
 against the files.
@@ -41,7 +41,7 @@ Editable in draw.io: [`machinery-builder.drawio`](machinery-builder.drawio) · I
 | --- | --- | --- | --- | --- | --- |
 | 🔴 | [CRA – Reg. 2024/2847](http://data.europa.eu/eli/reg/2024/2847/oj) | act | obligations start 11 Dec 2027 | 11 Dec 2027 Full application | Connected machines and their software are products with digital elements; security by design, SBOM, vulnerability handling, 24 h / 72 h reporting. |
 | 🔴 | [Machinery Reg. 2023/1230](http://data.europa.eu/eli/reg/2023/1230/oj) | act | obligations start 20 Jan 2027 | 20 Jan 2027 Applies | Replaces the Machinery Directive; safety of software and AI, protection against corruption, digital instructions. |
-| 🔴 | [PLD – Dir. 2024/2853](http://data.europa.eu/eli/dir/2024/2853/oj) | act | obligations start 09 Dec 2026 | 09 Dec 2026 Transposition | Software is a product; liability for defects including missing security updates, for products placed from 9 Dec 2026. |
+| 🔴 | [PLD – Dir. 2024/2853](http://data.europa.eu/eli/dir/2024/2853/oj) | act | obligations started 09 Dec 2026 | – | Software is a product; liability for defects including missing security updates, for products placed from 9 Dec 2026. |
 | 🟠 | [AI Act – Reg. 2024/1689](http://data.europa.eu/eli/reg/2024/1689/oj) | prepare | obligations start 02 Aug 2028 | 02 Dec 2027 High-risk Annex III | AI safety components in machines are high-risk (Annex I); rules apply from 2 Aug 2028 after the Omnibus. |
 | 🟢 | [GPSR – Reg. 2023/988](http://data.europa.eu/eli/reg/2023/988/oj) | operate | applies | – | Consumer machinery and spare parts; safety, recalls, online sales. |
 | 🟢 | [MSR – Reg. 2019/1020](http://data.europa.eu/eli/reg/2019/1020/oj) | operate | applies | – | Market surveillance of machinery and other CE-marked products. A machine under the Machinery Directive (listed in Art. 4(5) MSR) may be placed on the market only with an economic operator established in the Union who answers to the authorities (Art. 4 MSR), also for online sales. To be merged into the European Product Act. |

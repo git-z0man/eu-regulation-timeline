@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "views": [
   {
    "key": "all",
@@ -7,6 +7,27 @@
    "note": "All acts we follow",
    "ahead": [],
    "recap": [
+    {
+     "date": "2026-12-10",
+     "act": "Cybersecurity Act 2",
+     "text": "European Parliament: BUDG committee meeting held: agenda item 7",
+     "url": "procedures/csa2.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-10",
+     "act": "Digital Networks Act",
+     "text": "European Parliament: IMCO committee meeting held: agenda item 7 (vote)",
+     "url": "procedures/dna.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-10",
+     "act": "Cloud and AI Development Act",
+     "text": "European Parliament: JURI committee meeting held: agenda item 12",
+     "url": "procedures/cloud-ai-development-act.html",
+     "top": true
+    },
     {
      "date": "2026-12-07",
      "act": "Cloud and AI Development Act",
@@ -26,27 +47,34 @@
      "act": "Chips Act 2.0",
      "text": "European Parliament: JURI committee meeting held: agenda item 14",
      "url": "procedures/chips-act-2.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-05",
      "act": "Industrial Accelerator Act",
      "text": "Council: Mandate for negotiations with the European Parliament (not public)",
      "url": "procedures/industrial-accelerator-act.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-05",
      "act": "Industrial Accelerator Act",
      "text": "Council: Mandate for negotiations with the European Parliament (not public)",
      "url": "procedures/industrial-accelerator-act.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-05",
      "act": "Industrial Accelerator Act",
      "text": "Council: Mandate for negotiations with the European Parliament (not public)",
      "url": "procedures/industrial-accelerator-act.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-04",
+     "act": "Simplification of the medical devices rules",
+     "text": "European Parliament: Report tabled for plenary",
+     "url": "procedures/medical-devices-simplification.html",
      "top": false
     },
     {
@@ -61,20 +89,6 @@
      "act": "Simplification of the medical devices rules",
      "text": "European Parliament: Committee adopts report and mandate",
      "url": "procedures/medical-devices-simplification.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-02",
-     "act": "Cybersecurity Act 2",
-     "text": "Council: Presidency compromise text (not public)",
-     "url": "procedures/csa2.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-02",
-     "act": "Digital Omnibus",
-     "text": "Council released 1 document listed as not public, incl. Mandate for negotiations with the European Parliament",
-     "url": "procedures/digital-omnibus.html",
      "top": false
     },
     {
@@ -101,22 +115,8 @@
     {
      "date": "2026-12-09",
      "act": "Cyber Resilience Act",
-     "text": "12 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/prAA:2026: Under Approval",
+     "text": "10 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/prAA:2026: Under Approval",
      "url": "acts/cra.html#standardisation",
-     "top": false
-    },
-    {
-     "date": "2026-12-02",
-     "act": "Cybersecurity Act 2",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/csa2.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-02",
-     "act": "New Standardisation Regulation",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/standardisation-revision.html",
      "top": false
     },
     {
@@ -124,6 +124,13 @@
      "act": "Radio Equipment Directive",
      "text": "7 standardisation projects moved on, e.g. EN 302 574-3: Approval Stage – Deliverable approval procedure …",
      "url": "procedures/index.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-07",
+     "act": "Simplification of the medical devices rules",
+     "text": "Council released 2 documents listed as not public",
+     "url": "procedures/medical-devices-simplification.html",
      "top": false
     },
     {
@@ -141,24 +148,10 @@
      "top": false
     },
     {
-     "date": "2026-12-03",
-     "act": "Simplification of the medical devices rules",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/medical-devices-simplification.html",
-     "top": false
-    },
-    {
      "date": "2026-12-08",
      "act": "Regulation on European standardisation",
      "text": "Committee on Standards: Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
      "url": "procedures/standardisation-regulation.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-02",
-     "act": "Cybersecurity Act 2",
-     "text": "1 Council PDF replaced",
-     "url": "procedures/csa2.html",
      "top": false
     }
    ]
@@ -170,38 +163,17 @@
    "ahead": [],
    "recap": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-10",
      "act": "Cybersecurity Act 2",
-     "text": "Council: Presidency compromise text (not public)",
+     "text": "European Parliament: BUDG committee meeting held: agenda item 7",
      "url": "procedures/csa2.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-02",
-     "act": "Digital Omnibus",
-     "text": "Council released 1 document listed as not public, incl. Mandate for negotiations with the European Parliament",
-     "url": "procedures/digital-omnibus.html",
      "top": true
     },
     {
      "date": "2026-12-09",
      "act": "Cyber Resilience Act",
-     "text": "12 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/prAA:2026: Under Approval",
+     "text": "10 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/prAA:2026: Under Approval",
      "url": "acts/cra.html#standardisation",
-     "top": true
-    },
-    {
-     "date": "2026-12-02",
-     "act": "Cybersecurity Act 2",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/csa2.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-02",
-     "act": "New Standardisation Regulation",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/standardisation-revision.html",
      "top": true
     },
     {
@@ -209,14 +181,7 @@
      "act": "Regulation on European standardisation",
      "text": "Committee on Standards: Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
      "url": "procedures/standardisation-regulation.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-02",
-     "act": "Cybersecurity Act 2",
-     "text": "1 Council PDF replaced",
-     "url": "procedures/csa2.html",
-     "top": false
+     "top": true
     }
    ]
   }

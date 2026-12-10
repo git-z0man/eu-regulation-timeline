@@ -1,6 +1,6 @@
 # Legislative procedure – Cybersecurity Act 2 – COM(2026) 11 (proposal)
 
-Procedure 2026/0011(COD), as of 8 Dec 2026.
+Procedure 2026/0011(COD), as of 9 Dec 2026.
 Drawing: [csa2.svg](csa2.svg), [csa2.pdf](csa2.pdf) · Web page: [csa2.html](csa2.html)
 
 ## Status and next steps
@@ -63,7 +63,7 @@ Drawing: [csa2.svg](csa2.svg), [csa2.pdf](csa2.pdf) · Web page: [csa2.html](csa
 | --- | --- | --- | --- |
 | ITRE – Industry, Research and Energy | Responsible | [Markéta Gregorová](https://www.europarl.europa.eu/meps/en/197549) (Greens/EFA), appointed 26 Feb 2026 | [Tomas Tobé](https://www.europarl.europa.eu/meps/en/197402) (EPP), [Jens Geier](https://www.europarl.europa.eu/meps/en/96833) (S&D), [Aleksandar Nikolic](https://www.europarl.europa.eu/meps/en/256883) (PfE), [Diego Solier](https://www.europarl.europa.eu/meps/en/257021) (ECR), [Bart Groothuis](https://www.europarl.europa.eu/meps/en/197780) (Renew), [Marc Botenga](https://www.europarl.europa.eu/meps/en/187917) (The Left), [Markus Buchheit](https://www.europarl.europa.eu/meps/en/128483) (ESN) |
 | IMCO – Internal Market and Consumer Protection | Opinion | [Maria Guzenina](https://www.europarl.europa.eu/meps/en/256803) (S&D), appointed 25 Mar 2026 | [Dimitris Tsiodras](https://www.europarl.europa.eu/meps/en/256950) (EPP), [Reinis Pozņaks](https://www.europarl.europa.eu/meps/en/256907) (ECR), [Morten Løkkegaard](https://www.europarl.europa.eu/meps/en/96709) (Renew) |
-| BUDG – Budgets | Budgetary assessment | [Hélder Sousa Silva](https://www.europarl.europa.eu/meps/en/257068) (EPP), appointed 28 Jan 2026 | [Bogdan Rzońca](https://www.europarl.europa.eu/meps/en/197545) (ECR), [Nicolae Ștefănuță](https://www.europarl.europa.eu/meps/en/58766) (Greens/EFA), [Alexander Jungbluth](https://www.europarl.europa.eu/meps/en/256941) (ESN) |
+| BUDG – Budgets | Budgetary assessment | [Hélder Sousa Silva](https://www.europarl.europa.eu/meps/en/257068) (EPP), appointed 28 Jan 2026 | [Giuseppe Lupo](https://www.europarl.europa.eu/meps/en/257124) (S&D), [Julien Sanchez](https://www.europarl.europa.eu/meps/en/88552) (PfE), [Bogdan Rzońca](https://www.europarl.europa.eu/meps/en/197545) (ECR), [Nicolae Ștefănuță](https://www.europarl.europa.eu/meps/en/58766) (Greens/EFA), [Alexander Jungbluth](https://www.europarl.europa.eu/meps/en/256941) (ESN) |
 
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
@@ -207,7 +207,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-27 | [WK 18521/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106607) | council-compromise | Presidency compromise text of the proposal for a Regulation on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification … | not public\* | [Request running ↗](https://www.asktheeu.org/request/council_document_wk_185212026_in) (waiting response) | – | – |
 | 2026-12-02 | [ST 16558/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107523) | council-compromise | Presidency compromise text | not public\* | [Request running ↗](https://www.asktheeu.org/request/council_document_st_165582026_in) (waiting response) | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-08.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-09.
+
+2 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 
 ## Texts as Markdown
 
