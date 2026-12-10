@@ -7050,7 +7050,7 @@
         {
           "id": "directives-omnibus",
           "label": "Omnibus for the directives",
-          "text": "Changes to the product directives under the New Legislative Framework that align them with the European Product Act. A regulation can amend only regulations, so the sectoral regulations can be aligned within the European Product Act itself, while the directives need an act of their own. The forecast assumes it is proposed once the European Product Act is adopted. Which directives it will change is open, and Parliament and Council have not yet given their views.",
+          "text": "Changes to the product directives under the New Legislative Framework that align them with the European Product Act. The Commission's proposal COM(2026) 1184 aligns nine product regulations itself and leaves the directives and some other acts to subsequent legislative initiatives, which the Commission plans after the adoption of the European Product Act. The forecast assumes the omnibus is proposed then. Which acts it will change is open, and Parliament and Council have not yet given their views.",
           "after": "council",
           "proposal": "2028-12-20",
           "proposal_q": {

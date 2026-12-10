@@ -2,6 +2,18 @@
  "items": [
   {
    "date": "2026-12-10",
+   "act": "epa",
+   "title": "European Product Act – COM(2026) 1184 (proposal)",
+   "actor": "European Commission",
+   "label": "Commission proposal (Art. 294(2) TFEU)",
+   "doc": "COM(2026) 1184",
+   "url": "https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf",
+   "key": "COM(2026) 1184",
+   "page": "epa",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-10",
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
@@ -590,7 +602,7 @@
    "act": "csa2",
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
    "actor": "Council",
-   "label": "Presidency compromise text (not public)",
+   "label": "Presidency compromise text (not public, leak available)",
    "doc": "ST 16558/26",
    "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/107523",
    "key": "ST 16558/26",

@@ -1,6 +1,6 @@
 # Product laws under the New Legislative Framework: changes in parallel
 
-Data of 2026-12-10. Our own assessment from public sources, CC BY 4.0. 27 of 31 product laws are changed by 9 files that are pending or were adopted since Dec 2024; the European Product Act and an omnibus for the directives are announced on top (the Commission's intention, scope open).
+Data of 2026-12-10. Our own assessment from public sources, CC BY 4.0. 27 of 31 product laws are changed by 9 files that are pending or were adopted since Dec 2024; an omnibus for the directives is announced on top (the Commission's intention, scope open).
 
 | Act | Changed in parallel by | Announced |
 | --- | --- | --- |

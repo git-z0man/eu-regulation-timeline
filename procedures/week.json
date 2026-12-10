@@ -5,13 +5,28 @@
    "key": "all",
    "label": "All acts",
    "note": "All acts we follow",
-   "ahead": [],
+   "ahead": [
+    {
+     "date": "2026-12-10",
+     "act": "European Product Act",
+     "text": "Commission proposal",
+     "url": "procedures/epa.html",
+     "top": true
+    }
+   ],
    "recap": [
     {
      "date": "2026-12-10",
      "act": "Cybersecurity Act 2",
      "text": "European Parliament: BUDG committee meeting held: agenda item 7",
      "url": "procedures/csa2.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-10",
+     "act": "European Product Act",
+     "text": "European Commission: Commission proposal (Art. 294(2) TFEU)",
+     "url": "procedures/epa.html",
      "top": true
     },
     {
@@ -40,7 +55,7 @@
      "act": "Chips Act 2.0",
      "text": "European Parliament: JURI opinion adopted",
      "url": "procedures/chips-act-2.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-07",

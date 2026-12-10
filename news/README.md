@@ -2,13 +2,14 @@
 
 Edition of 2026-12-10: the stories of the last 14 days, most important first. Every story links to its official source. Drafts are not law. New since the edition of 2026-12-09: marked *new*.
 
-- 2026-12-10 *new* · Legislation · European Product Act: [Commission proposal: European Product Act](../index.html#act=epa). European Product Act (COM(2026) 1184).
+- 2026-12-10 *new* · Legislation · European Product Act: [Commission proposal: European Product Act](../acts/epa.html). European Product Act (COM(2026) 1184).
 - 2026-12-07 · Legislation · Chips Act 2.0: [Chips Act 2.0: JURI opinion adopted](../procedures/chips-act-2.html). European Parliament.
 - 2026-12-05 · Legislation · Industrial Accelerator Act: [Industrial Accelerator Act · Council: negotiating mandate](../procedures/industrial-accelerator-act.html). Council negotiating mandate. Draft until Coreper agrees it; trilogues follow.
 - 2026-12-04 *new* · Legislation · Simplification of the medical devices rules: [Simplification of the medical devices rules: Report tabled for plenary](../procedures/medical-devices-simplification.html). European Parliament.
 - 2026-11-26 · Legislation · New Standardisation Regulation: [New Standardisation Regulation: Referral to committee announced in plenary](../procedures/standardisation-revision.html). European Parliament.
 - 2026-12-03 · Legislation · Simplification of the medical devices rules: [Simplification of the medical devices rules: Committee adopts report and mandate](../procedures/medical-devices-simplification.html). European Parliament.
-- 2026-12-02 · Legislation · Cybersecurity Act 2: [Cybersecurity Act 2 · Council Presidency: compromise text](../procedures/csa2.html). Presidency compromise text: the Presidency's proposal, not the Council's position.
+- 2026-12-10 *new* · Legislation · European Product Act: [European Product Act: Commission proposal (Art. 294(2) TFEU)](../procedures/epa.html). European Commission.
+- 2026-12-02 · Legislation · Cybersecurity Act 2: [Cybersecurity Act 2 · Council Presidency: compromise text (not public, leak available)](../procedures/csa2.html). Presidency compromise text: the Presidency's proposal, not the Council's position.
 - 2026-12-07 · Analysis · Digital Omnibus: [Digital Omnibus: EP committee vote close to the end of its window](../forecast/digital-omnibus.html). The forecast expects it around 16 Feb 2027. It keeps its median of publication only if the step comes by 4 Jan 2027; on 7 Dec 2026 that left 28 days. *What it means:* Until 4 Jan 2027 the median of publication in the Official Journal stays within 14 days of 4 Jan 2028, the median of 19 Jan 2026, when the procedure reached its current step; later, it moves later with every week. If the step came on 7 Dec 2026, the median would be 15 Dec 2027.
 - 2026-12-08 · Standards · Cyber Resilience Act: [Cyber Resilience Act: 2 CEN-CENELEC and 7 ETSI standards with a new status this week](../acts/cra.html). 1 in adoption, 1 in drafting of the final text. Standardisation request M/606.
 - 2026-12-08 · Legislation · EU Space Act: [EU Space Act · Council Presidency: revised compromise text](../procedures/space-act.html). Presidency compromise text: the Presidency's proposal, not the Council's position.

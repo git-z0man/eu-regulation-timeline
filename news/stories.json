@@ -27,7 +27,7 @@
    "links": [
     [
      "Act page",
-     "../index.html#act=epa"
+     "../acts/epa.html"
     ],
     [
      "Proposal (official PDF)",
@@ -36,7 +36,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 100,
+   "score": 115,
    "crumbs": {
     "en": [
      "European Product Act",
@@ -263,6 +263,45 @@
    "added": "2026-12-04"
   },
   {
+   "id": "epa/legislation/COM-2026-1184",
+   "kind": "legislation",
+   "desk": "Legislation",
+   "date": "2026-12-10",
+   "act": "epa",
+   "kicker": "European Product Act",
+   "kicker_de": "EPA",
+   "headline": "European Product Act: Commission proposal (Art. 294(2) TFEU)",
+   "deck": "European Commission.",
+   "headline_de": "EPA: neuer Schritt im Verfahren",
+   "deck_de": "Europäische Kommission (im Original): Commission proposal (Art. 294(2) TFEU)",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Procedure",
+     "../procedures/epa.html"
+    ],
+    [
+     "Document",
+     "https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 55,
+   "crumbs": {
+    "en": [
+     "European Product Act",
+     "Legislation"
+    ],
+    "de": [
+     "EPA",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-10"
+  },
+  {
    "id": "csa2/compromise/ST-16558-26",
    "kind": "compromise",
    "desk": "Legislation",
@@ -270,10 +309,10 @@
    "act": "csa2",
    "kicker": "Cybersecurity Act 2",
    "kicker_de": "CSA2",
-   "headline": "Cybersecurity Act 2 · Council Presidency: compromise text",
+   "headline": "Cybersecurity Act 2 · Council Presidency: compromise text (not public, leak available)",
    "deck": "Presidency compromise text: the Presidency's proposal, not the Council's position.",
    "headline_de": "CSA2 · Präsidentschaft: Kompromisstext",
-   "deck_de": "Titel im Original: Presidency compromise text. Vorschlag der Präsidentschaft, nicht die Position des Rates.",
+   "deck_de": "Titel im Original: Presidency compromise text (not public, leak available). Vorschlag der Präsidentschaft, nicht die Position des Rates.",
    "facts": [
     "Draft, not law"
    ],
@@ -2784,7 +2823,15 @@
    "added": "2026-11-27"
   }
  ],
- "ahead": [],
+ "ahead": [
+  {
+   "date": "2026-12-10",
+   "act": "European Product Act",
+   "text": "Commission proposal",
+   "url": "../procedures/epa.html",
+   "top": true
+  }
+ ],
  "groups": {
   "en": {
    "horizontal": "horizontal (Annex I, Part I)",

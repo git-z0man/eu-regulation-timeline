@@ -2,6 +2,14 @@
  "items": [
   {
    "date": "2026-12-10",
+   "title": "European Product Act – COM(2026) 1184 (proposal)",
+   "actor": "European Commission",
+   "label": "Commission proposal (Art. 294(2) TFEU)",
+   "doc": "COM(2026) 1184",
+   "page": "epa.html"
+  },
+  {
+   "date": "2026-12-10",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
    "label": "Agenda published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
@@ -55,14 +63,6 @@
    "label": "Revised Presidency compromise text (not public)",
    "doc": "ST 16985/26",
    "page": "space-act.html"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "12th meeting: Committee on the European Health Data Space (EHDS)",
-   "doc": "agenda",
-   "page": "ehds.html"
   }
  ]
 }

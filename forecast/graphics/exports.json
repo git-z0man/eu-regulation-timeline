@@ -132,7 +132,7 @@
   "forecast-epa": {
     "pdf": "forecast-epa.pdf",
     "png": "forecast-epa.png",
-    "svg_sha256": "95f7630d0bda1ca540012b9e4a5dd23a2d5baace8b01640ad0453698f3d29ea8"
+    "svg_sha256": "0a8f4e4faa867e685e4abcd9a2d4dde561a82c5d622c90ace9c42cd0cff73c4e"
   },
   "forecast-epa-chance": {
     "pdf": "forecast-epa-chance.pdf",
@@ -452,22 +452,22 @@
   "method-rule-of-thumb": {
     "pdf": "method-rule-of-thumb.pdf",
     "png": "method-rule-of-thumb.png",
-    "svg_sha256": "6961b888fd312ca8144911eb4efc01547bf964f9b7175d719de91bb547320ecb"
+    "svg_sha256": "7f41b89d481cafd0eaaa475dc46476f0f8eb2cbc9f72f8a1c24fe987b59dd565"
   },
   "method-rule-of-thumb-de": {
     "pdf": "method-rule-of-thumb-de.pdf",
     "png": "method-rule-of-thumb-de.png",
-    "svg_sha256": "c06e71de61affd0e6d6441870fa54512e8f0ad663edac74ae842fd9ae7a3238e"
+    "svg_sha256": "8fb11161ed279f8f554f09d1d83fb15971282aa434efdb0b9e42dceed6b658f9"
   },
   "method-rule-of-thumb-elections": {
     "pdf": "method-rule-of-thumb-elections.pdf",
     "png": "method-rule-of-thumb-elections.png",
-    "svg_sha256": "412cd7c80f09afcab9c371faf3660c051b12f73288bb4227287132a160b41133"
+    "svg_sha256": "5b86a339b8ab023e9ebd45c057c546f214694b9012f471b80141edd66c6e4d35"
   },
   "method-rule-of-thumb-elections-de": {
     "pdf": "method-rule-of-thumb-elections-de.pdf",
     "png": "method-rule-of-thumb-elections-de.png",
-    "svg_sha256": "fd4f746541602906fda8941dbd3e735e596069b4daa87ccf0e85390e6cc1b2be"
+    "svg_sha256": "048a052ad0d89e9ef72bb3b457f8edb2bbb97c1684f2095127aefce3eea402c4"
   },
   "method-size-trend": {
     "pdf": "method-size-trend.pdf",
@@ -482,6 +482,6 @@
   "nlf-overview": {
     "pdf": "nlf-overview.pdf",
     "png": "nlf-overview.png",
-    "svg_sha256": "71270b367d8e81d2c375e67ce1f3fdc03b8080cce78706ca2afe9b5ca2af8428"
+    "svg_sha256": "24ae6b45e5630d6bbeff0fbc44fd0353317b4a0dfb4173478cdcab8ad9298327"
   }
 }
