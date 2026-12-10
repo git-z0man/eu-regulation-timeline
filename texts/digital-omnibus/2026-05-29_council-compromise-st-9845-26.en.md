@@ -9,7 +9,7 @@ retrieved: '2026-09-25'
 converter: tools/pdf2md.py
 counts:
   recitals: 31
-  articles: 33
+  articles: 38
   annexes: 0
 official_source: https://data.consilium.europa.eu/doc/document/ST-9845-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -340,9 +340,8 @@ Chapter VIIc of this Regulation **establishes a set of minimum rules** **governi
 
 7. the following Article 15a is inserted:
 
-‘Article 15a
-
-Obligation for data holders to make data available on the basis of a public emergency
+<a id="ins-art-15a"></a>
+### Article 15a – Obligation for data holders to make data available on the basis of a public emergency
 
 1. Where a public sector body, the Commission, the European Central Bank or a Union body demonstrates ~~an exceptional~~ **the** need to use certain data to carry out its statutory duties in the public interest when responding to, ~~mitigating,~~ or supporting the recovery from a public emergency, it may request from data holders that are legal persons, other than public sectors bodies, to make available those data, including the metadata necessary to interpret and use those data. Upon such duly reasoned request, data holders shall make the data and metadata available to the requesting public sector body, the Commission, the European Central Bank or Union body. Such requests may also be made where the production of official statistics is required in relation to a public emergency.
 
@@ -410,9 +409,8 @@ Obligation for data holders to make data available on the basis of a public emer
 
 12. Article 20 is replaced by the following:
 
-‘Article 20
-
-Compensation for making data available under Chapter V
+<a id="ins-art-20"></a>
+### Article 20 – Compensation for making data available under Chapter V
 
 1. Data holders shall make available data necessary to respond to a public emergency pursuant to Article 15a(2) free of charge. The public sector body, the Commission, the European Central Bank or the Union body that has received data shall provide public acknowledgement to the data holder if requested by the data holder.
 
@@ -442,9 +440,8 @@ Compensation for making data available under Chapter V
 
 14. The following Article 22a is inserted before Chapter VI:
 
-‘Article 22a
-
-Right to lodge a complaint
+<a id="ins-art-22a"></a>
+### Article 22a – Right to lodge a complaint
 
 Where a dispute arises concerning a request for data under Article 15a, including its refusal, modification, the level of compensation, or the transmission or making available of data, the data holder, the public sector body, the Commission, the European Central Bank or the Union body may lodge a complaint with the competent authority, designated pursuant to Article 37, of the Member State where the data holder is established.;’
 
@@ -1178,9 +1175,8 @@ European Data Innovation Board;’
 
 22. the following Article 41a is inserted:
 
-‘Article 41a
-
-European Data Innovation Board
+<a id="ins-art-41a"></a>
+### Article 41a – European Data Innovation Board
 
 - (1) The European Data Innovation Board is established as a means to advising and assisting the Commission in coordinating the enforcement of this Regulation and to serve as a forum of **strategic** discussion for the development of a European data economy and data policies.
 
@@ -1192,9 +1188,8 @@ European Data Innovation Board
 
 23. Article 42 is replaced by the following:
 
-‘Article 42
-
-Role of the EDIB
+<a id="ins-art-42"></a>
+### Article 42 – Role of the EDIB
 
 - (1) The EDIB shall support the consistent application of this Regulation by:
 

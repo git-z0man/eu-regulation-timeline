@@ -9,7 +9,7 @@ retrieved: '2026-09-25'
 converter: tools/pdf2md.py
 counts:
   recitals: 49
-  articles: 10
+  articles: 16
   annexes: 0
 official_source: https://data.consilium.europa.eu/doc/document/ST-9547-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -336,7 +336,8 @@ The controller shall bear the burden of demonstrating**, in the light of all the
 
 10. The following article is added:
 
-‘Article ~~41a~~ **29a - Application of pseudonymisation and identification of a natural person**
+<a id="ins-art-41a"></a>
+### Article 41a – 29a - Application of pseudonymisation and identification of a natural person
 
 - (1) ~~The Commission may adopt implementing acts to specify means and criteria to~~ ~~determine whether data resulting from~~ **Controllers and processors may apply** pseudonymisation ~~no longer constitutes~~ **to** personal data ~~for certain entities~~ **in order** **to reduce the risks to the data subjects concerned and to help meet their** **obligations under this Regulation**.
 
@@ -382,9 +383,8 @@ The controller shall bear the burden of demonstrating**, in the light of all the
 
 15. After Article ~~88~~ **8**, the following ~~articles are~~ **article is** added:
 
-~~‘Article 88a~~
-
-~~Processing of personal data in the terminal equipment of natural persons~~
+<a id="ins-art-88a"></a>
+### Article 88a – ~~Processing of personal data in the terminal equipment of natural persons~~
 
 - ~~(1) Storing of personal data, or gaining of access to personal data already stored, in the~~ ~~terminal equipment of a natural person is only allowed when that person has given~~ ~~his or her consent, in accordance with this Regulation.~~
 
@@ -482,9 +482,8 @@ Directive (EU) 2022/2555 is amended as follows:
 
 1. The following Article 23a is added:
 
-‘Article 23a
-
-~~Single-entry point for~~ Incident reporting **information point**
+<a id="ins-art-23a"></a>
+### Article 23a – ~~Single-entry point for~~ Incident reporting information point
 
 - (1) ENISA shall develop and maintain ~~a single-entry~~ **an incident reporting** **information** point to support the obligation to report incidents and related events under the Union legal acts where those Union legal acts provide so (‘ ~~single-entry~~ **incident reporting information** point’). ~~Without prejudice to Article 16 of~~ ~~Regulation (EU) 2024/2847 of the European Parliament and of the Council, ENISA~~ ~~may ensure that the single-entry point builds on the single reporting platform~~ ~~established under that Regulation.~~
 
@@ -504,11 +503,11 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **2d. After establishing the incident reporting information point and in cooperation** **with the NIS Cooperation Group, ENISA shall explore the possibility to extend** **the incident reporting information point by providing a report on:**
 
-  - (a) **regulatory mapping of relevant EU legal acts imposing cybersecurity risk** **management measures;**
+- (a) **regulatory mapping of relevant EU legal acts imposing cybersecurity risk** **management measures;**
 
-  - (b) **national measures, including transposition measures, implementing relevant** **Union legal acts imposing cybersecurity risk management obligations;**
+- (b) **national measures, including transposition measures, implementing relevant** **Union legal acts imposing cybersecurity risk management obligations;**
 
-  - (c) **content to support entities in complying with obligations, in particular** **regarding entity registration, and cybersecurity risk-management.**
+- (c) **content to support entities in complying with obligations, in particular** **regarding entity registration, and cybersecurity risk-management.**
 
 - ~~(3) ENISA shall provide and implement the specifications on the technical, operational~~ ~~and organisational measures regarding the establishment, maintenance and secure~~ ~~operation of the single-entry point. ENISA shall develop the specifications in~~ ~~cooperation with the Commission, the CSIRTs network and the competent~~ ~~authorities under the Union legal acts referred to in paragraph (1). The specifications~~ ~~shall ensure that:~~
 
@@ -532,9 +531,8 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **2. The following Article 23b is added:**
 
-**‘Article 23b**
-
-**National entry point for incident reporting**
+<a id="ins-art-23b"></a>
+### Article 23b – National entry point for incident reporting
 
 - (1) **Member States shall establish and maintain a national entry point for the** **reporting of incidents and related events under the Union legal acts where those** **Union legal acts provide so. The national entry point shall enable entities to** **fulfil their notification obligations through a single notification at national level** **which reaches all relevant competent authorities.**
 
@@ -546,9 +544,8 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **3. The following article 23c is added:**
 
-**‘Article 23c**
-
-**Harmonising incident notification framework**
+<a id="ins-art-23c"></a>
+### Article 23c – Harmonising incident notification framework
 
 - (1) **By [6 months after the entry into force of this Regulation] the Commission shall** **submit a report to the European Parliament and to the Council outlining** **common definitions, thresholds, deadlines, formats and procedures applying to** **Article 23 of Directive (EU) 2022/2555, Article 19a (1a), Article 24 (2a) and** **Article 45a (3a) of Regulation (EU) 910/2014, Article 33 (1) of Regulation (EU)** **2016/679, Article 19 (1) and (2) of Regulation (EU) 2022/2554, and Article 15(1)** **of Directive (EU) 2022/2557.**
 
@@ -568,15 +565,14 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **4. The following article 23d is added:**
 
-**‘Article 23d**
+<a id="ins-art-23d"></a>
+### Article 23d – Cross-border incident notification
 
-**Cross-border incident notification**
+- (1) **Member States should aim at facilitating cross-border notifications to multiple** **national reporting structures.**
 
-  - (1) **Member States should aim at facilitating cross-border notifications to multiple** **national reporting structures.**
+- (2) **ENISA shall, in consultation with the CSIRTs network, the Cooperation** **Group and competent authorities under the relevant Union legal acts, harmonise** **its relevant tools with national incident notification templates and facilitate an** **automatisation process to exchange information about cross-border impacts.**
 
-  - (2) **ENISA shall, in consultation with the CSIRTs network, the Cooperation** **Group and competent authorities under the relevant Union legal acts, harmonise** **its relevant tools with national incident notification templates and facilitate an** **automatisation process to exchange information about cross-border impacts.**
-
-  - (3) **Information submitted through relevant tools shall not be automatically** **transmitted to ENISA in full, Member States shall have the possibility to select** **information shared.’**
+- (3) **Information submitted through relevant tools shall not be automatically** **transmitted to ENISA in full, Member States shall have the possibility to select** **information shared.’**
 
 2. Article 23 is amended as follows:
 

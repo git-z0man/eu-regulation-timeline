@@ -9,7 +9,7 @@ retrieved: '2026-10-09'
 converter: tools/pdf2md.py
 counts:
   recitals: 90
-  articles: 53
+  articles: 55
   annexes: 4
 official_source: https://data.consilium.europa.eu/doc/document/ST-12236-2026-REV-1/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -1155,9 +1155,8 @@ ___
 
 - (4) The following Articles 28d**, 28da** and 25a are inserted:
 
-‘Article 28d
-
-Union origin
+<a id="ins-art-28d"></a>
+### Article 28d – Union origin
 
 1. For the purposes of Articles 25a, 26 and 28a and 28c, content of Union origin refers to content originating in the Union.
 
@@ -1271,9 +1270,8 @@ The digital tool referred to in Article 25a (~~3a~~ **1d**) shall assist relevan
 
 - (6) The following Articles 28a to 28e are inserted:
 
-‘Article 28a
-
-Origin requirements for other forms of public intervention
+<a id="ins-art-28a"></a>
+### Article 28a – Origin requirements for other forms of public intervention
 
 1. Without prejudice to Articles 107 and 108 TFEU, support schemes referred to in Annex II shall include the requirements laid down therein. Requirements relating to ~~particular~~ **individual** main specific components shall only apply to the extent that those components are included in the final product.
 

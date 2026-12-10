@@ -9,7 +9,7 @@ retrieved: '2026-09-25'
 converter: tools/pdf2md.py
 counts:
   recitals: 26
-  articles: 4
+  articles: 6
   annexes: 0
 official_source: https://data.consilium.europa.eu/doc/document/ST-6406-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -233,7 +233,8 @@ The controller shall bear the burden of demonstrating that the request is manife
 
 10. ~~The following article is added:~~
 
-~~‘Article 41a~~
+<a id="ins-art-41a"></a>
+### Article 41a
 
 - ~~(1) The Commission may adopt implementing acts to specify means and criteria to~~ ~~determine whether data resulting from pseudonymisation no longer constitutes~~ ~~personal data for certain entities.~~
 
@@ -269,7 +270,8 @@ The controller shall bear the burden of demonstrating that the request is manife
 
 15. After Article 88, the following articles are added:
 
-‘Article 88a Processing of personal data in the terminal equipment of natural persons
+<a id="ins-art-88a"></a>
+### Article 88a – Processing of personal data in the terminal equipment of natural persons
 
 - (1) Storing of personal data, or gaining of access to personal data already stored, in the terminal equipment of a natural person is only allowed when that person has given his or her consent, in accordance with this Regulation.
 

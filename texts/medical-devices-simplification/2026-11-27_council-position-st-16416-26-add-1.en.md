@@ -9,7 +9,7 @@ retrieved: '2026-12-04'
 converter: tools/pdf2md.py
 counts:
   recitals: 61
-  articles: 51
+  articles: 52
   annexes: 0
 official_source: https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -1685,7 +1685,8 @@ Where the expert panel issues a negative opinion, the competent authority shall 
 
   - (95a) the following Article 120a is added:
 
-‘Article 120a **Additional transitional provisions related to the amendments by Regulation (EU)** **[…./….]**
+<a id="ins-art-120a"></a>
+### Article 120a – Additional transitional provisions related to the amendments by Regulation (EU) […./….]
 
 1. By way of derogation from Article 5, and without prejudice to Articles 120(3) to (3e), devices for which a certificate was issued by a notified body in accordance with Article 56 before … [date of application of this Regulation], and devices, for which the conformity assessment procedure pursuant to Article 52 does not require the involvement of a notified body, that were registered in Eudamed in accordance with Article 29(1) before … [date of application of this Regulation] may be placed on the market or put into service, without the need to undertake a new or additional conformity assessment. Annex IX, Sections 2.4. and 4.10., Annex X, Section 5, and Annex XI,
 

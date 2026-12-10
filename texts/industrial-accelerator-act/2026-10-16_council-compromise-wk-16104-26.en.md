@@ -9,7 +9,7 @@ retrieved: '2026-11-20'
 converter: tools/pdf2md.py
 counts:
   recitals: 82
-  articles: 46
+  articles: 48
   annexes: 4
 official_source: https://data.consilium.europa.eu/doc/document/WK-16104-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -1060,9 +1060,8 @@ ___ \* Regulation (EU) 2023/1542 of the European Parliament and of the Council o
 
 - (4) The following Articles 28d, 28da and 25a are inserted:
 
-‘Article 28d
-
-Union origin
+<a id="ins-art-28d"></a>
+### Article 28d – Union origin
 
 1. For the purposes of Articles 25a, 26 and 28a and 28c, content of Union origin refers to content originating in the Union.
 
@@ -1076,9 +1075,9 @@ Partner origin
 
 2. For the purposes of public procurement procedures falling under the scope of this Regulation, countries that are eligible to be considered to provide content of partner origin in relation to a particular product, shall be any third country
 
-  - (a) that is Party to the WTO GPA, provided that the procurement of the product in question constitutes covered procurement within the meaning of the GPA, or;
+- (a) that is Party to the WTO GPA, provided that the procurement of the product in question constitutes covered procurement within the meaning of the GPA, or;
 
-  - (b) with which the Union has concluded an agreement establishing a free trade area or a customs union, provided the procurement of the product in question falls within the scope of the Union’s public procurement commitments in that agreement.
+- (b) with which the Union has concluded an agreement establishing a free trade area or a customs union, provided the procurement of the product in question falls within the scope of the Union’s public procurement commitments in that agreement.
 
 3. For the purposes of other forms of public intervention falling under the scope of this Regulation, countries that are eligible to be considered to provide content of partner origin in relation to a particular product, shall be any third country with which the Union has concluded an agreement establishing a free trade area or a customs union, and subject to the Union having relevant commitments under that agreement.
 
@@ -1088,9 +1087,9 @@ Partner origin
 
 In assessing whether a third country has provided national treatment to Union products or economic operators, consistent with these international agreements, the Commission shall
 
-  - (a) consult Member States, relevant stakeholders and bodies tracking the implementation of EU trade, such as the Market Access Advisory Committee (MAAC);
+- (a) consult Member States, relevant stakeholders and bodies tracking the implementation of EU trade, such as the Market Access Advisory Committee (MAAC);
 
-  - (b) demonstrate that any exclusion is proportionate to the nature, scale, and effects of the third country’s failure to comply with the national treatment obligations of Union products or Union economic operators required under the relevant international agreement.
+- (b) demonstrate that any exclusion is proportionate to the nature, scale, and effects of the third country’s failure to comply with the national treatment obligations of Union products or Union economic operators required under the relevant international agreement.
 
 Such assessments shall be based on substantive, objective and verifiable data.
 
@@ -1165,9 +1164,8 @@ point (b), is replaced by the following: ‘pre-qualification criteria or award 
 
 - (6) The following Articles 28a to 28e are inserted:
 
-‘Article 28a
-
-Origin requirements for other forms of public intervention
+<a id="ins-art-28a"></a>
+### Article 28a – Origin requirements for other forms of public intervention
 
 1. Without prejudice to Articles 107 and 108 TFEU, support schemes referred to in Annex II shall include the requirements laid down therein. Requirements relating to individual main specific components shall only apply to the extent that those components are included in the final product.
 

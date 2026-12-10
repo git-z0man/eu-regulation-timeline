@@ -1976,7 +1976,8 @@ Expert laboratories
 
   - 5. The expert laboratories may charge fees in accordance with predetermined and transparent terms and conditions for scientific and technical assistance provided to the EMA, Member States or notified bodies for carrying out the requested task. For the provision of services within the public interest on request of the Commission or the MDCG, the expert laboratories may be granted a Union financial contribution.
 
-**Article 106b**
+<a id="ins-art-106b"></a>
+### Article 106b
 
 Support by the EMA
 
@@ -2553,7 +2554,8 @@ Classification in the event of a dispute between manufacturer and notified body
 
   - 6. The Commission may, by means of implementing acts, lay down further details of the procedure for the application of this Article and of Article 47b. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 107(3).
 
-**Article 47b**
+<a id="ins-art-47b"></a>
+### Article 47b
 
 Challenges to the classification of CE marked devices
 
@@ -2666,7 +2668,8 @@ Conformity assessment of breakthrough devices and of orphan devices
 
   - 9. The Commission may, by means of implementing acts, lay down further details of the procedure for the conformity assessment of breakthrough devices or orphan devices set out in this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 107(3).
 
-**Article 48b**
+<a id="ins-art-48b"></a>
+### Article 48b
 
 Digitalisation of technical documentation, conformity assessment and reports
 
@@ -2775,7 +2778,8 @@ Derogations from certain requirements in the event of a serious cross-border thr
 
       ****** Regulation (EU) .../... of the European Parliament and of the Council of ... on ... (OJ ..., ELI ).
 
-**Article 54b**
+<a id="ins-art-54b"></a>
+### Article 54b
 
 Regulatory sandboxes at national level
 
@@ -2799,7 +2803,8 @@ Regulatory sandboxes at national level
 
   - 7. The Member State shall inform the Commission and the MDCG about the establishment of a regulatory sandbox and keep them informed about its implementation and outcome.
 
-**Article 54c**
+<a id="ins-art-54c"></a>
+### Article 54c
 
 Union regulatory sandboxes
 

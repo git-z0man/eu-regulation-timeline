@@ -9,7 +9,7 @@ retrieved: '2026-10-01'
 converter: tools/pdf2md.py
 counts:
   recitals: 28
-  articles: 17
+  articles: 22
   annexes: 13
 official_source: https://data.consilium.europa.eu/doc/document/ST-10482-2026-ADD-2-REV-1/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -258,25 +258,24 @@ Directive 2011/65/EU is amended as follows:
 
 - (7) The following Article 16a is inserted:
 
-‘Article 16a
-
-Common Specifications
+<a id="ins-art-16a"></a>
+### Article 16a – Common Specifications
 
 1. The Commission may **adopt** implementing acts **establishing** common specifications **covering requirements that provide a means to comply** with the ▌ requirements set out in Article 4**. Those implementing acts shall only be adopted where** the following **conditions are fulfilled**:
 
-  - (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
+- (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
 
-  - (b) **the Commission has requested, pursuant to** Article **10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements **and:**
+- (b) **the Commission has requested, pursuant to** Article **10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements **and:**
 
-    - (i) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
+  - (i) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
 
-    - (ii) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
+  - (ii) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
 
-      - (1) **are not delivered within the deadline set in the request;**
+    - (1) **are not delivered within the deadline set in the request;**
 
-      - (2) **do not comply with the request; or**
+    - (2) **do not comply with the request; or**
 
-      - (3) **do not satisfy the requirements they aim to cover.**
+    - (3) **do not satisfy the requirements they aim to cover.**
 
 ▌
 
@@ -373,25 +372,24 @@ However, the end-user may, at time of the purchase of the product, or up to **24
 
 - (6) the following Article 14a is inserted:
 
-‘Article 14a
-
-Common Specifications
+<a id="ins-art-14a"></a>
+### Article 14a – Common Specifications
 
 1. The Commission may **adopt** implementing acts **establishing** common specifications **covering requirements that provide a means to comply** with the essential requirements set out in Article **4(1) and Annex I. Those implementing acts shall** **only be adopted where** the following **conditions are fulfilled**:
 
-  - (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
+- (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
 
-  - (b) **the Commission has requested, pursuant to** Article **10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements **and:**
+- (b) **the Commission has requested, pursuant to** Article **10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements **and:**
 
-    - (i) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
+  - (i) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
 
-    - (ii) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
+  - (ii) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
 
-      - (1) **are not delivered within the deadline set in the request;**
+    - (1) **are not delivered within the deadline set in the request;**
 
-      - (2) **do not comply with the request; or**
+    - (2) **do not comply with the request; or**
 
-      - (3) **do not satisfy the requirements they aim to cover.**
+    - (3) **do not satisfy the requirements they aim to cover.**
 
 ▌
 
@@ -427,7 +425,7 @@ Those implementing acts shall be adopted in accordance with the **examination** 
 
 ‘— where the harmonised standards or common specifications relating to points 3.2 and 3.3 of Part A of Annex I are complied with: Module A (internal production control), Module A1 (internal production control plus supervised product testing), Module B (EU type-examination) together with Module C, D, E or F, Module G (conformity based on unit verification) or Module H (conformity based on full quality assurance);
 
-  - — where the harmonised standards or common specifications relating to points 3.2 and 3.3 of Part A of Annex I are not complied with: Module A1 (internal production control plus supervised product testing), Module B (EU type-examination) together with Module C, D, E or F, Module G (conformity based on unit verification) or Module H (conformity based on full quality assurance);’
+- — where the harmonised standards or common specifications relating to points 3.2 and 3.3 of Part A of Annex I are not complied with: Module A1 (internal production control plus supervised product testing), Module B (EU type-examination) together with Module C, D, E or F, Module G (conformity based on unit verification) or Module H (conformity based on full quality assurance);’
 
 - (10) Article 21 is amended as follows:
 
@@ -546,25 +544,24 @@ However, the end-user may, at time of the purchase of the vessel, or up to **24*
 
 - (6) the following Article 12a is inserted:
 
-‘Article 12a
-
-Common Specifications
+<a id="ins-art-12a"></a>
+### Article 12a – Common Specifications
 
 1. The Commission may **adopt** implementing acts **establishing** common specifications **covering requirements that provide a means to comply** with the essential **safety** requirements set out in Annex I**. Those implementing acts shall only be adopted** **where** the following **conditions are fulfilled**:
 
-  - (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
+- (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
 
-  - (b) **the Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements**; and:**
+- (b) **the Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements**; and:**
 
-    - (i) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
+  - (i) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
 
-    - (ii) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
+  - (ii) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
 
-      - (1) **are not delivered within the deadline set in the request;**
+    - (1) **are not delivered within the deadline set in the request;**
 
-      - (2) **do not comply with the request; or**
+    - (2) **do not comply with the request; or**
 
-      - (3) **do not satisfy the requirements they aim to cover.**
+    - (3) **do not satisfy the requirements they aim to cover.**
 
 ▌
 
@@ -691,25 +688,24 @@ However, the end-user may, at time of the purchase of the apparatus, or up to **
 
 - (6) the following Article 13a is inserted:
 
-‘Article 13a
-
-Common Specifications
+<a id="ins-art-13a"></a>
+### Article 13a – Common Specifications
 
 1. The Commission may **adopt** implementing acts **establishing** common specifications **covering requirements that provide a means to comply** with the essential requirements set out in Annex I**. Those implementing acts shall only be adopted** **where** the following **conditions are fulfilled**:
 
-  - (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
+- (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
 
-  - (b) **the Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements**; and:**
+- (b) **the Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements**; and:**
 
-    - (i) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
+  - (i) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
 
-    - (ii) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
+  - (ii) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
 
-      - (1) **are not delivered within the deadline set in the request;**
+    - (1) **are not delivered within the deadline set in the request;**
 
-      - (2) **do not comply with the request; or**
+    - (2) **do not comply with the request; or**
 
-      - (3) **do not satisfy the requirements they aim to cover.**
+    - (3) **do not satisfy the requirements they aim to cover.**
 
 ▌ Those implementing acts shall be adopted in accordance with the **examination** procedure referred to in Article **41(2a)**.
 
@@ -1730,25 +1726,24 @@ However, the end-user may, at time of the purchase of the pressure equipment or 
 
 - (6) the following Article 12a is inserted:
 
-‘Article 12a
-
-Common Specifications
+<a id="art-12a"></a>
+### Article 12a – Common Specifications
 
 1. The Commission may **adopt** implementing acts **establishing** common specifications **covering requirements that provide a means to comply** with the essential **safety** requirements set out in Annex I**. Those implementing acts shall only be adopted** **where** the following **conditions are fulfilled**:
 
-  - (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
+- (a) **there is no harmonised standard covering those** requirements **the reference** of which **is** published in the Official Journal of the European Union **and no such** **reference is expected to be published within a reasonable period**;
 
-  - (b) **the Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements**; and:**
+- (b) **the Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** European **standardisation organisations to draft** **or to revise European** standards **for those** requirements**; and:**
 
-    - (1) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
+  - (1) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
 
-    - (2) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
+  - (2) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed, but** **the European standards requested:**
 
-      - (a) **are not delivered within the deadline set in the request;**
+    - (a) **are not delivered within the deadline set in the request;**
 
-      - (b) **do not comply with the request; or**
+    - (b) **do not comply with the request; or**
 
-      - (c) **do not satisfy the requirements they aim to cover.**
+    - (c) **do not satisfy the requirements they aim to cover.**
 
 ▌
 

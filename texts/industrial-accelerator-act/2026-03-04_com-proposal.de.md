@@ -1285,7 +1285,8 @@ Die Mitgliedstaaten ergreifen gegebenenfalls folgende Maßnahmen, um die Entwick
 
 (3) Wird ein zusätzlicher finanzieller Ausgleich gewährt, so darf dieser 15 % der Kosten des Endprodukts für den Verbraucher, gegebenenfalls einschließlich der Transport- und Installationskosten, nicht übersteigen, mit Ausnahme von Programmen für Bürgerinnen und Bürger, die in Energiearmut im Sinne des Artikels 2 Nummer 1 der Verordnung (EU) 2023/955 des Europäischen Parlaments und des Rates (57) leben und für die die Obergrenze bei 20 % liegt.
 
-**Artikel 28b – Beschränkungen für Hochrisikoanbieter bei anderen Formen der öffentlichen Intervention**
+<a id="ins-art-28b"></a>
+### Artikel 28b – Beschränkungen für Hochrisikoanbieter bei anderen Formen der öffentlichen Intervention
 
   Bei Förderregelungen, die in den Anwendungsbereich der Artikel 28 und 28a fallen und die Steuerungssysteme, Verwaltungskontrollsysteme, Überwachungs- und Datenerfassungssysteme, Fernzugriffssysteme oder Firewalls umfassen, gestalten die Mitgliedstaaten diese Regelungen so, dass Begünstigte nur dann für die Regelung infrage kommen, wenn Lieferanten, die als Hochrisikoanbieter im Sinne der Verordnung xxxx/xxxx [Cybersicherheitsverordnung 2] eingestuft wurden, nicht an den folgenden Prozessen beteiligt sind:
 
@@ -1297,7 +1298,8 @@ Die Mitgliedstaaten ergreifen gegebenenfalls folgende Maßnahmen, um die Entwick
 
   - d) Entwicklung, Instandhaltung, Betrieb oder Aktualisierung ihrer Software.
 
-**Artikel 28c – Anforderungen hinsichtlich des Ursprungs in der Union bei der Förderung des Baus und der Herstellung von Netto-Null-Technologien durch die Mitgliedstaaten**
+<a id="ins-art-28c"></a>
+### Artikel 28c – Anforderungen hinsichtlich des Ursprungs in der Union bei der Förderung des Baus und der Herstellung von Netto-Null-Technologien durch die Mitgliedstaaten
 
 (1) Unbeschadet der Artikel 107 und 108 AEUV und im Einklang mit den internationalen Verpflichtungen der Union stellen die Mitgliedstaaten bei der Förderung des Baus oder der Fertigung der in Anhang II dieser Verordnung genannten Endprodukte mit Netto-Null-Technologien sicher, dass die in dem genannten Anhang festgelegten Anforderungen hinsichtlich des Ursprungs in der Union erfüllt sind. Die Anforderungen in Bezug auf bestimmte wichtigste spezifische Bauteile gelten nur insoweit, als diese Bauteile im Endprodukt enthalten sind.
 
@@ -1319,15 +1321,15 @@ Die Mitgliedstaaten ergreifen gegebenenfalls folgende Maßnahmen, um die Entwick
 
   - d) Entwicklung, Instandhaltung, Betrieb oder Aktualisierung ihrer Software.
 
-**Artikel 28d – Ursprung in der Union**
+<a id="ins-art-28d"></a>
+### Artikel 28d – Ursprung in der Union
 
 (1) Für die Zwecke der Artikel 25a, 26, 28a und 28c bezeichnet der Ausdruck „Inhalte mit Ursprung in der Union“ Inhalte, die aus der Union stammen.
 
 (2) Die Bestimmung des Ursprungs von Produkten und Bauteilen erfolgt im Einklang mit der Verordnung (EU) Nr. 952/2013 des Europäischen Parlaments und des Rates.
 
-**Artikel 28e**
-
-**Gleichwertigkeit von Inhalten hinsichtlich des Ursprungs in der Union bei der Vergabe öffentlicher Aufträge**
+<a id="ins-art-28e"></a>
+### Artikel 28e – Gleichwertigkeit von Inhalten hinsichtlich des Ursprungs in der Union bei der Vergabe öffentlicher Aufträge
 
 (1) In Bezug auf die in Artikel 25a genannten Anforderungen hinsichtlich des Ursprungs in der Union gelten Inhalte mit Ursprung in Drittländern, mit denen die Union ein Abkommen zur Errichtung einer Freihandelszone oder Zollunion geschlossen hat oder die Vertragsparteien des Übereinkommens über das öffentliche Beschaffungswesen sind, sofern einschlägige Verpflichtungen der Union im Rahmen dieses Abkommens bestehen, als Inhalte mit Ursprung in der Union.
 
@@ -1339,9 +1341,8 @@ Die Mitgliedstaaten ergreifen gegebenenfalls folgende Maßnahmen, um die Entwick
 
   - g) eine solche Ausnahme ist aufgrund einer anderen Ausnahme gemäß dem geltenden Abkommen gerechtfertigt.
 
-**Artikel 28f**
-
-**Gleichwertigkeit von Inhalten hinsichtlich des Ursprungs in der Union bei Auktionen**
+<a id="ins-art-28f"></a>
+### Artikel 28f – Gleichwertigkeit von Inhalten hinsichtlich des Ursprungs in der Union bei Auktionen
 
 (1) In Bezug auf die in Artikel 26 genannten Anforderungen hinsichtlich des Ursprungs in der Union gelten Inhalte mit Ursprung in Drittländern, mit denen die Union ein Abkommen zur Errichtung einer Freihandelszone oder Zollunion geschlossen hat, als Inhalte mit Ursprung in der Union.
 
@@ -1353,9 +1354,8 @@ Die Mitgliedstaaten ergreifen gegebenenfalls folgende Maßnahmen, um die Entwick
 
   - j) eine solche Ausnahme ist aufgrund einer anderen Ausnahme gemäß dem geltenden Abkommen gerechtfertigt.
 
-**Artikel 28g**
-
-**Gleichwertigkeit von Inhalten hinsichtlich des Ursprungs in der Union bei anderen Formen der öffentlichen Intervention**
+<a id="ins-art-28g"></a>
+### Artikel 28g – Gleichwertigkeit von Inhalten hinsichtlich des Ursprungs in der Union bei anderen Formen der öffentlichen Intervention
 
 (1) In Bezug auf die in Artikel 28a genannten Anforderungen hinsichtlich des Ursprungs in der Union gelten Inhalte mit Ursprung in Drittländern, mit denen die Union ein Abkommen zur Errichtung einer Freihandelszone oder Zollunion geschlossen hat, als Inhalte mit Ursprung in der Union.
 
@@ -1367,7 +1367,8 @@ Die Mitgliedstaaten ergreifen gegebenenfalls folgende Maßnahmen, um die Entwick
 
   - m) eine solche Ausnahme ist aufgrund einer anderen Ausnahme gemäß dem geltenden Abkommen gerechtfertigt.
 
-**Artikel 28h – Befugnisübertragung**
+<a id="ins-art-28h"></a>
+### Artikel 28h – Befugnisübertragung
 
 (1) Der Kommission wird die Befugnis übertragen, gemäß Artikel 44 delegierte Rechtsakte zur Änderung der in Anhang II festgelegten Anforderungen hinsichtlich des Ursprung in der Union zu erlassen, wobei folgende Aspekte zu berücksichtigen sind:
 

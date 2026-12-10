@@ -1276,7 +1276,8 @@ Member States shall take the following measures, where appropriate, to facilitat
 
 - (6) The following Articles 28a to 28e are inserted:
 
-**Article 28a – Origin requirements for other forms of public intervention**
+<a id="ins-art-28a"></a>
+### Article 28a – Origin requirements for other forms of public intervention
 
 1. Without prejudice to Articles 107 and 108 TFEU, support schemes referred to in Annex II shall include the requirements laid down therein. Requirements relating to specific main specific components shall only apply to the extent that those components are included in the final product.
 
@@ -1284,7 +1285,8 @@ Member States shall take the following measures, where appropriate, to facilitat
 
 3. When additional financial compensation is granted, it shall not exceed 15% of the cost of the final product for the consumer, including transport and installation costs where relevant, with the exception of schemes targeting citizens living in energy poverty, as defined in Article 2, point (1), of Regulation (EU) 2023/955 of the European Parliament and of the Council (57) , for which the limit shall be 20 %.
 
-**Article 28b – Limitations to high-risk suppliers for other forms of public intervention**
+<a id="ins-art-28b"></a>
+### Article 28b – Limitations to high-risk suppliers for other forms of public intervention
 
   For support schemes within the scope of Articles 28 and 28a that include control systems, management control systems, supervisory control and data acquisition systems, remote access systems or firewalls, Member States shall design those schemes in such a way as to ensure that beneficiaries shall be eligible to the scheme only where suppliers identified as high-risk suppliers in accordance with Regulation xxxx/xxxx [CSA2] are not be involved in the following processes:
 
@@ -1296,7 +1298,8 @@ Member States shall take the following measures, where appropriate, to facilitat
 
   - (d) the development, maintenance, operation, or updating of their software.
 
-**Article 28c – Union origin requirements for Member State support to construction and manufacturing of net-zero technologies**
+<a id="ins-art-28c"></a>
+### Article 28c – Union origin requirements for Member State support to construction and manufacturing of net-zero technologies
 
 1. Without prejudice to Articles 107 and 108 TFEU and in accordance with the Union’s international commitments, when supporting the construction or manufacturing of net-zero technology final products referred to in Annex II of this Regulation, Member States shall ensure that the Union origin requirements laid down in that Annex are met. Requirements relating to specific main specific components shall only apply to the extent that those components are included in the final product.
 
@@ -1318,15 +1321,15 @@ Member States shall take the following measures, where appropriate, to facilitat
 
   - (d) the development, maintenance, operation, or updating of their software.
 
-**Article 28d – Union origin**
+<a id="ins-art-28d"></a>
+### Article 28d – Union origin
 
 1. For the purposes of Articles 25a, 26 and 28a and 28c, content of Union origin refers to content originating in the Union.
 
 2. The origin of products and components shall be determined in accordance with Regulation (EU) No 952/2013 of the European Parliament.
 
-**Article 28e**
-
-**Content equivalent to Union origin in public procurement**
+<a id="ins-art-28e"></a>
+### Article 28e – Content equivalent to Union origin in public procurement
 
 1. With respect to the Union origin requirements referred to in Article 25a, content originating in third countries with which the Union has concluded an agreement establishing a free trade area or a customs union, or that are parties to the Agreement on Government Procurement, where relevant obligations of the Union exist under that agreement, shall be deemed to be of Union origin .
 
@@ -1338,9 +1341,8 @@ Member States shall take the following measures, where appropriate, to facilitat
 
   - (g) such exclusion is justified under any other exception under the applicable agreement.
 
-**Article 28f**
-
-**Content equivalent to Union origin in auctions**
+<a id="ins-art-28f"></a>
+### Article 28f – Content equivalent to Union origin in auctions
 
 3. With respect to the Union origin requirements referred to in Article 26, content originating in third countries with which the Union has concluded an agreement establishing a free trade area or a customs union shall be deemed to be of Union origin.
 
@@ -1352,9 +1354,8 @@ Member States shall take the following measures, where appropriate, to facilitat
 
   - (j) such exclusion is justified under any other exception under the applicable agreement.
 
-**Article 28g**
-
-**Content equivalent to Union origin in other forms of public intervention**
+<a id="ins-art-28g"></a>
+### Article 28g – Content equivalent to Union origin in other forms of public intervention
 
 1. With respect the Union origin requirements set out in Article 28a, content originating in third countries with which the Union has concluded an agreement establishing a free trade area or a customs union shall be deemed to be of Union origin.
 
@@ -1366,7 +1367,8 @@ Member States shall take the following measures, where appropriate, to facilitat
 
   - (m) such exclusion is justified under any other exception under the applicable agreement.
 
-**Article 28h – Delegation of power**
+<a id="ins-art-28h"></a>
+### Article 28h – Delegation of power
 
 1. The Commission is empowered to adopt delegated acts in accordance with Article 44 to amend the Union origin requirements laid down in Annex II, taking into account the following criteria:
 

@@ -1976,7 +1976,8 @@ Fachlaboratorien
 
   - (5) Die Fachlaboratorien können für die der EMA, den Mitgliedstaaten oder den Benannten Stellen zur Durchführung der angeforderten Aufgabe geleistete wissenschaftliche und technische Unterstützung unter vorab festgelegten und transparenten Bedingungen Gebühren erheben. Für die Erbringung von Dienstleistungen im öffentlichen Interesse auf Ersuchen der Kommission oder der Koordinierungsgruppe Medizinprodukte kann den Fachlaboratorien ein finanzieller Beitrag der Union gewährt werden.
 
-**Artikel 106b**
+<a id="ins-art-106b"></a>
+### Artikel 106b
 
 Unterstützung durch die EMA
 
@@ -2557,7 +2558,8 @@ Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter St
 
   - (6) Die Kommission kann im Wege von Durchführungsrechtsakten weitere Einzelheiten des Verfahrens für die Anwendung dieses Artikels und des Artikels 47b festlegen. Diese Durchführungsrechtsakte werden gemäß dem in Artikel 107 Absatz 3 genannten Prüfverfahren erlassen.
 
-**Artikel 47b**
+<a id="ins-art-47b"></a>
+### Artikel 47b
 
 Anfechtung der Klassifizierung CE-gekennzeichneter Produkte
 
@@ -2670,7 +2672,8 @@ Konformitätsbewertung von bahnbrechenden Produkten und Produkten für seltene E
 
   - (9) Die Kommission kann im Wege von Durchführungsrechtsakten weitere Einzelheiten des in diesem Artikel festgelegten Verfahrens für die Konformitätsbewertung von bahnbrechenden Produkten oder Produkten für seltene Erkrankungen festlegen. Diese Durchführungsrechtsakte werden im Einklang mit dem Prüfverfahren gemäß Artikel 107 Absatz 3 erlassen.
 
-**Artikel 48b**
+<a id="ins-art-48b"></a>
+### Artikel 48b
 
 Digitalisierung der technischen Dokumentation, der Konformitätsbewertung und der Berichte
 
@@ -2779,7 +2782,8 @@ Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzü
 
       ****** Verordnung (EU) .../... des Europäischen Parlaments und des Rates vom ... über ... (ABl. ..., ELI). ABl.: Bitte in den Text die Nummer der in 2025/0223(COD) enthaltenen Verordnung (Vorschlag für eine Verordnung des Europäischen Parlaments und des Rates über das Katastrophenschutzverfahren der Union und die Unterstützung der Union für die Krisenvorsorge und -reaktion bei gesundheitlichen Notlagen sowie zur Aufhebung des Beschlusses Nr. 1313/2013/EU (Katastrophenschutzverfahren der Union)) einfügen und in der Fußnote die Nummer, das Datum, den Titel und die Fundstelle im Amtsblatt dieser Verordnung einsetzen.
 
-**Artikel 54b**
+<a id="ins-art-54b"></a>
+### Artikel 54b
 
 Reallabore auf nationaler Ebene
 
@@ -2803,7 +2807,8 @@ Reallabore auf nationaler Ebene
 
   - (7) Der Mitgliedstaat unterrichtet die Kommission und die Koordinierungsgruppe Medizinprodukte über die Einrichtung eines Reallabors und hält sie über dessen Durchführung und Ergebnisse auf dem Laufenden.
 
-**Artikel 54c**
+<a id="ins-art-54c"></a>
+### Artikel 54c
 
 Reallabore der Union
 

@@ -9,7 +9,7 @@ retrieved: '2026-11-19'
 converter: tools/pdf2md.py
 counts:
   recitals: 85
-  articles: 52
+  articles: 54
   annexes: 4
 official_source: https://data.consilium.europa.eu/doc/document/ST-14387-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -1118,9 +1118,8 @@ ___
 
 - (4) The following Articles 28d, 28da and 25a are inserted:
 
-‘Article 28d
-
-Union origin
+<a id="ins-art-28d"></a>
+### Article 28d – Union origin
 
 1. For the purposes of Articles 25a, 26 and 28a and 28c, content of Union origin refers to content originating in the Union.
 
@@ -1134,9 +1133,9 @@ Partner origin
 
 **2. For the purposes of public procurement procedures falling under the scope of** **this Regulation, countries that are eligible to be considered to provide content of** **partner origin in relation to a particular product, shall be any third country**
 
-  - (a) ~~a third country~~ that is Party to the **WTO** GPA, provided that the procurement of the product in question ~~falls within the scope of~~ **constitutes** covered procurement ~~under the Union's Appendix I to~~ **within the meaning of** the GPA, ~~taking into account the applicable Annexes~~ **or**;
+- (a) ~~a third country~~ that is Party to the **WTO** GPA, provided that the procurement of the product in question ~~falls within the scope of~~ **constitutes** covered procurement ~~under the Union's Appendix I to~~ **within the meaning of** the GPA, ~~taking into account the applicable Annexes~~ **or**;
 
-  - (b) ~~a third country~~ with which the Union has concluded an agreement establishing a free trade area or a customs union, ~~under the conditions laid down in that~~ ~~agreement,~~ provided ~~relevant obligations of the Union exist under the~~ ~~agreement for~~ **the procurement of** the product in question **falls within the** **scope of the Union’s public procurement commitments in that agreement**.
+- (b) ~~a third country~~ with which the Union has concluded an agreement establishing a free trade area or a customs union, ~~under the conditions laid down in that~~ ~~agreement,~~ provided ~~relevant obligations of the Union exist under the~~ ~~agreement for~~ **the procurement of** the product in question **falls within the** **scope of the Union’s public procurement commitments in that agreement**.
 
 **3. For the purposes of other forms of public intervention falling under the scope of** **this** ~~The origin of products and components shall be determined in accordance with~~ ~~Article 60 of~~ Regulation**, countries that are eligible to be considered to provide** **content of partner origin in relation to a particular product, shall be any third** **country with which the Union has concluded an agreement establishing a free** **trade area or a customs union, and subject to the Union having relevant** **commitments under that agreement** ~~(EU) No 952/2013 of the European~~ ~~Parliament and of the Council~~.
 
@@ -1146,11 +1145,11 @@ Partner origin
 
 **In assessing whether a third country has provided national treatment to Union** **products or economic operators, consistent with these international agreements,** **the Commission shall**
 
-  - (a) ~~addition or removal of a third country is justified where that third country has~~ ~~provided or failed to provide national treatment related to Union products or~~ ~~entities under the agreements referred to in paragraph 1 in relation to any of the~~ ~~net-zero technologies listed in Article 4, point (1)~~ **consult Member States,** **relevant stakeholders and bodies tracking the implementation of EU trade** **, such as the Market Access Advisory Committee (MAAC)**;
+- (a) ~~addition or removal of a third country is justified where that third country has~~ ~~provided or failed to provide national treatment related to Union products or~~ ~~entities under the agreements referred to in paragraph 1 in relation to any of the~~ ~~net-zero technologies listed in Article 4, point (1)~~ **consult Member States,** **relevant stakeholders and bodies tracking the implementation of EU trade** **, such as the Market Access Advisory Committee (MAAC)**;
 
-  - (b) ~~addition or removal of a~~ **demonstrate that any exclusion is proportionate to** **the nature, scale, and effects of the** third country ~~is justified to avoid high-~~ ~~risk dependencies or any other developments that are likely to threaten the~~ ~~security of supply in the~~ **’s failure to comply with the national treatment** **obligations of** Union ~~of the~~ products ~~in question;~~ **or Union economic** **operators required under the relevant international agreement.**
+- (b) ~~addition or removal of a~~ **demonstrate that any exclusion is proportionate to** **the nature, scale, and effects of the** third country ~~is justified to avoid high-~~ ~~risk dependencies or any other developments that are likely to threaten the~~ ~~security of supply in the~~ **’s failure to comply with the national treatment** **obligations of** Union ~~of the~~ products ~~in question;~~ **or Union economic** **operators required under the relevant international agreement.**
 
-  - ~~(c) removal of a third country is justified under any other exception under the~~ ~~applicable agreement~~ **Such assessments shall be based on substantive,** **objective and verifiable data**.
+- ~~(c) removal of a third country is justified under any other exception under the~~ ~~applicable agreement~~ **Such assessments shall be based on substantive,** **objective and verifiable data**.
 
 **6. Countries in scope of paragraphs (2) and (3) may also be included or excluded** **from the lists of countries that provide content of partner origin, as set out in** **paragraph (4), in relation to one or more products, where such inclusion or** **exclusion is necessary to avoid or mitigate high-risk dependencies, risk of** **circumvention of the objectives of this Regulation or other developments which** **are likely to threaten the Union's security of supply of the product in question.**
 
@@ -1227,9 +1226,8 @@ The digital tool referred to in Article 25a (1d) shall assist relevant public au
 
 - (6) The following Articles 28a to 28e are inserted:
 
-‘Article 28a
-
-Origin requirements for other forms of public intervention
+<a id="ins-art-28a"></a>
+### Article 28a – Origin requirements for other forms of public intervention
 
 1. Without prejudice to Articles 107 and 108 TFEU, support schemes referred to in Annex II shall include the requirements laid down therein. Requirements relating to individual main specific components shall only apply to the extent that those components are included in the final product.
 

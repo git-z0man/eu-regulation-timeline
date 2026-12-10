@@ -9,7 +9,7 @@ retrieved: '2026-09-25'
 converter: tools/pdf2md.py
 counts:
   recitals: 18
-  articles: 9
+  articles: 12
   annexes: 13
 official_source: https://data.consilium.europa.eu/doc/document/ST-13018-2025-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -246,27 +246,26 @@ However, the ~~end-user~~ **user** may, at time of the purchase of the ~~product
 
 - (6) the following Article 17a is inserted:
 
-‘Article 17a
-
-Common Specifications
+<a id="ins-art-17a"></a>
+### Article 17a – Common Specifications
 
 1. **In exceptional cases,** the Commission may ~~by means of~~ **adopt** implementing acts ~~adopt~~ **establishing** common specifications that ~~enable compliance~~ **provide a means** **to comply** with the essential requirements set out in Annex II ~~in any of~~ **. Those** **implementing acts shall only be adopted where** the following ~~cases~~ **conditions are** **fulfilled**:
 
-  - (a) **there is no harmonised standard covering those** requirements ~~set out in~~ ~~Annex II are not covered by harmonised standards, or parts thereof, the~~ ~~references~~ **the reference** of which ~~have been~~ **is** published in the Official Journal of the European Union **and no such reference is expected to be published** **within a reasonable period**;
+- (a) **there is no harmonised standard covering those** requirements ~~set out in~~ ~~Annex II are not covered by harmonised standards, or parts thereof, the~~ ~~references~~ **the reference** of which ~~have been~~ **is** published in the Official Journal of the European Union **and no such reference is expected to be published** **within a reasonable period**;
 
-  - (b) ~~requirements set out in Annex II are covered by harmonised standards~~ **the** **Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** ~~or parts thereof, the references of which have~~ ~~been published in the Official Journal of the~~ European ~~Union, but application~~ ~~of those~~ **standardisation organisations to draft or to revise European** standards ~~or parts thereof result in non-compliance of a product with the~~ ~~essential~~ **for those** requirements ~~set out in Annex II; or~~ **; and:**
+- (b) ~~requirements set out in Annex II are covered by harmonised standards~~ **the** **Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** ~~or parts thereof, the references of which have~~ ~~been published in the Official Journal of the~~ European ~~Union, but application~~ ~~of those~~ **standardisation organisations to draft or to revise European** standards ~~or parts thereof result in non-compliance of a product with the~~ ~~essential~~ **for those** requirements ~~set out in Annex II; or~~ **; and:**
 
-    - (1) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
+  - (1) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
 
-    - (2) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed,** **but the European standards requested:**
+  - (2) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed,** **but the European standards requested:**
 
-      - (a) **are not delivered within the deadline set in the request;**
+    - (a) **are not delivered within the deadline set in the request;**
 
-      - (b) **do not comply with the request; or**
+    - (b) **do not comply with the request; or**
 
-      - (c) **do not satisfy the requirements they aim to cover.**
+    - (c) **do not satisfy the requirements they aim to cover.**
 
-  - ~~(c) where the Commission considers that there is a need to address an urgent~~ ~~concern with regard to non-compliant subsystems and safety components.~~
+- ~~(c) where the Commission considers that there is a need to address an urgent~~ ~~concern with regard to non-compliant subsystems and safety components.~~
 
 Those implementing acts shall be adopted in accordance with the ~~advisory~~ **examination** procedure referred to in Article ~~44(2)~~ **44(3)**.
 
@@ -377,27 +376,26 @@ However, the end-user may, at time of the purchase of the PPE, or up to six mont
 
 - (6) the following Article 14a is inserted:
 
-‘Article 14a
-
-Common Specifications
+<a id="ins-art-14a"></a>
+### Article 14a – Common Specifications
 
 1. **In exceptional cases,** the Commission may ~~by means of~~ **adopt** implementing acts ~~adopt~~ **establishing** common specifications **covering requirements that provide a** **means to comply with the** ~~that enable compliance with~~ essential requirements set out in Annex II ~~in any of~~ **. Those implementing acts shall only be adopted where** the following ~~cases~~ **conditions are fulfilled**:
 
-  - (a) **there is no harmonised standard covering those** requirements ~~set out in~~ ~~Annex II are not covered by harmonised standards, or parts thereof, the~~ ~~references~~ **the reference** of which ~~have been~~ **is** published in the Official Journal of the European Union **and no such reference is expected to be published** **within a reasonable period**;
+- (a) **there is no harmonised standard covering those** requirements ~~set out in~~ ~~Annex II are not covered by harmonised standards, or parts thereof, the~~ ~~references~~ **the reference** of which ~~have been~~ **is** published in the Official Journal of the European Union **and no such reference is expected to be published** **within a reasonable period**;
 
-  - (b) ~~requirements set out in Annex II are covered by harmonised standards~~ **the** **Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** ~~or parts thereof, the references of which have~~ ~~been published in the Official Journal of the~~ European ~~Union, but application~~ ~~of those~~ **standardisation organisations to draft or to revise European** standards ~~or parts thereof result in non-compliance of PPE with the~~ **for those** requirements ~~set out in Annex II, or~~ **; and:**
+- (b) ~~requirements set out in Annex II are covered by harmonised standards~~ **the** **Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** ~~or parts thereof, the references of which have~~ ~~been published in the Official Journal of the~~ European ~~Union, but application~~ ~~of those~~ **standardisation organisations to draft or to revise European** standards ~~or parts thereof result in non-compliance of PPE with the~~ **for those** requirements ~~set out in Annex II, or~~ **; and:**
 
-    - (1) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
+  - (1) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
 
-    - (2) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed,** **but the European standards requested:**
+  - (2) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed,** **but the European standards requested:**
 
-      - (a) **are not delivered within the deadline set in the request;**
+    - (a) **are not delivered within the deadline set in the request;**
 
-      - (b) **do not comply with the request; or**
+    - (b) **do not comply with the request; or**
 
-      - (c) **do not satisfy the requirements they aim to cover.**
+    - (c) **do not satisfy the requirements they aim to cover.**
 
-  - ~~(c) where the Commission considers that there is a need to address an urgent~~ ~~concern with regard to non-compliant PPE.~~
+- ~~(c) where the Commission considers that there is a need to address an urgent~~ ~~concern with regard to non-compliant PPE.~~
 
 Those implementing acts shall be adopted in accordance with the ~~advisory~~ **examination** procedure referred to in Article ~~44(2)~~ **44(3)**.
 
@@ -526,27 +524,26 @@ Importers shall indicate on the fitting their name, registered trade name or reg
 
 - (7) the following Article 13a is inserted:
 
-‘Article 13a
-
-Common Specifications
+<a id="ins-art-13a"></a>
+### Article 13a – Common Specifications
 
 1. **In exceptional cases,** the Commission may ~~by means of~~ **adopt** implementing acts ~~adopt~~ **establishing** common specifications that ~~enable compliance with~~ **provide a** **means to comply with the** essential requirements set out in Annex I ~~in any of~~ **.** **Those implementing acts shall only be adopted where** the following ~~cases~~ **conditions are fulfilled**:
 
-  - (a) **there is no harmonised standard covering those** requirements ~~set out in~~ ~~Annex I are not covered by harmonised standards, or parts thereof, the~~ ~~references~~ **the reference** of which ~~have been~~ **is** published in the Official Journal of the European Union **and no such reference is expected to be published** **within a reasonable period**;
+- (a) **there is no harmonised standard covering those** requirements ~~set out in~~ ~~Annex I are not covered by harmonised standards, or parts thereof, the~~ ~~references~~ **the reference** of which ~~have been~~ **is** published in the Official Journal of the European Union **and no such reference is expected to be published** **within a reasonable period**;
 
-  - (b) ~~requirements set out in Annex I are covered by harmonised standards~~ **the** **Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** ~~or parts thereof, the references of which have~~ ~~been published in the Official Journal of the~~ European ~~Union, but application~~ ~~of those~~ **standardisation organisations to draft or to revise European** standards ~~or parts thereof result in non-compliance of appliances and fittings~~ ~~with the~~ **for those** requirements ~~set out in Annex I, or~~ **; and:**
+- (b) ~~requirements set out in Annex I are covered by harmonised standards~~ **the** **Commission has requested, pursuant to Article 10(1) of Regulation (EU)** **No 1025/2012**, **one or more** ~~or parts thereof, the references of which have~~ ~~been published in the Official Journal of the~~ European ~~Union, but application~~ ~~of those~~ **standardisation organisations to draft or to revise European** standards ~~or parts thereof result in non-compliance of appliances and fittings~~ ~~with the~~ **for those** requirements ~~set out in Annex I, or~~ **; and:**
 
-    - (1) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
+  - (1) **the request has not been accepted by any of the European** **standardisation organisations to which the request was addressed; or**
 
-    - (2) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed,** **but the European standards requested:**
+  - (2) **the request has been accepted by at least one of the European** **standardisation organisations to which the request was addressed,** **but the European standards requested:**
 
-      - (a) **are not delivered within the deadline set in the request;**
+    - (a) **are not delivered within the deadline set in the request;**
 
-      - (b) **do not comply with the request; or**
+    - (b) **do not comply with the request; or**
 
-      - (c) **do not satisfy the requirements they aim to cover.**
+    - (c) **do not satisfy the requirements they aim to cover.**
 
-  - ~~(c) where the Commission considers that there is a need to address an urgent~~ ~~concern with regard to non-compliant subsystems and safety components.~~
+- ~~(c) where the Commission considers that there is a need to address an urgent~~ ~~concern with regard to non-compliant subsystems and safety components.~~
 
 Those implementing acts shall be adopted in accordance with the ~~advisory~~ **examination** procedure ~~as provided for~~ **referred to** in Article ~~42(2)~~ **42(3)**.
 

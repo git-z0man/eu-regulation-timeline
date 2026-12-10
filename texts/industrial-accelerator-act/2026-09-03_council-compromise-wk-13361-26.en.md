@@ -9,7 +9,7 @@ retrieved: '2026-10-14'
 converter: tools/pdf2md.py
 counts:
   recitals: 93
-  articles: 57
+  articles: 58
   annexes: 4
 official_source: https://data.consilium.europa.eu/doc/document/WK-13361-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -1396,9 +1396,8 @@ ___
 
 - (4) The following ~~Article 25a is~~ **Articles 28d, 28da and 25a are** inserted:
 
-‘Article 28d
-
-Union origin
+<a id="ins-art-28d"></a>
+### Article 28d – Union origin
 
 1. For the purposes of Articles 25a, 26 and 28a and 28c, content of Union origin refers to content originating in the Union.
 
@@ -1516,9 +1515,8 @@ point (b), is replaced by the following: ‘pre-qualification criteria or award 
 
 - (6) The following Articles 28a to 28e are inserted:
 
-‘Article 28a
-
-Origin requirements for other forms of public intervention
+<a id="ins-art-28a"></a>
+### Article 28a – Origin requirements for other forms of public intervention
 
 1. Without prejudice to Articles 107 and 108 TFEU, support schemes referred to in Annex II shall include the requirements laid down therein. Requirements relating to ~~specific~~ **individual** main specific components shall only apply to the extent that those components are included in the final product.
 
@@ -1598,8 +1596,9 @@ Limitations to high-risk suppliers ~~for other forms of public intervention~~
 
 - (d) the development, maintenance, operation, or updating of their software.
 
-<a id="ins-art-28d"></a>
-### Article 28d – ~~Union origin~~
+**Article 28d**
+
+~~Union origin~~
 
 ~~1. For the purposes of Articles 25a, 26 and 28a and 28c, content of Union origin refers~~ ~~to content originating in the Union.~~
 
