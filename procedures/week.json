@@ -1,19 +1,11 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "views": [
   {
    "key": "all",
    "label": "All acts",
    "note": "All acts we follow",
-   "ahead": [
-    {
-     "date": "2026-12-10",
-     "act": "European Product Act",
-     "text": "Commission proposal",
-     "url": "procedures/epa.html",
-     "top": true
-    }
-   ],
+   "ahead": [],
    "recap": [
     {
      "date": "2026-12-10",
@@ -93,20 +85,6 @@
      "top": false
     },
     {
-     "date": "2026-12-03",
-     "act": "Simplification of the medical devices rules",
-     "text": "European Parliament: SANT committee meeting held: agenda item 8 (vote)",
-     "url": "procedures/medical-devices-simplification.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-03",
-     "act": "Simplification of the medical devices rules",
-     "text": "European Parliament: Committee adopts report and mandate",
-     "url": "procedures/medical-devices-simplification.html",
-     "top": false
-    },
-    {
      "date": "2026-12-08",
      "act": "EU Space Act",
      "text": "Council: Revised Presidency compromise text (not public)",
@@ -135,16 +113,9 @@
      "top": false
     },
     {
-     "date": "2026-12-09",
-     "act": "Radio Equipment Directive",
-     "text": "7 standardisation projects moved on, e.g. EN 302 574-3: Approval Stage – Deliverable approval procedure …",
-     "url": "procedures/index.html",
-     "top": false
-    },
-    {
      "date": "2026-12-07",
      "act": "Simplification of the medical devices rules",
-     "text": "Council released 2 documents listed as not public",
+     "text": "Council released 1 document listed as not public",
      "url": "procedures/medical-devices-simplification.html",
      "top": false
     },
@@ -156,17 +127,17 @@
      "top": false
     },
     {
-     "date": "2026-12-03",
-     "act": "Industrial Accelerator Act",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/industrial-accelerator-act.html",
-     "top": false
-    },
-    {
      "date": "2026-12-10",
      "act": "European Health Data Space Regulation",
      "text": "2 new meetings or documents of committees and expert groups",
      "url": "procedures/ehds.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-09",
+     "act": "Radio Equipment Directive",
+     "text": "3 standardisation projects moved on",
+     "url": "procedures/index.html",
      "top": false
     },
     {

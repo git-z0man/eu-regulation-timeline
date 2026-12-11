@@ -11232,19 +11232,6 @@
    "key": "CELEX 52025IR3963",
    "page": "space-act",
    "type": "Legislation"
-  },
-  {
-   "date": "2025-12-10",
-   "act": "toy-safety-regulation",
-   "title": "TSR",
-   "actor": "CEN/TC 52",
-   "label": "EN 71-5:2025 – Safety of toys - Part 5: Chemical toys (sets) other than experimental sets: Published",
-   "doc": "EN 71-5:2025",
-   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT:78645&cs=1457694FBE6CF83373066DFC54906F579",
-   "key": "eso-00052168-2025-12-10",
-   "page": "toy-safety-regulation",
-   "type": "Standardisation",
-   "hub": null
   }
  ]
 }

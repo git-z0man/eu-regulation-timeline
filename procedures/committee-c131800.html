@@ -52,6 +52,7 @@ footer p { max-width: none; }
 /* the drawing is rendered light only: a white sheet with one hairline frame */
 .figure { background: #fff; border: 1px solid var(--line); padding: 8px; overflow-x: auto; margin: 16px 0; }
 .figure img { display: block; width: 1800px; max-width: none; height: auto; }   /* its natural size: labels readable, the frame scrolls (design review, 11 Oct 2026) */
+.figure.chart img { width: 100%; max-width: 960px; }   /* a chart of tools/lobbycharts.py: its own size (960 px), smaller on a narrow screen; not the drawing's 1800 px (owner, 10 Dec 2026) */
 table.fixed { table-layout: fixed; } table.fixed td { overflow-wrap: anywhere; } table.fixed th { white-space: normal; }
 /* facts of a procedure: a ruled grid, not tiles */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0 32px; margin: 16px 0;

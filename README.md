@@ -1,4 +1,4 @@
-<!-- as_of: 2026-12-10 -->
+<!-- as_of: 2026-12-11 -->
 # EU regulation timeline
 
 When do EU rules on cybersecurity, AI and products start to apply, and what do they
@@ -7,7 +7,7 @@ criticality rating per company profile.
 
 **Interactive page:** <https://git-z0man.github.io/eu-regulation-timeline/>
 
-As of **10 December 2026**. Dates are taken from the legal texts (links open EUR-Lex).
+As of **11 December 2026**. Dates are taken from the legal texts (links open EUR-Lex).
 Criticality is computed from the dates and is an orientation for planning, not legal
 advice. This repository is generated automatically; please do not open pull requests
 against the files.
@@ -50,7 +50,7 @@ Editable in draw.io: [`machinery-builder.drawio`](machinery-builder.drawio) · I
 | 🔵 | [CSA 2019/881 → CSA2](http://data.europa.eu/eli/reg/2019/881/oj) | monitor | certification under the CSA is voluntary; CSA2 may shape CRA conformity assessment | – | EUCC certification; CSA2 proposes ICT supply-chain rules and may shape CRA conformity. |
 | 🔵 | [Digital Omnibus (data, incident reporting)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837) | monitor | proposal or legislative procedure | – | Data Act (machine data, trade secrets); one entry point for incident reports, a CRA notification counts for NIS-2. |
 | 🔵 | [Digitalisation & common specs](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504) | monitor | proposal or legislative procedure | – | Agreed 9 Jun 2026, applies 30 months after entry into force. Digital declaration of conformity and instructions; common specifications; amends the Machinery Regulation. |
-| 🔵 | [EPA (NLF revision)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025IP0242) | monitor | proposal or legislative procedure | 10 Dec 2026 Proposal | New horizontal product framework replacing the NLF acts; CE marking, conformity assessment, digital product information. |
+| 🔵 | [EPA (NLF revision)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025IP0242) | monitor | proposal or legislative procedure | – | New horizontal product framework replacing the NLF acts; CE marking, conformity assessment, digital product information. |
 | 🔵 | [Industrial Accelerator Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100) | monitor | proposal or legislative procedure | – | "Made in Europe" criteria for public support; amends the NZIA: no high-risk suppliers (CSA2) in control and SCADA systems of energy auctions. |
 | 🔵 | [NSR (revision of Reg. 1025/2012)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0780) | monitor | proposal or legislative procedure | – | Proposed 6 Oct 2026 (COM(2026) 780), replaces Reg. 1025/2012 six months after entry into force (Art. 43; entry into force expected in 2028), without transitional rules. Free online access to referenced standards (Art. 5); interim deliverables, designated standards development organisations and common specifications when the ESOs are late (Arts. 2(7), 29, 32). M/606 (CRA) expires before, M/605 phase 2 (machinery, due 2034) runs across the switch; Art. 20 MR and Art. 27 CRA still name only harmonised standards. |
 | 🔵 | [Public Procurement Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0590) | monitor | proposal or legislative procedure | – | Public buyers of machinery; EU preference and cyber criteria in tenders; excludes high-risk suppliers (CSA2); amends the CRA. |
