@@ -1,6 +1,6 @@
 # Product laws under the New Legislative Framework: changes in parallel
 
-Data of 2026-12-10. Our own assessment from public sources, CC BY 4.0. 27 of 31 product laws are changed by 9 files that are pending or were adopted since Dec 2024; an omnibus for the directives is announced on top (the Commission's intention, scope open).
+Data of 2026-12-11. Our own assessment from public sources, CC BY 4.0. 27 of 31 product laws are changed by 9 files that are pending or were adopted since Dec 2024; an omnibus for the directives is announced on top (the Commission's intention, scope open).
 
 | Act | Changed in parallel by | Announced |
 | --- | --- | --- |
@@ -42,4 +42,4 @@ Data of 2026-12-10. Our own assessment from public sources, CC BY 4.0. 27 of 31 
 | Regulation 2026/405 – Detergents and surfactants | European Product Act (amends; proposal) | – |
 | Directive 2000/14 – Noise emission of outdoor equipment | Omnibus IV directive (amends; Parliament voted) | – |
 
-Columns: Omnibus for the directives (assumed Dec 2028, OJ ~Aug 2031); Omnibus IV regulation (Parliament voted, OJ ~Jan 2027); Omnibus IV directive (Parliament voted, OJ ~Feb 2027); MDR/IVDR simplification (EP committee voted, OJ ~Dec 2027); New Standardisation Regulation (referred to committee, OJ ~Sep 2028); Public Procurement Act (referred to committee, OJ ~Nov 2028); European Product Act (proposal, OJ ~Jan 2029); Health Data Space (EHDS) (in force, OJ Mar 2025); Toy Safety Regulation (in force, OJ Dec 2025); Digital Omnibus on AI (in force, OJ Jul 2026).
+Columns: Omnibus for the directives (assumed Dec 2028, OJ ~Aug 2031); Omnibus IV regulation (Parliament voted, OJ ~Feb 2027); Omnibus IV directive (Parliament voted, OJ ~Feb 2027); MDR/IVDR simplification (EP committee voted, OJ ~Jan 2028); New Standardisation Regulation (referred to committee, OJ ~Sep 2028); Public Procurement Act (referred to committee, OJ ~Nov 2028); European Product Act (proposal, OJ ~Jan 2029); Health Data Space (EHDS) (in force, OJ Mar 2025); Toy Safety Regulation (in force, OJ Dec 2025); Digital Omnibus on AI (in force, OJ Jul 2026).

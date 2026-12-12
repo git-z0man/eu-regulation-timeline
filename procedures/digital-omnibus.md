@@ -10,7 +10,7 @@ Drawing: [digital-omnibus.svg](digital-omnibus.svg), [digital-omnibus.pdf](digit
 - **Council:** mandate (ST 14756/26 of 22 Oct 2026)
 - **Latest activity:** 7 Dec 2026 · Council: Simplification a) 2026 Annual Overview Report b) Annual Progress Reports - Presentation … (ST 16371/26)
 - **Next steps:** EP committee report and mandate; then trilogues
-- **Forecast:** Official Journal around Apr 2028 (median; half of the runs Feb 2028 – Jan 2029), [forecast page](../forecast/digital-omnibus.html). Next step: EP committee vote. On track until 4 Jan 2027, 25 days from the data date (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Apr 2028 (median; half of the runs Feb 2028 – Mar 2029), [forecast page](../forecast/digital-omnibus.html). Next step: EP committee vote. On track until 4 Jan 2027, 24 days from the data date (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 
@@ -215,7 +215,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-27 | [ST 16404/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106305) | council-note | Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover note from the Italian Chamber of Deputies | not public\* | – | – | – |
 | 2026-12-07 | [ST 16371/26](https://data.consilium.europa.eu/doc/document/ST-16371-2026-INIT/en/pdf) | council-note | Simplification a) 2026 Annual Overview Report b) Annual Progress Reports - Presentation by the Commission - Exchange of views | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-10.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
 
 6 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

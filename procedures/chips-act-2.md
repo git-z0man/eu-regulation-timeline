@@ -136,7 +136,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-07 | PE798.762 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
 | 2026-12-07 | PE798.763 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-10.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
 
 ## Texts as Markdown
 

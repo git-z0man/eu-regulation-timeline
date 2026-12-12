@@ -1,6 +1,181 @@
 {
  "items": [
   {
+   "date": "2026-12-11",
+   "act": "toy-safety-regulation",
+   "title": "TSR",
+   "actor": "CLC/TC 61",
+   "label": "EN IEC 62115:2020/A1:2026 – Electric toys - Safety: Published",
+   "doc": "EN IEC 62115:2020/A1:2026",
+   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_ORG_ID,FSP_PROJECT,FSP_LANG_ID:1257159,79952,25&cs=1E18A12BC9EFCCA945C6BB1C704CE60F9",
+   "key": "eso-EN IEC 62115:2020/A1:2026-2026-12-11",
+   "page": "toy-safety-regulation",
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-11",
+   "act": "toy-safety-regulation",
+   "title": "TSR",
+   "actor": "CLC/TC 61",
+   "label": "EN IEC 62115:2020/A12:2026 – Electric toys - Safety: Published",
+   "doc": "EN IEC 62115:2020/A12:2026",
+   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_ORG_ID,FSP_PROJECT,FSP_LANG_ID:1257159,80557,25&cs=167B41F480FC707074ABEEDD6D2686CDF",
+   "key": "eso-EN IEC 62115:2020/A12:2026-2026-12-11",
+   "page": "toy-safety-regulation",
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-11",
+   "act": "red",
+   "title": "RED",
+   "actor": "ERM WGDMR",
+   "label": "EN 303 405 – Harmonised Standard for access to radio spectrum HEN for Analogue and Digital PMR446: Drafting Stage – Work Item proposal endorsed by TG",
+   "doc": "EN 303 405",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79558",
+   "key": "eso-REN/ERM-WGDMR-388-2026-12-11",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-11",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 302 448 – Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in t: Approval Stage – Closing of approval procedure",
+   "doc": "EN 302 448",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51023",
+   "key": "eso-REN/SES-00437-2026-12-11",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-11",
+   "act": "space-act",
+   "title": "EU Space Act – COM(2025) 335 (proposal)",
+   "actor": "Council",
+   "label": "EU Space Act: Presidency compromise text (16985/26) - supplementary explanations (not public)",
+   "doc": "WK 19334/26",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/109420",
+   "key": "WK 19334/26",
+   "page": "space-act",
+   "type": "Legislation",
+   "listed": "council-compromise"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "space-act",
+   "title": "EU Space Act – COM(2025) 335 (proposal)",
+   "actor": "Council",
+   "label": "EU Space Act: Presidency compromise text (16985/26) - Explanations (not public)",
+   "doc": "WK 19329/26",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/109418",
+   "key": "WK 19329/26",
+   "page": "space-act",
+   "type": "Legislation",
+   "listed": "council-compromise"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "ehds",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "draft implementing act",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120020/1/consult",
+   "key": "C131500-D120020/1",
+   "page": "ehds",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-11",
+   "act": "dna",
+   "title": "Digital Networks Act – COM(2026) 16 (proposal)",
+   "actor": "Council",
+   "label": "Presidency compromise text - Articles 36-45 (not public)",
+   "doc": "ST 17044/26",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/109496",
+   "key": "ST 17044/26",
+   "page": "dna",
+   "type": "Legislation",
+   "listed": "council-compromise"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "prEN 50770-1-1 – Security for Operational Technologies - Part 1: Security Profile for firewalls and intrusi: Under Approval",
+   "doc": "prEN 50770-1-1",
+   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
+   "key": "eso-prEN 50770-1-1-2026-12-11",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 622 – Cybersecurity requirements for Security information and event management (SIEM) systems: Approval Stage – EC assessment before WNV received",
+   "doc": "EN 304 622",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413",
+   "key": "eso-DEN/CYBER-EUS-0010-2026-12-11",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 618 – Cybersecurity requirements for password managers: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 618",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
+   "key": "eso-DEN/CYBER-EUS-007-2026-12-11",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-10",
+   "act": "standardisation-revision",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-10-19 (Presentation at the Working Party on Technical Harmonisation on 19 October 2026), listed as not public since 2026-10-21",
+   "doc": "WK 16128/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-16128-2026-INIT/en/pdf",
+   "key": "WK 16128/26-released",
+   "page": "standardisation-revision",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-10-19",
+   "doc_title": "Presentation at the Working Party on Technical Harmonisation on 19 October 2026",
+   "withheld_since": "2026-10-21",
+   "title": "New Standardisation Regulation – COM(2026) 780 (proposal)"
+  },
+  {
+   "date": "2026-12-10",
+   "act": "standardisation-revision",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-10-13 (Procedure regarding the Impact Assessment), listed as not public since 2026-10-14",
+   "doc": "WK 15876/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-15876-2026-INIT/en/pdf",
+   "key": "WK 15876/26-released",
+   "page": "standardisation-revision",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-10-13",
+   "doc_title": "Procedure regarding the Impact Assessment",
+   "withheld_since": "2026-10-14",
+   "title": "New Standardisation Regulation – COM(2026) 780 (proposal)"
+  },
+  {
    "date": "2026-12-10",
    "act": "epa",
    "title": "European Product Act – COM(2026) 1184 (proposal)",
@@ -30,6 +205,18 @@
    "act": "dna",
    "title": "Digital Networks Act – COM(2026) 16 (proposal)",
    "actor": "European Parliament",
+   "label": "IMCO opinion adopted",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0013%28COD%29",
+   "key": "IMCO opinion adopted",
+   "page": "dna",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-10",
+   "act": "dna",
+   "title": "Digital Networks Act – COM(2026) 16 (proposal)",
+   "actor": "European Parliament",
    "label": "IMCO committee meeting held: agenda item 7 (vote)",
    "doc": "OJ-PE798.620",
    "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/IMCO/OJ/2026/12-10/1355683EN.pdf",
@@ -43,6 +230,18 @@
    "act": "csa2",
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
    "actor": "European Parliament",
+   "label": "Committee opinion adopted",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0011%28COD%29",
+   "key": "Committee opinion adopted",
+   "page": "csa2",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-10",
+   "act": "csa2",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
+   "actor": "European Parliament",
    "label": "BUDG committee meeting held: agenda item 7",
    "doc": "OJ-PE798.736",
    "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/BUDG/OJ/2026/12-10/1356364EN.pdf",
@@ -50,6 +249,22 @@
    "page": "csa2",
    "type": "Legislation",
    "meeting": true
+  },
+  {
+   "date": "2026-12-10",
+   "act": "cloud-ai-development-act",
+   "actor": "Council",
+   "label": "Released: Council compromise of 2026-11-16 (Presidency compromise text (Part 2)), listed as not public since 2026-11-17",
+   "doc": "ST 15830/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15830-2026-INIT/en/pdf",
+   "key": "ST 15830/26-released",
+   "page": "cloud-ai-development-act",
+   "type": "Released",
+   "kind": "council-compromise",
+   "doc_date": "2026-11-16",
+   "doc_title": "Presidency compromise text (Part 2)",
+   "withheld_since": "2026-11-17",
+   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)"
   },
   {
    "date": "2026-12-10",
@@ -76,6 +291,30 @@
    "page": null,
    "type": "Standardisation",
    "hub": null
+  },
+  {
+   "date": "2026-12-09",
+   "act": "public-procurement-act",
+   "title": "Public Procurement Act – COM(2026) 590 (proposal)",
+   "actor": "Council",
+   "label": "Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination of the …",
+   "doc": "CM 5307/26",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5307-2026-INIT/en/pdf",
+   "key": "CM 5307/26",
+   "page": "public-procurement-act",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-09",
+   "act": "diversification-instrument",
+   "title": "Diversification Instrument (high-risk dependencies) – COM(2026) 1181 (proposal)",
+   "actor": "European Commission",
+   "label": "Commission proposal (Art. 294(2) TFEU)",
+   "doc": "COM(2026) 1181",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1181",
+   "key": "COM(2026) 1181",
+   "page": "diversification-instrument",
+   "type": "Legislation"
   },
   {
    "date": "2026-12-08",
@@ -109,13 +348,17 @@
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
    "label": "12th meeting: Committee on the European Health Data Space (EHDS)",
-   "doc": "agenda",
+   "doc": "agenda, draft implementing act",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1835/consult",
    "key": "C131500-CMTD(2026)1835",
    "links": [
     [
      "agenda",
      "https://ec.europa.eu/transparency/comitology-register/screen/documents/119954/1/consult"
+    ],
+    [
+     "draft implementing act",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120020/1/consult"
     ]
    ],
    "page": "ehds",
@@ -196,19 +439,6 @@
    "doc": "EN 304 619",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
    "key": "eso-DEN/CYBER-EUS-0018-2026-12-08",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-08",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 618 – Cybersecurity requirements for password managers: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 618",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
-   "key": "eso-DEN/CYBER-EUS-007-2026-12-08",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
@@ -341,19 +571,6 @@
    "date": "2026-12-07",
    "act": "cra",
    "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "EN IEC 62443-4-2:2019/prAA:2026 – Security for industrial automation and control systems - Part 4-2: Technical security requ: Under Approval",
-   "doc": "EN IEC 62443-4-2:2019/prAA:2026",
-   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77",
-   "key": "eso-EN IEC 62443-4-2:2019/prAA:2026-2026-12-07",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-07",
-   "act": "cra",
-   "title": "CRA",
    "actor": "CYBER EUSR",
    "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
    "doc": "EN 304 621",
@@ -426,6 +643,19 @@
    "key": "A10-0326/2026",
    "page": "medical-devices-simplification",
    "type": "Legislation"
+  },
+  {
+   "date": "2026-12-04",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "EN IEC 62443-4-2:2019/FprAA:2027 – Security for automation and control systems - Part 4-2: Technical security requirements fo: Under Approval",
+   "doc": "EN IEC 62443-4-2:2019/FprAA:2027",
+   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77",
+   "key": "eso-EN IEC 62443-4-2:2019/FprAA:2027-2026-12-04",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
   },
   {
    "date": "2026-12-04",
@@ -636,19 +866,6 @@
    "hub": "standardisation"
   },
   {
-   "date": "2026-12-02",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 622 – Cybersecurity requirements for Security information and event management (SIEM) systems: Approval Stage – EC assessment before WNV requested",
-   "doc": "EN 304 622",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413",
-   "key": "eso-DEN/CYBER-EUS-0010-2026-12-02",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
    "date": "2026-12-01",
    "act": "red",
    "title": "RED",
@@ -725,19 +942,6 @@
    "page": "chips-act-2",
    "type": "Legislation",
    "meeting": true
-  },
-  {
-   "date": "2026-12-01",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "prEN 50770-1-1 – Security for Operational Technologies - Part 1: Security Profile for firewalls and intrusi: Under Drafting",
-   "doc": "prEN 50770-1-1",
-   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
-   "key": "eso-prEN 50770-1-1-2026-12-01",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
   },
   {
    "date": "2026-11-30",
@@ -2058,13 +2262,12 @@
    "act": "cloud-ai-development-act",
    "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
    "actor": "Council",
-   "label": "Presidency compromise text (Part 2) (not public)",
+   "label": "Presidency compromise text (Part 2)",
    "doc": "ST 15830/26",
-   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/103754",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15830-2026-INIT/en/pdf",
    "key": "ST 15830/26",
    "page": "cloud-ai-development-act",
-   "type": "Legislation",
-   "listed": "council-compromise"
+   "type": "Legislation"
   },
   {
    "date": "2026-11-16",
@@ -3229,19 +3432,6 @@
    "key": "CM 4566/26",
    "page": "chips-act-2",
    "type": "Legislation"
-  },
-  {
-   "date": "2026-10-28",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WGDMR",
-   "label": "EN 303 405 – Harmonised Standard for access to radio spectrum HEN for Analogue and Digital PMR446: Work Item proposal endorsed by TG",
-   "doc": "EN 303 405",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79558",
-   "key": "eso-REN/ERM-WGDMR-388-2026-10-28",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
   },
   {
    "date": "2026-10-28",
@@ -5344,15 +5534,54 @@
   {
    "date": "2026-09-22",
    "act": "csa2",
+   "actor": "Council",
+   "label": "Released: Council compromise of 2026-09-22 (Presidency first compromise text Title IV (Security of ICT Supply Chains)), listed as not public since 2026-09-30",
+   "doc": "WK 14487/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-14487-2026-INIT/en/pdf",
+   "key": "WK 14487/26-released",
+   "page": "csa2",
+   "type": "Released",
+   "kind": "council-compromise",
+   "doc_date": "2026-09-22",
+   "doc_title": "Presidency first compromise text Title IV (Security of ICT Supply Chains)",
+   "withheld_since": "2026-09-30",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
+  },
+  {
+   "date": "2026-09-22",
+   "act": "csa2",
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
    "actor": "Council",
-   "label": "Presidency first compromise text Title IV (Security of ICT Supply Chains) (not public, leak available)",
+   "label": "Presidency first compromise text Title IV (Security of ICT Supply Chains)",
    "doc": "WK 14487/26",
-   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/92913",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-14487-2026-INIT/en/pdf",
    "key": "WK 14487/26",
    "page": "csa2",
-   "type": "Legislation",
-   "listed": "council-compromise"
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-09-22",
+   "act": "csa2",
+   "actor": "Council",
+   "label": "PDF replaced (en): Council note of 2026-09-22 (Explanatory note on Title IV (Security of ICT Supply Chains)); the text differs from the earlier PDF",
+   "doc": "WK 14500/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-14500-2026-INIT/en/pdf",
+   "key": "WK 14500/26-updated-2026-12-11-en",
+   "page": "csa2",
+   "type": "Updated",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
+  },
+  {
+   "date": "2026-09-22",
+   "act": "csa2",
+   "actor": "Council",
+   "label": "PDF replaced (en): Council compromise of 2026-09-21 (Presidency first compromise text on Title IV (Security of ICT Supply Chains)); the text differs from the earlier PDF",
+   "doc": "WK 14487/26 ADD 1",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-14487-2026-ADD-1/en/pdf",
+   "key": "WK 14487/26 ADD 1-updated-2026-12-11-en",
+   "page": "csa2",
+   "type": "Updated",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
   },
   {
    "date": "2026-09-22",
@@ -5453,19 +5682,6 @@
    "key": "PE792.222",
    "page": "csa2",
    "type": "Legislation"
-  },
-  {
-   "date": "2026-09-17",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 302 448 – Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in t: Approval Stage – Deliverable approval procedure initiated",
-   "doc": "EN 302 448",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51023",
-   "key": "eso-REN/SES-00437-2026-09-17",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
   },
   {
    "date": "2026-09-17",
@@ -5587,6 +5803,18 @@
    "key": "CM 3962/26",
    "page": "dna",
    "type": "Legislation"
+  },
+  {
+   "date": "2026-09-14",
+   "act": "csa2",
+   "actor": "Council",
+   "label": "PDF replaced (en): Council note of 2026-09-14 (Title IV: Security of ICT Supply Chains: Guiding questions - Non-Paper by EE, FI, NL, PL …); the text differs from the earlier PDF",
+   "doc": "WK 13973/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-13973-2026-INIT/en/pdf",
+   "key": "WK 13973/26-updated-2026-12-11-en",
+   "page": "csa2",
+   "type": "Updated",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
   },
   {
    "date": "2026-09-14",
@@ -6280,32 +6508,6 @@
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
-  },
-  {
-   "date": "2026-08-05",
-   "act": "toy-safety-regulation",
-   "title": "TSR",
-   "actor": "CLC/TC 61",
-   "label": "EN IEC 62115:2020/A1:2026 – Electric toys - Safety: Approved",
-   "doc": "EN IEC 62115:2020/A1:2026",
-   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79952,25&cs=15DDA9DB9D4F5220EFB1FF155B13ABBF9",
-   "key": "eso-EN IEC 62115:2020/A1:2026-2026-08-05",
-   "page": "toy-safety-regulation",
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-08-05",
-   "act": "toy-safety-regulation",
-   "title": "TSR",
-   "actor": "CLC/TC 61",
-   "label": "EN IEC 62115:2020/A12:2026 – Electric toys - Safety: Approved",
-   "doc": "EN IEC 62115:2020/A12:2026",
-   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:80557,25&cs=1C67CE2A3DC6F5057ABC95FE0C35718B8",
-   "key": "eso-EN IEC 62115:2020/A12:2026-2026-08-05",
-   "page": "toy-safety-regulation",
-   "type": "Standardisation",
-   "hub": null
   },
   {
    "date": "2026-08-03",
@@ -11154,83 +11356,6 @@
    "url": "https://data.consilium.europa.eu/doc/document/CM-5409-2025-INIT/en/pdf",
    "key": "CM 5409/25",
    "page": "digital-omnibus",
-   "type": "Legislation"
-  },
-  {
-   "date": "2025-12-11",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WGUWB",
-   "label": "EN 305 550-6 – Short Range Devices (SRD) to be used in the 40 GHz to 260 GHz frequency range; Harmonised : Citation in the OJ",
-   "doc": "EN 305 550-6",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=68008",
-   "key": "eso-DEN/ERM-TGUWB-627-2025-12-11",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2025-12-11",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WG28",
-   "label": "EN 303 659 – Short Range Devices (SRD) in Data Networks; Radio equipment to be used in the frequency ra: Citation in the OJ",
-   "doc": "EN 303 659",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=57420",
-   "key": "eso-DEN/ERM-TG28-561-2025-12-11",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2025-12-11",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WGUWB",
-   "label": "EN 302 729-1 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised standard for : Citation in the OJ",
-   "doc": "EN 302 729-1",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=55076",
-   "key": "eso-REN/ERM-TGUWB-152-2025-12-11",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2025-12-11",
-   "act": "red",
-   "title": "RED",
-   "actor": "MSG TFES",
-   "label": "EN 302 480 – Mobile Communication On Board Aircraft (MCOBA) systems; Harmonised Standard for access to : Citation in the OJ",
-   "doc": "EN 302 480",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=62020",
-   "key": "eso-REN/MSG-TFES-1138-2025-12-11",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2025-12-11",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WG28",
-   "label": "EN 300 220-2 – Short Range Devices (SRD) operating in the frequency range 25 MHz to 1 000 MHz with power : Citation in the OJ",
-   "doc": "EN 300 220-2",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=58934",
-   "key": "eso-REN/ERM-TG28-566-2025-12-11",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2025-12-11",
-   "act": "space-act",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
-   "actor": "Consultative bodies",
-   "label": "Committee of the Regions opinion",
-   "doc": "CELEX 52025IR3963",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025IR3963",
-   "key": "CELEX 52025IR3963",
-   "page": "space-act",
    "type": "Legislation"
   }
  ]

@@ -1,68 +1,68 @@
 {
  "items": [
   {
-   "date": "2026-12-10",
-   "title": "European Product Act – COM(2026) 1184 (proposal)",
-   "actor": "European Commission",
-   "label": "Commission proposal (Art. 294(2) TFEU)",
-   "doc": "COM(2026) 1184",
-   "page": "epa.html"
+   "date": "2026-12-11",
+   "title": "TSR",
+   "actor": "CLC/TC 61",
+   "label": "EN IEC 62115:2020/A1:2026 – Electric toys - Safety: Published",
+   "doc": "EN IEC 62115:2020/A1:2026",
+   "page": "toy-safety-regulation.html"
   },
   {
-   "date": "2026-12-10",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "Agenda published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
-   "doc": "agenda",
-   "page": "ehds.html"
+   "date": "2026-12-11",
+   "title": "TSR",
+   "actor": "CLC/TC 61",
+   "label": "EN IEC 62115:2020/A12:2026 – Electric toys - Safety: Published",
+   "doc": "EN IEC 62115:2020/A12:2026",
+   "page": "toy-safety-regulation.html"
   },
   {
-   "date": "2026-12-10",
-   "title": "Digital Networks Act – COM(2026) 16 (proposal)",
-   "actor": "European Parliament",
-   "label": "IMCO committee meeting held: agenda item 7 (vote)",
-   "doc": "OJ-PE798.620",
-   "page": "dna.html"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
-   "actor": "European Parliament",
-   "label": "BUDG committee meeting held: agenda item 7",
-   "doc": "OJ-PE798.736",
-   "page": "csa2.html"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Cloud and AI Development Act – COM(2026) 502 (proposal)",
-   "actor": "European Parliament",
-   "label": "JURI committee meeting held: agenda item 12",
-   "doc": "OJ-PE798.493",
-   "page": "cloud-ai-development-act.html"
-  },
-  {
-   "date": "2026-12-09",
+   "date": "2026-12-11",
    "title": "RED",
-   "actor": "ERM WGMEDICAL",
-   "label": "EN 304 660 – Low Power Active Medical Implants (LP-AMI) and associated Peripherals (LP-AMI-P), Low Powe: Drafting Stage – Early draft",
-   "doc": "EN 304 660",
+   "actor": "ERM WGDMR",
+   "label": "EN 303 405 – Harmonised Standard for access to radio spectrum HEN for Analogue and Digital PMR446: Drafting Stage – Work Item proposal endorsed by TG",
+   "doc": "EN 303 405",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-08",
-   "title": "Standardisation Regulation",
-   "actor": "Committee on Standards",
-   "label": "Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
-   "doc": "summary record",
-   "page": "standardisation-regulation.html"
+   "date": "2026-12-11",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 302 448 – Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in t: Approval Stage – Closing of approval procedure",
+   "doc": "EN 302 448",
+   "page": "committees.html"
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-11",
    "title": "EU Space Act – COM(2025) 335 (proposal)",
    "actor": "Council",
-   "label": "Revised Presidency compromise text (not public)",
-   "doc": "ST 16985/26",
+   "label": "EU Space Act: Presidency compromise text (16985/26) - supplementary explanations (not public)",
+   "doc": "WK 19334/26",
    "page": "space-act.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "EU Space Act – COM(2025) 335 (proposal)",
+   "actor": "Council",
+   "label": "EU Space Act: Presidency compromise text (16985/26) - Explanations (not public)",
+   "doc": "WK 19329/26",
+   "page": "space-act.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "draft implementing act",
+   "page": "ehds.html"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "Digital Networks Act – COM(2026) 16 (proposal)",
+   "actor": "Council",
+   "label": "Presidency compromise text - Articles 36-45 (not public)",
+   "doc": "ST 17044/26",
+   "page": "dna.html"
   }
  ]
 }

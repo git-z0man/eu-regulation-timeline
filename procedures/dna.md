@@ -1,16 +1,16 @@
 # Legislative procedure – Digital Networks Act – COM(2026) 16 (proposal)
 
-Procedure 2026/0013(COD), as of 9 Dec 2026.
+Procedure 2026/0013(COD), as of 11 Dec 2026.
 Drawing: [dna.svg](dna.svg), [dna.pdf](dna.pdf) · Web page: [dna.html](dna.html)
 
 ## Status and next steps
 
 - **Stage:** EP committee stage
 - **Parliament:** draft report 20 Oct 2026
-- **Council:** working party, latest document 5 Dec 2026
-- **Latest activity:** 5 Dec 2026 · Council: Presidency compromise text - Articles 13 - 35 and 46 - 52 (ST 16669/26)
-- **Next steps:** 10 Dec 2026: IMCO committee vote scheduled (EP committee agenda); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Jun 2028 (median; half of the runs Dec 2027 – Nov 2028), [forecast page](../forecast/dna.html). Next step: EP committee vote. On track until 26 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Council:** working party, latest document 11 Dec 2026
+- **Latest activity:** 11 Dec 2026 · Council: Presidency compromise text - Articles 36-45 (ST 17044/26)
+- **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
+- **Forecast:** Official Journal around Jun 2028 (median; half of the runs Dec 2027 – Nov 2028), [forecast page](../forecast/dna.html). Next step: EP committee vote. On track until 26 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
 
 ## Events
 
@@ -49,6 +49,7 @@ Drawing: [dna.svg](dna.svg), [dna.pdf](dna.pdf) · Web page: [dna.html](dna.html
 | 2026-11-04 | European Parliament | LIBE opinion adopted | [PE789.917](https://www.europarl.europa.eu/doceo/document/LIBE-AD-789917_EN.pdf) | EP Open Data API, procedure 2026-0013 (COMMITTEE_ADOPTING_OPINION) |
 | 2026-11-13 | Council | Progress report | [ST 15128/26](https://data.consilium.europa.eu/doc/document/ST-15128-2026-INIT/en/pdf) · [en.md](../texts/dna/2026-11-13_council-progress-report-st-15128-26.en.md) | Cellar procedure file 2026/13 (Council register) |
 | 2026-11-24 | Council | Progress report | [ST 15968/26](https://data.consilium.europa.eu/doc/document/ST-15968-2026-INIT/de/pdf) · [en.md](../texts/dna/2026-11-24_council-progress-report-st-15968-26.en.md) [de.md](../texts/dna/2026-11-24_council-progress-report-st-15968-26.de.md) | Cellar procedure file 2026/13 (Council register) |
+| 2026-12-10 | European Parliament | IMCO opinion adopted | [EP procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0013%28COD%29) | EP Open Data API, procedure 2026-0013 (COMMITTEE_ADOPTING_OPINION) |
 
 ## European Parliament committees
 
@@ -183,8 +184,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-26 | [PE798.571](https://www.europarl.europa.eu/doceo/document/ITRE-AM-798571_EN.pdf) | ep-amendments | AMENDMENTS 3086 - 3476 - Draft report Digital networks, amending Regulation (EU) 2015/2120, Directive 2002/58/EC and Decision No 676/2002/EC and repealing … | public | – | – | – |
 | 2026-11-26 | [PE798.605](https://www.europarl.europa.eu/doceo/document/ITRE-AM-798605_EN.pdf) | ep-amendments | AMENDMENTS 3477 - 3656 - Draft report Digital networks, amending Regulation (EU) 2015/2120, Directive 2002/58/EC and Decision No 676/2002/EC and repealing … | public | – | – | – |
 | 2026-12-05 | [ST 16669/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108246) | council-compromise | Presidency compromise text - Articles 13 - 35 and 46 - 52 | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2016669%2F2026%20INIT%20%28Digital%20Networks%20Act%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2016669%2F2026%20INIT%20of%205%20December%202026%3A%20Presidency%20compromise%20text%20-%20Articles%2013%20-%2035%20and%2046%20-%2052%0A%20%20%28interinstitutional%20file%202026%2F0013%28COD%29%2C%20Digital%20Networks%20Act%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-16669-2026-INIT) | – | – |
+| 2026-12-11 | [ST 17044/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109496) | council-compromise | Presidency compromise text - Articles 36-45 | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2017044%2F2026%20INIT%20%28Digital%20Networks%20Act%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2017044%2F2026%20INIT%20of%2011%20December%202026%3A%20Presidency%20compromise%20text%20-%20Articles%2036-45%0A%20%20%28interinstitutional%20file%202026%2F0013%28COD%29%2C%20Digital%20Networks%20Act%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-17044-2026-INIT) | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-10.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
 
 1 document that the official procedure file listed for this procedure earlier is no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

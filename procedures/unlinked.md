@@ -6,12 +6,12 @@ Link removed: the day our daily check of the procedure file first missed the doc
 
 | Link removed | Procedure | Document | Kind | Date | Status | Link was in | Now in | Replaced by | Linked again |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.454](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796454_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | – |
-| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.451](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796451_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | – |
-| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.450](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796450_EN.pdf) | ep-amendments | 2026-10-13 | public | EP procedure file | – | – | – |
-| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.444](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796444_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | – |
-| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.443](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796443_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | – |
-| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.440](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796440_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | – |
+| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.454](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796454_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
+| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.451](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796451_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
+| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.450](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796450_EN.pdf) | ep-amendments | 2026-10-13 | public | EP procedure file | – | – | 2026-12-11 |
+| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.444](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796444_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
+| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.443](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796443_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
+| 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.440](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796440_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
 | 2026-12-10 | [Digital Omnibus](digital-omnibus.md) | ST 16963/26 | agenda | 2026-12-07 | – | Cellar procedure file 2025/360 | – | ST 16963/26 REV 1 | – |
 | 2026-12-10 | [Digital Omnibus](digital-omnibus.md) | [ST 16371/26](https://data.consilium.europa.eu/doc/document/ST-16371-2026-INIT/en/pdf) | council-note | 2026-12-07 | public | Cellar procedure file 2025/360 | 2025/396, 2025/409, 2025/410 | – | – |
 | 2026-12-09 | [Simplification of the medical devices rules](medical-devices-simplification.md) | [CM 5086/26](http://publications.europa.eu/resource/cellar/a1a7d8b7-e4f8-11f1-b745-01aa75ed71a1) | agenda | 2026-11-20 | – | Cellar procedure file 2025/404 | none | – | – |

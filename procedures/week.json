@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "views": [
   {
    "key": "all",
@@ -7,6 +7,13 @@
    "note": "All acts we follow",
    "ahead": [],
    "recap": [
+    {
+     "date": "2026-12-10",
+     "act": "Cybersecurity Act 2",
+     "text": "European Parliament: Committee opinion adopted",
+     "url": "procedures/csa2.html",
+     "top": true
+    },
     {
      "date": "2026-12-10",
      "act": "Cybersecurity Act 2",
@@ -24,6 +31,13 @@
     {
      "date": "2026-12-10",
      "act": "Digital Networks Act",
+     "text": "European Parliament: IMCO opinion adopted",
+     "url": "procedures/dna.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-10",
+     "act": "Digital Networks Act",
      "text": "European Parliament: IMCO committee meeting held: agenda item 7 (vote)",
      "url": "procedures/dna.html",
      "top": true
@@ -33,14 +47,21 @@
      "act": "Cloud and AI Development Act",
      "text": "European Parliament: JURI committee meeting held: agenda item 12",
      "url": "procedures/cloud-ai-development-act.html",
-     "top": true
+     "top": false
+    },
+    {
+     "date": "2026-12-09",
+     "act": "Diversification Instrument (high-risk dependencies)",
+     "text": "European Commission: Commission proposal (Art. 294(2) TFEU)",
+     "url": "procedures/diversification-instrument.html",
+     "top": false
     },
     {
      "date": "2026-12-07",
      "act": "Cloud and AI Development Act",
      "text": "European Parliament: LIBE committee meeting held: agenda item 9",
      "url": "procedures/cloud-ai-development-act.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-07",
@@ -78,10 +99,31 @@
      "top": false
     },
     {
-     "date": "2026-12-04",
-     "act": "Simplification of the medical devices rules",
-     "text": "European Parliament: Report tabled for plenary",
-     "url": "procedures/medical-devices-simplification.html",
+     "date": "2026-12-11",
+     "act": "EU Space Act",
+     "text": "Council: EU Space Act: Presidency compromise text (16985/26) - supplementary explanations (not public)",
+     "url": "procedures/space-act.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-11",
+     "act": "EU Space Act",
+     "text": "Council: EU Space Act: Presidency compromise text (16985/26) - Explanations (not public)",
+     "url": "procedures/space-act.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-11",
+     "act": "Digital Networks Act",
+     "text": "Council: Presidency compromise text - Articles 36-45 (not public)",
+     "url": "procedures/dna.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-10",
+     "act": "Cloud and AI Development Act",
+     "text": "Council released 1 document listed as not public, incl. Presidency compromise text (Part 2)",
+     "url": "procedures/cloud-ai-development-act.html",
      "top": false
     },
     {
@@ -106,10 +148,38 @@
      "top": false
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-11",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/FprAA:2027: Under Approval",
+     "text": "10 standardisation projects moved on, e.g. prEN 50770-1-1: Under Approval",
      "url": "acts/cra.html#standardisation",
+     "top": false
+    },
+    {
+     "date": "2026-12-10",
+     "act": "New Standardisation Regulation",
+     "text": "Council released 2 documents listed as not public",
+     "url": "procedures/standardisation-revision.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-11",
+     "act": "Toy Safety Regulation",
+     "text": "2 standardisation projects moved on, e.g. EN IEC 62115:2020/A1:2026: Published",
+     "url": "procedures/toy-safety-regulation.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-11",
+     "act": "Radio Equipment Directive",
+     "text": "5 standardisation projects moved on, e.g. EN 302 448: Approval Stage – Closing of approval procedure",
+     "url": "procedures/index.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-09",
+     "act": "Public Procurement Act",
+     "text": "Council: Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination …",
+     "url": "procedures/public-procurement-act.html",
      "top": false
     },
     {
@@ -127,17 +197,10 @@
      "top": false
     },
     {
-     "date": "2026-12-10",
+     "date": "2026-12-11",
      "act": "European Health Data Space Regulation",
-     "text": "2 new meetings or documents of committees and expert groups",
+     "text": "3 new meetings or documents of committees and expert groups",
      "url": "procedures/ehds.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-09",
-     "act": "Radio Equipment Directive",
-     "text": "3 standardisation projects moved on",
-     "url": "procedures/index.html",
      "top": false
     },
     {
@@ -158,15 +221,29 @@
     {
      "date": "2026-12-10",
      "act": "Cybersecurity Act 2",
+     "text": "European Parliament: Committee opinion adopted",
+     "url": "procedures/csa2.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-10",
+     "act": "Cybersecurity Act 2",
      "text": "European Parliament: BUDG committee meeting held: agenda item 7",
      "url": "procedures/csa2.html",
      "top": true
     },
     {
-     "date": "2026-12-08",
+     "date": "2026-12-11",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. EN IEC 62443-4-1:2018/FprAA:2027: Under Approval",
+     "text": "10 standardisation projects moved on, e.g. prEN 50770-1-1: Under Approval",
      "url": "acts/cra.html#standardisation",
+     "top": true
+    },
+    {
+     "date": "2026-12-10",
+     "act": "New Standardisation Regulation",
+     "text": "Council released 2 documents listed as not public",
+     "url": "procedures/standardisation-revision.html",
      "top": true
     },
     {

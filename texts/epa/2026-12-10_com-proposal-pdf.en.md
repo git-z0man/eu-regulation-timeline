@@ -8,7 +8,7 @@ retrieved: '2026-12-10'
 converter: tools/pdf2md.py
 counts:
   recitals: 103
-  articles: 161
+  articles: 163
   annexes: 14
 official_source: https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf
 reuse: '© European Union, European Commission (Commission website). Reuse: Commission Decision 2011/833/EU, Article 6.'
@@ -6728,9 +6728,8 @@ Regulation (EU) 2026/2108 is amended as follows:
 
 - (1) Article 233 is replaced by the following:
 
-‘Article 233
-
-Further tasks
+<a id="ins-art-233"></a>
+### Article 233 – Further tasks
 
 The EU Customs Authority may be assigned further tasks in the area of free movement, import and export of third country goods, and in the area of free movement of Union goods, if so provided by relevant Union acts. Where such tasks are assigned or entrusted to the EU Customs Authority, appropriate financial and human resources shall be ensured for their implementation.’;
 
@@ -6754,9 +6753,8 @@ The Executive Director shall take part in the meetings of the Executive Board bu
 
 - (5) Article 243 is replaced by the following:
 
-‘Article 243
-
-Deputy Executive Director
+<a id="ins-art-243"></a>
+### Article 243 – Deputy Executive Director
 
 1. The Management Board shall create a post of a Deputy Executive Director to assist the Executive Director in matters related to the field of market surveillance.
 

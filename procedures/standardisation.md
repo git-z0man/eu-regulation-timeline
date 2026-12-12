@@ -1,5 +1,7 @@
 # Standardisation requests
 
+Harmonised standards cited in the Official Journal can be read free of charge on the portals of the national standardisation bodies; drafts only during the public enquiry. A country-by-country list, what it means for the Cyber Resilience Act standards, and what the proposed new Standardisation Regulation would change. [Harmonised standards for free: where to read them, and how to comment on the drafts](../news/articles/harmonised-standards-access.html) (updated 2026-12-11; also in German)
+
 Standardisation requests (Art. 10 of Regulation (EU) No 1025/2012) ask CEN, CENELEC and ETSI to draft harmonised standards in support of the act; standards cited in the Official Journal give a presumption of conformity. Planned requests come from the Commission's annual Union work programmes for European standardisation (Art. 8), which are plans, not decisions. Deadlines as set in the request's annexes (hand-checked).
 
 | Act | Request | Decision | Status | Adopted | Next deadline |

@@ -1,6 +1,6 @@
 # Legislative procedure – Simplification of the medical devices rules – COM(2025) 1023 (proposal)
 
-Procedure 2025/0404(COD), as of 10 Dec 2026.
+Procedure 2025/0404(COD), as of 11 Dec 2026.
 Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg), [medical-devices-simplification.pdf](medical-devices-simplification.pdf) · Web page: [medical-devices-simplification.html](medical-devices-simplification.html)
 
 ## Status and next steps
@@ -8,9 +8,9 @@ Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg
 - **Stage:** Both mandates adopted
 - **Parliament:** mandate 3 Dec 2026
 - **Council:** mandate (ST 16416/26 ADD 2 of 27 Nov 2026)
-- **Latest activity:** 9 Dec 2026 · Council: Outcome of proceedings (ST 16754/26)
-- **Next steps:** 16 Dec 2026: Plenary vote scheduled (EP agenda); Trilogues between EP, Council and Commission
-- **Forecast:** Official Journal around Dec 2027 (median; half of the runs Sep 2027 – Oct 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: Trilogues can start. On track until 11 Mar 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2027.
+- **Latest activity:** 9 Dec 2026 · European Parliament: EP amendments (A10-0326/4-5)
+- **Next steps:** 15 Dec 2026: Debate in plenary scheduled (EP forecast); 16 Dec 2026: Plenary vote scheduled (EP agenda); Trilogues between EP, Council and Commission
+- **Forecast:** Official Journal around Jan 2028 (median; half of the runs Sep 2027 – Sep 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: Trilogues can start. On track until 11 Mar 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2027.
 
 ## Events
 
@@ -190,9 +190,11 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-27 | [ST 16416/26 ADD 2](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-2/de/pdf) | council-position | General approach<br>*Our summary:* Addendum 2 to the note of the General Secretariat of the Council of 27 November 2026: the Presidency's compromise text of the annexes to the proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations, on which the Council is invited to reach a general approach (the recitals and articles are in ADD 1); it is the Council's negotiating text, not law, and can still change. Against the Commission proposal it adds to the general safety and performance requirements for software a duty to ensure an appropriate level of cybersecurity based on the risks, following a cybersecurity-by-design approach, and to comply with vulnerability handling requirements throughout the life cycle, widens the minimum IT security requirements to vulnerability handling, and adds design requirements for devices that are high-risk AI systems (transparency, human oversight, automatic record keeping, representative data, accuracy and robustness), also for certain in-house devices. Software that is a device in itself needs a software bill of materials in the technical documentation, and information on severe incidents and exploited vulnerabilities within the meaning of the Cyber Resilience Act is added to the information the post-market surveillance plan covers; on certificates, the annexes limit the initial certification of class III and implantable class IIb devices, other than well-established technology devices, to five years and let a predetermined change control plan cover changes that would otherwise need prior approval.<br>*Updated 2026-12-08:* Decided open points applied (rule, r1, r2). r1: a new open point says that the MDR and IVDR move to Section B of Annex I AI Act from entry into force (Art. 5(3)(a) of ADD 1), while Section 17.5 of Annex I MDR and Section 16.5 of Annex I IVDR apply only two years after entry into force (Art. 5(3)(ba) of ADD 1), so that devices that are high-risk AI systems could for up to two years be subject neither to Chapter III, Section 2, AI Act nor to Section 17.5; whether the gap is real depends on Art. 113 AI Act as amended by Regulation (EU) 2026/1744, still to be checked. r2: the open point on recital 44 of ADD 1 now says that ADD 2 confirms that the general approach has no operative rule for it, and the point of the note on ADD 1 stays open. Summary unchanged. (source: [ST 16416/26 ADD 2](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-2/de/pdf)) | public | – | – | [en](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.en.md) [de](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.de.md) |
 | 2026-11-27 | [ST 16416/26 ADD 3](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-3/en/pdf) | council-note | Statements | public | – | – | – |
 | 2026-12-04 | [A10-0326/2026](https://www.europarl.europa.eu/doceo/document/A-10-2026-0326_EN.pdf) | ep-report | Report on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards … | public | – | – | [en](../texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.en.md) |
+| 2026-12-09 | [A10-0326/4-5](https://www.europarl.europa.eu/doceo/document/A-10-2026-0326-AM-004-005_EN.pdf) | ep-amendments | – | public | – | – | – |
+| 2026-12-09 | [A10-0326/6-7](https://www.europarl.europa.eu/doceo/document/A-10-2026-0326-AM-006-007_EN.pdf) | ep-amendments | – | public | – | – | – |
 | 2026-12-09 | [ST 16754/26](https://data.consilium.europa.eu/doc/document/ST-16754-2026-INIT/en/pdf) | council-note | Outcome of proceedings | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-10.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
 
 3 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

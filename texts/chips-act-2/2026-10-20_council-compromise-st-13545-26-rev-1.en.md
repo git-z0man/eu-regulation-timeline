@@ -1978,7 +1978,7 @@ As the strategic backbone of the Chips for Europe Initiative 2.0, the platform s
 
 Status
 
-13545/1/26 REV 1 174 As of May 2026, a wide range of actors has been involved, including a Platform Coordination Team (PCT) ^(1), Design Enablement Teams ^(2), cloud providers, Electronic Design Automation (EDA) vendors, and IP providers. The design platform shall be implemented in a sequential manner: a Platform Coordination Team was first selected and put in place to operate the platform, host the central cloud infrastructure and coordinate user support services. The Design Enablement Teams have also been selected to provide tailored, end-to-end support for users throughout the chip development process. A contractor was selected for the central cloud infrastructure, which will host IP, pilot line Process Design Kits, and open-source EDA tools.
+As of May 2026, a wide range of actors has been involved, including a Platform Coordination Team (PCT) ^(1), Design Enablement Teams ^(2), cloud providers, Electronic Design Automation (EDA) vendors, and IP providers. The design platform shall be implemented in a sequential manner: a Platform Coordination Team was first selected and put in place to operate the platform, host the central cloud infrastructure and coordinate user support services. The Design Enablement Teams have also been selected to provide tailored, end-to-end support for users throughout the chip development process. A contractor was selected for the central cloud infrastructure, which will host IP, pilot line Process Design Kits, and open-source EDA tools.
 
 Negotiations are ongoing to select and onboard major EDA tool providers. These negotiations are expected to be concluded by autumn 2026. The first full-scale facilities are expected to become operational by end 2026.
 
@@ -2004,8 +2004,6 @@ As of May 2026, five pilot lines are operational to varying extents, while more 
 
 - - sub-2 nm logic anchors the Union in the advanced nodes that power AI, HPC, data centres and next-generation communications;
 
-13545/1/26 REV 1 176
-
 - - FD-SOI capitalises on a field where the Union already leads, delivering low-power, high-reliability chips for automotive, mobility, industrial automation, and Internet of Things;
 
 - - advanced packaging and heterogeneous integration follow the observation that future performance gains hinge on system-level integration; the Union faces a strategic weakness in packaging but also a major opportunity to lead in chiplets, 3D stacking, and the co-integration of logic, memory, sensing, and connectivity;
@@ -2022,7 +2020,7 @@ Pilot lines shall continue to support experimentation, test, and validation, inc
 
 Current pilot lines shall increasingly focus on industrialisation and deployment of pilot line technologies to support the Union’s semiconductor ecosystem.
 
-13545/1/26 REV 1 177 New or upgraded pilot lines may be supported for emerging challenges, such as energy efficient AI chips; leading edge technologies such as CFET devices and monolithic 3D integrated circuits for higher performance and lower power consumption; ferroelectric, resistive and charge based memories enabling ultra-fast and ultra-low power operations**; and cutting-edge application-** **oriented pilot lines focused on first industrial deployment for critical sectors**. **Consideration** **should also be given to emerging opportunities across the value chain.**
+New or upgraded pilot lines may be supported for emerging challenges, such as energy efficient AI chips; leading edge technologies such as CFET devices and monolithic 3D integrated circuits for higher performance and lower power consumption; ferroelectric, resistive and charge based memories enabling ultra-fast and ultra-low power operations**; and cutting-edge application-** **oriented pilot lines focused on first industrial deployment for critical sectors**. **Consideration** **should also be given to emerging opportunities across the value chain.**
 
 Furthermore, new or upgraded pilot testbeds may be supported where different innovative technologies or products are combined and integrated for the development and validation of new devices in key applications and user industries. An example is a testbed for the miniaturisation, advanced optics, and laser projection technologies related to smart glasses. Pilot testbeds shall help identify risks, validate performance, and ensure feasibility in real-world conditions before full industrial-scale deployment. **Such testbeds should facilitate collaboration between industry,** **research organisations, competence centres and end-users.**
 
@@ -2034,15 +2032,13 @@ The Chips for Europe Initiative 2.0 shall support the development of quantum chi
 
 Status
 
-13545/1/26 REV 1 178 As of May 2026, six quantum chip pilot lines are established, one for each of the leading Union technology platforms: superconducting, spin, photonic, diamond, neutral-atom, and trapped-ion chips. The projects focus on setting up stable pilot-scale fabrication processes, integrating testing and experimentation facilities, developing early industrialisation roadmaps, and laying the groundwork for future scaling.
+As of May 2026, six quantum chip pilot lines are established, one for each of the leading Union technology platforms: superconducting, spin, photonic, diamond, neutral-atom, and trapped-ion chips. The projects focus on setting up stable pilot-scale fabrication processes, integrating testing and experimentation facilities, developing early industrialisation roadmaps, and laying the groundwork for future scaling.
 
 Pilot line Name Coordinator Superconducting SUPREME VTT (FI) Spin SPINS IMEC (BE) Photonic P4Q University of Twente (NL) Diamond DIREQT CNR (IT) Neutral atoms Q-PLANET PASCAL (FR) Trapped ion CHAMP-ION SAL (AT) In addition, activities shall be addressed to support the emergence of a pan-European quantum design community around quantum chip design, simulation, and verification libraries and tools. Finally, enabling technologies shall be supported, including the electronics, cryogenics, packaging and interfacing subsystems that prepare, protect, control, interconnect, and read-out core quantum devices.
 
 Future outlook
 
 Advanced technology and engineering capacities for quantum chips shall continue to be built out and enhanced. This includes design capabilities, design libraries for quantum chips, pilot lines, testing and experimentation facilities, enabling technologies. Support to first industrialisation efforts of the most mature developments shall also be provided. A differentiation in support shall be made for different technology platforms. Maturation of quantum chip technologies shall lead to increased industrialisation. **Open access to relevant infrastructures and facilities should continue to be** **promoted where appropriate and under fair and transparent conditions.**
-
-13545/1/26 REV 1 179
 
 4. A network of semiconductor competence centres and skills development
 
@@ -2058,8 +2054,6 @@ Future outlook
 
 Semiconductor competence centres shall continue to be supported. The possibility to launch new centres or to refocus existing centres depending on market and technology developments shall be analysed. The cooperation between competence centres in the overall network shall be strengthened, where possible. Furthermore, the support by competence centres on skills development shall be enhanced, including by fostering cooperation with higher education and vocational training providers, by collaborating closely with the Pact for Skills and the skills working group of the Industrial Alliance, and by increasing the visibility and attractiveness of the semiconductor sector. **Competence centres should also support technology transfer, industrial** **uptake of research results and integration of national ecosystems into European** **semiconductor value chains.**
 
-13545/1/26 REV 1 180
-
 5. Advanced design, prototyping, and industrial deployment capacities for photonic integrated circuit technologies
 
 Context
@@ -2074,8 +2068,6 @@ Future outlook
 
 Photonic integrated circuits and associated technologies shall continue to be supported. This shall include design tools, design libraries, pilot lines, demonstrators, training services. Specific attention shall be dedicated to the transfer and industrial uptake of technologies developed under this component of the Chips for Europe Initiative 2.0.
 
-13545/1/26 REV 1 181
-
 6. Chips Fund activities for access to capital by start-ups, scale-ups, ~~and~~ SMEs **and small** **mid-caps**
 
 Context
@@ -2089,8 +2081,6 @@ As of May 2026, the Chips Fund is implemented through two thematic investment fa
 Future outlook
 
 Whereas attention for startups shall continue, more focus shall be put on scaleups and later stage funding. Considerable funding from the Scaleup Europe Fund for deep-tech scaleups shall be increasingly deployed, leveraging additional private venture capital. **The ‘Chips Fund’, in** **cooperation with similar instruments from Member States, should complement, though not** **exclusively, the transfer and industrial uptake of technologies developed under Operational** **Objectives 1 to 5.** **Industrialisation of pilot-lines technologies is a clear example to coordinate instruments from** **different institutions to enhance and accelerate its market uptake**
-
-13545/1/26 REV 1 182
 
 7. Grand challenges
 
@@ -2116,17 +2106,15 @@ Grand challenges may address market targets as well, for example, taping out chi
 
 Industrialisation of new technologies shall be an essential part of the grand challenges.
 
-13545/1/26 REV 1 185
-
 ^(1) The Platform Coordination Teams serves as the hosting entity for the Design Platform’s virtual infrastructure and central services, coordinates access to a wide range of tools, assets and services, and assists the Chips JU in procuring the cloud platform.
 
-^(2) Design enablement teams assist users in setting up and customising design environments and flows, and to deploy Electronic Design Automation tools on the cloud. 13545/1/26 REV 1 175
+^(2) Design enablement teams assist users in setting up and customising design environments and flows, and to deploy Electronic Design Automation tools on the cloud.
 
-^(3) See Article 4 of the Cloud and AI Development Act 13545/1/26 REV 1 183
+^(3) See Article 4 of the Cloud and AI Development Act
 
 ^(4) See Article 5 of the Cloud and AI Development Act
 
-^(5) Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions, “An EU initiative on Web 4.0 and virtual worlds: a head start in the next technological”, COM(2023) 442 final, 11 July 2023. 13545/1/26 REV 1 184
+^(5) Communication from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions, “An EU initiative on Web 4.0 and virtual worlds: a head start in the next technological”, COM(2023) 442 final, 11 July 2023.
 
 <a id="annex-ii"></a>
 ## Annex II – Priority areas for strategic projects
@@ -2153,8 +2141,6 @@ This strategic project shall reduce reliance on non-EU suppliers and increase te
 
 As a first step, an informal call for expressions of interest may be launched. After analysis of submitted expressions, a call for proposals may follow.
 
-13545/1/26 REV 1 187
-
 3. Automotive application processor for autonomous driving
 
 The automotive industry is currently undergoing a pivotal transformation, primarily driven by the emergence of electric, connected, autonomous vehicles. This shift necessitates a more centralised, integrated, and flexible electrical/electronic (E/E) architecture to accommodate the advanced computing needs of autonomous driving systems, ensure seamless vehicle connectivity, support electric vehicle (EV) power management, and enable new mobility services. Currently, European automotive OEMs rely on non-European suppliers for the application processors that enable autonomous driving, which creates dependencies, possible vulnerabilities that can be exploited, as well as potential security risks.
@@ -2165,8 +2151,6 @@ The strategic project shall address Europe’s technological sovereignty in auto
 
 As a first step, an informal call for expressions of interest may be launched. After analysis of submitted expressions, a call for proposals may follow.
 
-13545/1/26 REV 1 188
-
 4. ~~European~~ **Innovative** memory ~~fabrication facility~~ **stacks**
 
 Memory chips, such as DRAM, NAND, and emerging non-volatile memories, are essential components in datacentres, AI systems, automotive electronics, telecommunications equipment, industrial automation, and defence applications. Currently, the global memory market is heavily concentrated in Asia (South Korea, Taiwan, China) and the United States. The EU lacks indigenous memory production capacity, leaving critical European supply chains highly vulnerable to geopolitical shocks, trade disputes and natural disasters. This dependency has become critically apparent in 2026, as surging demand for AI-related high-bandwidth memory (HBM) has led manufacturers to reallocate production capacity away from standard DRAM and NAND, triggering price surges in some segments and severe allocation shortages for European industries. Hence, the absence of a European memory fab constitutes a strategic vulnerability for the EU’s digital sovereignty, economic resilience and defence readiness. A strategic project for a European memory fab would be necessary not only to secure supply for key industries, but also to anchor advanced manufacturing know-how, stimulate innovation across the semiconductor value chain and support the EU’s broader objectives under industrial, digital, and economic security policies.
@@ -2174,8 +2158,6 @@ Memory chips, such as DRAM, NAND, and emerging non-volatile memories, are essent
 The strategic project for the establishment of a European memory fabrication facility shall require a consortium-based approach, combining public funding from the EU and participating Member States with substantial private investment, likely in the range of EUR 15-30 billion given the capital intensity of modern memory fabs. A European-led joint venture could be considered to build a differentiated position, such as embedded memory, low-power memory, or emerging technologies linked to AI and edge computing. A phased approach may begin with a pilot/R&D line before scaling to high-volume manufacturing, mitigating risk and building capability incrementally.
 
 A dedicated call for expressions of interest may be structured to identify industrial partners, technology providers, and Member State hosts willing to commit to this strategic initiative. **The proposals should take into account their contribution to the resilience, technological** **sovereignty and competitiveness of the Union and their ability to create positive spill-** **over effects across the European semiconductor ecosystem.**
-
-13545/1/26 REV 1 189
 
 5. Leading-edge chip design
 
@@ -2193,8 +2175,6 @@ A strategic project for ~~leading-edge~~ **innovative** chip design shall aim to
 
 - - Application-Specific Integrated Circuits (ASICs) and System-on-Chips (SoCs) for 5G/6G telecommunications **and other strategic industrial applications**
 
-13545/1/26 REV 1 190
-
 - - RISC-V-based open-architecture processors at leading-edge nodes
 
 - - Advanced chiplet platforms for 2.5D/3D integration across automotive, aerospace, and telecom applications
@@ -2204,8 +2184,6 @@ A strategic project for ~~leading-edge~~ **innovative** chip design shall aim to
 Implementation may take the form of a large-scale public-private partnership mobilising EUR 8-12 billion in combined EU, Member State, and private funding, structured around consortia centred around fabless semiconductor firms, and involving ASIC design houses, Electronic Design Automation tool vendors, IP providers, research ~~institutes~~ **and knowledge-dissemination** **organisations**, and end-user industries (automotive and aeronautical Original Equipment Manufacturers, telecom operators, defence primes). Investment shall cover chip architecture and design teams, advanced design tools and IP libraries, prototyping, verification, software stacks, and industrialisation. The project shall have guaranteed access to advanced fabrication through partnerships with leading foundries or European pilot lines at 2nm and below. A phased approach may begin with capability mapping and target application selection, followed by design and validation programmes, pilot tape-outs, ecosystem development, and commercial deployment, alongside dedicated measures to develop talent and attract world-class engineering expertise. **Participation of research and knowledge-dissemination organisations, competence centres and** **innovative SMEs should be encouraged throughout the project lifecycle.**
 
 A call for expression of interest may invite proposals from industrial consortia for leading-edge chip design projects with clear strategic relevance, asking applicants to specify the target application domain, expected technological differentiation, required investment, access to design and manufacturing infrastructure, timeline to prototype and commercialisation, and contribution to Europe’s resilience**, technological sovereignty** and competitiveness.
-
-13545/1/26 REV 1 191
 
 6. Strengthening key segments of the value chain
 
@@ -2223,17 +2201,15 @@ The European Semiconductor Board shall have a key role in selecting the areas of
 
 **Photonics is a key enabling technology for the semiconductor value chain and a** **natural extension of the Chips for Europe Initiative. As electrical interconnects** **reach their bandwidth and energy limits, optical transmission is moving into the** **package itself, making co-packaged optics and optical input/output a precondition** **for scaling artificial intelligence compute and data centres. Photonic integrated** **circuits (PICs) are equally indispensable for fibre-optic and 5G/6G networks,** **satellite and free-space laser communication, LiDAR and industrial sensing,** **medical diagnostics, and for quantum computing, communication and sensing. The** **Union has a world-leading research base, mature technology platforms in indium** **phosphide, silicon nitride and silicon-on-insulator, and strong positions in lasers,** **optical equipment and materials, reinforced by the pilot line for advanced** **photonic integrated circuits established under the Chips Act. These strengths are** **not matched by industrial capacity. The Union has no high-volume PIC** **manufacturing at scale and only very limited capacity for photonic packaging,** **assembly and testing, which is the most cost-determining stage of a photonic** **product. It depends on non-EU suppliers for laser light sources, for the high-speed** **driver, receiver and digital signal processing chips that accompany photonic** **circuits, and for most optical transceiver modules deployed in European networks.** **European photonics companies consequently scale and relocate outside the Union,** **and the value created by European research is captured elsewhere.**
 
-13545/1/26 REV 1 193 **This strategic project aims to convert the Union’s research and pilot-line strengths** **in integrated photonics into industrial capacity. It shall establish first-of-a-kind** **high-volume PIC manufacturing, heterogeneous integration and photonic** **packaging, assembly and test capacity in the Union, covering co-packaged optics** **and photonic chiplets for artificial intelligence compute, European light sources** **and their integration on silicon, optical transceivers for networks and space** **communication, photonic chips for sensing, imaging and diagnostics, quantum** **photonics, and the design ecosystem of process design kits, design automation tools** **and prototyping services for fabless photonic companies. Public and private** **investments are estimated between EUR 4 and 8 billion depending on the option** **chosen, building on the pilot lines of the Chips for Europe Initiative and retaining** **the resulting intellectual property in the Union.**
+**This strategic project aims to convert the Union’s research and pilot-line strengths** **in integrated photonics into industrial capacity. It shall establish first-of-a-kind** **high-volume PIC manufacturing, heterogeneous integration and photonic** **packaging, assembly and test capacity in the Union, covering co-packaged optics** **and photonic chiplets for artificial intelligence compute, European light sources** **and their integration on silicon, optical transceivers for networks and space** **communication, photonic chips for sensing, imaging and diagnostics, quantum** **photonics, and the design ecosystem of process design kits, design automation tools** **and prototyping services for fabless photonic companies. Public and private** **investments are estimated between EUR 4 and 8 billion depending on the option** **chosen, building on the pilot lines of the Chips for Europe Initiative and retaining** **the resulting intellectual property in the Union.**
 
 **This strategic project shall reduce structural dependencies on non-EU suppliers of** **photonic components, light sources and optical modules, increase supply security** **for artificial intelligence infrastructure, connectivity, mobility, healthcare, space** **and defence, and retain in the Union both the economic value and the companies** **emerging from European photonics research. It shall also improve the energy** **efficiency of European digital infrastructure and strengthen the Union’s position** **in quantum technologies, for which integrated photonics is a critical enabler.**
 
 **As a first step, an informal call for expressions of interest may be launched. After** **analysis of submitted expressions, a call for proposals may follow.**
 
-13545/1/26 REV 1 194
+^(1) This part expands on a potential implementation of Article 19.
 
-^(1) This part expands on a potential implementation of Article 19. 13545/1/26 REV 1 186
-
-^(2) OSATs – Outsourced Semiconductor Assembly and Test – are third-party service providers who specialise in the final, critical stages of chip manufacturing, i.e. packaging the semiconductor die and testing it for functionality before it reaches customers. 13545/1/26 REV 1 192
+^(2) OSATs – Outsourced Semiconductor Assembly and Test – are third-party service providers who specialise in the final, critical stages of chip manufacturing, i.e. packaging the semiconductor die and testing it for functionality before it reaches customers.
 
 <a id="annex-iii"></a>
 ## Annex III – Measurable indicators to monitor the implementation and to report on the progress of this Regulation towards the achievement of its objectives
@@ -2249,8 +2225,6 @@ General monitoring indicators:
 - - total semiconductor related FDI inflows into the Union;
 
 - - skilled workforce in ~~semiconductor and photonics~~ **chips**, including workforce trained/reskilled through the national chips competence centres’ initiatives;
-
-13545/1/26 REV 1 195
 
 - - public support to start-ups and scale ups**, SMEs and small mid-caps operating across the** **semiconductor value chain**; and
 
@@ -2276,11 +2250,9 @@ First specific monitoring indicators for enhancing the capacity, security of sup
 
 - - installed wafer fabrication capacity in the Union (wpm).
 
-13545/1/26 REV 1 196 Second specific monitoring indicator for developing a strong user market across key industry sectors: Consumption of chips by key sectors (automotive, energy, health, defence, telecom, AI/data centres/cloud) in value (EUR)**, including uptake of semiconductor technologies developed** **within the Union**.
+Second specific monitoring indicator for developing a strong user market across key industry sectors: Consumption of chips by key sectors (automotive, energy, health, defence, telecom, AI/data centres/cloud) in value (EUR)**, including uptake of semiconductor technologies developed** **within the Union**.
 
 Third specific monitoring indicator for increasing intelligence capabilities for crisis preparedness and response: Coverage (in %) of the Union semiconductor value chain monitored by the Business-to-Business Semiconductor Supply Chain Platform.
-
-13545/1/26 REV 1 197
 
 <a id="annex-iv"></a>
 ## Annex IV – Synergies of this Regulation with other programmes
@@ -2301,31 +2273,27 @@ Third specific monitoring indicator for increasing intelligence capabilities for
 
     - (i) a dedicated budget in the pillar ‘Global Challenges and European Industrial Competitiveness’ for the cluster ‘Digital, Industry and Space’ to develop enabling technologies (AI and robotics, Next Generation internet, High Performance Computing and Big Data, key digital technologies (incl. microelectronics), combining digital with other technologies);
 
-13545/1/26 REV 1 198
+    - (ii) support to research infrastructures under the pillar ‘Excellent Science’;
 
-- (ii) support to research infrastructures under the pillar ‘Excellent Science’;
+    - (iii) the integration of digital across all the Global Challenges (health, security, energy and mobility, climate, etc.); and
 
-- (iii) the integration of digital across all the Global Challenges (health, security, energy and mobility, climate, etc.); and
+    - (iv) support for scale-up breakthrough innovations under the pillar ‘Innovative Europe’ (many of which will combine digital and other technologies).
 
-- (iv) support for scale-up breakthrough innovations under the pillar ‘Innovative Europe’ (many of which will combine digital and other technologies).
+  - (c) the Chips for Europe Initiative 2.0 is exclusively focusing on building large-scale capacities in ~~semiconductor and quantum~~ **chip** technologies across the Union. It will invest in:
 
-- (c) the Chips for Europe Initiative 2.0 is exclusively focusing on building large-scale capacities in ~~semiconductor and quantum~~ **chip** technologies across the Union. It will invest in:
+    - (i) fostering innovation by supporting two closely interlinked technological capacities that enable designing novel system concepts and their testing and validation in pilot lines**, while facilitating technology transfer**;
 
-  - (i) fostering innovation by supporting two closely interlinked technological capacities that enable designing novel system concepts and their testing and validation in pilot lines**, while facilitating technology transfer**;
+    - (ii) providing targeted support to build training capacity and enhance applied advanced digital competences and skills to support development and deployment of ~~semiconductors~~ **chips** by technology development and end-user industries; and
 
-  - (ii) providing targeted support to build training capacity and enhance applied advanced digital competences and skills to support development and deployment of ~~semiconductors~~ **chips** by technology development and end-user industries; and
+    - (iii) a network of national competence centres, which facilitate access and provide expertise and innovation services to end-user communities and industries, to develop new products and applications and to address market failures.
 
-  - (iii) a network of national competence centres, which facilitate access and provide expertise and innovation services to end-user communities and industries, to develop new products and applications and to address market failures.
+  - (d) the technology capacities of the Chips for Europe Initiative 2.0 will be made available to the research and innovation community, including for actions supported through Horizon Europe;
 
-- (d) the technology capacities of the Chips for Europe Initiative 2.0 will be made available to the research and innovation community, including for actions supported through Horizon Europe;
+  - (e) as the development of novel digital technologies in the area of ~~semiconductors~~ **chip technologies** matures through Horizon Europe, those technologies where possible progressively will be taken up and deployed by the Chips for Europe Initiative 2.0;
 
-- (e) as the development of novel digital technologies in the area of ~~semiconductors~~ **chip technologies** matures through Horizon Europe, those technologies where possible progressively will be taken up and deployed by the Chips for Europe Initiative 2.0;
+  - (f) the Horizon Europe programmes established under Regulation (EU) 2021/695 for the development of skills and competencies curricula, including those delivered at the co-location centres of the European Institute of Innovation & Technology’s Knowledge and Innovation Communities, are complemented by capacity building in advanced applied digital skills and competences in ~~semiconductor and quantum~~ **chip** technologies supported by the Chips for Europe Initiative 2.0;
 
-13545/1/26 REV 1 199
-
-- (f) the Horizon Europe programmes established under Regulation (EU) 2021/695 for the development of skills and competencies curricula, including those delivered at the co-location centres of the European Institute of Innovation & Technology’s Knowledge and Innovation Communities, are complemented by capacity building in advanced applied digital skills and competences in ~~semiconductor and quantum~~ **chip** technologies supported by the Chips for Europe Initiative 2.0;
-
-- (g) strong coordination mechanisms for programming and implementation are put in place, aligning all procedures for both Horizon Europe and the Chips for Europe Initiative 2.0 to the extent possible; their governance structures will involve all Commission services concerned **and should, where appropriate, facilitate** **synergies with national semiconductor strategies and programmes of the** **Member States**.
+  - (g) strong coordination mechanisms for programming and implementation are put in place, aligning all procedures for both Horizon Europe and the Chips for Europe Initiative 2.0 to the extent possible; their governance structures will involve all Commission services concerned **and should, where appropriate, facilitate** **synergies with national semiconductor strategies and programmes of the** **Member States**.
 
 - (3) Synergies with the proposed Cloud and AI Development Act (CADA) **and European** **High Performance Computing (EuroHPC) Joint Undertaking** shall contribute to a coherent approach to strengthening the Union’s technological sovereignty, by addressing both the supply of and demand for advanced ~~semiconductor~~ **chip** technologies, in particular through:
 
@@ -2333,17 +2301,13 @@ Third specific monitoring indicator for increasing intelligence capabilities for
 
   - (b) supporting the deployment of AI Factories and AI Gigafactories: this Regulation shall support the availability of advanced and specialised ~~semiconductors~~ **chips** required for high-performance computing and artificial intelligence applications, thereby enabling the deployment and scaling of AI Factories and AI Gigafactories in the Union and contributing to industrial-scale AI development and scientific capabilities.
 
-13545/1/26 REV 1 200
+  - (c) supporting secure and resilient digital infrastructures: this Regulation shall contribute to ensuring the availability of components needed for the development of trusted and sovereign cloud and AI environments for critical use cases needed to increase reliance on secure and reliable hardware components by strengthening the resilience and security of semiconductor value chains.
 
-- (c) supporting secure and resilient digital infrastructures: this Regulation shall contribute to ensuring the availability of components needed for the development of trusted and sovereign cloud and AI environments for critical use cases needed to increase reliance on secure and reliable hardware components by strengthening the resilience and security of semiconductor value chains.
+  - (d) supporting the deployment of digital infrastructures based on Union technological capabilities and ~~reduce~~ **reducing** exposure to external dependencies **across strategic** **segments of the semiconductor value chain**;
 
-- (d) supporting the deployment of digital infrastructures based on Union technological capabilities and ~~reduce~~ **reducing** exposure to external dependencies **across strategic** **segments of the semiconductor value chain**;
-
-- (e) contributing to sustainability objectives of digital infrastructure deployment: this Regulation shall support the development and production of resource-efficient and energy-efficient ~~semiconductors~~ **chips** in order to address the growing deployment of data centres and cloud infrastructure which is expected to increase demand for energy-efficient digital technologies; **such support shall be accompanied by** **lifecycle-based assessment of energy, water, cooling, land-use and grid impacts** **of cloud, AI and datacentre deployment, and shall prioritise solutions that** **demonstrably reduce total system-level resource consumption;**
+  - (e) contributing to sustainability objectives of digital infrastructure deployment: this Regulation shall support the development and production of resource-efficient and energy-efficient ~~semiconductors~~ **chips** in order to address the growing deployment of data centres and cloud infrastructure which is expected to increase demand for energy-efficient digital technologies; **such support shall be accompanied by** **lifecycle-based assessment of energy, water, cooling, land-use and grid impacts** **of cloud, AI and datacentre deployment, and shall prioritise solutions that** **demonstrably reduce total system-level resource consumption;**
 
 - (4) Synergies with Union programmes under shared management, including the European Regional Development Fund, the European Social Fund Plus, the European Agricultural Fund for Rural Development and the European Maritime, Fisheries and Aquaculture Fund, shall ensure the development and strengthening of regional and local innovation ecosystems, industrial transformation, as well as the digital transformation of society and of public administrations. This includes support for the digital transformation of industry and the take-up of results, as well as the rolling out of novel technologies and innovative solutions. The Chips for Europe Initiative 2.0 will complement and support the transnational networking and mapping of capacities it will support and make them accessible to SMEs and end-user industries in all Union regions.
-
-13545/1/26 REV 1 201
 
 - (5) Synergies with the Connecting Europe Facility shall ensure that:
 
@@ -2358,8 +2322,6 @@ Third specific monitoring indicator for increasing intelligence capabilities for
   - (a) support through market-based financing, including pursuing policy objectives under the Chips for Europe Initiative 2.0 is provided by Regulation (EU) 2021/523; such market-based financing might be combined with the grant support;
 
   - (b) a blending facility under the InvestEU Fund is supported by financing provided by Horizon Europe or the Digital Europe Programme in the form of financial instruments within blending operations.
-
-13545/1/26 REV 1 202
 
 - (7) Synergies with Erasmus+ shall ensure that:
 
@@ -2381,11 +2343,9 @@ Third specific monitoring indicator for increasing intelligence capabilities for
 
   - (a) actions supported under the Chips for Europe Initiative 2.0 remain coherent with existing State aid and competition rules, including the R&D&I Framework and the IPCEI Communication;
 
-13545/1/26 REV 1 203
+  - (b) IPCEIs, including the IPCEI candidate on Advanced Semiconductor Technologies (AST), may contribute to bridging research and innovation activities with industrial deployment and manufacturing capacities ~~, thereby complementing the objectives of~~ ~~the Chips for Europe Initiative 2.0~~;
 
-- (b) IPCEIs, including the IPCEI candidate on Advanced Semiconductor Technologies (AST), may contribute to bridging research and innovation activities with industrial deployment and manufacturing capacities ~~, thereby complementing the objectives of~~ ~~the Chips for Europe Initiative 2.0~~;
-
-- (c) the Chips for Europe Initiative 2.0 addresses complementary investment gaps to the support of first-of-a-kind semiconductor manufacturing facilities and related technological capacities.
+  - (c) the Chips for Europe Initiative 2.0 addresses complementary investment gaps to the support of first-of-a-kind semiconductor manufacturing facilities and related technological capacities.
 
 - (11) Synergies with national semiconductor strategies, roadmaps and investment plans shall ensure that:
 
@@ -2394,8 +2354,6 @@ Third specific monitoring indicator for increasing intelligence capabilities for
   - (b) national and Union investments contribute to strengthening regional and cross-border semiconductor ecosystems across the Union;
 
   - (c) coordination mechanisms support the mapping of semiconductor capacities and facilitate cooperation between Member States in order to strengthen the resilience of the Union’s semiconductor value chains and avoid unnecessary duplication of investments **and maximise complementarities between national and Union** **initiatives**.
-
-13545/1/26 REV 1 204
 
 <a id="annex-v"></a>
 ## Annex V – Critical Sectors
@@ -2448,8 +2406,6 @@ Third specific monitoring indicator for increasing intelligence capabilities for
 - (9) Electronic manufacturing services providers and distributors
 
 - (10) Renewable and low carbon energy systems
-
-13545/1/26 REV 1 206
 
 <a id="annex-vii"></a>
 ## Annex VII – Correlation table

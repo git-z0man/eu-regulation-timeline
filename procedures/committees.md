@@ -131,7 +131,7 @@ Council working parties examine the Commission's proposals in the ordinary legis
 | 2026-10-26 | [Cybersecurity Act 2](csa2.md) | Title II (ENISA) – Discussion ([WK 15959/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/98509)) | [CM 4703/26](https://data.consilium.europa.eu/doc/document/CM-4703-2026-INIT/en/pdf) |
 | 2026-10-19 | [Cybersecurity Act 2](csa2.md) | Title II (Fees), Articles 47 – Discussion WK 15959/2026 (to be issued) | [CM 4579/26 REV 1](https://data.consilium.europa.eu/doc/document/CM-4579-2026-REV-1/en/pdf) |
 | 2026-10-12 | [Cybersecurity Act 2](csa2.md) | Title III (Certification), Articles 71-97 – Discussion ([WK 15266/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/95127)) | [CM 4436/26](https://data.consilium.europa.eu/doc/document/CM-4436-2026-INIT/en/pdf) |
-| 2026-09-28 | [Cybersecurity Act 2](csa2.md) | Title IV (ICT Supply Chain) – Discussion ([WK 14487/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/92913) + [ADD1](https://data.consilium.europa.eu/doc/document/WK-14487-2026-ADD-1/en/pdf)) | [CM 4269/26](https://data.consilium.europa.eu/doc/document/CM-4269-2026-INIT/en/pdf) |
+| 2026-09-28 | [Cybersecurity Act 2](csa2.md) | Title IV (ICT Supply Chain) – Discussion ([WK 14487/26](https://data.consilium.europa.eu/doc/document/WK-14487-2026-INIT/en/pdf) + [ADD1](https://data.consilium.europa.eu/doc/document/WK-14487-2026-ADD-1/en/pdf)) | [CM 4269/26](https://data.consilium.europa.eu/doc/document/CM-4269-2026-INIT/en/pdf) |
 | 2026-09-21 | [Cybersecurity Act 2](csa2.md) | Title II (ENISA) – Presentation and discussion ([WK 13671/26](https://data.consilium.europa.eu/doc/document/WK-13671-2026-INIT/en/pdf)) | [CM 4178/26](https://data.consilium.europa.eu/doc/document/CM-4178-2026-INIT/en/pdf) |
 | 2026-09-14 | [Cybersecurity Act 2](csa2.md) | Title III (Certification) – Presentation and discussion ([WK 11263/26](https://data.consilium.europa.eu/doc/document/WK-11263-2026-INIT/en/pdf)) | [CM 3971/26](https://data.consilium.europa.eu/doc/document/CM-3971-2026-INIT/en/pdf) |
 | 2026-09-10 | [Cybersecurity Act 2](csa2.md) | Cyber posture – Presentation by the Commission and discussion | [CM 3845/26](https://data.consilium.europa.eu/doc/document/CM-3845-2026-INIT/en/pdf) |
@@ -312,10 +312,11 @@ Council working parties examine the Commission's proposals in the ordinary legis
 
 ### Working Party on Competitiveness and Growth (Public Procurement)
 
-6 meetings on the acts we follow.
+7 meetings on the acts we follow.
 
 | Date | Act | Agenda item | Agenda |
 | --- | --- | --- | --- |
+| 2026-12-09 | [Public Procurement Act](public-procurement-act.md) | Continuation of the examination of the proposal ([ST 12969/26](https://data.consilium.europa.eu/doc/document/ST-12969-2026-INIT/en/pdf)) | [CM 5307/26](https://data.consilium.europa.eu/doc/document/CM-5307-2026-INIT/en/pdf) |
 | 2026-11-19 | [Public Procurement Act](public-procurement-act.md) | Continuation of the examination of the proposal ([ST 12969/26](https://data.consilium.europa.eu/doc/document/ST-12969-2026-INIT/en/pdf)) | [CM 5033/26](https://data.consilium.europa.eu/doc/document/CM-5033-2026-INIT/en/pdf) |
 | 2026-11-11 (attaché level) | [Public Procurement Act](public-procurement-act.md) | Continuation of the examination of the proposal CM 4835/2/26 REV 2 1 EN ([ST 12969/26](https://data.consilium.europa.eu/doc/document/ST-12969-2026-INIT/en/pdf)) | [CM 4835/26 REV 2](https://data.consilium.europa.eu/doc/document/CM-4835-2026-REV-2/en/pdf) |
 | 2026-10-29 | [Public Procurement Act](public-procurement-act.md) | Continuation of the examination of the proposal ([ST 12969/26](https://data.consilium.europa.eu/doc/document/ST-12969-2026-INIT/en/pdf)) | [CM 4602/26](https://data.consilium.europa.eu/doc/document/CM-4602-2026-INIT/en/pdf) |
