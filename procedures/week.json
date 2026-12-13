@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "views": [
   {
    "key": "all",
@@ -78,27 +78,6 @@
      "top": false
     },
     {
-     "date": "2026-12-05",
-     "act": "Industrial Accelerator Act",
-     "text": "Council: Mandate for negotiations with the European Parliament (not public)",
-     "url": "procedures/industrial-accelerator-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-05",
-     "act": "Industrial Accelerator Act",
-     "text": "Council: Mandate for negotiations with the European Parliament (not public)",
-     "url": "procedures/industrial-accelerator-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-05",
-     "act": "Industrial Accelerator Act",
-     "text": "Council: Mandate for negotiations with the European Parliament (not public)",
-     "url": "procedures/industrial-accelerator-act.html",
-     "top": false
-    },
-    {
      "date": "2026-12-11",
      "act": "EU Space Act",
      "text": "Council: EU Space Act: Presidency compromise text (16985/26) - supplementary explanations (not public)",
@@ -138,13 +117,6 @@
      "act": "Chips Act 2.0",
      "text": "Council released 2 documents listed as not public, incl. Explanatory Note on the first Presidency compromise …",
      "url": "procedures/chips-act-2.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-05",
-     "act": "Digital Networks Act",
-     "text": "Council: Presidency compromise text - Articles 13 - 35 and 46 - 52 (not public)",
-     "url": "procedures/dna.html",
      "top": false
     },
     {

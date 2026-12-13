@@ -11333,30 +11333,6 @@
    "page": "ai-act",
    "type": "Committees",
    "hub": "committees"
-  },
-  {
-   "date": "2025-12-12",
-   "act": "toy-safety-regulation",
-   "title": "Toy Safety Regulation – Regulation (EU) 2025/2509",
-   "actor": "Signature and publication",
-   "label": "Published in the Official Journal",
-   "doc": "CELEX 32025R2509",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R2509",
-   "key": "CELEX 32025R2509",
-   "page": "toy-safety-regulation",
-   "type": "Legislation"
-  },
-  {
-   "date": "2025-12-12",
-   "act": "digital-omnibus",
-   "title": "Digital Omnibus – COM(2025) 837 (proposal)",
-   "actor": "Council",
-   "label": "Meeting of the Antici Group (Simplification): Omnibus VII: Digital Omnibus: Format 1+1 Proposal for a …",
-   "doc": "CM 5409/25",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5409-2025-INIT/en/pdf",
-   "key": "CM 5409/25",
-   "page": "digital-omnibus",
-   "type": "Legislation"
   }
  ]
 }
