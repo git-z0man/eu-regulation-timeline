@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "views": [
   {
    "key": "all",
@@ -29,6 +29,13 @@
      "top": true
     },
     {
+     "date": "2026-12-14",
+     "act": "Industrial Accelerator Act",
+     "text": "European Parliament: CJ80 (IMCO, INTA, ITRE) committee meeting held: agenda item 4 (vote)",
+     "url": "procedures/industrial-accelerator-act.html",
+     "top": true
+    },
+    {
      "date": "2026-12-10",
      "act": "Digital Networks Act",
      "text": "European Parliament: IMCO opinion adopted",
@@ -40,7 +47,7 @@
      "act": "Digital Networks Act",
      "text": "European Parliament: IMCO committee meeting held: agenda item 7 (vote)",
      "url": "procedures/dna.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-10",

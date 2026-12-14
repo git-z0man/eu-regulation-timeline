@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-14",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "European Parliament",
+   "label": "CJ80 (IMCO, INTA, ITRE) committee meeting held: agenda item 4 (vote)",
+   "doc": "OJ-PE798.804",
+   "page": "industrial-accelerator-act.html"
+  },
+  {
    "date": "2026-12-11",
    "title": "TSR",
    "actor": "CLC/TC 61",
@@ -55,14 +63,6 @@
    "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
    "doc": "draft implementing act",
    "page": "ehds.html"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Digital Networks Act – COM(2026) 16 (proposal)",
-   "actor": "Council",
-   "label": "Presidency compromise text - Articles 36-45 (not public)",
-   "doc": "ST 17044/26",
-   "page": "dna.html"
   }
  ]
 }

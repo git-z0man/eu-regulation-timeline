@@ -4,6 +4,7 @@ New documents and events of the legislative procedures, committees and expert gr
 
 | Date | Type | Act | Actor | Event | Document |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | Legislation | [Industrial Accelerator Act – COM(2026) 100 (proposal)](industrial-accelerator-act.md) | European Parliament | CJ80 (IMCO, INTA, ITRE) committee meeting held: agenda item 4 (vote) | [OJ-PE798.804](https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/CJ80/OJ/2026/12-14/1356468EN.pdf) |
 | 2026-12-11 | Standardisation | [TSR](toy-safety-regulation.md) | CLC/TC 61 | EN IEC 62115:2020/A1:2026 – Electric toys - Safety: Published | [EN IEC 62115:2020/A1:2026](https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_ORG_ID,FSP_PROJECT,FSP_LANG_ID:1257159,79952,25&cs=1E18A12BC9EFCCA945C6BB1C704CE60F9) |
 | 2026-12-11 | Standardisation | [TSR](toy-safety-regulation.md) | CLC/TC 61 | EN IEC 62115:2020/A12:2026 – Electric toys - Safety: Published | [EN IEC 62115:2020/A12:2026](https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_ORG_ID,FSP_PROJECT,FSP_LANG_ID:1257159,80557,25&cs=167B41F480FC707074ABEEDD6D2686CDF) |
 | 2026-12-11 | Standardisation | [RED](committees.md) | ERM WGDMR | EN 303 405 – Harmonised Standard for access to radio spectrum HEN for Analogue and Digital PMR446: Drafting Stage – Work Item proposal endorsed by TG | [EN 303 405](https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79558) |

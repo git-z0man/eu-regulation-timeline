@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "date": "2026-12-14",
+   "act": "industrial-accelerator-act",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "European Parliament",
+   "label": "CJ80 (IMCO, INTA, ITRE) committee meeting held: agenda item 4 (vote)",
+   "doc": "OJ-PE798.804",
+   "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/CJ80/OJ/2026/12-14/1356468EN.pdf",
+   "key": "emeeting-CJ80(2026)1214_1-2026-12-14",
+   "page": "industrial-accelerator-act",
+   "type": "Legislation",
+   "meeting": true
+  },
+  {
    "date": "2026-12-11",
    "act": "toy-safety-regulation",
    "title": "TSR",
