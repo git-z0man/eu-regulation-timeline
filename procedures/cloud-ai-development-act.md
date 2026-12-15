@@ -1,6 +1,6 @@
 # Legislative procedure – Cloud and AI Development Act – COM(2026) 502 (proposal)
 
-Procedure 2026/0138(COD), as of 11 Dec 2026.
+Procedure 2026/0138(COD), as of 14 Dec 2026.
 Drawing: [cloud-ai-development-act.svg](cloud-ai-development-act.svg), [cloud-ai-development-act.pdf](cloud-ai-development-act.pdf) · Web page: [cloud-ai-development-act.html](cloud-ai-development-act.html)
 
 ## Status and next steps
@@ -9,7 +9,7 @@ Drawing: [cloud-ai-development-act.svg](cloud-ai-development-act.svg), [cloud-ai
 - **Parliament:** draft report 17 Nov 2026
 - **Council:** working party, latest document 4 Dec 2026
 - **Latest activity:** 10 Dec 2026 · European Parliament: JURI committee meeting held: agenda item 12 (OJ-PE798.493)
-- **Next steps:** 11 Dec 2026: Deadline for tabling amendments: 11 December 2026, 12.00 (LIBE) (EP committee agenda); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
+- **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
 - **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/cloud-ai-development-act.html). Next step: EP committee vote. On track until 2 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
@@ -50,42 +50,42 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 ## Meetings with interest representatives
 
-245 meetings published by 20 Members between 12 May 2026 and 9 Dec 2026: 284 contacts with organisations, among them 143 distinct organisations in the Transparency Register.
+254 meetings published by 23 Members between 12 May 2026 and 9 Dec 2026: 297 contacts with organisations, among them 148 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-cloud-ai-development-act.svg)
 
-- **By year:** 2026: 245
-- **By the Member's role:** Rapporteur 133, Shadow rapporteur 64, Shadow rapporteur for opinion 24, Other member 19, Rapporteur for opinion 5
-- **By kind of contact:** Companies & groups 153, Trade and business associations 37, Not matched to the register 30, Organisations without register link on the MEP's list 18, Non-governmental organisations, platforms and networks and similar 17, Professional consultancies 11, Natural persons (not named) 6, Think tanks and research institutions 6, Public bodies (not in the register) 4, Other organisations, public or mixed entities 1, Trade unions and professional associations 1
+- **By year:** 2026: 254
+- **By the Member's role:** Rapporteur 133, Shadow rapporteur 69, Shadow rapporteur for opinion 24, Other member 23, Rapporteur for opinion 5
+- **By kind of contact:** Companies & groups 157, Trade and business associations 41, Not matched to the register 31, Organisations without register link on the MEP's list 22, Non-governmental organisations, platforms and networks and similar 17, Professional consultancies 11, Natural persons (not named) 6, Think tanks and research institutions 6, Public bodies (not in the register) 4, Other organisations, public or mixed entities 1, Trade unions and professional associations 1
 - **European Commission:** 88 meetings with 74 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
-| Mistral AI (539437350687-42) | Companies & groups | 10 |
+| Mistral AI (539437350687-42) | Companies & groups | 11 |
+| Domyn SpA (665323793806-08) | Companies & groups | 6 |
 | Google Ireland Limited and its affiliates (03181945560-59) | Companies & groups | 6 |
 | Microsoft Corporation (0801162959-21) | Companies & groups | 6 |
-| Domyn SpA (665323793806-08) | Companies & groups | 5 |
 | DeepL (6345048102188-81) | Companies & groups | 4 |
 | L'Association Professionnelle Européenne du Logiciel Libre (765379449482-59) | Trade and business associations | 4 |
+| MEDEF International (1772191104776-38) | Trade and business associations | 4 |
 | OVH Groupe (281155638075-51) | Companies & groups | 4 |
 | SUSE Software Solutions Germany GmbH (229319892767-86) | Companies & groups | 4 |
 | A2A (409032241540-04) | Companies & groups | 3 |
-| Accenture PLC (34424201320-69) | Companies & groups | 3 |
 
 | Member | Role | Meetings |
 | --- | --- | --- |
 | [SOLIER Diego](https://www.europarl.europa.eu/meps/en/257021) | Rapporteur | 72 |
 | [VAN LANSCHOT Reinier](https://www.europarl.europa.eu/meps/en/256978) | Rapporteur | 60 |
 | [LAGODINSKY Sergey](https://www.europarl.europa.eu/meps/en/197460) | Rapporteur for opinion, Shadow rapporteur for opinion | 27 |
+| [GEESE Alexandra](https://www.europarl.europa.eu/meps/en/183916) | Shadow rapporteur | 19 |
 | [SCHWAB Andreas](https://www.europarl.europa.eu/meps/en/28223) | Other member, Shadow rapporteur | 18 |
-| [DIBRANI Adnan](https://www.europarl.europa.eu/meps/en/257087) | Shadow rapporteur | 15 |
-| [GEESE Alexandra](https://www.europarl.europa.eu/meps/en/183916) | Shadow rapporteur | 14 |
-| [ZINGARETTI Nicola](https://www.europarl.europa.eu/meps/en/28419) | Shadow rapporteur | 13 |
+| [DIBRANI Adnan](https://www.europarl.europa.eu/meps/en/257087) | Shadow rapporteur | 14 |
+| [ZINGARETTI Nicola](https://www.europarl.europa.eu/meps/en/28419) | Shadow rapporteur | 14 |
 | [CHAIBI Leila](https://www.europarl.europa.eu/meps/en/197529) | Shadow rapporteur | 5 |
 | [DÁVID Dóra](https://www.europarl.europa.eu/meps/en/256862) | Other member | 5 |
 | [ARIAS ECHEVERRÍA Pablo](https://www.europarl.europa.eu/meps/en/96808) | Other member | 3 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0138%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -134,7 +134,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-26 | [ST 16007/26](https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf) | council-progress-report | Progress report<br>*Our summary:* Progress report on the proposed Cloud and AI Development Act, sent by the General Secretariat of the Council to the Council on 26 November 2026 for the Council to take note of the progress made; it records the Irish Presidency's work in the working party, is not a Council position and contains no legal text. Against the Presidency's report of 13 November 2026 it adds that the second part of the first compromise text, on research and deployment, data centre capacities and the general and final provisions, was presented and discussed in the working party on 24 November 2026, which completes the first Presidency compromise text on the whole proposal; its account of the changes made is otherwise the same. New is the list of issues the Presidency sees on that second part, among them a possible national security and defence exemption in the subject matter, how the Centres for AI relate to the existing European digital innovation hubs, the Commission's power to amend the grand challenges by delegated act, a stronger focus on resilience and cybersecurity, the obligation to establish national cloud and AI strategies, whether data centre acceleration zones could be optional, and the phased dates of application; it does not touch the tracked concepts.<br>*Updated 2026-11-30:* Decided open point applied (rule, r2): the note's reading that the phased approach of point 12(ix) comes from the second part of the compromise text is now marked as not stated in the report and kept as an open point, to be settled against ST 15830/26 or the next public compromise text on Pillars 1 and 2. Summary unchanged. (source: [ST 16007/26](https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf)) | public | – | – | [en](../texts/cloud-ai-development-act/2026-11-26_council-progress-report-st-16007-26.en.md) [de](../texts/cloud-ai-development-act/2026-11-26_council-progress-report-st-16007-26.de.md) |
 | 2026-12-04 | [ST 16891/26](https://data.consilium.europa.eu/doc/document/ST-16891-2026-INIT/en/pdf) | council-note | Opinion of the European Committee of the Regions (CoR) | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 3 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

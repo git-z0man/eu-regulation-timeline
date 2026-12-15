@@ -65,42 +65,42 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 ## Meetings with interest representatives
 
-339 meetings published by 40 Members between 21 Jan 2026 and 24 Nov 2026: 475 contacts with organisations, among them 122 distinct organisations in the Transparency Register.
+346 meetings published by 40 Members between 21 Jan 2026 and 24 Nov 2026: 484 contacts with organisations, among them 122 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-dna.svg)
 
-- **By year:** 2026: 339
-- **By the Member's role:** Shadow rapporteur 156, Other member 78, Rapporteur 49, Shadow rapporteur for opinion 32, Rapporteur for opinion 22, Committee chair 2
-- **By kind of contact:** Companies & groups 230, Trade and business associations 88, Non-governmental organisations, platforms and networks and similar 38, Not matched to the register 31, Organisations without register link on the MEP's list 26, Natural persons (not named) 20, Trade unions and professional associations 18, No longer in the register 11, Professional consultancies 7, Public bodies (not in the register) 3, Other organisations, public or mixed entities 2, Think tanks and research institutions 1
+- **By year:** 2026: 346
+- **By the Member's role:** Shadow rapporteur 162, Other member 78, Rapporteur 49, Shadow rapporteur for opinion 33, Rapporteur for opinion 22, Committee chair 2
+- **By kind of contact:** Companies & groups 234, Trade and business associations 88, Non-governmental organisations, platforms and networks and similar 39, Not matched to the register 33, Organisations without register link on the MEP's list 26, Natural persons (not named) 22, Trade unions and professional associations 18, No longer in the register 11, Professional consultancies 7, Public bodies (not in the register) 3, Other organisations, public or mixed entities 2, Think tanks and research institutions 1
 - **European Commission:** no meeting found whose subject names this act
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
-| Orange (76704342721-41) | Companies & groups | 16 |
 | Deutsche Telekom (60052162589-72) | Companies & groups | 15 |
 | Telefonica, S.A. (52431421-12) | Companies & groups | 15 |
 | Connect Europe (08957111909-85) | Trade and business associations | 14 |
+| Orange (76704342721-41) | Companies & groups | 14 |
+| Twilio Inc. (067223231522-58) | Companies & groups | 12 |
 | GSMA Europe (30988577529-37) | Trade unions and professional associations | 11 |
-| Twilio Inc. (067223231522-58) | Companies & groups | 11 |
 | FiberCop SpA (780285493468-41) | Companies & groups | 10 |
 | Vodafone Belgium SA (90142503473-81) | Companies & groups | 10 |
-| epicenter.works - Plattform Grundrechtspolitik (881375334337-75) | Non-governmental organisations, platforms and networks and similar | 9 |
+| epicenter.works - Plattform Grundrechtspolitik (881375334337-75) | Non-governmental organisations, platforms and networks and similar | 10 |
 | Akamai Technologies, Inc. (756663618867-82) | Companies & groups | 8 |
 
 | Member | Role | Meetings |
 | --- | --- | --- |
 | [TORSELLI Francesco](https://www.europarl.europa.eu/meps/en/257163) | Shadow rapporteur | 54 |
 | [KOBOSKO Michał](https://www.europarl.europa.eu/meps/en/257037) | Rapporteur | 49 |
-| [ECKE Matthias](https://www.europarl.europa.eu/meps/en/237465) | Other member, Shadow rapporteur | 40 |
+| [ECKE Matthias](https://www.europarl.europa.eu/meps/en/237465) | Other member, Shadow rapporteur | 39 |
 | [WINZIG Angelika](https://www.europarl.europa.eu/meps/en/197652) | Other member | 30 |
-| [BOESELAGER Damian](https://www.europarl.europa.eu/meps/en/197439) | Shadow rapporteur | 23 |
-| [DISDIER Mélanie](https://www.europarl.europa.eu/meps/en/256874) | Shadow rapporteur | 19 |
-| [VĂLEAN Adina](https://www.europarl.europa.eu/meps/en/37324) | Shadow rapporteur for opinion | 17 |
-| [DEL CASTILLO VERA Pilar](https://www.europarl.europa.eu/meps/en/28390) | Other member, Shadow rapporteur | 13 |
+| [BOESELAGER Damian](https://www.europarl.europa.eu/meps/en/197439) | Shadow rapporteur | 25 |
+| [DISDIER Mélanie](https://www.europarl.europa.eu/meps/en/256874) | Shadow rapporteur | 22 |
+| [VĂLEAN Adina](https://www.europarl.europa.eu/meps/en/37324) | Shadow rapporteur for opinion | 18 |
+| [DEL CASTILLO VERA Pilar](https://www.europarl.europa.eu/meps/en/28390) | Other member, Shadow rapporteur | 14 |
 | [VASCONCELOS Ana](https://www.europarl.europa.eu/meps/en/257061) | Rapporteur for opinion | 11 |
 | [YON-COURTIN Stéphanie](https://www.europarl.europa.eu/meps/en/197581) | Rapporteur for opinion | 11 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0013%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0013%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -186,7 +186,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-05 | [ST 16669/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108246) | council-compromise | Presidency compromise text - Articles 13 - 35 and 46 - 52 | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2016669%2F2026%20INIT%20%28Digital%20Networks%20Act%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2016669%2F2026%20INIT%20of%205%20December%202026%3A%20Presidency%20compromise%20text%20-%20Articles%2013%20-%2035%20and%2046%20-%2052%0A%20%20%28interinstitutional%20file%202026%2F0013%28COD%29%2C%20Digital%20Networks%20Act%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-16669-2026-INIT) | – | – |
 | 2026-12-11 | [ST 17044/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109496) | council-compromise | Presidency compromise text - Articles 36-45 | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20ST%2017044%2F2026%20INIT%20%28Digital%20Networks%20Act%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20ST%2017044%2F2026%20INIT%20of%2011%20December%202026%3A%20Presidency%20compromise%20text%20-%20Articles%2036-45%0A%20%20%28interinstitutional%20file%202026%2F0013%28COD%29%2C%20Digital%20Networks%20Act%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AST-17044-2026-INIT) | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 1 document that the official procedure file listed for this procedure earlier is no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

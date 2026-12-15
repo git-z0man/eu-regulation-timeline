@@ -1,11 +1,26 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "views": [
   {
    "key": "all",
    "label": "All acts",
    "note": "All acts we follow",
-   "ahead": [],
+   "ahead": [
+    {
+     "date": "2026-12-17",
+     "act": "Cyber Resilience Act, Cybersecurity Act, NIS 2 Directive",
+     "text": "Plenary debate scheduled: Recent revelations on the weaponisation of digital advertising for zero-click …",
+     "url": "acts/cra.html#next",
+     "top": true
+    },
+    {
+     "date": "2026-12-21",
+     "act": "Cyber Resilience Act",
+     "text": "Formal vote forecast by CEN-CENELEC: prEN 40000-9-1",
+     "url": "acts/cra.html",
+     "top": true
+    }
+   ],
    "recap": [
     {
      "date": "2026-12-10",
@@ -64,38 +79,10 @@
      "top": false
     },
     {
-     "date": "2026-12-07",
-     "act": "Cloud and AI Development Act",
-     "text": "European Parliament: LIBE committee meeting held: agenda item 9",
-     "url": "procedures/cloud-ai-development-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-07",
-     "act": "Chips Act 2.0",
-     "text": "European Parliament: JURI opinion adopted",
-     "url": "procedures/chips-act-2.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-07",
-     "act": "Chips Act 2.0",
-     "text": "European Parliament: JURI committee meeting held: agenda item 14",
-     "url": "procedures/chips-act-2.html",
-     "top": false
-    },
-    {
      "date": "2026-12-11",
-     "act": "EU Space Act",
-     "text": "Council: EU Space Act: Presidency compromise text (16985/26) - supplementary explanations (not public)",
-     "url": "procedures/space-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-11",
-     "act": "EU Space Act",
-     "text": "Council: EU Space Act: Presidency compromise text (16985/26) - Explanations (not public)",
-     "url": "procedures/space-act.html",
+     "act": "Cybersecurity Act 2",
+     "text": "Council released 1 document listed as not public, incl. Presidency first compromise text Title IV (Security …",
+     "url": "procedures/csa2.html",
      "top": false
     },
     {
@@ -120,16 +107,9 @@
      "top": false
     },
     {
-     "date": "2026-12-07",
-     "act": "Chips Act 2.0",
-     "text": "Council released 2 documents listed as not public, incl. Explanatory Note on the first Presidency compromise …",
-     "url": "procedures/chips-act-2.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-11",
+     "date": "2026-12-14",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. prEN 50770-1-1: Under Approval",
+     "text": "10 standardisation projects moved on, e.g. EN 304 621: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": false
     },
@@ -141,6 +121,13 @@
      "top": false
     },
     {
+     "date": "2026-12-14",
+     "act": "Radio Equipment Directive",
+     "text": "4 standardisation projects moved on, e.g. EN 302 448: Approval Stage – Closing of approval procedure",
+     "url": "procedures/index.html",
+     "top": false
+    },
+    {
      "date": "2026-12-11",
      "act": "Toy Safety Regulation",
      "text": "2 standardisation projects moved on, e.g. EN IEC 62115:2020/A1:2026: Published",
@@ -149,9 +136,9 @@
     },
     {
      "date": "2026-12-11",
-     "act": "Radio Equipment Directive",
-     "text": "5 standardisation projects moved on, e.g. EN 302 448: Approval Stage – Closing of approval procedure",
-     "url": "procedures/index.html",
+     "act": "Public Procurement Act",
+     "text": "Council released 2 documents listed as not public",
+     "url": "procedures/public-procurement-act.html",
      "top": false
     },
     {
@@ -159,20 +146,6 @@
      "act": "Public Procurement Act",
      "text": "Council: Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination …",
      "url": "procedures/public-procurement-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-07",
-     "act": "Simplification of the medical devices rules",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/medical-devices-simplification.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-07",
-     "act": "Chips Act 2.0",
-     "text": "Council: Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0): Examination of the …",
-     "url": "procedures/chips-act-2.html",
      "top": false
     },
     {
@@ -188,6 +161,13 @@
      "text": "Committee on Standards: Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
      "url": "procedures/standardisation-regulation.html",
      "top": false
+    },
+    {
+     "date": "2026-12-11",
+     "act": "Cybersecurity Act 2",
+     "text": "3 Council PDFs replaced",
+     "url": "procedures/csa2.html",
+     "top": false
     }
    ]
   },
@@ -195,7 +175,22 @@
    "key": "cybersecurity",
    "label": "Cybersecurity",
    "note": "Only the acts of the timeline view “Cybersecurity incl. NIS-2” and the proposals that change them",
-   "ahead": [],
+   "ahead": [
+    {
+     "date": "2026-12-17",
+     "act": "Cyber Resilience Act, Cybersecurity Act, NIS 2 Directive",
+     "text": "Plenary debate scheduled: Recent revelations on the weaponisation of digital advertising for zero-click …",
+     "url": "acts/cra.html#next",
+     "top": true
+    },
+    {
+     "date": "2026-12-21",
+     "act": "Cyber Resilience Act",
+     "text": "Formal vote forecast by CEN-CENELEC: prEN 40000-9-1",
+     "url": "acts/cra.html",
+     "top": true
+    }
+   ],
    "recap": [
     {
      "date": "2026-12-10",
@@ -213,8 +208,15 @@
     },
     {
      "date": "2026-12-11",
+     "act": "Cybersecurity Act 2",
+     "text": "Council released 1 document listed as not public, incl. Presidency first compromise text Title IV (Security …",
+     "url": "procedures/csa2.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-14",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. prEN 50770-1-1: Under Approval",
+     "text": "10 standardisation projects moved on, e.g. EN 304 621: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": true
     },
@@ -230,7 +232,14 @@
      "act": "Regulation on European standardisation",
      "text": "Committee on Standards: Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
      "url": "procedures/standardisation-regulation.html",
-     "top": true
+     "top": false
+    },
+    {
+     "date": "2026-12-11",
+     "act": "Cybersecurity Act 2",
+     "text": "3 Council PDFs replaced",
+     "url": "procedures/csa2.html",
+     "top": false
     }
    ]
   }

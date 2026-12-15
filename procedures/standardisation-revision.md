@@ -1,6 +1,6 @@
 # Legislative procedure – New Standardisation Regulation – COM(2026) 780 (proposal)
 
-Procedure 2026/0307(COD), as of 11 Dec 2026.
+Procedure 2026/0307(COD), as of 14 Dec 2026.
 Drawing: [standardisation-revision.svg](standardisation-revision.svg), [standardisation-revision.pdf](standardisation-revision.pdf) · Web page: [standardisation-revision.html](standardisation-revision.html)
 
 ## Status and next steps
@@ -10,7 +10,7 @@ Drawing: [standardisation-revision.svg](standardisation-revision.svg), [standard
 - **Council:** working party, latest document 19 Nov 2026
 - **Latest activity:** 26 Nov 2026 · European Parliament: Referral to committee announced in plenary
 - **Next steps:** EP: rapporteur's draft report; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Sep 2028 (median; half of the runs Apr 2028 – Oct 2029), [forecast page](../forecast/standardisation-revision.html). Next step: EP committee vote. On track until 7 Oct 2027 (if it came later, the expected publication would move). If it came today: publication around Nov 2027.
+- **Forecast:** Official Journal around Sep 2028 (median; half of the runs Apr 2028 – Oct 2029), [forecast page](../forecast/standardisation-revision.html). Next step: EP committee vote. On track until 7 Oct 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 
@@ -33,31 +33,35 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 ## Meetings with interest representatives
 
-6 meetings published by 4 Members between 9 Oct 2026 and 3 Dec 2026: 8 contacts with organisations, among them 5 distinct organisations in the Transparency Register.
+9 meetings published by 5 Members between 11 Sep 2026 and 3 Dec 2026: 11 contacts with organisations, among them 8 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-standardisation-revision.svg)
 
-- **By year:** 2026: 6
-- **By the Member's role:** Other member 3, Shadow rapporteur 3
-- **By kind of contact:** Non-governmental organisations, platforms and networks and similar 4, Companies & groups 1, Organisations without register link on the MEP's list 1, Other organisations, public or mixed entities 1, Trade unions and professional associations 1
+- **By year:** 2026: 9
+- **By the Member's role:** Other member 3, Rapporteur 3, Shadow rapporteur 3
+- **By kind of contact:** Non-governmental organisations, platforms and networks and similar 4, Other organisations, public or mixed entities 2, Trade and business associations 2, Companies & groups 1, Organisations without register link on the MEP's list 1, Trade unions and professional associations 1
 - **European Commission:** 39 meetings with 25 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
 | European Committee for Electrotechnical Standardization (58258552517-56) | Non-governmental organisations, platforms and networks and similar | 2 |
 | European Committee for Standardization (63623305522-13) | Non-governmental organisations, platforms and networks and similar | 2 |
+| Confederation of Danish Industry (5749958415-41) | Trade and business associations | 1 |
+| DIGITALEUROPE (64270747023-20) | Trade and business associations | 1 |
 | DIN Deutsches Institut für Normung e. V. (989808524267-58) | Other organisations, public or mixed entities | 1 |
+| Dansk Standard (773359447496-78) | Other organisations, public or mixed entities | 1 |
 | Dolby Laboratories, Inc. (221501246133-04) | Companies & groups | 1 |
 | EUROPEAN TRADE UNION CONFEDERATION (06698681039-26) | Trade unions and professional associations | 1 |
 
 | Member | Role | Meetings |
 | --- | --- | --- |
 | [CORMAND David](https://www.europarl.europa.eu/meps/en/197503) | Shadow rapporteur | 3 |
+| [SCHALDEMOSE Christel](https://www.europarl.europa.eu/meps/en/37312) | Rapporteur | 3 |
 | [BARLEY Katarina](https://www.europarl.europa.eu/meps/en/197433) | Other member | 1 |
 | [GOTINK Dirk](https://www.europarl.europa.eu/meps/en/97399) | Other member | 1 |
 | [MÜLLER Piotr](https://www.europarl.europa.eu/meps/en/257080) | Other member | 1 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0307%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0307%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -82,7 +86,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-17 | [WK 17663/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/103822) | council-note | Member States comments on Chapter III | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20WK%2017663%2F2026%20INIT%20%28New%20Standardisation%20Regulation%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20WK%2017663%2F2026%20INIT%20of%2017%20November%202026%3A%20Member%20States%20comments%20on%20Chapter%20III%0A%20%20%28interinstitutional%20file%202026%2F0307%28COD%29%2C%20New%20Standardisation%20Regulation%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AWK-17663-2026-INIT) | – | – |
 | 2026-11-19 | [WK 17710/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/104529) | council-note | Chapter 4 and 5/Presentation by the Commission | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 ## Texts as Markdown
 

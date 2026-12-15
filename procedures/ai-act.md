@@ -103,13 +103,13 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 
 ## Meetings with interest representatives
 
-607 meetings published by 43 Members between 5 May 2021 and 9 Apr 2024: 669 contacts with organisations, among them 238 distinct organisations in the Transparency Register.
+607 meetings published by 43 Members between 5 May 2021 and 9 Apr 2024: 669 contacts with organisations, among them 239 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-ai-act.svg)
 
 - **By year:** 2021: 14, 2022: 257, 2023: 287, 2024: 49
 - **By the Member's role:** Shadow rapporteur 272, Rapporteur 255, Other member 57, Shadow rapporteur for opinion 18, Rapporteur for opinion 4, Committee chair 1
-- **By kind of contact:** Companies & groups 193, Trade and business associations 134, Non-governmental organisations, platforms and networks and similar 103, Organisations without register link on the MEP's list 87, Not matched to the register 35, Think tanks and research institutions 22, Public bodies (not in the register) 21, Professional consultancies 18, No longer in the register 16, Trade unions and professional associations 14, Natural persons (not named) 12, Other organisations, public or mixed entities 8, Academic institutions 5, Law firms 1
+- **By kind of contact:** Companies & groups 193, Trade and business associations 134, Non-governmental organisations, platforms and networks and similar 103, Organisations without register link on the MEP's list 86, Not matched to the register 34, Think tanks and research institutions 24, Public bodies (not in the register) 21, Professional consultancies 18, No longer in the register 16, Trade unions and professional associations 14, Natural persons (not named) 12, Other organisations, public or mixed entities 8, Academic institutions 5, Law firms 1
 - **European Commission:** 136 meetings with 115 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
@@ -138,7 +138,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 | [GARCÍA DEL BLANCO Ibán](https://www.europarl.europa.eu/meps/en/197717) | Other member, Rapporteur for opinion, Shadow rapporteur for opinion | 16 |
 | [ZŁOTOWSKI Kosma](https://www.europarl.europa.eu/meps/en/124884) | Shadow rapporteur | 16 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021/0106%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2021/0106%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents

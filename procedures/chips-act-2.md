@@ -1,14 +1,14 @@
 # Legislative procedure – Chips Act 2.0 – COM(2026) 504 (proposal)
 
-Procedure 2026/0139(COD), as of 10 Dec 2026.
+Procedure 2026/0139(COD), as of 14 Dec 2026.
 Drawing: [chips-act-2.svg](chips-act-2.svg), [chips-act-2.pdf](chips-act-2.pdf) · Web page: [chips-act-2.html](chips-act-2.html)
 
 ## Status and next steps
 
 - **Stage:** EP committee stage
 - **Parliament:** draft report 9 Nov 2026
-- **Council:** working party, latest document 4 Dec 2026
-- **Latest activity:** 7 Dec 2026 · Council: Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0): Examination of the Presidency … (CM 5214/26)
+- **Council:** working party, latest document 10 Dec 2026
+- **Latest activity:** 10 Dec 2026 · Council: Presidency Flash note for the meetings of the Working Party on Competitiveness and Growth … (WK 19299/26)
 - **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
 - **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/chips-act-2.html). Next step: EP committee vote. On track until 13 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
@@ -49,13 +49,13 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 ## Meetings with interest representatives
 
-52 meetings published by 8 Members between 3 Jun 2026 and 18 Nov 2026: 117 contacts with organisations, among them 61 distinct organisations in the Transparency Register.
+56 meetings published by 9 Members between 3 Jun 2026 and 18 Nov 2026: 121 contacts with organisations, among them 63 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-chips-act-2.svg)
 
-- **By year:** 2026: 52
-- **By the Member's role:** Rapporteur 30, Shadow rapporteur 12, Other member 9, Rapporteur for opinion 1
-- **By kind of contact:** Companies & groups 64, Organisations without register link on the MEP's list 18, Trade and business associations 17, Not matched to the register 8, Think tanks and research institutions 4, Other organisations, public or mixed entities 3, Professional consultancies 2, Academic institutions 1
+- **By year:** 2026: 56
+- **By the Member's role:** Rapporteur 30, Shadow rapporteur 16, Other member 9, Rapporteur for opinion 1
+- **By kind of contact:** Companies & groups 66, Organisations without register link on the MEP's list 18, Trade and business associations 17, Not matched to the register 8, Think tanks and research institutions 4, Other organisations, public or mixed entities 3, Professional consultancies 2, Trade unions and professional associations 2, Academic institutions 1
 - **European Commission:** 15 meetings with 12 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
@@ -66,15 +66,16 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 | SEMI Europe GmbH (597361847853-70) | Trade and business associations | 4 |
 | Ferroelectric Memory GmbH (866278799860-71) | Companies & groups | 3 |
 | GLOBALFOUNDRIES Management Services Limited Liability Company & CO. KG (493333193565-46) | Companies & groups | 3 |
+| Nexperia (628653448105-38) | Companies & groups | 3 |
 | Applied Materials (583393138546-76) | Companies & groups | 2 |
 | DIGITALEUROPE (64270747023-20) | Trade and business associations | 2 |
 | Helsinki EU Office (796380111637-72) | Other organisations, public or mixed entities | 2 |
-| Institut Montaigne (865680722572-18) | Think tanks and research institutions | 2 |
 
 | Member | Role | Meetings |
 | --- | --- | --- |
 | [SCHENK Oliver](https://www.europarl.europa.eu/meps/en/256979) | Other member, Rapporteur | 36 |
 | [GROOTHUIS Bart](https://www.europarl.europa.eu/meps/en/197780) | Shadow rapporteur | 7 |
+| [ECKE Matthias](https://www.europarl.europa.eu/meps/en/237465) | Shadow rapporteur | 4 |
 | [TORSELLI Francesco](https://www.europarl.europa.eu/meps/en/257163) | Other member, Shadow rapporteur | 3 |
 | [SINKEVIČIUS Virginijus](https://www.europarl.europa.eu/meps/en/201945) | Shadow rapporteur | 2 |
 | [ABADÍA JOVER Maravillas](https://www.europarl.europa.eu/meps/en/257043) | Rapporteur for opinion | 1 |
@@ -82,7 +83,7 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 | [SYPNIEWSKI Marcin](https://www.europarl.europa.eu/meps/en/257070) | Shadow rapporteur | 1 |
 | [VAN DIJCK Kris](https://www.europarl.europa.eu/meps/en/256884) | Other member | 1 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0139%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -135,8 +136,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-07 | PE798.662 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
 | 2026-12-07 | PE798.762 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
 | 2026-12-07 | PE798.763 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
+| 2026-12-10 | [WK 19299/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109321) | council-note | Presidency Flash note for the meetings of the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 ## Texts as Markdown
 

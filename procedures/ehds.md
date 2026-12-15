@@ -113,7 +113,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 | [GEESE Alexandra](https://www.europarl.europa.eu/meps/en/183916) | Shadow rapporteur | 4 |
 | [KOVATCHEV Andrey](https://www.europarl.europa.eu/meps/en/97968) | Rapporteur for opinion | 4 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0140%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0140%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -175,7 +175,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2025-01-14 | ST 5142/25 ADD 1 REV 1 | council-note | Draft Regulation of the European Parliament and of the Council on the European Health Data Space and amending Directive 2011/24/EU and Regulation (EU) … | public status unknown | – | – | – |
 | 2025-01-21 | ST 5541/25 | council-note | Voting result Regulation of the European Parliament and of the Council on the European Health Data Space and amending Directive 2011/24/EU and Regulation (EU) … | public status unknown | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

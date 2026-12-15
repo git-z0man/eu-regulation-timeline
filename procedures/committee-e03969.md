@@ -6,18 +6,18 @@ Official source: [Register of Commission expert groups](https://ec.europa.eu/tra
 
 ## At a glance
 
-- Next meeting: none announced
+- Next meeting: 2027-01-18 – ECODESIGN FORUM - TEXTILE APPAREL
 - Last meeting: 2026-11-06 – Ecodesign Forum ([agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139736/download) · [report](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139737/download) · [report](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140908/download))
-- Meetings since 2024: 7
+- Meetings since 2024: 8
 - Latest minutes: [Ecodesign Forum - Digital Product Passport (DPP) (2026-03-19)](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/133658/download)
-- Members: 138 members: 27 Member State authorities (type D); 111 organisations (type C); 11 observers.
+- Members: 142 members: 27 Member State authorities (type D); 115 organisations (type C); 12 observers.
 - Contact: [EC-ECODESIGN-FORUM@ec.europa.eu](mailto:EC-ECODESIGN-FORUM@ec.europa.eu)
 
 ## About
 
 - Type: Formal, Permanent, Broad
 - Policy areas: Energy, Enterprise, Environment, Internal Market
-- Registered: 2024-11-07; last updated: 2026-11-05
+- Registered: 2024-11-07; last updated: 2026-12-11
 - Link: <https://commission.europa.eu/energy-climate-change-environment/standards-tools-and-labels/products-labelling-rules-and-requirements/ecodesign-sustainable-products-regulation_en>
 
 Tasks:
@@ -41,6 +41,7 @@ Tasks:
 
 | Date | Meeting | Place | Agenda | Minutes or summary record | Other documents |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-18 | ECODESIGN FORUM - TEXTILE APPAREL | BE CCAB | [agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/142906/download) | – | [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/142890/download) |
 | 2026-11-06 | Ecodesign Forum | BE Centre Albert Borschette (36, rue Froissart-1049 Bruxelles) Room 0.D, Belgium | [agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139736/download) | – | [report](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139737/download) · [report](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140908/download) |
 | 2026-11-03 | Ecodesign Forum | BE Centre Albert Borschette (36, rue Froissart-1049 Bruxelles) Room 3.A, Belgium | [agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139735/download) | – | [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140904/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139734/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140905/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139733/download) |
 | 2026-10-21 | Ecodesign Forum | BE Centre Albert Borschette  (36, rue Froissart-1049 Bruxelles) Room 2.A | [agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139727/download) | – | [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140902/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139730/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140903/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139728/download) |
@@ -51,7 +52,7 @@ Tasks:
 
 ## Members
 
-138 members: 27 Member State authorities (type D); 111 organisations (type C); 11 observers.
+142 members: 27 Member State authorities (type D); 115 organisations (type C); 12 observers.
 
 ### Member State authorities
 
@@ -90,6 +91,7 @@ Tasks:
 | Organisation | Category | Represents | Status |
 | --- | --- | --- | --- |
 | [Aerospace, Security and Defence Industries Association of Europe (ASD)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=72699997886-57) | Trade and business associations | European | Member |
+| [Agora Think Tanks gGmbH](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=321342621105-20) | Academia, Research Institute and Think Tanks | European | Member |
 | [Alliance for AI, IoT and Edge Continuum Innovation IVZW (AIOTI)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=380738729287-22) | Trade and business associations | European | Member |
 | [Aluminium Stewardship Initiative (ASI)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=394651295382-28) | NGOs | International | Member |
 | [American Chamber of Commerce to the European Union (AmCham EU)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=5265780509-97) | Trade and business associations | United States of America | Observer |
@@ -137,9 +139,11 @@ Tasks:
 | [European Coordinating Committee of Manufacturers of Electrical Switchgear and Controlgear (CAPIEL )](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=498106892228-27) | Trade and business associations | European | Member |
 | [European Council of the Paint, Printing Ink and Artists' Colours Industry (CEPE)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=47031804648-91) | Trade and business associations | European | Member |
 | [European Cultural and Creative Industries Alliance (ECCIA)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=811562850055-34) | Trade and business associations | European | Member |
+| [European Cycling Industries (ECI)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=762247734758-18) | Trade and business associations | European | Member |
 | [European DIY Retail Association (EDRA)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=018669250698-22) | Trade and business associations | European | Member |
 | [European Environmental Bureau (EEB)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=06798511314-27) | NGOs | European | Member |
 | [European Fashion Alliance e.V. (EFA)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=548248952606-84) | Trade and business associations | European | Member |
+| [European Federation of Catering Equipment Manufacturers (EFCEM)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=044763295827-08) | Trade and business associations | European | Member |
 | [European Federation of National Associations of Water Services (EurEau)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=39299129772-62) | Trade and business associations | European | Member |
 | [European Furniture Industries Confederation (EFIC)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=95910795422-52) | Trade and business associations | European | Member |
 | [European Heat Pump Association (EHPA)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=23643001178-02) | Trade and business associations | European | Member |
@@ -180,6 +184,7 @@ Tasks:
 | [Plastics Europe](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=454264611835-56) | Trade and business associations | European | Member |
 | [Plastics Recyclers Europe (PRE)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=00162715418-92) | Trade and business associations | European | Member |
 | [Policy Hub - Circularity for Apparel and Footwear (Policy Hub)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=560446038784-46) | Trade and business associations | European | Member |
+| [PRO Circularity Alliance](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=4152332100907-41) | Trade and business associations | European | Member |
 | [Recycling Europe](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=764633015511-42) | Trade and business associations | European | Member |
 | [Renewable Carbon Initiative (RCI)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=683033243622-34) | Trade and business associations | European | Member |
 | [Reuse and Recycling European Union Social Enterprises (RREUSE)](https://transparency-register.europa.eu/searchregister-or-update/organisation-detail_en?id=05052317999-60) | NGOs | European | Member |
@@ -216,6 +221,7 @@ Links: entry in the EU Transparency Register.
 | Iceland | Third Countries | Observer |
 | Norway | Third Countries | Observer |
 | Türkiye | Third Countries | Observer |
+| Ukraine | Third Countries | Observer |
 | United Nations Economic Commission for Europe (UNECE) | International/Intergovernmental Organisations | Observer |
 | United Nations Environment Programme (UNEP) | International/Intergovernmental Organisations | Observer |
 

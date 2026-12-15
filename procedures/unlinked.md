@@ -6,6 +6,7 @@ Link removed: the day our daily check of the procedure file first missed the doc
 
 | Link removed | Procedure | Document | Kind | Date | Status | Link was in | Now in | Replaced by | Linked again |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-14 | [Digital Omnibus](digital-omnibus.md) | ST 16963/26 REV 1 | agenda | 2026-12-08 | – | Cellar procedure file 2025/360 | – | ST 16963/26 REV 2 | – |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.454](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796454_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.451](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796451_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.450](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796450_EN.pdf) | ep-amendments | 2026-10-13 | public | EP procedure file | – | – | 2026-12-11 |

@@ -2,6 +2,19 @@
  "items": [
   {
    "date": "2026-12-14",
+   "act": "red",
+   "title": "RED",
+   "actor": "ERM WG17",
+   "label": "EN 300 422-4 – Part 4: Assistive Listening Devices including: Cochlear Implants, personal sound amplifier: Drafting Stage – Final draft",
+   "doc": "EN 300 422-4",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=53882",
+   "key": "eso-REN/ERM-WG17-158-2026-12-14",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-14",
    "act": "industrial-accelerator-act",
    "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
    "actor": "European Parliament",
@@ -12,6 +25,19 @@
    "page": "industrial-accelerator-act",
    "type": "Legislation",
    "meeting": true
+  },
+  {
+   "date": "2026-12-14",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 621",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
+   "key": "eso-DEN/CYBER-EUS-009-2026-12-14",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
   },
   {
    "date": "2026-12-11",
@@ -67,29 +93,35 @@
   },
   {
    "date": "2026-12-11",
-   "act": "space-act",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
+   "act": "public-procurement-act",
    "actor": "Council",
-   "label": "EU Space Act: Presidency compromise text (16985/26) - supplementary explanations (not public)",
-   "doc": "WK 19334/26",
-   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/109420",
-   "key": "WK 19334/26",
-   "page": "space-act",
-   "type": "Legislation",
-   "listed": "council-compromise"
+   "label": "Released: Council note of 2026-11-17 (Preparation of the Competitiveness Council (Internal Market, Industry, Research, and …), listed as not public since 2026-11-18",
+   "doc": "ST 15648/26 REV 1",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15648-2026-REV-1/en/pdf",
+   "key": "ST 15648/26 REV 1-released",
+   "page": "public-procurement-act",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-11-17",
+   "doc_title": "Preparation of the Competitiveness Council (Internal Market, Industry, Research, and …",
+   "withheld_since": "2026-11-18",
+   "title": "Public Procurement Act – COM(2026) 590 (proposal)"
   },
   {
    "date": "2026-12-11",
-   "act": "space-act",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
+   "act": "public-procurement-act",
    "actor": "Council",
-   "label": "EU Space Act: Presidency compromise text (16985/26) - Explanations (not public)",
-   "doc": "WK 19329/26",
-   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/109418",
-   "key": "WK 19329/26",
-   "page": "space-act",
-   "type": "Legislation",
-   "listed": "council-compromise"
+   "label": "Released: Council note of 2026-11-16 (Preparation of the Competitiveness Council (Internal Market, Industry, Research, and …), listed as not public since 2026-11-17",
+   "doc": "ST 15648/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15648-2026-INIT/en/pdf",
+   "key": "ST 15648/26-released",
+   "page": "public-procurement-act",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-11-16",
+   "doc_title": "Preparation of the Competitiveness Council (Internal Market, Industry, Research, and …",
+   "withheld_since": "2026-11-17",
+   "title": "Public Procurement Act – COM(2026) 590 (proposal)"
   },
   {
    "date": "2026-12-11",
@@ -116,6 +148,58 @@
    "page": "dna",
    "type": "Legislation",
    "listed": "council-compromise"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "csa2",
+   "actor": "Council",
+   "label": "Released: Council compromise of 2026-09-22 (Presidency first compromise text Title IV (Security of ICT Supply Chains)), listed as not public since 2026-09-30",
+   "doc": "WK 14487/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-14487-2026-INIT/en/pdf",
+   "key": "WK 14487/26-released",
+   "page": "csa2",
+   "type": "Released",
+   "kind": "council-compromise",
+   "doc_date": "2026-09-22",
+   "doc_title": "Presidency first compromise text Title IV (Security of ICT Supply Chains)",
+   "withheld_since": "2026-09-30",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "csa2",
+   "actor": "Council",
+   "label": "PDF replaced (en): Council note of 2026-09-22 (Explanatory note on Title IV (Security of ICT Supply Chains)); the text differs from the earlier PDF",
+   "doc": "WK 14500/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-14500-2026-INIT/en/pdf",
+   "key": "WK 14500/26-updated-2026-12-11-en",
+   "page": "csa2",
+   "type": "Updated",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "csa2",
+   "actor": "Council",
+   "label": "PDF replaced (en): Council note of 2026-09-14 (Title IV: Security of ICT Supply Chains: Guiding questions - Non-Paper by EE, FI, NL, PL …); the text differs from the earlier PDF",
+   "doc": "WK 13973/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-13973-2026-INIT/en/pdf",
+   "key": "WK 13973/26-updated-2026-12-11-en",
+   "page": "csa2",
+   "type": "Updated",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
+  },
+  {
+   "date": "2026-12-11",
+   "act": "csa2",
+   "actor": "Council",
+   "label": "PDF replaced (en): Council compromise of 2026-09-21 (Presidency first compromise text on Title IV (Security of ICT Supply Chains)); the text differs from the earlier PDF",
+   "doc": "WK 14487/26 ADD 1",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-14487-2026-ADD-1/en/pdf",
+   "key": "WK 14487/26 ADD 1-updated-2026-12-11-en",
+   "page": "csa2",
+   "type": "Updated",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
   },
   {
    "date": "2026-12-11",
@@ -195,7 +279,7 @@
    "actor": "European Commission",
    "label": "Commission proposal (Art. 294(2) TFEU)",
    "doc": "COM(2026) 1184",
-   "url": "https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184",
    "key": "COM(2026) 1184",
    "page": "epa",
    "type": "Legislation"
@@ -579,19 +663,6 @@
    "page": "chips-act-2",
    "type": "Legislation",
    "meeting": true
-  },
-  {
-   "date": "2026-12-07",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 621",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
-   "key": "eso-DEN/CYBER-EUS-009-2026-12-07",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
   },
   {
    "date": "2026-12-05",
@@ -1094,19 +1165,6 @@
    "doc": "EN 302 858",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=61445",
    "key": "eso-REN/ERM-WGSRR-581-2026-11-27",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-11-27",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WG17",
-   "label": "EN 300 422-4 – Part 4: Assistive Listening Devices including: Cochlear Implants, personal sound amplifier: Drafting Stage – Stable draft",
-   "doc": "EN 300 422-4",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=53882",
-   "key": "eso-REN/ERM-WG17-158-2026-11-27",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -5547,22 +5605,6 @@
   {
    "date": "2026-09-22",
    "act": "csa2",
-   "actor": "Council",
-   "label": "Released: Council compromise of 2026-09-22 (Presidency first compromise text Title IV (Security of ICT Supply Chains)), listed as not public since 2026-09-30",
-   "doc": "WK 14487/26",
-   "url": "https://data.consilium.europa.eu/doc/document/WK-14487-2026-INIT/en/pdf",
-   "key": "WK 14487/26-released",
-   "page": "csa2",
-   "type": "Released",
-   "kind": "council-compromise",
-   "doc_date": "2026-09-22",
-   "doc_title": "Presidency first compromise text Title IV (Security of ICT Supply Chains)",
-   "withheld_since": "2026-09-30",
-   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
-  },
-  {
-   "date": "2026-09-22",
-   "act": "csa2",
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
    "actor": "Council",
    "label": "Presidency first compromise text Title IV (Security of ICT Supply Chains)",
@@ -5571,30 +5613,6 @@
    "key": "WK 14487/26",
    "page": "csa2",
    "type": "Legislation"
-  },
-  {
-   "date": "2026-09-22",
-   "act": "csa2",
-   "actor": "Council",
-   "label": "PDF replaced (en): Council note of 2026-09-22 (Explanatory note on Title IV (Security of ICT Supply Chains)); the text differs from the earlier PDF",
-   "doc": "WK 14500/26",
-   "url": "https://data.consilium.europa.eu/doc/document/WK-14500-2026-INIT/en/pdf",
-   "key": "WK 14500/26-updated-2026-12-11-en",
-   "page": "csa2",
-   "type": "Updated",
-   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
-  },
-  {
-   "date": "2026-09-22",
-   "act": "csa2",
-   "actor": "Council",
-   "label": "PDF replaced (en): Council compromise of 2026-09-21 (Presidency first compromise text on Title IV (Security of ICT Supply Chains)); the text differs from the earlier PDF",
-   "doc": "WK 14487/26 ADD 1",
-   "url": "https://data.consilium.europa.eu/doc/document/WK-14487-2026-ADD-1/en/pdf",
-   "key": "WK 14487/26 ADD 1-updated-2026-12-11-en",
-   "page": "csa2",
-   "type": "Updated",
-   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
   },
   {
    "date": "2026-09-22",
@@ -5616,7 +5634,7 @@
    "label": "EN 302 961 – Maritime Personal Homing Beacon intended for use on the frequency 121,5 MHz for search and: Drafting Stage – Early draft",
    "doc": "EN 302 961",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73764",
-   "key": "eso-REN/ERM-TGMAR-640-2026-09-21",
+   "key": "eso-REN/ERM-WGMAR-640-2026-09-21",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -5816,18 +5834,6 @@
    "key": "CM 3962/26",
    "page": "dna",
    "type": "Legislation"
-  },
-  {
-   "date": "2026-09-14",
-   "act": "csa2",
-   "actor": "Council",
-   "label": "PDF replaced (en): Council note of 2026-09-14 (Title IV: Security of ICT Supply Chains: Guiding questions - Non-Paper by EE, FI, NL, PL …); the text differs from the earlier PDF",
-   "doc": "WK 13973/26",
-   "url": "https://data.consilium.europa.eu/doc/document/WK-13973-2026-INIT/en/pdf",
-   "key": "WK 13973/26-updated-2026-12-11-en",
-   "page": "csa2",
-   "type": "Updated",
-   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
   },
   {
    "date": "2026-09-14",
@@ -6098,7 +6104,7 @@
    "label": "EN 305 550-5 – Short Range Devices (SRD) to be used in the 40 GHz to 260 GHz frequency range; Harmonised : Citation in the OJ",
    "doc": "EN 305 550-5",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=59468",
-   "key": "eso-DEN/ERM-TGUWB-605-2026-09-07",
+   "key": "eso-DEN/ERM-WGUWB-605-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6124,7 +6130,7 @@
    "label": "EN 303 364-1-1 – Harmonised Standard for access to radio spectrum; Part 1: Air Traffic Control (ATC) PSR se: Citation in the OJ",
    "doc": "EN 303 364-1-1",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=49550",
-   "key": "eso-DEN/ERM-TGAERO-31-1-2026-09-07",
+   "key": "eso-DEN/ERM-WGAERO-31-1-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6137,7 +6143,7 @@
    "label": "EN 303 354 – Amplifiers and active antennas for TV broadcast reception in domestic premises; Harmonised: Citation in the OJ",
    "doc": "EN 303 354",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=54738",
-   "key": "eso-REN/ERM-TG17-163-2026-09-07",
+   "key": "eso-REN/ERM-WG17-163-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6150,7 +6156,7 @@
    "label": "EN 303 135 – Coastal Surveillance, Vessel Traffic Services and Harbour Radars (CS/VTS/HR); Harmonised S: Citation in the OJ",
    "doc": "EN 303 135",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51216",
-   "key": "eso-REN/ERM-TGMAR-535-2026-09-07",
+   "key": "eso-REN/ERM-WGMAR-535-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6163,7 +6169,7 @@
    "label": "EN 302 372 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised standard for : Citation in the OJ",
    "doc": "EN 302 372",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=55075",
-   "key": "eso-REN/ERM-TGUWB-151-2026-09-07",
+   "key": "eso-REN/ERM-WGUWB-151-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6189,7 +6195,7 @@
    "label": "EN 302 065-4-4 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised Standard for : Citation in the OJ",
    "doc": "EN 302 065-4-4",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67455",
-   "key": "eso-REN/ERM-TGUWB-617-2026-09-07",
+   "key": "eso-REN/ERM-WGUWB-617-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6202,7 +6208,7 @@
    "label": "EN 302 065-3-3 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised standard for : Citation in the OJ",
    "doc": "EN 302 065-3-3",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=64295",
-   "key": "eso-DEN/ERM-TGUWB-615-2026-09-07",
+   "key": "eso-DEN/ERM-WGUWB-615-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6254,7 +6260,7 @@
    "label": "EN 300 440-2 – Short Range Devices (SRD) operating in 1 GHz to 40 GHz; Harmonised Standard for access to : Citation in the OJ",
    "doc": "EN 300 440-2",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=57423",
-   "key": "eso-REN/ERM-TG28-563-2026-09-07",
+   "key": "eso-REN/ERM-WG28-563-2026-09-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -6402,7 +6408,7 @@
    "label": "EN 302 065-2-4 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised standard for : Drafting Stage – Stable draft",
    "doc": "EN 302 065-2-4",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=68002",
-   "key": "eso-DEN/ERM-TGUWB-621-2026-08-31",
+   "key": "eso-DEN/ERM-WGUWB-621-2026-08-31",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -7032,7 +7038,7 @@
    "label": "EN 302 194-1 – Navigation radars used on inland waterways; Harmonised Standard for access to radio spectr: Delivery to the EC",
    "doc": "EN 302 194-1",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51395",
-   "key": "eso-DEN/ERM-TGMAR-540-2026-07-07",
+   "key": "eso-DEN/ERM-WGMAR-540-2026-07-07",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -8637,7 +8643,7 @@
    "label": "EN 302 729-2 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised standard for : Delivery to the EC",
    "doc": "EN 302 729-2",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=57435",
-   "key": "eso-REN/ERM-TGUWB-590-2026-05-20",
+   "key": "eso-REN/ERM-WGUWB-590-2026-05-20",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -8650,7 +8656,7 @@
    "label": "EN 303 940-2 – Short Range Devices (SRDs) using Ultra Wide Band technology (UWB); Harmonised Standard for: Drafting Stage – Early draft",
    "doc": "EN 303 940-2",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=62032",
-   "key": "eso-DEN/ERM-TGUWB-610-2026-05-19",
+   "key": "eso-DEN/ERM-WGUWB-610-2026-05-19",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -8663,7 +8669,7 @@
    "label": "EN 302 065-2-5 – Short Range Devices (SRD) using Ultra Wide Band technology (UWB); Harmonised standard for : Delivery to the EC",
    "doc": "EN 302 065-2-5",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=68003",
-   "key": "eso-DEN/ERM-TGUWB-622-2026-05-19",
+   "key": "eso-DEN/ERM-WGUWB-622-2026-05-19",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -10288,7 +10294,7 @@
    "label": "EN 303 940-1 – Short Range Devices (SRDs) using Ultra Wide Band technology (UWB); Harmonised standard for: Publication",
    "doc": "EN 303 940-1",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=62031",
-   "key": "eso-DEN/ERM-TGUWB-609-2026-02-27",
+   "key": "eso-DEN/ERM-WGUWB-609-2026-02-27",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -11012,7 +11018,7 @@
    "label": "EN 303 489 – Wide Area Multilateration (WAM) systems operating at 1 030 MHz and 1 090 MHz; Harmonised S: Publication",
    "doc": "EN 303 489",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=50826",
-   "key": "eso-DEN/ERM-TGAERO-36-2026-01-22",
+   "key": "eso-DEN/ERM-WGAERO-36-2026-01-22",
    "page": null,
    "type": "Standardisation",
    "hub": null

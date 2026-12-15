@@ -1,6 +1,6 @@
 # Legislative procedure – Omnibus IV – Digitalisation and common specifications (Directive) – COM(2025) 503 (proposal)
 
-Procedure 2025/0133(COD), as of 11 Dec 2026.
+Procedure 2025/0133(COD), as of 14 Dec 2026.
 Drawing: [product-digitalisation-directive.svg](product-digitalisation-directive.svg), [product-digitalisation-directive.pdf](product-digitalisation-directive.pdf) · Web page: [product-digitalisation-directive.html](product-digitalisation-directive.html)
 
 ## Status and next steps
@@ -10,7 +10,7 @@ Drawing: [product-digitalisation-directive.svg](product-digitalisation-directive
 - **Council:** mandate (ST 13233/25 of 26 Sep 2025)
 - **Latest activity:** 4 Dec 2026 · Council: Draft Directive of the European Parliament and of the Council amending Directives … (ST 16719/26)
 - **Next steps:** Council approves the EP position (Art. 294(4) TFEU); signature and publication in the OJ
-- **Forecast:** Official Journal around Feb 2027 (median; half of the runs Jan 2027 – Jun 2028), [forecast page](../forecast/product-digitalisation-directive.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2027.
+- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Dec 2026 – Jan 2027), [forecast page](../forecast/product-digitalisation-directive.html). Next step: Official Journal. On track until 15 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
 
 ## Events
 
@@ -109,7 +109,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 | [SCHWAB Andreas](https://www.europarl.europa.eu/meps/en/28223) | Shadow rapporteur | 1 |
 | [WÖLKEN Tiemo](https://www.europarl.europa.eu/meps/en/185619) | Shadow rapporteur | 1 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0133%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0133%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -177,7 +177,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-02 | [PE 51/26](https://data.consilium.europa.eu/doc/document/PE-51-2026-INIT/en/pdf) | council-note | Directive of the European Parliament and of the Council amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, … | public | – | – | – |
 | 2026-12-04 | [ST 16719/26](https://data.consilium.europa.eu/doc/document/ST-16719-2026-INIT/en/pdf) | council-note | Draft Directive of the European Parliament and of the Council amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 ## Texts as Markdown
 

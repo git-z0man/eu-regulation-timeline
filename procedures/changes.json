@@ -2,11 +2,27 @@
  "items": [
   {
    "date": "2026-12-14",
+   "title": "RED",
+   "actor": "ERM WG17",
+   "label": "EN 300 422-4 – Part 4: Assistive Listening Devices including: Cochlear Implants, personal sound amplifier: Drafting Stage – Final draft",
+   "doc": "EN 300 422-4",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-14",
    "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
    "actor": "European Parliament",
    "label": "CJ80 (IMCO, INTA, ITRE) committee meeting held: agenda item 4 (vote)",
    "doc": "OJ-PE798.804",
    "page": "industrial-accelerator-act.html"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 621",
+   "page": "../acts/cra.html#standardisation"
   },
   {
    "date": "2026-12-11",
@@ -42,27 +58,11 @@
   },
   {
    "date": "2026-12-11",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
+   "title": "Public Procurement Act – COM(2026) 590 (proposal)",
    "actor": "Council",
-   "label": "EU Space Act: Presidency compromise text (16985/26) - supplementary explanations (not public)",
-   "doc": "WK 19334/26",
-   "page": "space-act.html"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
-   "actor": "Council",
-   "label": "EU Space Act: Presidency compromise text (16985/26) - Explanations (not public)",
-   "doc": "WK 19329/26",
-   "page": "space-act.html"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
-   "doc": "draft implementing act",
-   "page": "ehds.html"
+   "label": "Released: Council note of 2026-11-17 (Preparation of the Competitiveness Council (Internal Market, Industry, Research, and …), listed as not public since 2026-11-18",
+   "doc": "ST 15648/26 REV 1",
+   "page": "public-procurement-act.html"
   }
  ]
 }

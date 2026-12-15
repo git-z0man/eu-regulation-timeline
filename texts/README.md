@@ -538,6 +538,7 @@ All texts of this act as one file: [epa.zip](downloads/epa.zip)
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-10-21_ep-resolution | ep-resolution | 52025IP0242 | [en](epa/2025-10-21_ep-resolution.en.md) | [de](epa/2025-10-21_ep-resolution.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/epa/2025-10-21_ep-resolution.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52025IP0242) |
+| 2026-12-10_com-proposal | com-proposal | 52026PC1184 | [en](epa/2026-12-10_com-proposal.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/epa/2026-12-10_com-proposal.en.md) | [source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184) |
 | 2026-12-10_com-proposal-pdf | com-proposal | – | [en](epa/2026-12-10_com-proposal-pdf.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/epa/2026-12-10_com-proposal-pdf.en.md) | [source](https://single-market-economy.ec.europa.eu/document/download/d2a8f392-f39b-422a-8ff0-fe4a551a0eea_en?filename=COM_2026_1184_1_EN_ACT_part1_v11.pdf) |
 
 ## ESPR
@@ -950,6 +951,16 @@ All texts of this act as one file: [guidance-commission-cra-faq.zip](downloads/g
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-09-04_final | final | – | [en](guidance/commission/cra-faq/2026-09-04_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/cra-faq/2026-09-04_final.en.md) | [source](https://ec.europa.eu/newsroom/dae/redirection/document/122331) |
+
+## CRA conformity assessment FAQ
+
+`guidance/commission/cra-faq-conformity-assessment` – Frequently asked questions on the implementation of the conformity assessment regime under the Cyber Resilience Act, Commission services (published 11 December 2026)
+
+All texts of this act as one file: [guidance-commission-cra-faq-conformity-assessment.zip](downloads/guidance-commission-cra-faq-conformity-assessment.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11_final | final | – | [en](guidance/commission/cra-faq-conformity-assessment/2026-12-11_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/cra-faq-conformity-assessment/2026-12-11_final.en.md) | [source](https://ec.europa.eu/newsroom/dae/redirection/document/136393) |
 
 ## EMC Guide 2025
 
@@ -2084,6 +2095,17 @@ All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidan
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-10-13_question | question | – | [en](guidance/commission/pq-e-10-2026-004137/2026-10-13_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-004137/2026-10-13_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-004137/E-10-2026-004137_en.docx) |
 | 2026-12-03_final | final | – | [en](guidance/commission/pq-e-10-2026-004137/2026-12-03_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-004137/2026-12-03_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-004137-ASW/E-10-2026-004137-ASW_en.docx) |
+
+## PQ E-004269/2026
+
+`guidance/commission/pq-e-10-2026-004269` – Question E-004269/2026 and the Commission's answer: Overlapping DSA and AI Act obligations for shared general-purpose AI models
+
+All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidance-commission-pq.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-10-19_question | question | – | [en](guidance/commission/pq-e-10-2026-004269/2026-10-19_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-004269/2026-10-19_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-004269/E-10-2026-004269_en.docx) |
+| 2026-12-11_final | final | – | [en](guidance/commission/pq-e-10-2026-004269/2026-12-11_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-004269/2026-12-11_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-004269-ASW/E-10-2026-004269-ASW_en.docx) |
 
 ## PQ P-001967/2025
 

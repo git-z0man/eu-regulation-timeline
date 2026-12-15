@@ -130,13 +130,13 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 
 ## Meetings with interest representatives
 
-155 meetings published by 24 Members between 30 Oct 2025 and 4 Jun 2026: 400 contacts with organisations, among them 238 distinct organisations in the Transparency Register.
+155 meetings published by 24 Members between 30 Oct 2025 and 4 Jun 2026: 400 contacts with organisations, among them 237 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-digital-omnibus-ai.svg)
 
 - **By year:** 2025: 22, 2026: 133
 - **By the Member's role:** Rapporteur for opinion 41, Shadow rapporteur 38, Rapporteur 36, Other member 24, Shadow rapporteur for opinion 16
-- **By kind of contact:** Companies & groups 140, Trade and business associations 124, Not matched to the register 34, Non-governmental organisations, platforms and networks and similar 31, Professional consultancies 25, Organisations without register link on the MEP's list 14, Trade unions and professional associations 14, Law firms 5, Other organisations, public or mixed entities 5, Think tanks and research institutions 4, Natural persons (not named) 2, No longer in the register 2
+- **By kind of contact:** Companies & groups 140, Trade and business associations 123, Not matched to the register 34, Non-governmental organisations, platforms and networks and similar 31, Professional consultancies 25, Organisations without register link on the MEP's list 14, Trade unions and professional associations 14, Law firms 5, Other organisations, public or mixed entities 5, Think tanks and research institutions 4, Natural persons (not named) 2, No longer in the register 2, Public bodies (not in the register) 1
 - **European Commission:** 1 meeting with 1 registered organisation whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
@@ -165,7 +165,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 | [VOSS Axel](https://www.europarl.europa.eu/meps/en/96761) | Shadow rapporteur | 6 |
 | [GREGOROVÁ Markéta](https://www.europarl.europa.eu/meps/en/197549) | Shadow rapporteur | 5 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0359%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents

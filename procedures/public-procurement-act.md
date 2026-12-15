@@ -1,6 +1,6 @@
 # Legislative procedure – Public Procurement Act – COM(2026) 590 (proposal)
 
-Procedure 2026/0265(COD), as of 11 Dec 2026.
+Procedure 2026/0265(COD), as of 14 Dec 2026.
 Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procurement-act.pdf](public-procurement-act.pdf) · Web page: [public-procurement-act.html](public-procurement-act.html)
 
 ## Status and next steps
@@ -36,7 +36,7 @@ Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procu
 | ENVI – Environment, Climate and Food Safety | Opinion | [Per Clausen](https://www.europarl.europa.eu/meps/en/257023) (The Left), appointed 12 Nov 2026 | – |
 | INTA – International Trade | Opinion | [Catarina Vieira](https://www.europarl.europa.eu/meps/en/257437) (Greens/EFA), appointed 12 Nov 2026 | [Christophe Bay](https://www.europarl.europa.eu/meps/en/261797) (PfE) |
 | ITRE – Industry, Research and Energy | Opinion | [Julie Rechagneux](https://www.europarl.europa.eu/meps/en/256882) (PfE), appointed 12 Oct 2026 | [Davor Ivo Stier](https://www.europarl.europa.eu/meps/en/119435) (EPP), [Georgia Tramacere](https://www.europarl.europa.eu/meps/en/275087) (S&D), [Brigitte Van Den Berg](https://www.europarl.europa.eu/meps/en/256976) (Renew), [Marie Toussaint](https://www.europarl.europa.eu/meps/en/97236) (Greens/EFA), [Marcin Sypniewski](https://www.europarl.europa.eu/meps/en/257070) (ESN) |
-| JURI – Legal Affairs | Opinion | [Gheorghe Piperea](https://www.europarl.europa.eu/meps/en/257115) (ECR), appointed 8 Oct 2026 | [Henrik Dahl](https://www.europarl.europa.eu/meps/en/257028) (EPP), [Ton Diepeveen](https://www.europarl.europa.eu/meps/en/256981) (PfE), [Dainius Žalimas](https://www.europarl.europa.eu/meps/en/256807) (Renew), [Sergey Lagodinsky](https://www.europarl.europa.eu/meps/en/197460) (Greens/EFA) |
+| JURI – Legal Affairs | Opinion | [Gheorghe Piperea](https://www.europarl.europa.eu/meps/en/257115) (ECR), appointed 8 Oct 2026 | [Henrik Dahl](https://www.europarl.europa.eu/meps/en/257028) (EPP), [Leire Pajín](https://www.europarl.europa.eu/meps/en/256993) (S&D), [Ton Diepeveen](https://www.europarl.europa.eu/meps/en/256981) (PfE), [Dainius Žalimas](https://www.europarl.europa.eu/meps/en/256807) (Renew), [Sergey Lagodinsky](https://www.europarl.europa.eu/meps/en/197460) (Greens/EFA) |
 | LIBE – Civil Liberties, Justice and Home Affairs | Opinion: decided not to give an opinion | – | – |
 | BUDG – Budgets | Budgetary assessment: decided not to give an opinion | – | – |
 
@@ -45,42 +45,42 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 ## Meetings with interest representatives
 
-54 meetings published by 17 Members between 8 Sep 2026 and 19 Nov 2027: 56 contacts with organisations, among them 34 distinct organisations in the Transparency Register.
+76 meetings published by 19 Members between 11 Mar 2026 and 19 Nov 2027: 78 contacts with organisations, among them 50 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-public-procurement-act.svg)
 
-- **By year:** 2026: 53, 2027: 1
-- **By the Member's role:** Other member 21, Shadow rapporteur 17, Shadow rapporteur for opinion 9, Rapporteur for opinion 7
-- **By kind of contact:** Trade unions and professional associations 19, Trade and business associations 8, Non-governmental organisations, platforms and networks and similar 7, Organisations without register link on the MEP's list 7, Associations and networks of public authorities 4, Other organisations, public or mixed entities 3, Natural persons (not named) 2, Public bodies (not in the register) 2, Companies & groups 1, Not matched to the register 1, Professional consultancies 1, Think tanks and research institutions 1
+- **By year:** 2026: 75, 2027: 1
+- **By the Member's role:** Shadow rapporteur for opinion 29, Other member 23, Shadow rapporteur 17, Rapporteur for opinion 7
+- **By kind of contact:** Trade unions and professional associations 21, Trade and business associations 19, Non-governmental organisations, platforms and networks and similar 9, Organisations without register link on the MEP's list 7, Associations and networks of public authorities 5, Companies & groups 5, Natural persons (not named) 3, Other organisations, public or mixed entities 3, Public bodies (not in the register) 2, No longer in the register 1, Not matched to the register 1, Professional consultancies 1, Think tanks and research institutions 1
 - **European Commission:** 39 meetings with 40 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
 | UNI Europa (43785827982-59) | Trade unions and professional associations | 4 |
+| Confederazione Generale dell'Industria Italiana (27762251795-15) | Trade and business associations | 3 |
 | EUROPEAN TRADE UNION CONFEDERATION (06698681039-26) | Trade unions and professional associations | 3 |
 | Association des Assureurs Mutualistes (452593424919-55) | Trade unions and professional associations | 2 |
 | Confederation of Danish Employers (11503381325-76) | Trade and business associations | 2 |
 | Fagbevægelsens Hovedorganisation (18082924076-29) | Trade unions and professional associations | 2 |
 | Fagligt Fælles Forbund (790395022789-84) | Trade unions and professional associations | 2 |
 | ICLEI - Local Governments for Sustainability European Secretariat (064034733055-88) | Associations and networks of public authorities | 2 |
-| Acumen Public Affairs (85679286747-21) | Professional consultancies | 1 |
-| Brussels Office of the Swedish Trade Unions (69927546143-06) | Trade unions and professional associations | 1 |
-| Bundesverband Öffentliche Dienstleistungen e.V. (211696652664-02) | Associations and networks of public authorities | 1 |
+| Lega Nazionale delle Cooperative e Mutue (496779050317-80) | Trade and business associations | 2 |
+| SMEunited aisbl (55820581197-35) | Trade and business associations | 2 |
 
 | Member | Role | Meetings |
 | --- | --- | --- |
+| [TRAMACERE Georgia](https://www.europarl.europa.eu/meps/en/275087) | Shadow rapporteur for opinion | 15 |
 | [CLAUSEN Per](https://www.europarl.europa.eu/meps/en/257023) | Other member, Rapporteur for opinion, Shadow rapporteur for opinion | 13 |
 | [GUZENINA Maria](https://www.europarl.europa.eu/meps/en/256803) | Shadow rapporteur | 7 |
 | [GEDIN Hanna](https://www.europarl.europa.eu/meps/en/257092) | Shadow rapporteur | 6 |
+| [BOSSE Stine](https://www.europarl.europa.eu/meps/en/257020) | Shadow rapporteur for opinion | 5 |
+| [GOTINK Dirk](https://www.europarl.europa.eu/meps/en/97399) | Other member | 5 |
 | [MATTHIEU Sara](https://www.europarl.europa.eu/meps/en/208722) | Rapporteur for opinion | 5 |
 | [DIBRANI Adnan](https://www.europarl.europa.eu/meps/en/257087) | Other member | 3 |
-| [GOTINK Dirk](https://www.europarl.europa.eu/meps/en/97399) | Other member | 3 |
 | [MÜLLER Piotr](https://www.europarl.europa.eu/meps/en/257080) | Shadow rapporteur | 3 |
 | [BARLEY Katarina](https://www.europarl.europa.eu/meps/en/197433) | Other member | 2 |
-| [DAUCHY Marie](https://www.europarl.europa.eu/meps/en/236050) | Shadow rapporteur for opinion | 2 |
-| [VAN DEN BERG Brigitte](https://www.europarl.europa.eu/meps/en/256976) | Shadow rapporteur for opinion | 2 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0265%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -113,14 +113,14 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-06 | WK 17255/26 | council-note | Working Party Meeting on Competitiveness and Growth (Public Procurement) on 11 November 2026 : Presidency Flash | not public\* | – | – | – |
 | 2026-11-10 | [ST 15694/26](https://data.consilium.europa.eu/doc/document/ST-15694-2026-INIT/en/pdf) | council-note | Opinion of the European Data Protection Supervisor (EDPS) | public | – | – | – |
 | 2026-11-13 | [WK 17660/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/103354) | council-note | Working Party Meeting on Competitiveness and Growth (Public Procurement) on 19 - 20 November 2026 - Presidency Flash | not public\* | – | – | – |
-| 2026-11-16 | [ST 15648/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/103696) | council-note | Preparation of the Competitiveness Council (Internal Market, Industry, Research, and Space) on 3 December 2026: Public Procurement Act: The Proposed Reform of … | not public\* | – | – | – |
-| 2026-11-17 | ST 15648/26 REV 1 | council-note | Preparation of the Competitiveness Council (Internal Market, Industry, Research, and Space) on 3 December 2026: Regulation on public contracts and concessions … | not public\* | – | – | – |
-| 2026-12-01 | [WK 18616/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107131) | council-note | Public Procurement Act: Proposal for a Regulation of the European Parliament and of the Council on public contracts and concessions, repealing Directive … | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20WK%2018616%2F2026%20INIT%20%28Public%20Procurement%20Act%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20WK%2018616%2F2026%20INIT%20of%201%20December%202026%3A%20Public%20Procurement%20Act%3A%20Proposal%20for%20a%20Regulation%20of%20the%20European%20Parliament%20and%20of%20the%20Council%20on%20public%20contracts%20and%20concessions%2C%20repealing%20Directive%202014%2F23%2FEU%2C%20Directive%202014%2F24%2FEU%20and%20Directive%202014%2F25%2FEU%2C%20and%20amending%20Regulation%20%28EU%29%202023%2F1115%2C%20Regulation%20%28EU%29%202024%2F1157%2C%20Regulation%20%28EU%29%202024%2F1781%2C%20Regulation%20%28EU%29%202024%2F3110%2C%20Regulation%20%28EU%29%202023%2F1542%2C%20Regulation%20%28EU%29%202025%2F40%2C%20Directive%20%28EU%29%202023%2F1791%2C%20Directive%20%28EU%29%202024%2F1760%2C%20Directive%202008%2F98%2FEC%2C%20Regulation%20%28EU%29%202024%2F1252%2C%20Directive%20%28EU%29%202019%2F882%2C%20Directive%20%28EU%29%202022%2F2381%2C%20Regulation%20%28EU%29%202024%2F1735%2C%20and%20Regulation%20%28EU%29%202024%2F2847%20-%20Non-paper%20by%20Slovakia%20on%20the%20application%20of%20the%20proposed%20Public%20Procurement%20Act%20to%20electricity%20generation%0A%20%20%28interinstitutional%20file%202026%2F0265%28COD%29%2C%20Public%20Procurement%20Act%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AWK-18616-2026-INIT) | – | – |
+| 2026-11-16 | [ST 15648/26](https://data.consilium.europa.eu/doc/document/ST-15648-2026-INIT/en/pdf) | council-note | Preparation of the Competitiveness Council (Internal Market, Industry, Research, and Space) on 3 December 2026: Public Procurement Act: The Proposed Reform of … | public | – | 2026-12-11 | – |
+| 2026-11-17 | [ST 15648/26 REV 1](https://data.consilium.europa.eu/doc/document/ST-15648-2026-REV-1/en/pdf) | council-note | Preparation of the Competitiveness Council (Internal Market, Industry, Research, and Space) on 3 December 2026: Regulation on public contracts and concessions … | public | – | 2026-12-11 | – |
+| 2026-12-01 | [WK 18616/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107131) | council-note | Public Procurement Act: Proposal for a Regulation of the European Parliament and of the Council on public contracts and concessions, repealing Directive … | not public\* | Release expected about 2026-12-28 | – | – |
 | 2026-12-02 | WK 18680/26 | council-note | Working Party Meeting on Competitiveness and Growth (Public Procurement) on 9 - 10 December 2026 - Presidency Flash | not public\* | – | – | – |
 | 2026-12-07 | [ST 16893/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108371) | council-note | Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover note from the Senate of the Parliament of the Czech Republic | not public\* | – | – | – |
 | 2026-12-08 | [WK 19051/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108678) | council-note | Public Procurement Act: Proposal for a Regulation of the European Parliament and of the Council on public contracts and concessions, repealing Directives … | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20WK%2019051%2F2026%20INIT%20%28Public%20Procurement%20Act%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20WK%2019051%2F2026%20INIT%20of%208%20December%202026%3A%20Public%20Procurement%20Act%3A%20Proposal%20for%20a%20REGULATION%20OF%20THE%20EUROPEAN%20PARLIAMENT%20AND%20OF%20THE%20COUNCIL%20on%20public%20contracts%20and%20concessions%2C%20repealing%20Directives%202014%2F23%2FEU%2C%202014%2F24%2FEU%20and%202014%2F25%2FEU%2C%20and%20amending%20Regulations%20%28EC%29%20No%201370%2F2007%2C%20%28EU%29%202023%2F1542%2C%20%28EU%29%202024%2F1157%2C%20%28EU%29%202024%2F1252%2C%20%28EU%29%202024%2F1735%2C%20%28EU%29%202024%2F1781%2C%20%28EU%29%202024%2F2847%2C%20%28EU%29%202024%2F3110%20and%20%28EU%29%202025%2F40%2C%20and%20Directives%202008%2F98%2FEC%2C%20%28EU%29%202019%2F882%2C%20%28EU%29%202022%2F2381%2C%20%28EU%29%202023%2F1791%20and%20%28EU%29%202024%2F1760%20-%20Member%20States%20comments%20-%20Comments%20by%20Spain%0A%20%20%28interinstitutional%20file%202026%2F0265%28COD%29%2C%20Public%20Procurement%20Act%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AWK-19051-2026-INIT) | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

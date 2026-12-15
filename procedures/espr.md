@@ -112,7 +112,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 | [GALLÉE Malte](https://www.europarl.europa.eu/meps/en/229352) | Other member, Shadow rapporteur | 5 |
 | [KOKALARI Arba](https://www.europarl.europa.eu/meps/en/197406) | Shadow rapporteur for opinion | 3 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0095%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0095%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -178,7 +178,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2024-05-28 | ST 10389/24 | council-note | Voting result Regulation of the European Parliament and of the Council establishing a framework for the setting of ecodesign requirements for sustainable … | public status unknown | – | – | – |
 | 2024-06-14 | PE 106/23 REV 1 | council-note | Regulation of the European Parliament and of the Council establishing a framework for the setting of ecodesign requirements for sustainable products, amending … | public status unknown | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 ## Texts as Markdown
 
@@ -229,6 +229,7 @@ Expert group E03969, ENER, ENV, GROW. Official source: [Register of Commission e
 
 | Date | Meeting | Documents |
 | --- | --- | --- |
+| 2027-01-18 | ECODESIGN FORUM - TEXTILE APPAREL | [agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/142906/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/142890/download) |
 | 2026-11-06 | Ecodesign Forum | [agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139736/download) · [report](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139737/download) · [report](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140908/download) |
 | 2026-11-03 | Ecodesign Forum | [agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139735/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140904/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139734/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140905/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139733/download) |
 | 2026-10-21 | Ecodesign Forum | [agenda](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139727/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140902/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139730/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/140903/download) · [working document](https://ec.europa.eu/transparency/expert-groups-register/core/api/front/document/139728/download) |

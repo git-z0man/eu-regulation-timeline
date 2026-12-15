@@ -1,6 +1,6 @@
 # Legislative procedure – Diversification Instrument (high-risk dependencies) – COM(2026) 1181 (proposal)
 
-Procedure 2026/0389(COD), as of 11 Dec 2026.
+Procedure 2026/0389(COD), as of 14 Dec 2026.
 Drawing: [diversification-instrument.svg](diversification-instrument.svg), [diversification-instrument.pdf](diversification-instrument.pdf) · Web page: [diversification-instrument.html](diversification-instrument.html)
 
 ## Status and next steps
@@ -10,13 +10,20 @@ Drawing: [diversification-instrument.svg](diversification-instrument.svg), [dive
 - **Council:** working party, latest document 9 Dec 2026
 - **Latest activity:** 9 Dec 2026 · European Commission: Commission proposal (COM(2026) 1181)
 - **Next steps:** Referral to an EP committee; Council working party
-- **Forecast:** Official Journal around Oct 2028 (median; half of the runs Apr 2028 – Nov 2029), [forecast page](../forecast/diversification-instrument.html). Next step: Referral to EP committee. On track until 20 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Sep 2028.
+- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Apr 2028 – Nov 2029), [forecast page](../forecast/diversification-instrument.html). Next step: Referral to EP committee. On track until 20 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Sep 2028.
 
 ## Events
 
 | Date | Actor | Event | Document | Source |
 | --- | --- | --- | --- | --- |
 | 2026-12-09 | European Commission | Commission proposal (Art. 294(2) TFEU) | [COM(2026) 1181](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1181) · [en.md](../texts/diversification-instrument/2026-12-09_com-proposal.en.md) | Cellar (CELEX 52026PC1181) |
+
+## Meetings with interest representatives
+
+The Legislative Observatory has no Transparency section for this procedure.
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0389%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
 
 ## Documents
 

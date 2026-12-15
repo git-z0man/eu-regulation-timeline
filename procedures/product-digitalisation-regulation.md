@@ -1,6 +1,6 @@
 # Legislative procedure – Omnibus IV – Digitalisation and common specifications (Regulation) – COM(2025) 504 (proposal)
 
-Procedure 2025/0134(COD), as of 11 Dec 2026.
+Procedure 2025/0134(COD), as of 14 Dec 2026.
 Drawing: [product-digitalisation-regulation.svg](product-digitalisation-regulation.svg), [product-digitalisation-regulation.pdf](product-digitalisation-regulation.pdf) · Web page: [product-digitalisation-regulation.html](product-digitalisation-regulation.html)
 
 ## Status and next steps
@@ -10,7 +10,7 @@ Drawing: [product-digitalisation-regulation.svg](product-digitalisation-regulati
 - **Council:** mandate (ST 13232/25 of 26 Sep 2025)
 - **Latest activity:** 4 Dec 2026 · Council: Draft Regulation of the European Parliament and of the Council amending Regulations (EU) … (ST 16720/26)
 - **Next steps:** Council approves the EP position (Art. 294(4) TFEU); signature and publication in the OJ
-- **Forecast:** Official Journal around Feb 2027 (median; half of the runs Jan 2027 – Apr 2028), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Council adoption. On track until 5 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2027.
+- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Dec 2026 – Jan 2027), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Official Journal. On track until 15 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
 
 ## Events
 
@@ -102,7 +102,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 | [JOUVET Pierre](https://www.europarl.europa.eu/meps/en/256898) | Other member | 1 |
 | [MÜLLER Piotr](https://www.europarl.europa.eu/meps/en/257080) | Other member | 1 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0134%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0134%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -170,7 +170,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-02 | [PE 52/26](https://data.consilium.europa.eu/doc/document/PE-52-2026-INIT/en/pdf) | council-note | Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and … | public | – | – | – |
 | 2026-12-04 | [ST 16720/26](https://data.consilium.europa.eu/doc/document/ST-16720-2026-INIT/en/pdf) | council-note | Draft Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 1 document that the official procedure file listed for this procedure earlier is no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

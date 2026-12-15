@@ -85,13 +85,13 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 
 ## Meetings with interest representatives
 
-221 meetings published by 37 Members between 1 Feb 2023 and 7 Feb 2024: 257 contacts with organisations, among them 121 distinct organisations in the Transparency Register.
+221 meetings published by 37 Members between 1 Feb 2023 and 7 Feb 2024: 257 contacts with organisations, among them 120 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-nzia.svg)
 
 - **By year:** 2023: 213, 2024: 8
 - **By the Member's role:** Shadow rapporteur 78, Other member 45, Rapporteur 45, Shadow rapporteur for opinion 42, Rapporteur for opinion 11
-- **By kind of contact:** Companies & groups 72, Trade and business associations 61, Non-governmental organisations, platforms and networks and similar 40, Organisations without register link on the MEP's list 29, No longer in the register 15, Not matched to the register 11, Public bodies (not in the register) 10, Think tanks and research institutions 7, Trade unions and professional associations 5, Natural persons (not named) 3, Professional consultancies 2, Law firms 1, Other organisations, public or mixed entities 1
+- **By kind of contact:** Companies & groups 72, Trade and business associations 61, Non-governmental organisations, platforms and networks and similar 39, Organisations without register link on the MEP's list 29, No longer in the register 16, Not matched to the register 11, Public bodies (not in the register) 10, Think tanks and research institutions 7, Trade unions and professional associations 5, Natural persons (not named) 3, Professional consultancies 2, Law firms 1, Other organisations, public or mixed entities 1
 - **European Commission:** 20 meetings with 18 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
@@ -120,7 +120,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 | [ECKE Matthias](https://www.europarl.europa.eu/meps/en/237465) | Shadow rapporteur for opinion | 7 |
 | [POULSEN Erik](https://www.europarl.europa.eu/meps/en/239972) | Shadow rapporteur for opinion | 5 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0081%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0081%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -179,7 +179,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2024-05-28 | ST 10388/24 | council-note | Voting result Regulation of the European Parliament and of the Council on establishing a framework of measures for strengthening Europe’s net-zero technology … | public status unknown | – | – | – |
 | 2024-06-14 | PE 45/24 REV 1 | council-note | Regulation of the European Parliament and of the Council on establishing a framework of measures for strengthening europe’s net-zero technology manufacturing … | public status unknown | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 ## Texts as Markdown
 

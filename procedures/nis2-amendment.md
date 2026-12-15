@@ -1,6 +1,6 @@
 # Legislative procedure – Targeted amendment of NIS-2 (simplification, alignment with CSA2) – COM(2026) 13 (proposal)
 
-Procedure 2026/0012(COD), as of 11 Dec 2026.
+Procedure 2026/0012(COD), as of 14 Dec 2026.
 Drawing: [nis2-amendment.svg](nis2-amendment.svg), [nis2-amendment.pdf](nis2-amendment.pdf) · Web page: [nis2-amendment.html](nis2-amendment.html)
 
 ## Status and next steps
@@ -10,7 +10,7 @@ Drawing: [nis2-amendment.svg](nis2-amendment.svg), [nis2-amendment.pdf](nis2-ame
 - **Council:** working party, latest document 23 Nov 2026
 - **Latest activity:** 23 Nov 2026 · Council: Presentation by the Presidency (WK 18127/26)
 - **Next steps:** 8 Mar 2027: Indicative plenary sitting date, 1st reading (EP forecast); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Feb 2028 (median; half of the runs Oct 2027 – Sep 2028), [forecast page](../forecast/nis2-amendment.html). Next step: EP committee vote. On track until 16 Dec 2026, 5 days from the data date (if it came later, the expected publication would move). If it came today: publication around Sep 2027.
+- **Forecast:** Official Journal around Mar 2028 (median; half of the runs Oct 2027 – Oct 2028), [forecast page](../forecast/nis2-amendment.html). Next step: EP committee vote. On track until 16 Dec 2026, 2 days from the data date (if it came later, the expected publication would move). If it came today: publication around Sep 2027.
 
 ## Events
 
@@ -72,7 +72,7 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 | [WINZIG Angelika](https://www.europarl.europa.eu/meps/en/197652) | Other member | 1 |
 | [ZIJLSTRA Auke](https://www.europarl.europa.eu/meps/en/103246) | Other member | 1 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012%28COD%29), read 5 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 4 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 5 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents
@@ -112,7 +112,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-16 | [PE797.654](https://www.europarl.europa.eu/doceo/document/IMCO-AD-797654_EN.pdf) | ep-opinion | Opinion on the proposal for a directive of the European Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and … | public | – | – | – |
 | 2026-11-23 | [WK 18127/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/105291) | council-note | Presentation by the Presidency | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-11.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
 
 1 document that the official procedure file listed for this procedure earlier is no longer linked to it there, meeting agendas included: [list](unlinked.md).
 
