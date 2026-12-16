@@ -1,16 +1,16 @@
 # Legislative procedure – Chips Act 2.0 – COM(2026) 504 (proposal)
 
-Procedure 2026/0139(COD), as of 14 Dec 2026.
+Procedure 2026/0139(COD), as of 15 Dec 2026.
 Drawing: [chips-act-2.svg](chips-act-2.svg), [chips-act-2.pdf](chips-act-2.pdf) · Web page: [chips-act-2.html](chips-act-2.html)
 
 ## Status and next steps
 
 - **Stage:** EP committee stage
 - **Parliament:** draft report 9 Nov 2026
-- **Council:** working party, latest document 10 Dec 2026
-- **Latest activity:** 10 Dec 2026 · Council: Presidency Flash note for the meetings of the Working Party on Competitiveness and Growth … (WK 19299/26)
+- **Council:** working party, latest document 14 Dec 2026
+- **Latest activity:** 14 Dec 2026 · Council: Presentation by Czech National Semiconductor Cluster, z.s. (agenda item 3) at the Working … (ST 17229/26)
 - **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/chips-act-2.html). Next step: EP committee vote. On track until 13 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/chips-act-2.html). Next step: EP committee vote. On track until 13 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
 
 ## Events
 
@@ -133,12 +133,13 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-02 | [ST 16806/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107563) | council-note | Attendance of a third party at the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 - Approval | not public\* | – | – | – |
 | 2026-12-02 | [WK 18690/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107384) | council-note | Presidency flash note for the meetings of the Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0) on 07 and 08 December 2026 | not public\* | – | – | – |
 | 2026-12-04 | [ST 16862/26](https://data.consilium.europa.eu/doc/document/ST-16862-2026-INIT/en/pdf) | council-note | Attendance of third parties at the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 - Approval | public | – | – | – |
-| 2026-12-07 | PE798.662 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
+| 2026-12-07 | [PE798.662](https://www.europarl.europa.eu/doceo/document/ITRE-AM-798662_EN.pdf) | ep-amendments | AMENDMENTS 227 - 524 - Draft report Chips Act 2.0 | public | – | – | – |
 | 2026-12-07 | PE798.762 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
 | 2026-12-07 | PE798.763 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor ecosystem, … | public status unknown | – | – | – |
 | 2026-12-10 | [WK 19299/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109321) | council-note | Presidency Flash note for the meetings of the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 | not public\* | – | – | – |
+| 2026-12-14 | [ST 17229/26](https://data.consilium.europa.eu/doc/document/ST-17229-2026-INIT/en/pdf) | council-note | Presentation by Czech National Semiconductor Cluster, z.s. (agenda item 3) at the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-15.
 
 ## Texts as Markdown
 

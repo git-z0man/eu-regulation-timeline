@@ -1,6 +1,6 @@
 # Legislative procedure – European Product Act – COM(2026) 1184 (proposal)
 
-Procedure 2026/0390(COD), as of 14 Dec 2026.
+Procedure 2026/0390(COD), as of 15 Dec 2026.
 Drawing: [epa.svg](epa.svg), [epa.pdf](epa.pdf) · Web page: [epa.html](epa.html)
 
 ## Status and next steps

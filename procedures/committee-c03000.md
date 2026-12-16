@@ -7,9 +7,9 @@ Official source: [Comitology Register](https://ec.europa.eu/transparency/comitol
 ## At a glance
 
 - Next meeting: none announced
-- Last meeting: 2025-11-27 – Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) ([agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/110767/1/consult))
-- Meetings since 2024: 5
-- Latest summary record: [Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) (2025-06-12)](https://ec.europa.eu/transparency/comitology-register/screen/documents/112510/1/consult)
+- Last meeting: 2026-06-11 – Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM) ([agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/115425/1/consult) · [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/120206/1/consult))
+- Meetings since 2024: 6
+- Latest summary record: [Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM) (2026-06-11)](https://ec.europa.eu/transparency/comitology-register/screen/documents/120206/1/consult)
 
 ## About
 
@@ -19,6 +19,7 @@ Official source: [Comitology Register](https://ec.europa.eu/transparency/comitol
 
 | Date | Meeting | Place | Agenda | Minutes or summary record | Other documents |
 | --- | --- | --- | --- | --- | --- |
+| 2026-06-11 | [Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM)](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)775/consult) | – | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/115425/1/consult) | [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/120206/1/consult) | – |
 | 2025-11-27 | [Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2025)1977/consult) | – | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/110767/1/consult) | – | – |
 | 2025-06-12 | [Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2025)835/consult) | – | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/107130/1/consult) | [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/112510/1/consult) | – |
 | 2024-11-28 | [Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)](https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2024)1926/consult) | – | [agenda](https://ec.europa.eu/transparency/comitology-register/screen/documents/101384/1/consult) | [summary record](https://ec.europa.eu/transparency/comitology-register/screen/documents/105624/1/consult) | – |

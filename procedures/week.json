@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "views": [
   {
    "key": "all",
@@ -18,6 +18,20 @@
      "act": "Cyber Resilience Act",
      "text": "Formal vote forecast by CEN-CENELEC: prEN 40000-9-1",
      "url": "acts/cra.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-22",
+     "act": "NIS 2 Directive",
+     "text": "Feedback closes: Draft implementing regulation, Common incident reporting templates under the NIS2 Directive",
+     "url": "acts/nis2.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-22",
+     "act": "Artificial Intelligence Act",
+     "text": "ENISA consultation closes: Draft As LLMs evolve from prompt-based tools into autonomous, agentic AI systems …",
+     "url": "acts/ai-act.html",
      "top": true
     }
    ],
@@ -100,16 +114,9 @@
      "top": false
     },
     {
-     "date": "2026-12-08",
-     "act": "EU Space Act",
-     "text": "Council: Revised Presidency compromise text (not public)",
-     "url": "procedures/space-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. EN 304 621: Approval Stage – Draft Review after PE",
+     "text": "7 standardisation projects moved on, e.g. EN 304 627: Approval Stage – EC assessment before WNV requested",
      "url": "acts/cra.html#standardisation",
      "top": false
     },
@@ -121,9 +128,9 @@
      "top": false
     },
     {
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "act": "Radio Equipment Directive",
-     "text": "4 standardisation projects moved on, e.g. EN 302 448: Approval Stage – Closing of approval procedure",
+     "text": "7 standardisation projects moved on, e.g. EN 302 448: Publication",
      "url": "procedures/index.html",
      "top": false
     },
@@ -149,17 +156,17 @@
      "top": false
     },
     {
-     "date": "2026-12-11",
-     "act": "European Health Data Space Regulation",
-     "text": "3 new meetings or documents of committees and expert groups",
-     "url": "procedures/ehds.html",
+     "date": "2026-12-15",
+     "act": "Radio Equipment Directive",
+     "text": "2 new meetings or documents of committees and expert groups",
+     "url": "procedures/index.html",
      "top": false
     },
     {
-     "date": "2026-12-08",
-     "act": "Regulation on European standardisation",
-     "text": "Committee on Standards: Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
-     "url": "procedures/standardisation-regulation.html",
+     "date": "2026-12-11",
+     "act": "European Health Data Space Regulation",
+     "text": "2 new meetings or documents of committees and expert groups",
+     "url": "procedures/ehds.html",
      "top": false
     },
     {
@@ -189,6 +196,20 @@
      "text": "Formal vote forecast by CEN-CENELEC: prEN 40000-9-1",
      "url": "acts/cra.html",
      "top": true
+    },
+    {
+     "date": "2026-12-22",
+     "act": "NIS 2 Directive",
+     "text": "Feedback closes: Draft implementing regulation, Common incident reporting templates under the NIS2 Directive",
+     "url": "acts/nis2.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-22",
+     "act": "Artificial Intelligence Act",
+     "text": "ENISA consultation closes: Draft As LLMs evolve from prompt-based tools into autonomous, agentic AI systems …",
+     "url": "acts/ai-act.html",
+     "top": true
     }
    ],
    "recap": [
@@ -214,9 +235,9 @@
      "top": true
     },
     {
-     "date": "2026-12-14",
+     "date": "2026-12-15",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. EN 304 621: Approval Stage – Draft Review after PE",
+     "text": "7 standardisation projects moved on, e.g. EN 304 627: Approval Stage – EC assessment before WNV requested",
      "url": "acts/cra.html#standardisation",
      "top": true
     },
@@ -226,13 +247,6 @@
      "text": "Council released 2 documents listed as not public",
      "url": "procedures/standardisation-revision.html",
      "top": true
-    },
-    {
-     "date": "2026-12-08",
-     "act": "Regulation on European standardisation",
-     "text": "Committee on Standards: Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
-     "url": "procedures/standardisation-regulation.html",
-     "top": false
     },
     {
      "date": "2026-12-11",

@@ -1,6 +1,136 @@
 {
  "items": [
   {
+   "date": "2026-12-15",
+   "act": "red",
+   "title": "RED",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Summary record published: Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM) (2026-06-11)",
+   "doc": "summary record",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120206/1/consult",
+   "key": "C03000-S120206/1",
+   "page": null,
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-15",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 302 448 – Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in t: Publication",
+   "doc": "EN 302 448",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51023",
+   "key": "eso-REN/SES-00437-2026-12-15",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-15",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Closing of approval procedure",
+   "doc": "EN 302 340",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022",
+   "key": "eso-REN/SES-00436-2026-12-15",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-15",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 301 444 – Satellite Earth Stations and Systems (SES); Land Mobile Earth Stations (LMES) and Maritime: Drafting Stage – Waiting - see \"Remarks\"",
+   "doc": "EN 301 444",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=63964",
+   "key": "eso-REN/SES-00461-2026-12-15",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-15",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Closing of approval procedure",
+   "doc": "EN 301 427",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013",
+   "key": "eso-REN/SES-00428-2026-12-15",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-15",
+   "act": "red",
+   "title": "RED",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Agenda published: Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM) (2026-06-11)",
+   "doc": "agenda",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/115425/1/consult",
+   "key": "C03000-A115425/1",
+   "page": null,
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-15",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 636 – Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems: Drafting Stage – 7 V – EC assessment before EV requested",
+   "doc": "EN 304 636",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
+   "key": "eso-DEN/CYBER-EUS-0020-2026-12-15",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-15",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 627 – Cybersecurity requirements for routers, modems intended for the connection to the internet: Approval Stage – EC assessment before WNV requested",
+   "doc": "EN 304 627",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
+   "key": "eso-DEN/CYBER-EUS-0013-2026-12-15",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-15",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 623 – Cybersecurity requirements for boot managers: Approval Stage – EC assessment before WNV received",
+   "doc": "EN 304 623",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
+   "key": "eso-DEN/CYBER-EUS-008-2026-12-15",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-15",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 618 – Cybersecurity requirements for password managers: Approval Stage – EC assessment before WNV requested",
+   "doc": "EN 304 618",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
+   "key": "eso-DEN/CYBER-EUS-007-2026-12-15",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
    "date": "2026-12-14",
    "act": "red",
    "title": "RED",
@@ -41,6 +171,19 @@
   },
   {
    "date": "2026-12-11",
+   "act": "nis2-amendment",
+   "title": "Targeted amendment of NIS-2 (simplification, alignment with CSA2) – COM(2026) 13 (proposal)",
+   "actor": "Council",
+   "label": "Information Note (not public)",
+   "doc": "ST 16452/26",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/109715",
+   "key": "ST 16452/26",
+   "page": "nis2-amendment",
+   "type": "Legislation",
+   "listed": "council-item-note"
+  },
+  {
+   "date": "2026-12-11",
    "act": "toy-safety-regulation",
    "title": "TSR",
    "actor": "CLC/TC 61",
@@ -74,19 +217,6 @@
    "doc": "EN 303 405",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79558",
    "key": "eso-REN/ERM-WGDMR-388-2026-12-11",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-12-11",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 302 448 – Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in t: Approval Stage – Closing of approval procedure",
-   "doc": "EN 302 448",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51023",
-   "key": "eso-REN/SES-00437-2026-12-11",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -223,19 +353,6 @@
    "doc": "EN 304 622",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413",
    "key": "eso-DEN/CYBER-EUS-0010-2026-12-11",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-11",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 618 – Cybersecurity requirements for password managers: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 618",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
-   "key": "eso-DEN/CYBER-EUS-007-2026-12-11",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
@@ -471,32 +588,6 @@
    "doc": "EN IEC 62443-4-1:2018/FprAA:2027",
    "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC",
    "key": "eso-EN IEC 62443-4-1:2018/FprAA:2027-2026-12-08",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-08",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 636 – Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 636",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
-   "key": "eso-DEN/CYBER-EUS-0020-2026-12-08",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-08",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 627 – Cybersecurity requirements for routers, modems intended for the connection to the internet: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 627",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
-   "key": "eso-DEN/CYBER-EUS-0013-2026-12-08",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
@@ -935,19 +1026,6 @@
    "page": "csa2",
    "type": "Updated",
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
-  },
-  {
-   "date": "2026-12-02",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 623 – Cybersecurity requirements for boot managers: Approval Stage – EC assessment before WNV requested",
-   "doc": "EN 304 623",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
-   "key": "eso-DEN/CYBER-EUS-008-2026-12-02",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
   },
   {
    "date": "2026-12-01",
@@ -2304,7 +2382,7 @@
    "date": "2026-11-16",
    "act": "digital-omnibus",
    "actor": "Council",
-   "label": "Released: Council note of 2026-10-01 (Draft proposal for a Regulation amending Regulations (EU) 2016/679, (EU) 2018/1724, (EU) …), listed as not public since 2026-10-02",
+   "label": "Released: Council note of 2026-10-01 (MS comments - follow-up to the AGS of 25 September 2026), listed as not public since 2026-10-02",
    "doc": "WK 15043/26",
    "url": "https://data.consilium.europa.eu/doc/document/WK-15043-2026-INIT/en/pdf",
    "key": "WK 15043/26-released",
@@ -2312,7 +2390,7 @@
    "type": "Released",
    "kind": "council-note",
    "doc_date": "2026-10-01",
-   "doc_title": "Draft proposal for a Regulation amending Regulations (EU) 2016/679, (EU) 2018/1724, (EU) …",
+   "doc_title": "MS comments - follow-up to the AGS of 25 September 2026",
    "withheld_since": "2026-10-02",
    "title": "Digital Omnibus – COM(2025) 837 (proposal)"
   },
@@ -4809,19 +4887,6 @@
   },
   {
    "date": "2026-10-05",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 301 444 – Satellite Earth Stations and Systems (SES); Land Mobile Earth Stations (LMES) and Maritime: Drafting Stage – Final draft registered by ETSI Secretariat",
-   "doc": "EN 301 444",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=63964",
-   "key": "eso-REN/SES-00461-2026-10-05",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-10-05",
    "act": "nis2",
    "title": "NIS-2",
    "actor": "NIS Cooperation Group",
@@ -4896,7 +4961,7 @@
    "date": "2026-10-02",
    "act": "nis2-amendment",
    "actor": "Council",
-   "label": "Released: Council note of 2026-07-02 (Comments from Austria and other Member States), listed as not public since 2026-09-30",
+   "label": "Released: Council note of 2026-07-02 (Member States' consolidated comments), listed as not public since 2026-09-30",
    "doc": "WK 9750/26",
    "url": "https://data.consilium.europa.eu/doc/document/WK-9750-2026-INIT/en/pdf",
    "key": "WK 9750/26-released",
@@ -4904,7 +4969,7 @@
    "type": "Released",
    "kind": "council-note",
    "doc_date": "2026-07-02",
-   "doc_title": "Comments from Austria and other Member States",
+   "doc_title": "Member States' consolidated comments",
    "withheld_since": "2026-09-30",
    "title": "Targeted amendment of NIS-2 (simplification, alignment with CSA2) – COM(2026) 13 (proposal)"
   },
@@ -4912,7 +4977,7 @@
    "date": "2026-10-02",
    "act": "nis2-amendment",
    "actor": "Council",
-   "label": "Released: Council note of 2026-06-30 (Non-paper regarding an European Cyber Posture Framework Built on Existing National …), listed as not public since 2026-09-30",
+   "label": "Released: Council note of 2026-06-30 (Non-paper regarding a European Cyber Posture Framework), listed as not public since 2026-09-30",
    "doc": "WK 9618/26",
    "url": "https://data.consilium.europa.eu/doc/document/WK-9618-2026-INIT/en/pdf",
    "key": "WK 9618/26-released",
@@ -4920,7 +4985,7 @@
    "type": "Released",
    "kind": "council-note",
    "doc_date": "2026-06-30",
-   "doc_title": "Non-paper regarding an European Cyber Posture Framework Built on Existing National …",
+   "doc_title": "Non-paper regarding a European Cyber Posture Framework",
    "withheld_since": "2026-09-30",
    "title": "Targeted amendment of NIS-2 (simplification, alignment with CSA2) – COM(2026) 13 (proposal)"
   },
@@ -5635,32 +5700,6 @@
    "doc": "EN 302 961",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73764",
    "key": "eso-REN/ERM-WGMAR-640-2026-09-21",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-09-21",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Deliverable approval procedure initiated",
-   "doc": "EN 302 340",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022",
-   "key": "eso-REN/SES-00436-2026-09-21",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-09-21",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Deliverable approval procedure initiated",
-   "doc": "EN 301 427",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013",
-   "key": "eso-REN/SES-00428-2026-09-21",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -7801,6 +7840,29 @@
    "key": "ST 9834/26 REV 1",
    "page": "digital-omnibus-ai",
    "type": "Legislation"
+  },
+  {
+   "date": "2026-06-11",
+   "act": "red",
+   "title": "RED",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM)",
+   "doc": "agenda, summary record",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)775/consult",
+   "key": "C03000-CMTD(2026)775",
+   "links": [
+    [
+     "agenda",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/115425/1/consult"
+    ],
+    [
+     "summary record",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120206/1/consult"
+    ]
+   ],
+   "page": null,
+   "type": "Committees",
+   "hub": null
   },
   {
    "date": "2026-06-11",
@@ -11321,37 +11383,6 @@
    "key": "CM 5418/25",
    "page": "space-act",
    "type": "Legislation"
-  },
-  {
-   "date": "2025-12-15",
-   "act": "ai-act",
-   "title": "AI Act",
-   "actor": "Artificial Intelligence Committee",
-   "label": "Second meeting of the Artificial Intelligence Committee",
-   "doc": "agenda, draft implementing act, summary record, other document",
-   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2025)2320/consult",
-   "key": "C129100-CMTD(2025)2320",
-   "links": [
-    [
-     "agenda",
-     "https://ec.europa.eu/transparency/comitology-register/screen/documents/111905/1/consult"
-    ],
-    [
-     "draft implementing act",
-     "https://ec.europa.eu/transparency/comitology-register/screen/documents/111933/1/consult"
-    ],
-    [
-     "summary record",
-     "https://ec.europa.eu/transparency/comitology-register/screen/documents/113630/1/consult"
-    ],
-    [
-     "other document",
-     "https://ec.europa.eu/transparency/comitology-register/screen/documents/111913/1/consult"
-    ]
-   ],
-   "page": "ai-act",
-   "type": "Committees",
-   "hub": "committees"
   }
  ]
 }

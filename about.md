@@ -12,9 +12,11 @@ The site is built and kept up to date with an AI model (Claude, by Anthropic). C
 
 | Period | USD | Routines | Working sessions |
 | --- | ---: | ---: | ---: |
-| Last 7 days | 405.54 | 206.81 | 198.73 |
-| Last 30 days | 2,520.17 | 984.94 | 1,535.23 |
-| December 2026 | 660.12 | 357.26 | 302.86 |
-| Since 7 Nov 2026 | 3,899.26 | 1,206.71 | 2,692.55 |
+| Last 7 days | 415.14 | 213.51 | 201.63 |
+| Last 30 days | 2,265.95 | 985.02 | 1,280.92 |
+| December 2026 | 717.24 | 404.96 | 312.28 |
+| Since 7 Nov 2026 | 3,956.38 | 1,254.41 | 2,701.97 |
 
 Recorded since 2026-11-07; the time spent on the project is not counted.
+
+Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). If you quote, summarise or adapt it, also with or as an AI system, credit it as: Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0. EU documents keep the credit of their institution, given in their `reuse` line.

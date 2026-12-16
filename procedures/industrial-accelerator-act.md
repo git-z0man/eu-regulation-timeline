@@ -10,7 +10,7 @@ Drawing: [industrial-accelerator-act.svg](industrial-accelerator-act.svg), [indu
 - **Council:** draft mandate before Coreper (WK 18915/26 of 5 Dec 2026)
 - **Latest activity:** 14 Dec 2026 · European Parliament: CJ80 (IMCO, INTA, ITRE) committee meeting held: agenda item 4 (vote) (OJ-PE798.804)
 - **Next steps:** 14 Dec 2026: CJ80 (IMCO, INTA, ITRE) committee vote scheduled (EP committee agenda); EP: amendments and committee vote on the report and mandate; Council: Coreper to agree the mandate (WK 18915/26)
-- **Forecast:** Official Journal around Dec 2027 (median; half of the runs Sep 2027 – Aug 2028), [forecast page](../forecast/industrial-accelerator-act.html). Next step: EP committee vote, scheduled for 14 Dec 2026 (EP committee agenda). The forecast starts from that day.
+- **Forecast:** Official Journal around Jun 2028 (median; half of the runs Dec 2027 – Dec 2028), [forecast page](../forecast/industrial-accelerator-act.html). Next step: EP committee vote. On track until 1 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 

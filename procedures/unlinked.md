@@ -6,6 +6,7 @@ Link removed: the day our daily check of the procedure file first missed the doc
 
 | Link removed | Procedure | Document | Kind | Date | Status | Link was in | Now in | Replaced by | Linked again |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | [Digital Omnibus](digital-omnibus.md) | [CM 5286/26](http://publications.europa.eu/resource/cellar/4727e9da-ecc0-11f1-b745-01aa75ed71a1) | agenda | 2026-11-30 | – | Cellar procedure file 2025/360 | none | – | – |
 | 2026-12-14 | [Digital Omnibus](digital-omnibus.md) | ST 16963/26 REV 1 | agenda | 2026-12-08 | – | Cellar procedure file 2025/360 | – | ST 16963/26 REV 2 | – |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.454](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796454_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.451](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796451_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
@@ -40,10 +41,10 @@ Link removed: the day our daily check of the procedure file first missed the doc
 | 2026-11-12 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [ST 15420/26](http://publications.europa.eu/resource/cellar/38d49b61-dc5e-11f1-8501-01aa75ed71a1) | agenda | 2026-11-09 | – | Cellar procedure file 2026/68 | none | – | – |
 | 2026-11-11 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [CM 4843/26](http://publications.europa.eu/resource/cellar/edda4345-da02-11f1-8501-01aa75ed71a1) | agenda | 2026-11-06 | – | Cellar procedure file 2026/68 | none | – | – |
 | 2026-11-10 | [Targeted amendment of NIS-2 (simplification, alignment with CSA2)](nis2-amendment.md) | [PE796.471](https://www.europarl.europa.eu/doceo/document/ITRE-AM-796471_EN.pdf) | ep-amendments | 2026-10-13 | public | EP procedure file | – | – | – |
-| 2026-10-23 | [European Health Data Space Regulation](ehds.md) | [PE745.529](https://data.europarl.europa.eu/api/v2/committee-documents/CJ43-AM-745529) | ep-amendments | 2023-03-29 | – | EP procedure file | – | – | – |
-| 2026-10-23 | [European Health Data Space Regulation](ehds.md) | [PE745.528](https://data.europarl.europa.eu/api/v2/committee-documents/CJ43-AM-745528) | ep-amendments | 2023-03-29 | – | EP procedure file | – | – | – |
-| 2026-10-23 | [European Health Data Space Regulation](ehds.md) | [PE745.527](https://data.europarl.europa.eu/api/v2/committee-documents/CJ43-AM-745527) | ep-amendments | 2023-03-29 | – | EP procedure file | – | – | – |
-| 2026-10-23 | [European Health Data Space Regulation](ehds.md) | [PE745.471](https://data.europarl.europa.eu/api/v2/committee-documents/CJ43-AM-745471) | ep-amendments | 2023-04-05 | – | EP procedure file | – | – | – |
+| 2026-10-23 | [European Health Data Space Regulation](ehds.md) | [PE745.529](https://data.europarl.europa.eu/api/v2/documents/CJ43-AM-745529) | ep-amendments | 2023-03-29 | – | EP procedure file | – | – | – |
+| 2026-10-23 | [European Health Data Space Regulation](ehds.md) | [PE745.528](https://data.europarl.europa.eu/api/v2/documents/CJ43-AM-745528) | ep-amendments | 2023-03-29 | – | EP procedure file | – | – | – |
+| 2026-10-23 | [European Health Data Space Regulation](ehds.md) | [PE745.527](https://data.europarl.europa.eu/api/v2/documents/CJ43-AM-745527) | ep-amendments | 2023-03-29 | – | EP procedure file | – | – | – |
+| 2026-10-23 | [European Health Data Space Regulation](ehds.md) | [PE745.471](https://data.europarl.europa.eu/api/v2/documents/CJ43-AM-745471) | ep-amendments | 2023-04-05 | – | EP procedure file | – | – | – |
 | 2026-10-14 | [Simplification of the medical devices rules](medical-devices-simplification.md) | [CM 4480/26](http://publications.europa.eu/resource/cellar/1387dd01-c3f9-11f1-bfcb-01aa75ed71a1) | agenda | 2026-10-09 | – | Cellar procedure file 2025/404 | none | – | – |
 | 2026-10-13 | [Digital Omnibus](digital-omnibus.md) | [CM 4302/26](http://publications.europa.eu/resource/cellar/12470afc-bb66-11f1-81de-01aa75ed71a1) | agenda | 2026-09-28 | – | Cellar procedure file 2025/360 | none | – | – |
 | 2026-10-07 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [CM 4349/26](http://publications.europa.eu/resource/cellar/846f04d8-be82-11f1-988f-01aa75ed71a1) | agenda | 2026-10-02 | – | Cellar procedure file 2026/68 | none | – | – |

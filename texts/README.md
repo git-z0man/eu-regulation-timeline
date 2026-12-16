@@ -2041,6 +2041,17 @@ All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidan
 | 2026-09-16_question | question | – | [en](guidance/commission/pq-e-10-2026-003691/2026-09-16_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003691/2026-09-16_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-003691/E-10-2026-003691_en.docx) |
 | 2026-10-29_final | final | – | [en](guidance/commission/pq-e-10-2026-003691/2026-10-29_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003691/2026-10-29_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-003691-ASW/E-10-2026-003691-ASW_en.docx) |
 
+## PQ E-003698/2026
+
+`guidance/commission/pq-e-10-2026-003698` – Question E-003698/2026 and the Commission's answer: Application of the AI Act
+
+All texts of this act as one file: [guidance-commission-pq.zip](downloads/guidance-commission-pq.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-09-16_question | question | – | [en](guidance/commission/pq-e-10-2026-003698/2026-09-16_question.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003698/2026-09-16_question.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp/E-10-2026-003698/E-10-2026-003698_en.docx) |
+| 2026-12-14_final | final | – | [en](guidance/commission/pq-e-10-2026-003698/2026-12-14_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/pq-e-10-2026-003698/2026-12-14_final.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iMaQp_Asw/E-10-2026-003698-ASW/E-10-2026-003698-ASW_en.docx) |
+
 ## PQ E-003725/2026
 
 `guidance/commission/pq-e-10-2026-003725` – Question E-003725/2026 and the Commission's answer: Standardisation of battery interfaces for power tools and garden equipment
@@ -3702,3 +3713,5 @@ All texts of this act as one file: [toy-safety-regulation.zip](downloads/toy-saf
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2022-10-24_commission-decision | commission-decision | – | [en](toy-safety-regulation/sreq-m589/2022-10-24_commission-decision.en.md) | [de](toy-safety-regulation/sreq-m589/2022-10-24_commission-decision.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/toy-safety-regulation/sreq-m589/2022-10-24_commission-decision.de.md) | [source](https://ec.europa.eu/transparency/documents-register/detail?ref=C(2022)7410&lang=de) |
+
+Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). If you quote, summarise or adapt it, also with or as an AI system, credit it as: Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0. EU documents keep the credit of their institution, given in their `reuse` line.

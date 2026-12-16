@@ -1,68 +1,68 @@
 {
  "items": [
   {
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "title": "RED",
-   "actor": "ERM WG17",
-   "label": "EN 300 422-4 – Part 4: Assistive Listening Devices including: Cochlear Implants, personal sound amplifier: Drafting Stage – Final draft",
-   "doc": "EN 300 422-4",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Summary record published: Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM) (2026-06-11)",
+   "doc": "summary record",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-14",
-   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
-   "actor": "European Parliament",
-   "label": "CJ80 (IMCO, INTA, ITRE) committee meeting held: agenda item 4 (vote)",
-   "doc": "OJ-PE798.804",
-   "page": "industrial-accelerator-act.html"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 621",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "TSR",
-   "actor": "CLC/TC 61",
-   "label": "EN IEC 62115:2020/A1:2026 – Electric toys - Safety: Published",
-   "doc": "EN IEC 62115:2020/A1:2026",
-   "page": "toy-safety-regulation.html"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "TSR",
-   "actor": "CLC/TC 61",
-   "label": "EN IEC 62115:2020/A12:2026 – Electric toys - Safety: Published",
-   "doc": "EN IEC 62115:2020/A12:2026",
-   "page": "toy-safety-regulation.html"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "RED",
-   "actor": "ERM WGDMR",
-   "label": "EN 303 405 – Harmonised Standard for access to radio spectrum HEN for Analogue and Digital PMR446: Drafting Stage – Work Item proposal endorsed by TG",
-   "doc": "EN 303 405",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-11",
+   "date": "2026-12-15",
    "title": "RED",
    "actor": "SES HARM",
-   "label": "EN 302 448 – Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in t: Approval Stage – Closing of approval procedure",
+   "label": "EN 302 448 – Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in t: Publication",
    "doc": "EN 302 448",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-11",
-   "title": "Public Procurement Act – COM(2026) 590 (proposal)",
-   "actor": "Council",
-   "label": "Released: Council note of 2026-11-17 (Preparation of the Competitiveness Council (Internal Market, Industry, Research, and …), listed as not public since 2026-11-18",
-   "doc": "ST 15648/26 REV 1",
-   "page": "public-procurement-act.html"
+   "date": "2026-12-15",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Closing of approval procedure",
+   "doc": "EN 302 340",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 301 444 – Satellite Earth Stations and Systems (SES); Land Mobile Earth Stations (LMES) and Maritime: Drafting Stage – Waiting - see \"Remarks\"",
+   "doc": "EN 301 444",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Closing of approval procedure",
+   "doc": "EN 301 427",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "RED",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Agenda published: Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM) (2026-06-11)",
+   "doc": "agenda",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 636 – Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems: Drafting Stage – 7 V – EC assessment before EV requested",
+   "doc": "EN 304 636",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 627 – Cybersecurity requirements for routers, modems intended for the connection to the internet: Approval Stage – EC assessment before WNV requested",
+   "doc": "EN 304 627",
+   "page": "../acts/cra.html#standardisation"
   }
  ]
 }
