@@ -45,7 +45,7 @@ Comitology committees of Member State representatives give opinions on draft imp
 | [Product Liability Directive](pld.md) | [Expert Group on Product Liability](committee-e03995.md) | Expert group | 0 | – | – |
 | [Radio Equipment Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0053) – No legislative procedure page; applies from 2016-06-13; [meetings](#radio-equipment-directive) | [Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)](committee-c03000.md) | Comitology committee | 6 | 2026-06-11 | – |
 | [Radio Equipment Directive cybersecurity delegated act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0030) – Delegated act of the Commission, adopted without a legislative procedure; applies from 2025-08-01; repealed from 2027-12-11; [meetings](#radio-equipment-directive-cybersecurity-delegated-act) | [RED expert group](committee-e03587.md) | Expert group | 4 | 2025-11-27 | – |
-| [Regulation on European standardisation](standardisation-regulation.md) | [Committee on Standards](committee-c41700.md) | Comitology committee | 13 | 2026-11-27 | – |
+| [Regulation on European standardisation](standardisation-regulation.md) | [Committee on Standards](committee-c41700.md) | Comitology committee | 15 | 2026-12-11 | – |
 | [Regulation on European standardisation](standardisation-regulation.md) | [HLFS](committee-e03874.md) | Expert group | 2 | 2026-03-19 | – |
 | [Regulation on European standardisation](standardisation-regulation.md) | [MSP](committee-e02758.md) | Expert group | 8 | 2026-10-21 | – |
 | [Regulation on European standardisation](standardisation-regulation.md) | [ENISA AHWG Standardisation](committee-enisa-ahwg-std.md) | ENISA ad hoc working group | 0 | – | – |
@@ -122,10 +122,11 @@ Council working parties examine the Commission's proposals in the ordinary legis
 
 ### Horizontal Working Party on Cyber Issues
 
-28 meetings on the acts we follow.
+29 meetings on the acts we follow.
 
 | Date | Act | Agenda item | Agenda |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Cybersecurity Act 2](csa2.md) | Note on Progress – Presentation by the Presidency doc. ([16452/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109715)) | [CM 5409/26 REV 1](https://data.consilium.europa.eu/doc/document/CM-5409-2026-REV-1/en/pdf) |
 | 2026-11-23 | [Cybersecurity Act 2](csa2.md) | Discussion WK17271/2026 | [CM 5124/26](https://data.consilium.europa.eu/doc/document/CM-5124-2026-INIT/en/pdf) |
 | 2026-11-16 | [Cybersecurity Act 2](csa2.md) | Presidency fourth compromise text Title II (ENISA) – Discussion ([WK 17268/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/102340)) | [CM 4987/26](https://data.consilium.europa.eu/doc/document/CM-4987-2026-INIT/en/pdf) |
 | 2026-11-05 | [Cybersecurity Act 2](csa2.md) | Presidency second compromise text Title IV (Security of ICT Supply Chains) – Discussion ([WK 16145/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/99621)) | [CM 4773/26](https://data.consilium.europa.eu/doc/document/CM-4773-2026-INIT/en/pdf) |
@@ -295,10 +296,11 @@ Council working parties examine the Commission's proposals in the ordinary legis
 
 ### Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0)
 
-3 meetings on the acts we follow.
+4 meetings on the acts we follow.
 
 | Date | Act | Agenda item | Agenda |
 | --- | --- | --- | --- |
+| 2026-12-14 | [Chips Act 2.0](chips-act-2.md) | Examination of the Presidency compromise text – Doc. ([16380/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106574)) | [CM 5401/26 REV 1](https://data.consilium.europa.eu/doc/document/CM-5401-2026-REV-1/en/pdf) |
 | 2026-12-07 | [Chips Act 2.0](chips-act-2.md) | Examination of the Presidency compromise text – Doc. ([16380/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106574)) | [CM 5214/26](https://data.consilium.europa.eu/doc/document/CM-5214-2026-INIT/en/pdf) |
 | 2026-10-29 | [Chips Act 2.0](chips-act-2.md) | Examination of the Presidency compromise text – Doc.  REV1(to follow) ([13545/26](https://data.consilium.europa.eu/doc/document/ST-13545-2026-INIT/en/pdf)) | [CM 4566/26](https://data.consilium.europa.eu/doc/document/CM-4566-2026-INIT/en/pdf) |
 | 2026-10-12 | [Chips Act 2.0](chips-act-2.md) | Examination of the Presidency compromise text – Doc. ([13545/26](https://data.consilium.europa.eu/doc/document/ST-13545-2026-INIT/en/pdf)) | [CM 4509/26](https://data.consilium.europa.eu/doc/document/CM-4509-2026-INIT/en/pdf) |
@@ -334,8 +336,8 @@ Council working parties examine the Commission's proposals in the ordinary legis
 | Date | Act | Agenda item | Agenda |
 | --- | --- | --- | --- |
 | 2026-11-12 | [Simplification of the medical devices rules](medical-devices-simplification.md) | = Exchange of views on the fourth compromise proposed by the Presidency (documents to be distributed) ([14673/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/101904) + ADD 1) | [CM 4831/26](https://data.consilium.europa.eu/doc/document/CM-4831-2026-INIT/en/pdf) |
-| 2026-10-27 | [Simplification of the medical devices rules](medical-devices-simplification.md) | = Exchange of views on the third compromise proposed by the Presidency ([13649/26](https://data.consilium.europa.eu/doc/document/ST-13649-2026-INIT/en/pdf) + ADD 1) | [CM 4464/26 REV 3](https://data.consilium.europa.eu/doc/document/CM-4464-2026-REV-3/en/pdf) |
-| 2026-10-26 | [Simplification of the medical devices rules](medical-devices-simplification.md) | = Exchange of views on the third compromise proposed by the Presidency ([13649/26](https://data.consilium.europa.eu/doc/document/ST-13649-2026-INIT/en/pdf) + ADD 1) | [CM 4464/26 REV 2](https://data.consilium.europa.eu/doc/document/CM-4464-2026-REV-2/en/pdf) |
+| 2026-10-27 | [Simplification of the medical devices rules](medical-devices-simplification.md) | = Exchange of views on the third compromise proposed by the Presidency ([13649/26](https://data.consilium.europa.eu/doc/document/ST-13649-2026-INIT/en/pdf) + [ADD 1](https://data.consilium.europa.eu/doc/document/ST-13649-2026-ADD-1/en/pdf)) | [CM 4464/26 REV 3](https://data.consilium.europa.eu/doc/document/CM-4464-2026-REV-3/en/pdf) |
+| 2026-10-26 | [Simplification of the medical devices rules](medical-devices-simplification.md) | = Exchange of views on the third compromise proposed by the Presidency ([13649/26](https://data.consilium.europa.eu/doc/document/ST-13649-2026-INIT/en/pdf) + [ADD 1](https://data.consilium.europa.eu/doc/document/ST-13649-2026-ADD-1/en/pdf)) | [CM 4464/26 REV 2](https://data.consilium.europa.eu/doc/document/CM-4464-2026-REV-2/en/pdf) |
 | 2026-09-24 | [Simplification of the medical devices rules](medical-devices-simplification.md) | Exchange of views on the second Presidency compromise text – part 1 (special pathways, derogations, regulatory sandboxes & clinical)  Exchange of views on the second Presidency compromise text – part 2 (document to be distributed) = – = ([12287/26](https://data.consilium.europa.eu/doc/document/ST-12287-2026-INIT/en/pdf), [12698/26](https://data.consilium.europa.eu/doc/document/ST-12698-2026-INIT/en/pdf)) | [CM 4059/26](https://data.consilium.europa.eu/doc/document/CM-4059-2026-INIT/en/pdf) |
 | 2026-09-10 | [Simplification of the medical devices rules](medical-devices-simplification.md) | Exchange of views on the first Presidency compromise text = Qualification, classification and market surveillance =  = Cluster 6 – Interplay with AI Act, dedicated IVD-specific discussion and transitional provisions for orphan devices =  = – Exchange of views on the second Presidency compromise text = Part 1 – Clusters 1, 3 and 4 =  CM 3836/1/26 REV 1 1 EN ([12272/26](https://data.consilium.europa.eu/doc/document/ST-12272-2026-INIT/en/pdf), [12273/26](https://data.consilium.europa.eu/doc/document/ST-12273-2026-INIT/en/pdf), [WK 13494/26](https://data.consilium.europa.eu/doc/document/WK-13494-2026-INIT/en/pdf), [12287/26](https://data.consilium.europa.eu/doc/document/ST-12287-2026-INIT/en/pdf)) | [CM 3836/26 REV 1](https://data.consilium.europa.eu/doc/document/CM-3836-2026-REV-1/en/pdf) |
 | 2026-07-27 | [Simplification of the medical devices rules](medical-devices-simplification.md) | Exchange of views = Clusters 3 and 4, Block 3 – Notified Bodies / Conformity Assessment (elements relating to sampling / certificate validity) =  = Clusters 3 and 4, Block 4 – PMS, PSUR, vigilance reporting, reporting of actively exploited vulnerabilities and severe cybersecurity incidents, analysis of vigilance reports, trend reporting =  = Cluster 5 (with the exception of Article 4, Article 51 and Market Surveillance) =  (document to be distributed) ([11546/26](https://data.consilium.europa.eu/doc/document/ST-11546-2026-INIT/en/pdf), [11549/26](https://data.consilium.europa.eu/doc/document/ST-11549-2026-INIT/en/pdf), [11961/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/85024)) | [CM 3725/26](https://data.consilium.europa.eu/doc/document/CM-3725-2026-INIT/en/pdf) |

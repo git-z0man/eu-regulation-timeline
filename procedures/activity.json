@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "date": "2026-12-16",
+   "act": "standardisation-regulation",
+   "title": "Standardisation Regulation",
+   "actor": "Committee on Standards",
+   "label": "Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Radio equipment RED (2026-12-01)",
+   "doc": "draft implementing act",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120227/1/consult",
+   "key": "C41700-D120227/1",
+   "page": "standardisation-regulation",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-16",
+   "act": "standardisation-regulation",
+   "title": "Standardisation Regulation",
+   "actor": "Committee on Standards",
+   "label": "Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Children's products (2026-12-11)",
+   "doc": "draft implementing act",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120231/1/consult",
+   "key": "C41700-D120231/1",
+   "page": "standardisation-regulation",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-16",
+   "act": "red",
+   "title": "RED",
+   "actor": "BRAN",
+   "label": "EN 303 687 – Harmonised Standard for access to radio spectrum: Drafting Stage – Early draft",
+   "doc": "EN 303 687",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=69134",
+   "key": "eso-REN/BRAN-230030-2026-12-16",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
    "date": "2026-12-15",
    "act": "red",
    "title": "RED",
@@ -80,6 +119,22 @@
   },
   {
    "date": "2026-12-15",
+   "act": "industrial-accelerator-act",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-11-06 (Guidance for further work), listed as not public since 2026-11-09",
+   "doc": "ST 15309/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15309-2026-INIT/en/pdf",
+   "key": "ST 15309/26-released",
+   "page": "industrial-accelerator-act",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-11-06",
+   "doc_title": "Guidance for further work",
+   "withheld_since": "2026-11-09",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)"
+  },
+  {
+   "date": "2026-12-15",
    "act": "cra",
    "title": "CRA",
    "actor": "CYBER EUSR",
@@ -132,6 +187,22 @@
   },
   {
    "date": "2026-12-14",
+   "act": "medical-devices-simplification",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-10-16 (Exchange of views), listed as not public since 2026-10-27",
+   "doc": "ST 13649/26 ADD 1",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-13649-2026-ADD-1/en/pdf",
+   "key": "ST 13649/26 ADD 1-released",
+   "page": "medical-devices-simplification",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-10-16",
+   "doc_title": "Exchange of views",
+   "withheld_since": "2026-10-27",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)"
+  },
+  {
+   "date": "2026-12-14",
    "act": "red",
    "title": "RED",
    "actor": "ERM WG17",
@@ -148,6 +219,30 @@
    "act": "industrial-accelerator-act",
    "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
    "actor": "European Parliament",
+   "label": "Report tabled for plenary",
+   "doc": "A10-0349/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0349_EN.pdf",
+   "key": "A10-0349/2026",
+   "page": "industrial-accelerator-act",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-14",
+   "act": "industrial-accelerator-act",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "European Parliament",
+   "label": "Committee adopts report and mandate",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068%28COD%29",
+   "key": "Committee adopts report and mandate",
+   "page": "industrial-accelerator-act",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-14",
+   "act": "industrial-accelerator-act",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "European Parliament",
    "label": "CJ80 (IMCO, INTA, ITRE) committee meeting held: agenda item 4 (vote)",
    "doc": "OJ-PE798.804",
    "url": "https://www.europarl.europa.eu/meetdocs/2024_2029/plmrep/COMMITTEES/CJ80/OJ/2026/12-14/1356468EN.pdf",
@@ -155,6 +250,30 @@
    "page": "industrial-accelerator-act",
    "type": "Legislation",
    "meeting": true
+  },
+  {
+   "date": "2026-12-14",
+   "act": "csa2",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
+   "actor": "Council",
+   "label": "Horizontal Working Party on Cyber Issues: Note on Progress – Presentation by the Presidency doc. (16452/26)",
+   "doc": "CM 5409/26 REV 1",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5409-2026-REV-1/en/pdf",
+   "key": "CM 5409/26 REV 1",
+   "page": "csa2",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-14",
+   "act": "chips-act-2",
+   "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
+   "actor": "Council",
+   "label": "Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0): Examination of the Presidency …",
+   "doc": "CM 5401/26 REV 1",
+   "url": "https://data.consilium.europa.eu/doc/document/CM-5401-2026-REV-1/en/pdf",
+   "key": "CM 5401/26 REV 1",
+   "page": "chips-act-2",
+   "type": "Legislation"
   },
   {
    "date": "2026-12-14",
@@ -206,6 +325,25 @@
    "key": "eso-EN IEC 62115:2020/A12:2026-2026-12-11",
    "page": "toy-safety-regulation",
    "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-11",
+   "act": "standardisation-regulation",
+   "title": "Standardisation Regulation",
+   "actor": "Committee on Standards",
+   "label": "Written consultation of the Committee on Standards - Draft Standardisation request regarding Children's products (written procedure)",
+   "doc": "draft implementing act",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)2253/consult",
+   "key": "C41700-CMTD(2026)2253",
+   "links": [
+    [
+     "draft implementing act",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120231/1/consult"
+    ]
+   ],
+   "page": "standardisation-regulation",
+   "type": "Committees",
    "hub": null
   },
   {
@@ -1026,6 +1164,25 @@
    "page": "csa2",
    "type": "Updated",
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
+  },
+  {
+   "date": "2026-12-01",
+   "act": "standardisation-regulation",
+   "title": "Standardisation Regulation",
+   "actor": "Committee on Standards",
+   "label": "Written consultation of the Committee on Standards - Draft Standardisation request regarding Radio equipment RED (written procedure)",
+   "doc": "draft implementing act",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)2249/consult",
+   "key": "C41700-CMTD(2026)2249",
+   "links": [
+    [
+     "draft implementing act",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120227/1/consult"
+    ]
+   ],
+   "page": "standardisation-regulation",
+   "type": "Committees",
+   "hub": null
   },
   {
    "date": "2026-12-01",
@@ -11359,30 +11516,6 @@
    "page": "toy-safety-regulation",
    "type": "Standardisation",
    "hub": null
-  },
-  {
-   "date": "2025-12-16",
-   "act": "medical-devices-simplification",
-   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
-   "actor": "European Commission",
-   "label": "Commission proposal (Art. 294(2) TFEU)",
-   "doc": "COM(2025) 1023",
-   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC1023",
-   "key": "COM(2025) 1023",
-   "page": "medical-devices-simplification",
-   "type": "Legislation"
-  },
-  {
-   "date": "2025-12-16",
-   "act": "space-act",
-   "title": "EU Space Act – COM(2025) 335 (proposal)",
-   "actor": "Council",
-   "label": "Space Working Party meeting: Information from the Presidency (16435/25, 16437/25)",
-   "doc": "CM 5418/25",
-   "url": "https://data.consilium.europa.eu/doc/document/CM-5418-2025-INIT/en/pdf",
-   "key": "CM 5418/25",
-   "page": "space-act",
-   "type": "Legislation"
   }
  ]
 }

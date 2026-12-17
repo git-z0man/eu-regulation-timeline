@@ -110,7 +110,7 @@ Whereas:
 HAVE ADOPTED THIS REGULATION:
 
 <a id="art-1"></a>
-### Article 1 – ~~Amendments to Regulation (EU) 765/2008~~
+### ~~Article 1~~ – ~~Amendments to Regulation (EU) 765/2008~~
 
 ~~Regulation (EU) 765/2008 is amended as follows:~~
 

@@ -1,6 +1,6 @@
 # Legislative procedure – Quantum Act – COM(2026) 965 (proposal)
 
-Procedure 2026/0365(COD), as of 14 Dec 2026.
+Procedure 2026/0365(COD), as of 16 Dec 2026.
 Drawing: [quantum-act.svg](quantum-act.svg), [quantum-act.pdf](quantum-act.pdf) · Web page: [quantum-act.html](quantum-act.html)
 
 ## Status and next steps
@@ -8,9 +8,9 @@ Drawing: [quantum-act.svg](quantum-act.svg), [quantum-act.pdf](quantum-act.pdf) 
 - **Stage:** Commission proposal
 - **Parliament:** not yet referred to committee
 - **Council:** working party, latest document 11 Dec 2026
-- **Latest activity:** 11 Dec 2026 · Council: Quantum Act (WK 19438/26)
+- **Latest activity:** 11 Dec 2026 · Council: Quantum Act - Presentation by the Commission (WK 19438/26)
 - **Next steps:** Referral to an EP committee; Council working party
-- **Forecast:** Official Journal around Dec 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2028.
+- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2028.
 
 ## Events
 
@@ -33,9 +33,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-25 | [ST 16438/26](https://data.consilium.europa.eu/doc/document/ST-16438-2026-INIT/en/pdf) | council-note | Proposal for a Regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union's quantum ecosystem (Quantum Act) | public | – | – | – |
 | 2026-12-04 | [WK 18837/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107984) | council-note | Impact Assessment indicative check list | not public\* | – | – | – |
-| 2026-12-11 | [WK 19438/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109801) | council-note | Quantum Act | not public\* | – | – | – |
+| 2026-12-11 | [WK 19438/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109801) | council-note | Quantum Act - Presentation by the Commission | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
 
 ## Texts as Markdown
 

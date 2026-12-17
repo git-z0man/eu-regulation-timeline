@@ -9,7 +9,7 @@ retrieved: '2026-10-01'
 converter: tools/pdf2md.py
 counts:
   recitals: 66
-  articles: 51
+  articles: 52
   annexes: 0
 official_source: https://data.consilium.europa.eu/doc/document/ST-8261-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -912,7 +912,7 @@ Scope and General Principles
 ~~Requests for re-use~~
 
 <a id="art-32o"></a>
-### Article 32o – ~~Processing requests for re-use~~
+### ~~Article 32o~~ – ~~Processing requests for re-use~~
 
 - ~~(1) Public sector bodies shall, through electronic means where possible and appropriate,~~ ~~process requests for re-use and shall make the document available for re-use to the~~ ~~applicant or, if a licence is needed, finalise the licence offer to the applicant within a~~ ~~reasonable time that is consistent with the time frames laid down for the processing~~ ~~of requests for access to data or documents.~~
 
@@ -1202,7 +1202,7 @@ The re-user to whom the right to re-use non-personal data was granted may transf
 - (5) The Commission shall establish a European single access point offering a searchable electronic register of data or documents available in the national single information points and further information on how to request data or documents via those national single information points.
 
 <a id="art-32ab"></a>
-### Article 32ab – ~~Procedure for requests for re-use~~
+### ~~Article 32ab~~ – ~~Procedure for requests for re-use~~
 
 - ~~(1) Unless shorter time limits have been established in accordance with national law, the~~ ~~competent public sector bodies or the competent bodies referred to in paragraph 1 of~~ ~~Article 32z shall adopt a decision on the request for the re-use of certain categories of~~ ~~protected data within two months of the date of receipt of the request.~~
 
@@ -1484,7 +1484,8 @@ The controller shall bear the burden of demonstrating**, in the light of all the
 
 10. The following article is added:
 
-‘Article ~~41a~~ **29a - Pseudonymisation and identification of a natural person**
+<a id="ins-art-29a"></a>
+### Article ~~41a~~ 29a – Pseudonymisation and identification of a natural person
 
 - (1) ~~The Commission may adopt implementing acts to specify means and~~ ~~criteria~~ **Controllers and processors may apply pseudonymisation to personal data in** **order to reduce the risks to the data subjects concerned and to help meet their** **obligations under this Regulation. Personal data which have undergone** **pseudonymisation, which could be attributed to a natural person by the use of** **additional information, should be considered to be information on an identifiable** **natural person.** To determine whether ~~data resulting from pseudonymisation no~~ ~~longer constitutes personal data for certain entities~~ **a natural person is identifiable,** **account should be taken of all the means reasonably likely to be used, such as** **singling out, either by the controller, the processor or by another person to identify** **the natural person directly or indirectly**.
 
@@ -1525,7 +1526,7 @@ The controller shall bear the burden of demonstrating**, in the light of all the
 15. After Article ~~88~~ **8**, the following ~~articles are~~ **article is** added:
 
 <a id="ins-art-88a"></a>
-### Article 88a – ~~Processing of personal data in the terminal equipment of natural persons~~
+### ~~Article 88a~~ – ~~Processing of personal data in the terminal equipment of natural persons~~
 
 - ~~(1) Storing of personal data, or gaining of access to personal data already stored, in the~~ ~~terminal equipment of a natural person is only allowed when that person has given~~ ~~his or her consent, in accordance with this Regulation.~~
 
@@ -1577,7 +1578,7 @@ Online interfaces of controllers which are in conformity with harmonised standar
 - (7) Paragraph 6 shall apply from [OP: please insert the date = 48 months following the date of entry into force of this Regulation].
 
 <a id="ins-art-88c"></a>
-### Article 88c – ~~Processing in the context of the development and operation of AI~~
+### ~~Article 88c~~ – ~~Processing in the context of the development and operation of AI~~
 
 ~~Where the processing of personal data is necessary for the interests of the controller in~~ ~~the context of the development and operation of an AI system as defined in Article 3,~~ ~~point (1), of Regulation (EU) 2024/1689 or an AI model, such processing may be~~ ~~pursued for legitimate interests within the meaning of Article 6(1)(f) of Regulation (EU)~~ ~~2016/679, where appropriate, except where other Union or national laws explicitly~~ ~~require consent, and where such interests are overridden by the interests, or fundamental~~ ~~rights and freedoms of the data subject which require protection of personal data, in~~ ~~particular where the data subject is a child.~~
 

@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-16",
+   "title": "Standardisation Regulation",
+   "actor": "Committee on Standards",
+   "label": "Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Radio equipment RED (2026-12-01)",
+   "doc": "draft implementing act",
+   "page": "standardisation-regulation.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Standardisation Regulation",
+   "actor": "Committee on Standards",
+   "label": "Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Children's products (2026-12-11)",
+   "doc": "draft implementing act",
+   "page": "standardisation-regulation.html"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "RED",
+   "actor": "BRAN",
+   "label": "EN 303 687 – Harmonised Standard for access to radio spectrum: Drafting Stage – Early draft",
+   "doc": "EN 303 687",
+   "page": "committees.html"
+  },
+  {
    "date": "2026-12-15",
    "title": "RED",
    "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
@@ -39,30 +63,6 @@
    "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Closing of approval procedure",
    "doc": "EN 301 427",
    "page": "committees.html"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "RED",
-   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
-   "label": "Agenda published: Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM) (2026-06-11)",
-   "doc": "agenda",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 636 – Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems: Drafting Stage – 7 V – EC assessment before EV requested",
-   "doc": "EN 304 636",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 627 – Cybersecurity requirements for routers, modems intended for the connection to the internet: Approval Stage – EC assessment before WNV requested",
-   "doc": "EN 304 627",
-   "page": "../acts/cra.html#standardisation"
   }
  ]
 }

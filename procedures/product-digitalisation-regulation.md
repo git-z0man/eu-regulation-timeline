@@ -170,7 +170,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-02 | [PE 52/26](https://data.consilium.europa.eu/doc/document/PE-52-2026-INIT/en/pdf) | council-note | Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and … | public | – | – | – |
 | 2026-12-04 | [ST 16720/26](https://data.consilium.europa.eu/doc/document/ST-16720-2026-INIT/en/pdf) | council-note | Draft Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-14.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
 
 1 document that the official procedure file listed for this procedure earlier is no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

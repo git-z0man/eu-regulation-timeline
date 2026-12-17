@@ -1052,7 +1052,7 @@ Scope and General Principles
 **~~Requests for re-use~~**
 
 <a id="art-32o"></a>
-### Article 32o – ~~Processing requests for re-use~~
+### ~~Article 32o~~ – ~~Processing requests for re-use~~
 
 - ~~(1)~~ **~~Public sector bodies shall, through electronic means where possible and~~** **~~appropriate, process requests for re-use and shall make the document available~~** **~~for re-use to the applicant or, if a licence is needed, finalise the licence offer to~~** **~~the applicant within a reasonable time that is consistent with the time frames~~** **~~laid down for the processing of requests for access to data or documents.~~**
 
@@ -1342,7 +1342,7 @@ The re-user to whom the right to re-use non-personal data was granted may transf
 - (5) The Commission shall establish a European single access point offering a searchable electronic register of data **~~or documents~~** available in the national single information points and further information on how to request data **~~or documents~~** via those national single information points.
 
 <a id="art-32ab"></a>
-### Article 32ab – ~~Procedure for requests for re-use~~
+### ~~Article 32ab~~ – ~~Procedure for requests for re-use~~
 
 - ~~(1)~~ **~~Unless shorter time limits have been established in accordance with national~~** **~~law, the competent public sector bodies or the competent bodies referred to in~~** **~~paragraph 1 of Article 32z shall adopt a decision on the request for the re-use of~~** **~~certain categories of protected data within two months of the date of receipt of~~** **~~the request.~~**
 
@@ -1714,7 +1714,7 @@ The controller shall bear the burden of demonstrating that the request is manife
 15. After Article 88, the following **article is** **~~articles are~~** added:
 
 <a id="ins-art-88a"></a>
-### Article 88a – ~~Processing of personal data in the terminal equipment of natural persons~~
+### ~~Article 88a~~ – ~~Processing of personal data in the terminal equipment of natural persons~~
 
 - ~~(1)~~ **~~Storing of personal data, or gaining of access to personal data already stored, in~~** **~~the terminal equipment of a natural person is only allowed when that person~~** **~~has given his or her consent, in accordance with this Regulation.~~**
 
@@ -1743,7 +1743,7 @@ The controller shall bear the burden of demonstrating that the request is manife
 - ~~(5)~~ **~~This Article shall apply from [OP: please insert the date = 6 months following~~** **~~the date of entry into force of this Regulation]~~**
 
 <a id="ins-art-88b"></a>
-### Article 88b – ~~Automated and machine-readable indications of data subject’s choices with respect to processing of personal data in the terminal equipment of natural persons~~
+### ~~Article 88b~~ – ~~Automated and machine-readable indications of data subject’s choices with respect to processing of personal data in the terminal equipment of natural persons~~
 
 - ~~(1)~~ **~~Controllers shall ensure that their online interfaces allow data subjects to:~~**
 
@@ -1918,7 +1918,7 @@ Regulation (EU) 2018/1725 is amended as follows:
 **~~10. the following article is added:~~**
 
 <a id="ins-art-45a"></a>
-### Article 45a – ~~The common criteria adopted by the Commission and referred to in article 41a of the Regulation (EU) 2016/679 should apply to the processing of personal data under this Regulation.’~~
+### ~~Article 45a~~ – ~~The common criteria adopted by the Commission and referred to in article 41a of the Regulation (EU) 2016/679 should apply to the processing of personal data under this Regulation.’~~
 
 <a id="art-5"></a>
 ### Article 5 – Amendments to and Directive 2002/58/EC (ePrivacy Directive)

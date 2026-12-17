@@ -480,7 +480,7 @@ Where, after the submission of any missing information, the application is still
 **5. Where relevant national time limits are shorter than those set out in this Article, the** **relevant national time limits shall apply.**
 
 <a id="art-5"></a>
-### Article 5
+### ~~Article 5~~
 
 <a id="art-6"></a>
 ### Article 6 – Permit-granting procedure for energy-intensive industry decarbonisation projects
@@ -879,7 +879,7 @@ The notification shall contain all necessary information to allow the Investment
 4. The Commission shall adopt an implementing act, by [OP please insert date: 6 months after entry into force of this Regulation], to specify the detailed rules for verifying the compliance with the conditions laid down in paragraph 1, including the documents that are necessary to demonstrate compliance with those conditions at the time of the notification of the foreign direct investment. That implementing act shall be adopted in accordance with the examination procedure referred to in Article 31(3).
 
 <a id="art-19"></a>
-### Article 19
+### ~~Article 19~~
 
 <a id="art-20"></a>
 ### Article 20 – Admissibility assessment
@@ -989,13 +989,13 @@ The Investment Authority shall inform the Commission without undue delay of any 
 ## Chapter V – ~~[content moved to CHAPTER II]~~
 
 <a id="art-25"></a>
-### Article 25
+### ~~Article 25~~
 
 <a id="art-26"></a>
-### Article 26
+### ~~Article 26~~
 
 <a id="art-27"></a>
-### Article 27
+### ~~Article 27~~
 
 <a id="chapter-vi"></a>
 ## Chapter VI – FINAL PROVISIONS

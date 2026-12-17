@@ -479,7 +479,7 @@ For the purposes of this Regulation, the following definitions apply:
 3. When providing the digital single access point, Member States shall **enable the use of the** **European Business Wallet in accordance with [Proposal for a Regulation on the** **establishment of European Business Wallets], and**, where appropriate, make use of existing Union digital infrastructure, catalogues and building blocks established by Union law.
 
 <a id="art-5"></a>
-### Article 5 – ~~Permit-granting procedure~~
+### ~~Article 5~~ – ~~Permit-granting procedure~~
 
 ~~1. Member States shall establish a single permit-granting procedure based on a single~~ ~~application covering all permits required for industrial manufacturing projects. The use of~~ ~~that single permit-granting procedure shall be at the discretion of the project promoter.~~
 
@@ -880,7 +880,7 @@ The notification shall contain all necessary information to allow the Investment
 4. The Commission shall adopt an implementing act, by [OP please insert date: 6 months after entry into force of this Regulation] ~~)~~ **,** to specify the detailed rules for verifying the compliance with the conditions laid down in paragraph ~~2~~ **1**, including the documents that are necessary to demonstrate compliance with those conditions at the time of the notification of the foreign direct investment. ~~Those~~ **That** implementing ~~acts~~ **act** shall be adopted in accordance with the examination procedure referred to in Article 31(3).
 
 <a id="art-19"></a>
-### Article 19
+### ~~Article 19~~
 
 <a id="art-20"></a>
 ### Article 20 – Admissibility assessment
@@ -1006,7 +1006,7 @@ These delegated acts shall be without prejudice to other Union acts establishing
 ## Chapter V – ~~INDUSTRIAL MANUFACTURING ACCELERATION AREAS~~ [content moved to CHAPTER II]
 
 <a id="art-25"></a>
-### Article 25 – ~~Designation of industrial manufacturing acceleration areas~~
+### ~~Article 25~~ – ~~Designation of industrial manufacturing acceleration areas~~
 
 ~~1. Member States shall designate at least one industrial manufacturing acceleration area on~~ ~~their territory by [OP please insert date: 24 months following the entry into force of this~~ ~~Regulation]to cluster industrial manufacturing projects with the objective to enhance the~~ ~~functioning of the single market, increase production capacity and security of supply of~~ ~~strategic sectors listed in Annex I, in alignment with strategic projects and other initiatives,~~ ~~including net zero Acceleration Valleys. Member States may cooperate to designate cross-~~ ~~border industrial manufacturing acceleration areas.~~
 
@@ -1015,7 +1015,7 @@ These delegated acts shall be without prejudice to other Union acts establishing
 ~~6. Member States shall inform the Commission of the designation of an industrial~~ ~~manufacturing acceleration area, within 30 days from the adoption of the relevant decision.~~
 
 <a id="art-26"></a>
-### Article 26 – ~~Enabling conditions~~
+### ~~Article 26~~ – ~~Enabling conditions~~
 
 ~~Where appropriate for the long-term development and effective operation of industrial activities~~ ~~within the industrial manufacturing acceleration areas, Member States shall take the following~~ ~~measures:~~
 
@@ -1030,7 +1030,7 @@ These delegated acts shall be without prejudice to other Union acts establishing
 - ~~(g) support the development and availability of a highly skilled workforce and provide~~ ~~appropriate training and apprenticeship opportunities, thereby contributing to high-quality~~ ~~employment within those acceleration areas;~~
 
 <a id="art-27"></a>
-### Article 27 – ~~Permit-granting procedures in acceleration areas~~
+### ~~Article 27~~ – ~~Permit-granting procedures in acceleration areas~~
 
 ~~1. For each designated industrial manufacturing acceleration area, Member States shall~~ ~~prepare and issue an aggregated baseline permit authorising industrial activities located~~ ~~within that area. This aggregated baseline permit shall cover the permits and administrative~~ ~~authorisations required for the industrial manufacturing projects located within the~~ ~~acceleration area, excluding those permits that are installation specific.~~
 

@@ -803,7 +803,7 @@ Scope and General Principles
 ~~Requests for re-use~~
 
 <a id="art-32o"></a>
-### Article 32o – ~~Processing requests for re-use~~
+### ~~Article 32o~~ – ~~Processing requests for re-use~~
 
 - ~~(1) Public sector bodies shall, through electronic means where possible and appropriate,~~ ~~process requests for re-use and shall make the document available for re-use to the~~ ~~applicant or, if a licence is needed, finalise the licence offer to the applicant within a~~ ~~reasonable time that is consistent with the time frames laid down for the processing~~ ~~of requests for access to data or documents.~~
 
@@ -1093,7 +1093,7 @@ The re-user to whom the right to re-use non-personal data was granted may transf
 - (5) The Commission shall establish a European single access point offering a searchable electronic register of data or documents available in the national single information points and further information on how to request data or documents via those national single information points.
 
 <a id="art-32ab"></a>
-### Article 32ab – ~~Procedure for requests for re-use~~
+### ~~Article 32ab~~ – ~~Procedure for requests for re-use~~
 
 - ~~(1) Unless shorter time limits have been established in accordance with national law, the~~ ~~competent public sector bodies or the competent bodies referred to in paragraph 1 of~~ ~~Article 32z shall adopt a decision on the request for the re-use of certain categories of~~ ~~protected data within two months of the date of receipt of the request.~~
 

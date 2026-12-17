@@ -494,7 +494,7 @@ Where, after the submission of any missing information, the application is still
 3. When ~~setting up the~~ **providing the digital** single access ~~points~~ **point**, Member States shall **enable the use of the European Business Wallet in accordance with [Proposal for a** **Regulation on the establishment of European Business Wallets], and**, where appropriate, make use of existing Union digital infrastructure, catalogues and building blocks established by Union law.
 
 <a id="art-5"></a>
-### Article 5 – ~~Permit-granting procedure~~
+### ~~Article 5~~ – ~~Permit-granting procedure~~
 
 ~~1. Member States shall establish a single permit-granting procedure based on a single~~ ~~application covering all permits required for industrial manufacturing projects.~~
 
@@ -1027,7 +1027,7 @@ The notification shall contain all necessary information to allow the Investment
 ~~5~~ **4**. The Commission shall adopt an implementing act, by [OP please insert date: 6 months after entry into force of this Regulation] ~~)~~ **,** to specify the detailed rules for verifying the compliance with the conditions laid down in paragraph ~~2.~~ **1, including the documents that** **are necessary to demonstrate compliance with** those **conditions at the time of the** **notification of the foreign direct investment. That** implementing ~~acts~~ **act** shall be adopted in accordance with the examination procedure referred to in Article 31(3).
 
 <a id="art-19"></a>
-### Article 19 – ~~Prior notification of planned foreign direct investments~~
+### ~~Article 19~~ – ~~Prior notification of planned foreign direct investments~~
 
 ~~1.~~ ~~A foreign investor shall notify any planned direct investment within the scope of Article 17~~ ~~to the Investment Authority of the Member State where the Union target or Union asset is~~ ~~located, and which would result in control over the Union target or Union asset as laid~~ ~~down in paragraph 3.~~
 
@@ -1197,7 +1197,7 @@ These delegated acts shall be without prejudice to other Union acts establishing
 ## Chapter V – ~~INDUSTRIAL MANUFACTURING ACCELERATION AREAS~~ [content moved to CHAPTER II]
 
 <a id="art-25"></a>
-### Article 25 – ~~Designating national industrial manufacturing acceleration areas~~
+### ~~Article 25~~ – ~~Designating national industrial manufacturing acceleration areas~~
 
 ~~1. Member States shall designate at least one industrial manufacturing acceleration area on~~ ~~their territory by [OP please insert date: 12 months following the entry into force of this~~ ~~Regulation] to cluster industrial manufacturing projects in one or several of the strategic~~ ~~sectors listed in Annex I.~~
 
@@ -1246,7 +1246,7 @@ These delegated acts shall be without prejudice to other Union acts establishing
 ~~6. Member States shall inform the Commission of the designation of an industrial~~ ~~manufacturing acceleration area, within 30 days from the adoption of the relevant decision.~~
 
 <a id="art-26"></a>
-### Article 26 – ~~Enabling conditions~~
+### ~~Article 26~~ – ~~Enabling conditions~~
 
 ~~Member States shall take the following measures, where appropriate, to facilitate the development~~ ~~of industrial manufacturing acceleration areas:~~
 
@@ -1271,7 +1271,7 @@ These delegated acts shall be without prejudice to other Union acts establishing
 - ~~(i) ensure synergies and promote the benefits provided under the Pact for Skills ^(57) or entities~~ ~~established in the acceleration areas, with particular attention to Large-Scale Skill~~ ~~Partnerships and Regional Skills Partnerships included therein.~~
 
 <a id="art-27"></a>
-### Article 27 – ~~Permit-granting procedures in acceleration areas~~
+### ~~Article 27~~ – ~~Permit-granting procedures in acceleration areas~~
 
 ~~1. For each designated industrial manufacturing acceleration area, Member States shall~~ ~~prepare and issue an aggregated baseline permit authorising industrial activities located~~ ~~within that area. This aggregated baseline permit shall cover the permits and administrative~~ ~~authorisations required for the industrial manufacturing projects located within the~~ ~~acceleration area, excluding those permits that are installation specific.~~
 
@@ -1541,7 +1541,7 @@ Article ~~28a, content originating in third countries with which the Union has~~
 ~~2.~~ **3d** When designing and implementing a scheme pursuant to paragraph 1, the authority shall assess the fulfilment of the requirements on the basis of an open, non-discriminatory and transparent process.
 
 <a id="ins-art-28b"></a>
-### Article 28b – ~~Limitations to high-risk suppliers for other forms of public intervention~~
+### ~~Article 28b~~ – ~~Limitations to high-risk suppliers for other forms of public intervention~~
 
 ~~For support schemes within the scope of Articles 28 and 28a that include control~~ ~~systems, management control systems, supervisory control and data acquisition~~ ~~systems, remote access systems or firewalls, Member States shall design those~~ ~~schemes in such a way as to ensure that beneficiaries shall be eligible to the scheme~~ ~~only where suppliers identified as high-risk suppliers in accordance with Regulation~~ ~~xxxx/xxxx [CSA2] are not be involved in the following processes:~~
 
@@ -1605,7 +1605,7 @@ Limitations to high-risk suppliers ~~for other forms of public intervention~~
 ~~2. The origin of products and components shall be determined in accordance with~~ ~~Regulation (EU) No 952/2013 of the European Parliament.~~
 
 <a id="ins-art-28e"></a>
-### Article 28e – ~~Content equivalent to Union origin in public procurement~~ [moved to Article 28d]
+### ~~Article 28e~~ – ~~Content equivalent to Union origin in public procurement~~ [moved to Article 28d]
 
 ~~1. With respect to the Union origin requirements referred to in Article 25a, content~~ ~~originating in third countries with which the Union has concluded an agreement~~ ~~establishing a free trade area or a customs union, or that are parties to the Agreement~~ ~~on Government Procurement, where relevant obligations of the Union exist under~~ ~~that agreement, shall be deemed to be of Union origin.~~
 
@@ -1618,7 +1618,7 @@ Limitations to high-risk suppliers ~~for other forms of public intervention~~
 - ~~(c) such exclusion is justified under any other exception under the applicable~~ ~~agreement.~~
 
 <a id="ins-art-28f"></a>
-### Article 28f – ~~Content equivalent to Union origin in auctions~~ [moved to Article 34(5) points da and db = amendments to Article 26 NZIA]
+### ~~Article 28f~~ – ~~Content equivalent to Union origin in auctions~~ [moved to Article 34(5) points da and db = amendments to Article 26 NZIA]
 
 ~~1. With respect to the Union origin requirements referred to in Article 26, content~~ ~~originating in third countries with which the Union has concluded an agreement~~ ~~establishing a free trade area or a customs union shall be deemed to be of Union~~ ~~origin.~~
 
@@ -1631,7 +1631,7 @@ Limitations to high-risk suppliers ~~for other forms of public intervention~~
 - ~~(c) such exclusion is justified under any other exception under the applicable~~ ~~agreement.~~
 
 <a id="ins-art-28g"></a>
-### Article 28g – ~~Content equivalent to Union origin in other forms of public intervention~~ [moved to Article 28a (3) and (4)]
+### ~~Article 28g~~ – ~~Content equivalent to Union origin in other forms of public intervention~~ [moved to Article 28a (3) and (4)]
 
 ~~1. With respect the Union origin requirements set out in Article 28a, content originating~~ ~~in third countries with which the Union has concluded an agreement establishing a~~ ~~free trade area or a customs union shall be deemed to be of Union origin.~~
 

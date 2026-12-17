@@ -820,7 +820,7 @@ Member States and the Commission shall maximise synergies with existing competen
 **3a. Member States shall endeavour to promote the participation of their industrial** **stakeholders in the demand accelerators.**
 
 <a id="art-9"></a>
-### Article 9 – ~~Demand forum~~
+### ~~Article 9~~ – ~~Demand forum~~
 
 ~~1. The Commission shall set up a demand forum to facilitate the showcase of semiconductor~~ ~~technologies, in particular by European semiconductor technology initiatives and strategic~~ ~~projects, as well as integrated production facilities and open EU foundries recognised~~ ~~under Regulation (EU) 2023/1781 in accordance with competition rules.~~
 
@@ -1000,7 +1000,7 @@ The Commission shall provide guidance on the information required under the firs
 9. Projects for which the designation as a strategic project has been withdrawn shall lose all rights and obligations connected to the status of strategic project under this Regulation. However, such projects shall remain subject to the obligation set out in Article 43(1) for a period equivalent to that which was initially foreseen when the status was granted.
 
 <a id="art-19"></a>
-### Article 19 – ~~Advanced semiconductor manufacturing~~
+### ~~Article 19~~ – ~~Advanced semiconductor manufacturing~~
 
 ~~1. In order to strengthen Union sovereignty and ensure security of supply in semiconductors,~~ ~~the Commission, in accordance with Article 17(1), shall treat a strategic project for a~~ ~~Union-based open foundry for advanced semiconductor manufacturing with the highest~~ ~~priority.~~
 

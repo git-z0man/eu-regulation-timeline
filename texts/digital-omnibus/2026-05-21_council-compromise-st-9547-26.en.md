@@ -336,8 +336,8 @@ The controller shall bear the burden of demonstrating**, in the light of all the
 
 10. The following article is added:
 
-<a id="ins-art-41a"></a>
-### Article 41a – 29a - Application of pseudonymisation and identification of a natural person
+<a id="ins-art-29a"></a>
+### Article ~~41a~~ 29a – Application of pseudonymisation and identification of a natural person
 
 - (1) ~~The Commission may adopt implementing acts to specify means and criteria to~~ ~~determine whether data resulting from~~ **Controllers and processors may apply** pseudonymisation ~~no longer constitutes~~ **to** personal data ~~for certain entities~~ **in order** **to reduce the risks to the data subjects concerned and to help meet their** **obligations under this Regulation**.
 
@@ -384,7 +384,7 @@ The controller shall bear the burden of demonstrating**, in the light of all the
 15. After Article ~~88~~ **8**, the following ~~articles are~~ **article is** added:
 
 <a id="ins-art-88a"></a>
-### Article 88a – ~~Processing of personal data in the terminal equipment of natural persons~~
+### ~~Article 88a~~ – ~~Processing of personal data in the terminal equipment of natural persons~~
 
 - ~~(1) Storing of personal data, or gaining of access to personal data already stored, in the~~ ~~terminal equipment of a natural person is only allowed when that person has given~~ ~~his or her consent, in accordance with this Regulation.~~
 
@@ -440,7 +440,7 @@ Online interfaces of controllers which are in conformity with harmonised standar
 **7a. Providers of web browsers and providers of operating systems of terminal** **equipment in relation to software applications operating on that terminal** **equipment shall not process the data subject’s choices referred to in** **paragraph 1 for any other purpose than transmitting the signal to providers of** **online interfaces.**
 
 <a id="ins-art-88c"></a>
-### Article 88c – ~~Processing in the context of the development and operation of AI~~
+### ~~Article 88c~~ – ~~Processing in the context of the development and operation of AI~~
 
 ~~Where the processing of personal data is necessary for the interests of the controller in~~ ~~the context of the development and operation of an AI system as defined in Article 3,~~ ~~point (1), of Regulation (EU) 2024/1689 or an AI model, such processing may be~~ ~~pursued for legitimate interests within the meaning of Article 6(1)(f) of Regulation (EU)~~ ~~2016/679, where appropriate, except where other Union or national laws explicitly~~ ~~require consent, and where such interests are overridden by the interests, or fundamental~~ ~~rights and freedoms of the data subject which require protection of personal data, in~~ ~~particular where the data subject is a child.~~
 

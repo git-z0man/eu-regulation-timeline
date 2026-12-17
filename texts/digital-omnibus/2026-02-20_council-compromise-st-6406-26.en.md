@@ -234,7 +234,7 @@ The controller shall bear the burden of demonstrating that the request is manife
 10. ~~The following article is added:~~
 
 <a id="ins-art-41a"></a>
-### Article 41a
+### ~~Article 41a~~
 
 - ~~(1) The Commission may adopt implementing acts to specify means and criteria to~~ ~~determine whether data resulting from pseudonymisation no longer constitutes~~ ~~personal data for certain entities.~~
 

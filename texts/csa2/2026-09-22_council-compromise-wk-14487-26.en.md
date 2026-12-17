@@ -7394,32 +7394,32 @@ WK 14487/2026 INIT LIMITE EN
 
 | Commission Proposal | Council Mandate |
 | --- | --- |
-| (e) participate in public procurement procedures, organised in accordance with legislation transposing Directive 2014/24/EU and 2014/25/EU in relation to the provision of ICT components or components that include Copy Delete: rows 1094-1101 ICT components to be used in key ICT assets as identified in accordance with Article 102; | deleted |
+| (e) participate in public procurement procedures, organised in accordance with legislation transposing Directive 2014/24/EU and 2014/25/EU in relation to the provision of ICT components or components that include ICT components to be used in key ICT assets as identified in accordance with Article 102; | deleted Copy Delete: rows 1094-1101 |
 
 ### Article 100(4....), first subparagraph, point (f)
 
 | Commission Proposal | Council Mandate |
 | --- | --- |
-| (f) participate in any activities under Union funding programmes and instruments implemented in direct and indirect management in accordance with Article 136 Regulation (EU, Euratom) 2024/2509 and Union sector-Copy Delete: rows 1094-1101 specific rules as well as in any Union funding activities implemented in shared management in relation to the provision of ICT components or components that include ICT components to be used in key ICT assets as identified in accordance with Article 102. | deleted |
+| (f) participate in any activities under Union funding programmes and instruments implemented in direct and indirect management in accordance with Article 136 Regulation (EU, Euratom) 2024/2509 and Union sector-specific rules as well as in any Union funding activities implemented in shared management in relation to the provision of ICT components or components that include ICT components to be used in key ICT assets as identified in accordance with Article 102. | deleted Copy Delete: rows 1094-1101 |
 
 ### Article 100(4....), second subparagraph
 
 | Commission Proposal | Council Mandate |
 | --- | --- |
-| The authorities in charge of the procedures referred to in points (a) to (f) shall conduct the necessary assessments for the purpose of this paragraph. The authorities may also rely for this purpose on the list referred to in Copy Delete: rows 1094-1101 Article 104. | deleted |
+| The authorities in charge of the procedures referred to in points (a) to (f) shall conduct the necessary assessments for the purpose of this paragraph. The authorities may also rely for this purpose on the list referred to in Article 104. | deleted Copy Delete: rows 1094-1101 |
 
 ### Article 100(5)
 
 | Commission Proposal | Council Mandate |
 | --- | --- |
-| 5. In cases where a high-risk supplier has already obtained a European cybersecurity certificate pursuant to Title III, the competent authority shall withdraw it without undue delay. moved to Title III | deleted |
+| 5. In cases where a high-risk supplier has already obtained a European cybersecurity certificate pursuant to Title III, the competent authority shall withdraw it without undue delay. | deleted moved to Title III |
 
 <a id="art-101"></a>
 ### Article 101
 
 | Commission Proposal | Council Mandate |
 | --- | --- |
-| Article 101 **~~Article 101~~** General ICT supply chain security mechanism Copy Delete: rows 1103-1104 | deleted |
+| Article 101 General ICT supply chain security mechanism | **~~Article 101~~** deleted Copy Delete: rows 1103-1104 |
 
 ### Article 101, first paragraph
 
@@ -7742,13 +7742,13 @@ WK 14487/2026 INIT LIMITE EN
 
 | Commission Proposal | Council Mandate |
 | --- | --- |
-| **Directive (EU) 2022/2555 shall apply mutatis mutandis to Union entities.** Moved from para 10 | **3c. The implementing acts adopted in accordance with paragraph (1) that are applicable to type of entities referred to in Annex I point 10 to** |
+|  | **3c. The implementing acts adopted in accordance with paragraph (1) that are applicable to type of entities referred to in Annex I point 10 to Directive (EU) 2022/2555 shall apply mutatis mutandis to Union entities.** Moved from para 10 |
 
 ### Article 103(4)
 
 | Commission Proposal | Council Mandate |
 | --- | --- |
-| 4. Before adopting the implementing acts referred to in paragraphs 1 and 2, the Commission shall assess potential risks and dependencies and in particular: Moved to Article 102b | deleted |
+| 4. Before adopting the implementing acts referred to in paragraphs 1 and 2, the Commission shall assess potential risks and dependencies and in particular: | deleted Moved to Article 102b |
 
 ### Article 103(4), point (a)
 

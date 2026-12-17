@@ -921,7 +921,7 @@ Section 3. **Such Member States shall ensure that compliance with those requirem
 ~~6. Competent authorities shall review authorisations for the launch of satellite constellations~~ ~~when launching the first batch of the new generation of satellites.~~
 
 <a id="art-10"></a>
-### Article 10 – ~~Light regimes~~
+### ~~Article 10~~ – ~~Light regimes~~
 
 ~~1. The conditions for authorisation referred to in Article 6(1) shall be adapted for the Union~~ ~~space operators referred to in paragraphs 2, 3 and 4, as provided for in these paragraphs.~~
 
@@ -935,7 +935,7 @@ Section 3. **Such Member States shall ensure that compliance with those requirem
 ## Chapter II – ~~AUTHORISATION FOR UNION SPACE OPERATORS OPERATING UNION-OWNED ASSETS~~
 
 <a id="art-11"></a>
-### Article 11 – ~~Application for authorisation~~
+### ~~Article 11~~ – ~~Application for authorisation~~
 
 ~~1. Where space activities are carried out in relation to the Union-owned assets, the~~ ~~Commission shall authorise the entity entrusted with the execution or operation of the~~ ~~respective component of the Union Programme.~~
 
@@ -950,7 +950,7 @@ Section 3. **Such Member States shall ensure that compliance with those requirem
 ~~After assessing the application as complete, the Agency shall notify the applicant accordingly.~~
 
 <a id="art-12"></a>
-### Article 12 – ~~Examination by the Agency~~
+### ~~Article 12~~ – ~~Examination by the Agency~~
 
 ~~1. Within 6 months from the date of the notification referred to in Article 11(3), third~~ ~~subparagraph, the Agency shall examine, pursuant to Article 43(1), point (a), the~~ ~~application for authorisation, by assessing whether the applicant:~~
 
@@ -971,7 +971,7 @@ Section 3. **Such Member States shall ensure that compliance with those requirem
 ~~3. The Agency shall register without delay in URSO the Union space operators authorised in~~ ~~accordance with this Chapter.~~
 
 <a id="art-13"></a>
-### Article 13 – ~~Suspension or withdrawal of authorisation~~
+### ~~Article 13~~ – ~~Suspension or withdrawal of authorisation~~
 
 ~~1. A Union space operator of Union-owned assets shall immediately report to the Agency:~~
 
@@ -1031,7 +1031,7 @@ In addition, third country spacecraft operators shall:
 **4a.** Third country space operators that are established in a third country for which the Commission has adopted an equivalence decision, in accordance with Article 105, shall be ~~presumed~~ **deemed** to comply with the requirements laid down in **this** Article ~~15~~ **when they** **are in possession of a national authorisation**.
 
 <a id="art-16"></a>
-### Article 16 – ~~Rules for third country space operators from equivalent jurisdictions~~
+### ~~Article 16~~ – ~~Rules for third country space operators from equivalent jurisdictions~~
 
 <a id="art-16a"></a>
 ### Article ~~23~~ 16a – Legal representative in the Union
@@ -1215,12 +1215,12 @@ The application regarding a third country launch ~~operator~~ **service** shall 
 ~~6. For the purposes of generating the e-certificate referred to in paragraph 1 the Agency may~~ ~~request, as appropriate, technical assistance from the competent authorities and the~~ ~~qualified technical bodies for space activities regarding any of the elements referred to in~~ ~~paragraph 5.~~
 
 <a id="art-26"></a>
-### Article 26 – ~~Provision of space services and space-based data in the Union~~
+### ~~Article 26~~ – ~~Provision of space services and space-based data in the Union~~
 
 ~~2. They shall ensure that the e-certificate is annexed to their contracts for the provision of~~ ~~space based-data or space services.~~
 
 <a id="art-27"></a>
-### Article 27 – ~~Requirements for primary providers of space-based data~~
+### ~~Article 27~~ – ~~Requirements for primary providers of space-based data~~
 
 ~~2. Where primary providers of space-based data receive alerts or complaints about potential~~ ~~irregularities, they shall alert their suppliers and contact in parallel the Agency or the~~ ~~competent authority of the Member State where they are established.~~
 
@@ -1462,7 +1462,7 @@ The Commission shall assign an identification number to each ~~qualified technic
 2. In the event of a restriction, suspension or withdrawal of the notification, or where a ~~qualified technical body for space activities~~ **national QTB** established on the territory of a Member State has ceased its activity, that Member State shall take appropriate steps to transfer the files of that ~~qualified technical body for space activities~~ **QTB** to another ~~qualified technical body for space activities or, where this is not possible, to the Agency or~~ ~~the international organisation referred to in Article 8(1), point (b)~~ **QTB**.
 
 <a id="art-38"></a>
-### Article 38 – ~~Appeal against decisions of qualified technical bodies for space activities~~
+### ~~Article 38~~ – ~~Appeal against decisions of qualified technical bodies for space activities~~
 
 ~~Member States shall ensure that decisions of qualified technical bodies for space activities can be~~ ~~appealed.~~
 
@@ -1534,7 +1534,7 @@ The Commission shall enable appropriate coordination of ~~qualified technical bo
 3. The Commission is empowered to adopt delegated acts in accordance with Article 113 to supplement this Regulation by determining the **type of fees, the matters for which fees** **are due, the** amount of **the** fees and the ~~way~~ **manner** in which they are to be paid.
 
 <a id="art-42"></a>
-### Article 42 – ~~Agency structures~~
+### ~~Article 42~~ – ~~Agency structures~~
 
 ~~For the purposes of the tasks referred to in Article 43 a Compliance Board and a Board of Appeal~~ ~~are hereby established within the Agency.~~
 
@@ -1599,7 +1599,7 @@ The ~~Technical Boards~~ **Compliance Board** shall be supported by a technical 
 3. The Commission is empowered to adopt delegated acts, in accordance with Article 113, to supplement this Regulation, by specifying the criteria for the ~~composition and the~~ expertise of ~~staff composing the joint examination teams to the Technical Boards, to ensure balanced~~ ~~participation of staff from the competent authorities and the qualified technical bodies for~~ ~~space activities~~ **the Compliance Board**, as well as to specify the details for their designation, tasks and working arrangements.
 
 <a id="art-45"></a>
-### Article 45 – ~~Composition of the Compliance Board and voting rules~~
+### ~~Article 45~~ – ~~Composition of the Compliance Board and voting rules~~
 
 ~~1. The Compliance Board shall be composed of one representative of each Member State and~~ ~~one representative of the Commission.~~
 
@@ -1620,7 +1620,7 @@ The ~~Technical Boards~~ **Compliance Board** shall be supported by a technical 
 ~~The Chair of the Compliance Board shall sign, on behalf of the Registration Board, the~~ ~~decisions adopted by the latter.~~
 
 <a id="art-46"></a>
-### Article 46 – ~~Board of Appeal~~
+### ~~Article 46~~ – ~~Board of Appeal~~
 
 ~~1. A Board of Appeal is established. The Board of Appeal shall be responsible for deciding~~ ~~on appeals against decisions of the Agency.~~
 
@@ -1639,7 +1639,7 @@ The ~~Technical Boards~~ **Compliance Board** shall be supported by a technical 
 ~~7. The Agency shall ensure adequate operational and secretarial support for the Board of~~ ~~Appeal.~~
 
 <a id="art-47"></a>
-### Article 47 – ~~Appeal~~
+### ~~Article 47~~ – ~~Appeal~~
 
 ~~1. An appeal may be brought against a decision of the Agency taken pursuant to Title II,~~ ~~Chapters II, III and IV, to Article 43(2), to Articles 49 to 52, and to Title IV, as well as~~ ~~against any other decision of the Agency addressed to a natural or legal person or which,~~ ~~although in the form of a decision addressed to another person, is of direct and individual~~ ~~concern to that person.~~
 
@@ -1798,7 +1798,7 @@ Where the ~~Agency~~ **Commission** has serious indications of **the possible ex
 **2a. On the basis of its investigation, the Commission shall decide if one or more** **infringement of those technical requirements has been committed by the persons** **subject to an investigation and, in such a case, shall consider whether to take** **supervisory measures in accordance with Article 55, to impose a fine in accordance** **with Article 56, or both.**
 
 <a id="art-54"></a>
-### Article 54 – ~~Measures following an investigation by the Agency~~
+### ~~Article 54~~ – ~~Measures following an investigation by the Agency~~
 
 ~~1. When, based on the investigation referred to in Article 53(2), the Agency finds on a~~ ~~preliminary basis that a Union space operator of Union-owned assets or respectively a~~ ~~space services provider referred to in Article 48(1), points (b) and (c), has committed an~~ ~~infringement of the requirements laid down by this Regulation, as specified in Annex X,~~ ~~the Agency shall make a proposal to the Commission to establish the existence an~~ ~~infringement of this Regulation and to adopt one or more of the measures referred to in~~ ~~Article 55(1), first subparagraph, as regards the concerned Union space operator of Union-~~ ~~owned assets or space services provider referred to in Article 48(1), points (b) and (c).~~
 
@@ -2145,7 +2145,7 @@ The ground segment shall be capable of receiving orbital forecasts and process d
 3. The Agency shall share the contact list database with the Union ~~collision avoidance space~~ ~~services provider referred to in Article 64(1)~~ **CA entity**.
 
 <a id="art-68"></a>
-### Article 68 – ~~Orbital traffic rules~~
+### ~~Article 68~~ – ~~Orbital traffic rules~~
 
 ~~1. Union spacecraft operators shall comply with the orbital traffic and coordination~~ ~~requirements laid down in point 2, of Annex IV.~~
 
@@ -2293,7 +2293,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 114(2).
 
 <a id="art-74"></a>
-### Article 74 – ~~Applicability of product requirements~~
+### ~~Article 74~~ – ~~Applicability of product requirements~~
 
 ~~In their contracts concluded with supplier manufacturers, Union space operators shall ensure the~~ ~~conformity of contracted space objects or, as applicable, conformity of components, with the design~~ ~~and the manufacturing requirements as laid down in this Chapter.~~
 
@@ -2371,7 +2371,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ## Section 2 – ~~RISK MANAGEMENT~~
 
 <a id="art-76"></a>
-### Article 76 – ~~Risk management through the lifecycle of space missions~~
+### ~~Article 76~~ – ~~Risk management through the lifecycle of space missions~~
 
 ~~1. Union space operators shall take all the necessary measures to manage the risks posed to~~ ~~the security of network and information systems and the security of the physical~~ ~~infrastructure and environment, in accordance with the principle of proportionality, taking~~ ~~into account their risk profile and size, as well as the nature, scale and complexity of their~~ ~~space activities.~~
 
@@ -2424,14 +2424,14 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~6. Union space operators shall establish, implement and apply a policy and procedures to~~ ~~assess whether the cybersecurity risk-management measures taken are effectively~~ ~~implemented and maintained.~~
 
 <a id="art-77"></a>
-### Article 77 – ~~Organisational aspects~~
+### ~~Article 77~~ – ~~Organisational aspects~~
 
 ~~1. The management body of a Union space operator shall oversee, be responsible and held~~ ~~liable for, the implementation of the risk management measures taken to ensure~~ ~~compliance with the requirements laid down in this Chapter.~~
 
 ~~2. Union space operators shall set up, revise and monitor internal mechanisms regarding the~~ ~~human resources security policy, to ensure that all personnel, understand and commit to~~ ~~security responsibilities, in line with roles and responsibilities. Union space operators shall~~ ~~set up human resources polices to ensure throughout the hiring and disciplinary processes~~ ~~any needed vetting and checks.~~
 
 <a id="art-78"></a>
-### Article 78 – ~~Risk assessments~~
+### ~~Article 78~~ – ~~Risk assessments~~
 
 ~~1. Throughout the life cycle of space missions, Union space operators, shall:~~
 
@@ -2464,7 +2464,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 - ~~(f) develop risk treatment measures to be applied by the Union space operators.~~
 
 <a id="art-79"></a>
-### Article 79 – ~~Simplified risk management~~
+### ~~Article 79~~ – ~~Simplified risk management~~
 
 ~~1. Entities subject to the simplified risk management referred to in Article 10(3) shall apply~~ ~~the measures laid down in point 9, of Annex VII, only in relation to critical assets and~~ ~~critical functions, needed to address the risks of:~~
 
@@ -2481,7 +2481,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~4. To allow the provisions of this Regulation to be adapted to scientific and technical~~ ~~progress, based on the best available techniques, the Commission is empowered to~~ ~~adopt delegated acts in accordance with Article 113 to amend the requirements laid down~~ ~~in point 9, of Annex VII.~~
 
 <a id="art-80"></a>
-### Article 80 – ~~Identification and management of information and assets of space infrastructure~~
+### ~~Article 80~~ – ~~Identification and management of information and assets of space infrastructure~~
 
 ~~1. Union space operators shall establish, maintain and update comprehensive policies for the~~ ~~categorization and management of information and assets of space infrastructure.~~
 
@@ -2498,7 +2498,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~The inventories referred to in first subparagraph shall be drawn-up by individual space~~ ~~mission, indicating the origin and the current physical location of assets, including the~~ ~~identification of a cloud-based service, when relevant. Inventories shall be up to date.~~
 
 <a id="art-81"></a>
-### Article 81 – ~~Management and control of access rights~~
+### ~~Article 81~~ – ~~Management and control of access rights~~
 
 ~~1. Union space operators shall implement the management and control of access rights~~ ~~through identity and access management protocols.~~
 
@@ -2521,7 +2521,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~6. The identity and access management protocols referred to in paragraph 1 shall ensure~~ ~~adequate protection of information and assets identified in accordance with Article 80(2)~~ ~~from risks, including from damage, misuse or unauthorised access or usage.~~
 
 <a id="art-82"></a>
-### Article 82 – ~~Physical resilience~~
+### ~~Article 82~~ – ~~Physical resilience~~
 
 ~~1. Union space operators shall take the measures laid down in point 3, of Annex VII, and any~~ ~~other measures that are necessary and adequate to ensure the resilience of the physical~~ ~~assets and which are at least equivalent to the technical, security and organisational~~ ~~measures referred to in Article 13 of Directive (EU) 2022/2557 to ensure the resilience of~~ ~~the ground segments.~~
 
@@ -2532,7 +2532,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~4. The Commission is empowered to adopt delegated acts in accordance with Article 113, to~~ ~~amend the requirements laid down in point 3, of Annex VII, to adapt them to the scientific~~ ~~and technical progress, based on the best available techniques.~~
 
 <a id="art-83"></a>
-### Article 83 – ~~Detection and monitoring of incidents~~
+### ~~Article 83~~ – ~~Detection and monitoring of incidents~~
 
 ~~1. Union space operators shall monitor on a continuous basis the occurrence of anomalies and~~ ~~incidents by using appropriate detection systems and mechanisms.~~
 
@@ -2545,7 +2545,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~5. The Commission is empowered to adopt delegated acts in accordance with Article 113, to~~ ~~amend the list of requirements laid down in point 4, of Annex VII, to adapt them to the~~ ~~scientific and technical progress, based on the best available techniques.~~
 
 <a id="art-84"></a>
-### Article 84 – ~~Prevention and protection~~
+### ~~Article 84~~ – ~~Prevention and protection~~
 
 ~~1. Union space operators shall tailor the measures concerning the cybersecurity of the~~ ~~spacecraft and the ground segment adopted in accordance with this Chapter to the specific~~ ~~needs of the space mission and shall adequately cover the risks identified in the security~~ ~~risk assessment referred to in Article 78(2).~~
 
@@ -2566,7 +2566,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~5. The Commission is empowered to adopt delegated acts in accordance with Article 113 to~~ ~~amend the requirements laid down in point 5, of Annex VII, to adapt them to the scientific~~ ~~and technical progress, based on the best available techniques.~~
 
 <a id="art-85"></a>
-### Article 85 – ~~Cryptography and encryption~~
+### ~~Article 85~~ – ~~Cryptography and encryption~~
 
 ~~1. Based on the risk assessment referred to in Article 78(2), Union space operators, and~~ ~~respectively entities applying a simplified risk management, as regards the critical assets~~ ~~and critical functions referred to in Article 79(1), first subparagraph, shall comply with the~~ ~~following:~~
 
@@ -2589,7 +2589,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~4. The Commission is empowered, in accordance with Article 113, to adopt delegated acts to~~ ~~further supplement the use by Union space operators of cryptographic products and related~~ ~~key management products or services certified under the European cybersecurity~~ ~~certification schemes adopted pursuant to Article 49 of Regulation (EU) 2019/881, to~~ ~~ensure the protection of the telemetry and telecommands.~~
 
 <a id="art-86"></a>
-### Article 86 – ~~Backup management and redundancies~~
+### ~~Article 86~~ – ~~Backup management and redundancies~~
 
 ~~1. Union space operators and respectively entities applying a simplified risk management, as~~ ~~regards the critical assets and critical functions referred to in Article 79(1), first~~ ~~subparagraph, shall ensure a sound and comprehensive backup management policy to~~ ~~enable the restoration of the network and information systems, and to facilitate, with~~ ~~minimum downtime and limited disruption or loss recovery, the recovery processes and the~~ ~~retrieval of data, upon the activation of the response and disaster recovery measures.~~
 
@@ -2610,7 +2610,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~4. The Commission is empowered to adopt delegated acts in accordance with Article 113, to~~ ~~specify further the requirements on backup needed to ensure adequate survivability of the~~ ~~space segment and to facilitate quick recovery from incidents in order to allow the~~ ~~provisions of this Regulation to be adapted to scientific and technical progress, based on~~ ~~the best available techniques.~~
 
 <a id="art-87"></a>
-### Article 87 – ~~Business continuity policy and response and recovery plans~~
+### ~~Article 87~~ – ~~Business continuity policy and response and recovery plans~~
 
 ~~1. As part of their risk management, Union space operators shall put in place and shall~~ ~~document incident and crisis management measures. The measures shall be structured into~~ ~~a business continuity policy which shall be implemented through tailored response and~~ ~~recovery plans.~~
 
@@ -2637,7 +2637,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~4. Union space operators shall ensure that staff involved in carrying out business continuity~~ ~~measures and implementing response and recovery plans have acquired full and adequate~~ ~~trainings needed to fulfil their roles.~~
 
 <a id="art-88"></a>
-### Article 88 – ~~Testing~~
+### ~~Article 88~~ – ~~Testing~~
 
 ~~1. Union space operators shall establish, maintain and review a testing programme for the~~ ~~network and information systems, as an integral part of their risk-management.~~
 
@@ -2662,7 +2662,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~Union space operators shall monitor system failures and anomalies observed during the~~ ~~testing processes and evaluate their criticality.~~
 
 <a id="art-89"></a>
-### Article 89 – ~~Learning and training~~
+### ~~Article 89~~ – ~~Learning and training~~
 
 ~~1. Union space operators shall provide their staff with appropriate training, in accordance~~ ~~with paragraphs 2, 3, 4, 5 and 6.~~
 
@@ -2677,7 +2677,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~6. Union space operators shall incorporate the lessons learned from the handling of incidents~~ ~~by updating business continuity plans, training sessions and staff testing programmes.~~
 
 <a id="art-90"></a>
-### Article 90 – ~~Crisis communication and disclosure policy~~
+### ~~Article 90~~ – ~~Crisis communication and disclosure policy~~
 
 ~~1. Union space operators shall put in place a crisis communication strategy which shall~~ ~~enable responsible disclosure of significant incidents and shall be targeted to, and tailored~~ ~~for, each of the following categories:~~
 
@@ -2692,7 +2692,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~2. At least one person in the corporate structure of Union space operators shall be responsible~~ ~~of the implementation of the communication strategy referred to in paragraph 1 and shall~~ ~~fulfil the function of media officer.~~
 
 <a id="art-91"></a>
-### Article 91 – ~~Handling of incidents~~
+### ~~Article 91~~ – ~~Handling of incidents~~
 
 ~~1. Union space operators shall establish and implement an incident management process that~~ ~~allows them to promptly detect, identify, handle and respond to incidents and to report~~ ~~significant incidents in accordance with Article 93.~~
 
@@ -2709,7 +2709,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ~~4. Union space operators shall address the root causes of incidents to prevent the occurrence~~ ~~of future incidents.~~
 
 <a id="art-92"></a>
-### Article 92 – ~~Supply chain risk management~~
+### ~~Article 92~~ – ~~Supply chain risk management~~
 
 ~~1. Union space operators shall establish a supply chain risk management framework. Their~~ ~~contracts with supplier manufacturers and service providers shall contain supply-chain~~ ~~security-related aspects in particular on information security requirements.~~
 
@@ -2778,7 +2778,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 8. The Commission is empowered to adopt implementing acts, in accordance with the examination procedure referred to in Article 114(2), to specify in further detail the content of the information to be reported pursuant to paragraph ~~7~~ **4 and 4a**, and to lay down the templates and procedures for the reporting of that information.
 
 <a id="art-94"></a>
-### Article 94 – ~~Union Space Resilience Network~~
+### ~~Article 94~~ – ~~Union Space Resilience Network~~
 
 ~~1. The Union Space Resilience Network (‘EUSRN’) is established to support coordination~~ ~~and exchanges between the Agency and the competent authorities in fulfilling their~~ ~~respective mandates as regards Union-owned assets and respectively the assets referred to~~ ~~in Article 5, first paragraph, point (21).~~
 
@@ -2810,7 +2810,7 @@ Those implementing acts shall be adopted in accordance with the examination proc
 ## Section 4 – ~~INFORMATION SHARING AND AWARENESS~~
 
 <a id="art-95"></a>
-### Article 95 – ~~Information sharing on cyber threats~~
+### ~~Article 95~~ – ~~Information sharing on cyber threats~~
 
 ~~1. Union space operators may, on a voluntary basis, exchange among themselves relevant~~ ~~information in the area of cybersecurity, including relevant information on cyber-attacks,~~ ~~cyber threats, electronic interferences such as jamming, spoofing, information on~~ ~~indicators of compromise, adversarial tactics, techniques and procedures, near misses,~~ ~~vulnerabilities, threat-actor-specific information, and share cybersecurity alerts and~~ ~~recommendations for the configuration of cybersecurity tools allowing detection of~~ ~~cyberattacks, to the extent that such information sharing:~~
 

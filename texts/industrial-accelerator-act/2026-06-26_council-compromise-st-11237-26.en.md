@@ -166,7 +166,7 @@ The notification shall contain all necessary information to allow the Investment
 ~~5~~ **4**. The Commission shall adopt an implementing act, by [OP please insert date: 6 months after entry into force of this Regulation]) to specify the detailed rules for verifying the compliance with the conditions laid down in paragraph 2**, including the documents that** **are necessary to demonstrate compliance with those conditions at the time of the** **notification of the foreign direct investment**. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 31(3).
 
 <a id="art-19"></a>
-### Article 19 – ~~Prior notification of planned foreign direct investments~~
+### ~~Article 19~~ – ~~Prior notification of planned foreign direct investments~~
 
 ~~1. A foreign investor shall notify any planned direct investment within the scope of Article 17~~ ~~to the Investment Authority of the Member State where the Union target or Union asset is~~ ~~located, and which would result in control over the Union target or Union asset as laid~~ ~~down in paragraph 3.~~
 
