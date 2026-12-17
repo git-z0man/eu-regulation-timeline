@@ -1,6 +1,6 @@
 # Legislative procedure – Targeted amendment of NIS-2 (simplification, alignment with CSA2) – COM(2026) 13 (proposal)
 
-Procedure 2026/0012(COD), as of 16 Dec 2026.
+Procedure 2026/0012(COD), as of 17 Dec 2026.
 Drawing: [nis2-amendment.svg](nis2-amendment.svg), [nis2-amendment.pdf](nis2-amendment.pdf) · Web page: [nis2-amendment.html](nis2-amendment.html)
 
 ## Status and next steps
@@ -8,9 +8,9 @@ Drawing: [nis2-amendment.svg](nis2-amendment.svg), [nis2-amendment.pdf](nis2-ame
 - **Stage:** EP committee stage
 - **Parliament:** draft report 24 Sep 2026
 - **Council:** working party, latest document 15 Dec 2026
-- **Latest activity:** 15 Dec 2026 · Council: Proposal for a Directive of the European Parliament and of the Council amending Directive … (WK 19630/26)
+- **Latest activity:** 15 Dec 2026 · Council: Comments from Austria and other Member States (WK 19630/26)
 - **Next steps:** 8 Mar 2027: Indicative plenary sitting date, 1st reading (EP forecast); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Mar 2028 (median; half of the runs Oct 2027 – Oct 2028), [forecast page](../forecast/nis2-amendment.html). Next step: EP committee vote. On track until 16 Dec 2026, 0 days from the data date (if it came later, the expected publication would move). If it came today: publication around Sep 2027.
+- **Forecast:** Official Journal around Mar 2028 (median; half of the runs Oct 2027 – Oct 2028), [forecast page](../forecast/nis2-amendment.html). Next step: EP committee vote. It was on track until 16 Dec 2026; each further day without it moves the expected publication. If it came today: publication around Sep 2027.
 
 ## Events
 
@@ -112,11 +112,11 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-16 | [PE797.654](https://www.europarl.europa.eu/doceo/document/IMCO-AD-797654_EN.pdf) | ep-opinion | Opinion on the proposal for a directive of the European Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and … | public | – | – | – |
 | 2026-11-23 | [WK 18127/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/105291) | council-note | Presentation by the Presidency | not public\* | – | – | – |
 | 2026-12-11 | [ST 16452/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109715) | council-item-note | Information Note | not public\* | – | – | – |
-| 2026-12-15 | [WK 19630/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/110355) | council-note | Proposal for a Directive of the European Parliament and of the Council amending Directive (EU) 2022/2555 as regards simplification measures and alignment with … | not public\* | – | – | – |
+| 2026-12-15 | [WK 19630/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/110355) | council-note | Comments from Austria and other Member States | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20WK%2019630%2F2026%20INIT%20%28Targeted%20amendment%20of%20NIS-2%20%28simplification%2C%20alignment%20with%20CSA2%29%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20WK%2019630%2F2026%20INIT%20of%2015%20December%202026%3A%20Comments%20from%20Austria%20and%20other%20Member%20States%0A%20%20%28interinstitutional%20file%202026%2F0012%28COD%29%2C%20Targeted%20amendment%20of%20NIS-2%20%28simplification%2C%20alignment%20with%20CSA2%29%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AWK-19630-2026-INIT) | – | – |
 
 \* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
 
-3 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
+4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 
 ## Texts as Markdown
 

@@ -39,7 +39,7 @@
     {
      "date": "2026-12-10",
      "act": "Cybersecurity Act 2",
-     "text": "European Parliament: Committee opinion adopted",
+     "text": "European Parliament: BUDG opinion adopted",
      "url": "procedures/csa2.html",
      "top": true
     },
@@ -51,6 +51,20 @@
      "top": true
     },
     {
+     "date": "2026-12-16",
+     "act": "Omnibus IV – Digitalisation and common specifications (Directive)",
+     "text": "Signature and publication: Signature by the Presidents of EP and Council",
+     "url": "procedures/product-digitalisation-directive.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-16",
+     "act": "Omnibus IV – Digitalisation and common specifications (Regulation)",
+     "text": "Signature and publication: Signature by the Presidents of EP and Council",
+     "url": "procedures/product-digitalisation-regulation.html",
+     "top": true
+    },
+    {
      "date": "2026-12-10",
      "act": "European Product Act",
      "text": "European Commission: Commission proposal (Art. 294(2) TFEU)",
@@ -58,18 +72,39 @@
      "top": true
     },
     {
+     "date": "2026-12-16",
+     "act": "Industrial Accelerator Act",
+     "text": "Council: Mandate for negotiations with the European Parliament (not public)",
+     "url": "procedures/industrial-accelerator-act.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-16",
+     "act": "Industrial Accelerator Act",
+     "text": "Council: Mandate for negotiations with the European Parliament (not public)",
+     "url": "procedures/industrial-accelerator-act.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-15",
+     "act": "Simplification of the medical devices rules",
+     "text": "European Parliament: Plenary debate",
+     "url": "procedures/medical-devices-simplification.html",
+     "top": false
+    },
+    {
      "date": "2026-12-14",
      "act": "Industrial Accelerator Act",
      "text": "European Parliament: Report tabled for plenary",
      "url": "procedures/industrial-accelerator-act.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-14",
      "act": "Industrial Accelerator Act",
      "text": "European Parliament: Committee adopts report and mandate",
      "url": "procedures/industrial-accelerator-act.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-14",
@@ -107,6 +142,13 @@
      "top": false
     },
     {
+     "date": "2026-12-16",
+     "act": "Simplification of the medical devices rules",
+     "text": "Council released 2 documents listed as not public, incl. General approach",
+     "url": "procedures/medical-devices-simplification.html",
+     "top": false
+    },
+    {
      "date": "2026-12-11",
      "act": "Digital Networks Act",
      "text": "Council: Presidency compromise text - Articles 36-45 (not public)",
@@ -121,9 +163,9 @@
      "top": false
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-17",
      "act": "Cyber Resilience Act",
-     "text": "7 standardisation projects moved on, e.g. EN 304 627: Approval Stage – EC assessment before WNV requested",
+     "text": "8 standardisation projects moved on, e.g. FprEN 40000-1-3:2026: Under Approval",
      "url": "acts/cra.html#standardisation",
      "top": false
     },
@@ -132,6 +174,13 @@
      "act": "Cyber Resilience Act, Cybersecurity Act, NIS 2 Directive",
      "text": "Plenary debate: The use of spyware by the Greek Government, its consequences for the rule of law and the …",
      "url": "acts/cra.html#parliament",
+     "top": false
+    },
+    {
+     "date": "2026-12-17",
+     "act": "Artificial Intelligence Act",
+     "text": "Standardisation: prEN 18229-1: Under Approval",
+     "url": "acts/ai-act.html#standardisation",
      "top": false
     },
     {
@@ -156,9 +205,9 @@
      "top": false
     },
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "act": "Radio Equipment Directive",
-     "text": "7 standardisation projects moved on, e.g. EN 302 448: Publication",
+     "text": "9 standardisation projects moved on, e.g. EN 302 340: Approval Stage – Final deliverable adopted for …",
      "url": "procedures/index.html",
      "top": false
     },
@@ -167,13 +216,6 @@
      "act": "Industrial Accelerator Act",
      "text": "Council released 1 document listed as not public",
      "url": "procedures/industrial-accelerator-act.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-14",
-     "act": "Simplification of the medical devices rules",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/medical-devices-simplification.html",
      "top": false
     },
     {
@@ -198,24 +240,24 @@
      "top": false
     },
     {
-     "date": "2026-12-16",
-     "act": "Regulation on European standardisation",
-     "text": "3 new meetings or documents of committees and expert groups",
-     "url": "procedures/standardisation-regulation.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-15",
+     "date": "2026-12-17",
      "act": "Radio Equipment Directive",
-     "text": "2 new meetings or documents of committees and expert groups",
+     "text": "4 new meetings or documents of committees and expert groups",
      "url": "procedures/index.html",
      "top": false
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-17",
      "act": "European Health Data Space Regulation",
-     "text": "2 new meetings or documents of committees and expert groups",
+     "text": "5 new meetings or documents of committees and expert groups",
      "url": "procedures/ehds.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-16",
+     "act": "Regulation on European standardisation",
+     "text": "3 new meetings or documents of committees and expert groups",
+     "url": "procedures/standardisation-regulation.html",
      "top": false
     },
     {
@@ -265,7 +307,7 @@
     {
      "date": "2026-12-10",
      "act": "Cybersecurity Act 2",
-     "text": "European Parliament: Committee opinion adopted",
+     "text": "European Parliament: BUDG opinion adopted",
      "url": "procedures/csa2.html",
      "top": true
     },
@@ -284,9 +326,9 @@
      "top": true
     },
     {
-     "date": "2026-12-15",
+     "date": "2026-12-17",
      "act": "Cyber Resilience Act",
-     "text": "7 standardisation projects moved on, e.g. EN 304 627: Approval Stage – EC assessment before WNV requested",
+     "text": "8 standardisation projects moved on, e.g. FprEN 40000-1-3:2026: Under Approval",
      "url": "acts/cra.html#standardisation",
      "top": true
     },
@@ -296,6 +338,13 @@
      "text": "Plenary debate: The use of spyware by the Greek Government, its consequences for the rule of law and the …",
      "url": "acts/cra.html#parliament",
      "top": true
+    },
+    {
+     "date": "2026-12-17",
+     "act": "Artificial Intelligence Act",
+     "text": "Standardisation: prEN 18229-1: Under Approval",
+     "url": "acts/ai-act.html#standardisation",
+     "top": false
     },
     {
      "date": "2026-12-14",

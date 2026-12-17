@@ -9,7 +9,7 @@ retrieved: '2026-10-01'
 converter: tools/pdf2md.py
 counts:
   recitals: 82
-  articles: 53
+  articles: 54
   annexes: 2
 official_source: https://data.consilium.europa.eu/doc/document/ST-10729-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -965,9 +965,10 @@ Any decision revoking the right to use the label as referred to in the first sub
 
 - (4) Public sector bodies shall ensure that any charges can also be paid online through widely available cross-border payment services, without discrimination based on the place of establishment of the payment service provider, the place of issue of the payment instrument or the location of the payment account within the Union.
 
-++~~4a.~~++ **Article 32la**
+~~4a.~~ ~~4b.~~
 
-++~~4b.~~++ **Procedure for re-quests for re-use**
+<a id="art-32la"></a>
+### Article 32la – Procedure for re-quests for re-use
 
 ++~~4c.~~++ **(1) Public sector bodies shall, through electronic means where possible and** **appropriate, process requests for re-use and shall make the data or document** **available for re-use to the applicant or, if a licence is needed, finalise the licence** **offer to the applicant within a reasonable time that is consistent with the time** **frames laid down for the processing of requests for access to data or documents.**
 

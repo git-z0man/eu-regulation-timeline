@@ -6,12 +6,15 @@ Link removed: the day our daily check of the procedure file first missed the doc
 
 | Link removed | Procedure | Document | Kind | Date | Status | Link was in | Now in | Replaced by | Linked again |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | [Targeted amendment of NIS-2 (simplification, alignment with CSA2)](nis2-amendment.md) | ST 17193/26 REV 1 | agenda | 2026-12-15 | – | Cellar procedure file 2026/12 | – | ST 17193/26 REV 2 | – |
+| 2026-12-17 | [Industrial Accelerator Act](industrial-accelerator-act.md) | ST 17193/26 REV 1 | agenda | 2026-12-15 | – | Cellar procedure file 2026/68 | – | ST 17193/26 REV 2 | – |
+| 2026-12-17 | [Cybersecurity Act 2](csa2.md) | ST 17193/26 REV 1 | agenda | 2026-12-15 | – | Cellar procedure file 2026/11 | – | ST 17193/26 REV 2 | – |
 | 2026-12-16 | [Targeted amendment of NIS-2 (simplification, alignment with CSA2)](nis2-amendment.md) | ST 17193/26 | agenda | 2026-12-14 | – | Cellar procedure file 2026/12 | – | ST 17193/26 REV 1 | – |
 | 2026-12-16 | [Targeted amendment of NIS-2 (simplification, alignment with CSA2)](nis2-amendment.md) | [CM 5437/26](http://publications.europa.eu/resource/cellar/f1c3515a-f589-11f1-a9c0-01aa75ed71a1) | agenda | 2026-12-11 | – | Cellar procedure file 2026/12 | none | – | – |
 | 2026-12-16 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [CM 5437/26](http://publications.europa.eu/resource/cellar/f1c3515a-f589-11f1-a9c0-01aa75ed71a1) | agenda | 2026-12-11 | – | Cellar procedure file 2026/68 | none | – | – |
 | 2026-12-16 | [Cybersecurity Act 2](csa2.md) | [CM 5437/26](http://publications.europa.eu/resource/cellar/f1c3515a-f589-11f1-a9c0-01aa75ed71a1) | agenda | 2026-12-11 | – | Cellar procedure file 2026/11 | none | – | – |
 | 2026-12-15 | [Digital Omnibus](digital-omnibus.md) | [CM 5286/26](http://publications.europa.eu/resource/cellar/4727e9da-ecc0-11f1-b745-01aa75ed71a1) | agenda | 2026-11-30 | – | Cellar procedure file 2025/360 | none | – | – |
-| 2026-12-14 | [Digital Omnibus](digital-omnibus.md) | ST 16963/26 REV 1 | agenda | 2026-12-08 | – | Cellar procedure file 2025/360 | – | ST 16963/26 REV 2 | – |
+| 2026-12-14 | [Digital Omnibus](digital-omnibus.md) | ST 16963/26 REV 1 | agenda | 2026-12-08 | – | Cellar procedure file 2025/360 | – | ST 16963/26 REV 2 | 2026-12-17 |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.454](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796454_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.451](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796451_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.450](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796450_EN.pdf) | ep-amendments | 2026-10-13 | public | EP procedure file | – | – | 2026-12-11 |
@@ -19,7 +22,7 @@ Link removed: the day our daily check of the procedure file first missed the doc
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.443](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796443_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
 | 2026-12-10 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [PE796.440](https://www.europarl.europa.eu/doceo/document/CJ80-AM-796440_EN.pdf) | ep-amendments | 2026-10-19 | public | EP procedure file | – | – | 2026-12-11 |
 | 2026-12-10 | [Digital Omnibus](digital-omnibus.md) | ST 16963/26 | agenda | 2026-12-07 | – | Cellar procedure file 2025/360 | – | ST 16963/26 REV 1 | – |
-| 2026-12-10 | [Digital Omnibus](digital-omnibus.md) | [ST 16371/26](https://data.consilium.europa.eu/doc/document/ST-16371-2026-INIT/en/pdf) | council-note | 2026-12-07 | public | Cellar procedure file 2025/360 | 2025/396, 2025/409, 2025/410 | – | – |
+| 2026-12-10 | [Digital Omnibus](digital-omnibus.md) | [ST 16371/26](https://data.consilium.europa.eu/doc/document/ST-16371-2026-INIT/en/pdf) | council-note | 2026-12-07 | public | Cellar procedure file 2025/360 | 2025/396, 2025/409, 2025/410 | – | 2026-12-17 |
 | 2026-12-09 | [Simplification of the medical devices rules](medical-devices-simplification.md) | [CM 5086/26](http://publications.europa.eu/resource/cellar/a1a7d8b7-e4f8-11f1-b745-01aa75ed71a1) | agenda | 2026-11-20 | – | Cellar procedure file 2025/404 | none | – | – |
 | 2026-12-09 | [Industrial Accelerator Act](industrial-accelerator-act.md) | [CM 5301/26](http://publications.europa.eu/resource/cellar/b0712925-f028-11f1-a9c0-01aa75ed71a1) | agenda | 2026-12-04 | – | Cellar procedure file 2026/68 | 2025/405, 2026/264 | – | – |
 | 2026-12-09 | [Digital Omnibus](digital-omnibus.md) | [CM 5336/26](http://publications.europa.eu/resource/cellar/a3f2adfb-f031-11f1-a9c0-01aa75ed71a1) | agenda | 2026-12-04 | – | Cellar procedure file 2025/360 | none | – | – |

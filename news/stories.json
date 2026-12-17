@@ -95,16 +95,16 @@
    "added": "2026-12-12"
   },
   {
-   "id": "csa2/ep-vote/Committee-opinion-adopted-2026-12-10",
+   "id": "csa2/ep-vote/PE788-809",
    "kind": "ep-vote",
    "desk": "Legislation",
    "date": "2026-12-10",
    "act": "csa2",
    "kicker": "Cybersecurity Act 2",
    "kicker_de": "CSA2",
-   "headline": "Cybersecurity Act 2: Committee opinion adopted",
+   "headline": "Cybersecurity Act 2: BUDG opinion adopted",
    "deck": "European Parliament.",
-   "headline_de": "CSA2: Stellungnahme eines Ausschusses angenommen",
+   "headline_de": "CSA2: Stellungnahme des Ausschusses BUDG angenommen",
    "deck_de": "Europäisches Parlament.",
    "facts": [],
    "facts_de": [],
@@ -115,7 +115,7 @@
     ],
     [
      "Document",
-     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0011%28COD%29"
+     "https://www.europarl.europa.eu/doceo/document/BUDG-AD-788809_EN.pdf"
     ]
    ],
    "items": [],
@@ -131,7 +131,72 @@
      "Gesetzgebung"
     ]
    },
-   "added": "2026-12-12"
+   "added": "2026-12-17"
+  },
+  {
+   "id": "industrial-accelerator-act/mandate/WK-19686-26",
+   "kind": "mandate",
+   "desk": "Legislation",
+   "date": "2026-12-16",
+   "act": "industrial-accelerator-act",
+   "kicker": "Industrial Accelerator Act",
+   "kicker_de": "IAA",
+   "headline": "Industrial Accelerator Act · Council: negotiating mandate",
+   "deck": "Council negotiating mandate. Draft until Coreper agrees it; trilogues follow.",
+   "headline_de": "IAA · Rat: Verhandlungsmandat",
+   "deck_de": "Titel im Original: Mandate for negotiations with the European Parliament. Entwurf, bis Coreper es billigt; dann folgen Trilogverhandlungen.",
+   "facts": [
+    "Draft, not law"
+   ],
+   "facts_de": [
+    "Entwurf, kein Recht"
+   ],
+   "links": [
+    [
+     "Procedure",
+     "../procedures/industrial-accelerator-act.html"
+    ],
+    [
+     "Document",
+     "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110706"
+    ]
+   ],
+   "items": [
+    {
+     "label": "WK 19686/26 (2026-12-16) (not public)",
+     "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110706"
+    },
+    {
+     "label": "ST 17079/26 (2026-12-16) (not public)",
+     "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110648"
+    },
+    {
+     "label": "WK 18915/26 (2026-12-05) (not public)",
+     "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/108258"
+    },
+    {
+     "label": "WK 18913/26 (2026-12-05) (not public)",
+     "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/108260"
+    },
+    {
+     "label": "ST 15963/26 (2026-12-05) (not public)",
+     "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/108256"
+    }
+   ],
+   "brief": null,
+   "score": 68,
+   "not_public": true,
+   "crumbs": {
+    "en": [
+     "Industrial Accelerator Act",
+     "Legislation"
+    ],
+    "de": [
+     "IAA",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-17"
   },
   {
    "id": "industrial-accelerator-act/forecast/shift/2026-W51",
@@ -314,6 +379,247 @@
    "added": "2026-12-12"
   },
   {
+   "id": "cra/standards/M606/2026-W51",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-17",
+   "act": "cra",
+   "kicker": "Cyber Resilience Act",
+   "kicker_de": "CRA",
+   "headline": "Cyber Resilience Act: 1 CEN-CENELEC and 5 ETSI standards with a new status this week",
+   "deck": "1 in adoption, 4 in the public enquiry on the draft. Standardisation request M/606.",
+   "headline_de": "CRA: 1 CEN-CENELEC- und 5 ETSI-Normen mit neuem Status diese Woche",
+   "deck_de": "1 in der Annahme, 4 in der Umfrage zum Entwurf. Normungsauftrag M/606.",
+   "facts": [
+    "M/606",
+    "Request expires 30 Nov 2027"
+   ],
+   "facts_de": [
+    "M/606",
+    "Auftrag läuft aus 30. Nov. 2027"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../acts/cra.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "FprEN 40000-1-3:2026: Under Approval",
+     "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81343,25&cs=15781C8F1FFD5C2E76320E51B347858F5"
+    },
+    {
+     "label": "EN 304 636: Drafting Stage – 7 V – EC assessment before EV requested",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859"
+    },
+    {
+     "label": "EN 304 627: Approval Stage – EC assessment before WNV requested",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416"
+    },
+    {
+     "label": "EN 304 623: Approval Stage – EC assessment before WNV received",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414"
+    },
+    {
+     "label": "EN 304 618: Approval Stage – EC assessment before WNV requested",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410"
+    },
+    {
+     "label": "EN 304 621: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412"
+    }
+   ],
+   "brief": {
+    "status": "rule",
+    "en": "1 only changed status within their step (Voting prEN); 5 without an earlier status on record (FprEN 40000-1-3:2026, EN 304 636, EN 304 627 …).",
+    "de": "1 nur mit neuem Status im selben Schritt (Umfrage prEN); 5 ohne früheren Stand in den Daten (FprEN 40000-1-3:2026, EN 304 636, EN 304 627 …)."
+   },
+   "score": 56,
+   "tree": {
+    "vulnerability": {
+     "CEN-CENELEC": {
+      "CEN/CLC/JTC 13": [
+       {
+        "project": "FprEN 40000-1-3:2026",
+        "title": "Cybersecurity requirements for products with digital elements - Part 1-3: Vulnerability handling",
+        "now": "Under Approval",
+        "date": "2026-12-17",
+        "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81343,25&cs=15781C8F1FFD5C2E76320E51B347858F5",
+        "step": [
+         5,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       }
+      ]
+     }
+    },
+    "vertical": {
+     "ETSI": {
+      "CYBER EUSR": [
+       {
+        "project": "EN 304 636",
+        "title": "Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems",
+        "now": "Drafting Stage – 7 V – EC assessment before EV requested",
+        "date": "2026-12-15",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "EN 304 627",
+        "title": "Cybersecurity requirements for routers, modems intended for the connection to the internet, and switches",
+        "now": "Approval Stage – EC assessment before WNV requested",
+        "date": "2026-12-15",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "EN 304 623",
+        "title": "Cybersecurity requirements for boot managers",
+        "now": "Approval Stage – EC assessment before WNV received",
+        "date": "2026-12-15",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": [
+         2,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 618",
+        "title": "Cybersecurity requirements for password managers",
+        "now": "Approval Stage – EC assessment before WNV requested",
+        "date": "2026-12-15",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "EN 304 621",
+        "title": "Cybersecurity requirements for Network Management systems",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-14",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/606",
+    "org": null
+   },
+   "crumbs": {
+    "en": [
+     "Cyber Resilience Act",
+     "Standards",
+     "M/606"
+    ],
+    "de": [
+     "CRA",
+     "Normen",
+     "M/606"
+    ]
+   },
+   "added": "2026-12-15"
+  },
+  {
+   "id": "nis2-amendment/forecast/late/committee/2026-12-17",
+   "kind": "forecast-late",
+   "desk": "Analysis",
+   "date": "2026-12-17",
+   "act": "nis2-amendment",
+   "kicker": "NIS-2 amendment",
+   "kicker_de": "NIS-2-Änderung",
+   "headline": "NIS-2 amendment: EP committee vote is late against the forecast",
+   "deck": "The forecast expects it around 10 Mar 2027. It keeps its median of publication only if the step comes by 16 Dec 2026; it has not come since 17 Dec 2026.",
+   "headline_de": "NIS-2-Änderung: Abstimmung im Ausschuss des Parlaments verspätet gegenüber der Prognose",
+   "deck_de": "Die Prognose erwartet den Schritt um den 10. März 2027. Sie hält ihren Median der Veröffentlichung nur, wenn der Schritt bis 16. Dez. 2026 kommt; seit 17. Dez. 2026 steht er aus.",
+   "facts": [
+    "Next step: EP committee vote",
+    "Window until 16 Dec 2026",
+    "Tolerance 14 days"
+   ],
+   "facts_de": [
+    "Nächster Schritt: Abstimmung im Ausschuss des Parlaments",
+    "Fenster bis 16. Dez. 2026",
+    "Toleranz 14 Tage"
+   ],
+   "links": [
+    [
+     "Forecast",
+     "../forecast/nis2-amendment.html"
+    ],
+    [
+     "Procedure",
+     "../procedures/nis2-amendment.html"
+    ]
+   ],
+   "items": [],
+   "brief": {
+    "status": "rule",
+    "en": "On 25 Mar 2026, when the procedure reached its current step, the median of publication in the Official Journal was 25 Aug 2027; it held within 14 days only if the step came by 16 Dec 2026. The step is overdue: the median now stands at 7 Mar 2028. If the step came on 17 Dec 2026, the median would be 16 Sep 2027.",
+    "de": "Am 25. März 2026, als das Verfahren seinen jetzigen Schritt erreichte, lag der Median der Veröffentlichung im Amtsblatt beim 25. Aug. 2027; er hielt sich nur dann innerhalb von 14 Tagen, wenn der Schritt bis 16. Dez. 2026 kam. Der Schritt steht aus: der Median liegt jetzt beim 7. März 2028. Käme der Schritt am 17. Dez. 2026, läge der Median beim 16. Sept. 2027."
+   },
+   "score": 55,
+   "ladder": {
+    "place": {
+     "en": [
+      "Forecast"
+     ],
+     "de": [
+      "Prognose"
+     ]
+    }
+   },
+   "crumbs": {
+    "en": [
+     "NIS-2 amendment",
+     "Analysis",
+     "Forecast"
+    ],
+    "de": [
+     "NIS-2-Änderung",
+     "Analyse",
+     "Prognose"
+    ]
+   },
+   "added": "2026-12-17"
+  },
+  {
    "id": "debate/MTG-PL-2026-12-14-PVCRE-ITM-21",
    "kind": "debate",
    "desk": "Legislation",
@@ -414,6 +720,84 @@
     ],
     "de": [
      "CRA",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-17"
+  },
+  {
+   "id": "product-digitalisation-directive/legislation/Signature-by-the-Presidents-of-EP-and-Council-2026-12-16",
+   "kind": "legislation",
+   "desk": "Legislation",
+   "date": "2026-12-16",
+   "act": "product-digitalisation-directive",
+   "kicker": "Omnibus IV – Digitalisation and common specifications (Directive)",
+   "kicker_de": "Omnibus IV – Digitalisation and common specifications (Directive)",
+   "headline": "Omnibus IV – Digitalisation and common specifications (Directive): Signature by the Presidents of EP and Council",
+   "deck": "Signature and publication.",
+   "headline_de": "Omnibus IV – Digitalisation and common specifications (Directive): Unterzeichnung durch die Präsidenten von EP und Rat",
+   "deck_de": "Signature and publication.",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Procedure",
+     "../procedures/product-digitalisation-directive.html"
+    ],
+    [
+     "Document",
+     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0133%28COD%29"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 53,
+   "crumbs": {
+    "en": [
+     "Omnibus IV – Digitalisation and common specifications (Directive)",
+     "Legislation"
+    ],
+    "de": [
+     "Omnibus IV – Digitalisation and common specifications (Directive)",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-17"
+  },
+  {
+   "id": "product-digitalisation-regulation/legislation/Signature-by-the-Presidents-of-EP-and-Council-2026-12-16",
+   "kind": "legislation",
+   "desk": "Legislation",
+   "date": "2026-12-16",
+   "act": "product-digitalisation-regulation",
+   "kicker": "Omnibus IV – Digitalisation and common specifications (Regulation)",
+   "kicker_de": "Omnibus IV – Digitalisation and common specifications (Regulation)",
+   "headline": "Omnibus IV – Digitalisation and common specifications (Regulation): Signature by the Presidents of EP and Council",
+   "deck": "Signature and publication.",
+   "headline_de": "Omnibus IV – Digitalisation and common specifications (Regulation): Unterzeichnung durch die Präsidenten von EP und Rat",
+   "deck_de": "Signature and publication.",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Procedure",
+     "../procedures/product-digitalisation-regulation.html"
+    ],
+    [
+     "Document",
+     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0134%28COD%29"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 53,
+   "crumbs": {
+    "en": [
+     "Omnibus IV – Digitalisation and common specifications (Regulation)",
+     "Legislation"
+    ],
+    "de": [
+     "Omnibus IV – Digitalisation and common specifications (Regulation)",
      "Gesetzgebung"
     ]
    },
@@ -641,61 +1025,88 @@
    "added": "2026-12-09"
   },
   {
-   "id": "industrial-accelerator-act/mandate/WK-18915-26",
-   "kind": "mandate",
-   "desk": "Legislation",
-   "date": "2026-12-05",
-   "act": "industrial-accelerator-act",
-   "kicker": "Industrial Accelerator Act",
-   "kicker_de": "IAA",
-   "headline": "Industrial Accelerator Act · Council: negotiating mandate",
-   "deck": "Council negotiating mandate. Draft until Coreper agrees it; trilogues follow.",
-   "headline_de": "IAA · Rat: Verhandlungsmandat",
-   "deck_de": "Titel im Original: Mandate for negotiations with the European Parliament. Entwurf, bis Coreper es billigt; dann folgen Trilogverhandlungen.",
+   "id": "ai-act/standards/M613/2026-W51",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-17",
+   "act": "ai-act",
+   "kicker": "Artificial Intelligence Act",
+   "kicker_de": "KI-VO",
+   "headline": "Artificial Intelligence Act: 1 standard a step further this week",
+   "deck": "Artificial Intelligence – AI system requirements – Part 1: Quality and governance of data sets in AI. The standard is in drafting of the final text (step 4 of 8: Drafting EN).",
+   "headline_de": "KI-VO: 1 Norm diese Woche einen Schritt weiter",
+   "deck_de": "Artificial Intelligence – AI system requirements – Part 1: Quality and governance of data sets in AI. Die Norm ist in der Ausarbeitung des Endtexts (Schritt 4 von 8: Entwurf EN).",
    "facts": [
-    "Draft, not law"
+    "M/613",
+    "Request expires 28 Feb 2027"
    ],
    "facts_de": [
-    "Entwurf, kein Recht"
+    "M/613",
+    "Auftrag läuft aus 28. Feb. 2027"
    ],
    "links": [
     [
-     "Procedure",
-     "../procedures/industrial-accelerator-act.html"
-    ],
-    [
-     "Document",
-     "https://www.parlament.gv.at/gegenstand/XXVIII/EU/108258"
+     "Standards on the act page",
+     "../acts/ai-act.html"
     ]
    ],
    "items": [
     {
-     "label": "WK 18915/26 (2026-12-05) (not public)",
-     "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/108258"
-    },
-    {
-     "label": "WK 18913/26 (2026-12-05) (not public)",
-     "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/108260"
-    },
-    {
-     "label": "ST 15963/26 (2026-12-05) (not public)",
-     "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/108256"
+     "label": "prEN 18229-1: Under Approval",
+     "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C"
     }
    ],
-   "brief": null,
-   "score": 46,
-   "not_public": true,
+   "brief": {
+    "status": "rule",
+    "en": "A step further: prEN 18229-1 to Drafting EN.",
+    "de": "Einen Schritt weiter: prEN 18229-1 auf Entwurf EN."
+   },
+   "score": 49,
+   "tree": {
+    "": {
+     "CEN-CENELEC": {
+      "CEN/CLC/JTC 21": [
+       {
+        "project": "prEN 18229-1",
+        "title": "Artificial Intelligence – AI system requirements – Part 1: Quality and governance of data sets in AI",
+        "now": "Under Approval",
+        "date": "2026-12-17",
+        "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C",
+        "step": [
+         3,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/613",
+    "org": "CEN-CENELEC"
+   },
    "crumbs": {
     "en": [
-     "Industrial Accelerator Act",
-     "Legislation"
+     "Artificial Intelligence Act",
+     "Standards",
+     "M/613",
+     "CEN-CENELEC"
     ],
     "de": [
-     "IAA",
-     "Gesetzgebung"
+     "KI-VO",
+     "Normen",
+     "M/613",
+     "CEN-CENELEC"
     ]
    },
-   "added": "2026-12-09"
+   "added": "2026-12-17"
   },
   {
    "id": "standardisation-revision/released/2026-12-10",
@@ -963,6 +1374,51 @@
    "added": "2026-12-15"
   },
   {
+   "id": "medical-devices-simplification/released/2026-12-16",
+   "kind": "released",
+   "desk": "Documents",
+   "date": "2026-12-16",
+   "act": "medical-devices-simplification",
+   "kicker": "Simplification of the medical devices rules",
+   "kicker_de": "MDR/IVDR-Vereinfachung",
+   "headline": "Council releases 1 Simplification of the medical devices rules document",
+   "deck": "1 Council position: General approach. Listed as not public since 23 Nov 2026; now public in the register.",
+   "headline_de": "Rat gibt 1 Dokument zu MDR/IVDR-Vereinfachung frei",
+   "deck_de": "1 Ratsposition: General approach. Seit 23. Nov. 2026 als nicht öffentlich geführt, jetzt im Ratsregister abrufbar.",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Procedure",
+     "../procedures/medical-devices-simplification.html"
+    ]
+   ],
+   "items": [
+    {
+     "type": "Council position",
+     "type_de": "Ratsposition",
+     "rank": 2,
+     "ref": "ST 15342/26",
+     "date": "2026-11-20",
+     "title": "General approach",
+     "url": "https://data.consilium.europa.eu/doc/document/ST-15342-2026-INIT/en/pdf"
+    }
+   ],
+   "brief": null,
+   "score": 43,
+   "crumbs": {
+    "en": [
+     "Simplification of the medical devices rules",
+     "Legislation"
+    ],
+    "de": [
+     "MDR/IVDR-Vereinfachung",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-17"
+  },
+  {
    "id": "medical-devices-simplification/ep-vote/Committee-adopts-report-and-mandate-2026-12-03",
    "kind": "ep-vote",
    "desk": "Legislation",
@@ -1041,160 +1497,57 @@
    "added": "2026-12-10"
   },
   {
-   "id": "cra/standards/M606/2026-W51",
-   "kind": "standard",
-   "desk": "Standards",
+   "id": "debate/MTG-PL-2026-12-15-PVCRE-ITM-20",
+   "kind": "debate",
+   "desk": "Legislation",
    "date": "2026-12-15",
-   "act": "cra",
-   "kicker": "Cyber Resilience Act",
-   "kicker_de": "CRA",
-   "headline": "Cyber Resilience Act: 5 ETSI standards with a new status this week",
-   "deck": "4 in the public enquiry on the draft. Standardisation request M/606.",
-   "headline_de": "CRA: 5 ETSI-Normen mit neuem Status diese Woche",
-   "deck_de": "4 in der Umfrage zum Entwurf. Normungsauftrag M/606.",
+   "act": "chips-act-2",
+   "kicker": "Chips Act 2.0",
+   "kicker_de": "Chips-Gesetz 2.0",
+   "headline": "Chips Act 2.0: debate in Parliament",
+   "deck": "Commission statement: Protecting European semiconductor supply chains from extraterritorial control in the light of the US MATCH and CROSSTALK Acts.",
+   "headline_de": "Chips-Gesetz 2.0: Aussprache im Parlament",
+   "deck_de": "Commission statement (Titel im Original): Protecting European semiconductor supply chains from extraterritorial control in the light of the US MATCH and CROSSTALK Acts.",
    "facts": [
-    "M/606",
-    "Request expires 30 Nov 2027"
+    "Held 15 Dec 2026",
+    "Commission statement",
+    "Speakers: Henna Virkkunen (Executive Vice-President of the Commission)",
+    "Political statements, not law"
    ],
    "facts_de": [
-    "M/606",
-    "Auftrag läuft aus 30. Nov. 2027"
+    "Gehalten am 15. Dez. 2026",
+    "Commission statement (im Original)",
+    "Rednerinnen und Redner: Henna Virkkunen (Executive Vice-President of the Commission)",
+    "Politische Erklärungen, kein Recht"
    ],
    "links": [
     [
-     "Standards on the act page",
-     "../acts/cra.html"
+     "Verbatim report (EP)",
+     "https://www.europarl.europa.eu/doceo/document/CRE-10-2026-12-15-ITM-020_EN.html"
+    ],
+    [
+     "Procedure file (EP)",
+     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3043%28RSP%29"
+    ],
+    [
+     "Act page",
+     "../procedures/chips-act-2.html"
     ]
    ],
-   "items": [
-    {
-     "label": "EN 304 636: Drafting Stage – 7 V – EC assessment before EV requested",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859"
-    },
-    {
-     "label": "EN 304 627: Approval Stage – EC assessment before WNV requested",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416"
-    },
-    {
-     "label": "EN 304 623: Approval Stage – EC assessment before WNV received",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414"
-    },
-    {
-     "label": "EN 304 618: Approval Stage – EC assessment before WNV requested",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410"
-    },
-    {
-     "label": "EN 304 621: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412"
-    }
-   ],
-   "brief": {
-    "status": "rule",
-    "en": "1 only changed status within their step (Voting prEN); 4 without an earlier status on record (EN 304 636, EN 304 627, EN 304 618 …).",
-    "de": "1 nur mit neuem Status im selben Schritt (Umfrage prEN); 4 ohne früheren Stand in den Daten (EN 304 636, EN 304 627, EN 304 618 …)."
-   },
+   "items": [],
+   "brief": null,
    "score": 41,
-   "tree": {
-    "vertical": {
-     "ETSI": {
-      "CYBER EUSR": [
-       {
-        "project": "EN 304 636",
-        "title": "Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems",
-        "now": "Drafting Stage – 7 V – EC assessment before EV requested",
-        "date": "2026-12-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": null,
-        "also": []
-       },
-       {
-        "project": "EN 304 627",
-        "title": "Cybersecurity requirements for routers, modems intended for the connection to the internet, and switches",
-        "now": "Approval Stage – EC assessment before WNV requested",
-        "date": "2026-12-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": null,
-        "also": []
-       },
-       {
-        "project": "EN 304 623",
-        "title": "Cybersecurity requirements for boot managers",
-        "now": "Approval Stage – EC assessment before WNV received",
-        "date": "2026-12-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": [
-         2,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 618",
-        "title": "Cybersecurity requirements for password managers",
-        "now": "Approval Stage – EC assessment before WNV requested",
-        "date": "2026-12-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74410",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": null,
-        "also": []
-       },
-       {
-        "project": "EN 304 621",
-        "title": "Cybersecurity requirements for Network Management systems",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-14",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/606",
-    "org": "ETSI"
-   },
    "crumbs": {
     "en": [
-     "Cyber Resilience Act",
-     "Standards",
-     "M/606",
-     "ETSI"
+     "Chips Act 2.0",
+     "Legislation"
     ],
     "de": [
-     "CRA",
-     "Normen",
-     "M/606",
-     "ETSI"
+     "Chips-Gesetz 2.0",
+     "Gesetzgebung"
     ]
    },
-   "added": "2026-12-15"
+   "added": "2026-12-17"
   },
   {
    "id": "industrial-accelerator-act/released/2026-12-15",
@@ -1240,6 +1593,226 @@
     ]
    },
    "added": "2026-12-17"
+  },
+  {
+   "id": "red/standards/M536/2026-W51",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-17",
+   "act": "red",
+   "kicker": "Radio Equipment Directive",
+   "kicker_de": "Funkanlagenrichtlinie",
+   "headline": "Radio Equipment Directive: 8 ETSI standards with a new status this week",
+   "deck": "1 adopted, 5 in drafting. Standardisation request M/536.",
+   "headline_de": "Funkanlagenrichtlinie: 8 ETSI-Normen mit neuem Status diese Woche",
+   "deck_de": "1 angenommen, 5 in der Ausarbeitung. Normungsauftrag M/536.",
+   "facts": [
+    "M/536"
+   ],
+   "facts_de": [
+    "M/536"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../procedures/standardisation.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "EN 304 122: Drafting Stage – Stable draft",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73754"
+    },
+    {
+     "label": "EN 302 340: Approval Stage – Final deliverable adopted for publicatio",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022"
+    },
+    {
+     "label": "EN 301 908-13: Drafting Stage – Work item adopted",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79454"
+    },
+    {
+     "label": "EN 301 427: Approval Stage – Final deliverable adopted for publicatio",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013"
+    },
+    {
+     "label": "EN 303 687: Drafting Stage – Early draft",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=69134"
+    },
+    {
+     "label": "EN 302 448: Publication",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51023"
+    },
+    {
+     "label": "EN 301 444: Drafting Stage – Waiting - see \"Remarks\"",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=63964"
+    },
+    {
+     "label": "EN 300 422-4: Drafting Stage – Final draft",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=53882"
+    }
+   ],
+   "brief": {
+    "status": "rule",
+    "en": "3 only changed status within their step (Drafting prEN); 5 without an earlier status on record (EN 302 340, EN 301 908-13, EN 301 427 …).",
+    "de": "3 nur mit neuem Status im selben Schritt (Entwurf prEN); 5 ohne früheren Stand in den Daten (EN 302 340, EN 301 908-13, EN 301 427 …)."
+   },
+   "score": 41,
+   "tree": {
+    "": {
+     "ETSI": {
+      "SES SCN": [
+       {
+        "project": "EN 304 122",
+        "title": "NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency bands below 7,125 GHz; Harmonised Standard for access to radio spectrum NR-NTN EN below 7,125 GHz",
+        "now": "Drafting Stage – Stable draft",
+        "date": "2026-12-17",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73754",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ],
+      "SES HARM": [
+       {
+        "project": "EN 302 340",
+        "title": "Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESVs) operating in the 11/12/14 GHz frequency bands allocated to the Fixed Satellite Service (FSS); Harmonised Standard for access to radio spectrum Satellite Earth Stations on board Vessels (ESVs) 11/12/14 GHz (FSS)",
+        "now": "Approval Stage – Final deliverable adopted for publicatio",
+        "date": "2026-12-17",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022",
+        "step": null,
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "EN 301 427",
+        "title": "Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) except aeronautical mobile satellite earth stations, operating in the 11/12/14 GHz frequency bands; Harmonised Standard for access to radio spectrum Mobile satellite Earth Stations (MESs) 11/12/14 GHz",
+        "now": "Approval Stage – Final deliverable adopted for publicatio",
+        "date": "2026-12-17",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013",
+        "step": null,
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "EN 302 448",
+        "title": "Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in the 11/12/14 GHz frequency bands; Harmonised Standard for access to radio spectrum Tracking Earth Stations operating in the 11/12/14 GHz",
+        "now": "Publication",
+        "date": "2026-12-15",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51023",
+        "step": [
+         5,
+         true,
+         true
+        ],
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "EN 301 444",
+        "title": "Satellite Earth Stations and Systems (SES); Land Mobile Earth Stations (LMES) and Maritime Mobile Earth Stations (MMES) providing voice and/or data communications, operating in the 1,5 GHz and 1,6 GHz frequency bands; Harmonised Standard for access to radio spectrum LMES operating in the 1,5 GHz and 1,6 GHz L- and extended L-band.",
+        "now": "Drafting Stage – Waiting - see \"Remarks\"",
+        "date": "2026-12-15",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=63964",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ],
+      "MSG TFES": [
+       {
+        "project": "EN 301 908-13",
+        "title": "Harmonised Standard for access to radio spectrum; Part 13: Evolved Universal Terrestrial Radio Access (E-UTRA) User Equipment (UE) E-UTRA UE v19.1.1",
+        "now": "Drafting Stage – Work item adopted",
+        "date": "2026-12-17",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79454",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": [
+         4,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ],
+      "BRAN": [
+       {
+        "project": "EN 303 687",
+        "title": "Harmonised Standard for access to radio spectrum",
+        "now": "Drafting Stage – Early draft",
+        "date": "2026-12-16",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=69134",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       }
+      ],
+      "ERM WG17": [
+       {
+        "project": "EN 300 422-4",
+        "title": "Part 4: Assistive Listening Devices including: Cochlear Implants, personal sound amplifiers and inductive systems up to 3 GHz; Harmonised Standard for access to radio spectrum Wireless microphones, Audio PMSE up to 3 GHz Part 4 ALD",
+        "now": "Drafting Stage – Final draft",
+        "date": "2026-12-14",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=53882",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/536",
+    "org": "ETSI"
+   },
+   "crumbs": {
+    "en": [
+     "Radio Equipment Directive",
+     "Standards",
+     "M/536",
+     "ETSI"
+    ],
+    "de": [
+     "Funkanlagenrichtlinie",
+     "Normen",
+     "M/536",
+     "ETSI"
+    ]
+   },
+   "added": "2026-12-15"
   },
   {
    "id": "digital-omnibus/forecast/close/committee/2026-12-07",
@@ -1350,186 +1923,6 @@
    "added": "2026-12-17"
   },
   {
-   "id": "red/standards/M536/2026-W51",
-   "kind": "standard",
-   "desk": "Standards",
-   "date": "2026-12-16",
-   "act": "red",
-   "kicker": "Radio Equipment Directive",
-   "kicker_de": "Funkanlagenrichtlinie",
-   "headline": "Radio Equipment Directive: 6 ETSI standards with a new status this week",
-   "deck": "1 adopted, 3 in drafting. Standardisation request M/536.",
-   "headline_de": "Funkanlagenrichtlinie: 6 ETSI-Normen mit neuem Status diese Woche",
-   "deck_de": "1 angenommen, 3 in der Ausarbeitung. Normungsauftrag M/536.",
-   "facts": [
-    "M/536"
-   ],
-   "facts_de": [
-    "M/536"
-   ],
-   "links": [
-    [
-     "Standards on the act page",
-     "../procedures/standardisation.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "EN 303 687: Drafting Stage – Early draft",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=69134"
-    },
-    {
-     "label": "EN 302 448: Publication",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51023"
-    },
-    {
-     "label": "EN 302 340: Approval Stage – Closing of approval procedure",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022"
-    },
-    {
-     "label": "EN 301 444: Drafting Stage – Waiting - see \"Remarks\"",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=63964"
-    },
-    {
-     "label": "EN 301 427: Approval Stage – Closing of approval procedure",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013"
-    },
-    {
-     "label": "EN 300 422-4: Drafting Stage – Final draft",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=53882"
-    }
-   ],
-   "brief": {
-    "status": "rule",
-    "en": "2 only changed status within their step (Drafting prEN); 4 without an earlier status on record (EN 303 687, EN 302 448, EN 302 340 …).",
-    "de": "2 nur mit neuem Status im selben Schritt (Entwurf prEN); 4 ohne früheren Stand in den Daten (EN 303 687, EN 302 448, EN 302 340 …)."
-   },
-   "score": 39,
-   "tree": {
-    "": {
-     "ETSI": {
-      "BRAN": [
-       {
-        "project": "EN 303 687",
-        "title": "Harmonised Standard for access to radio spectrum",
-        "now": "Drafting Stage – Early draft",
-        "date": "2026-12-16",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=69134",
-        "step": [
-         1,
-         false,
-         true
-        ],
-        "prev": null,
-        "also": []
-       }
-      ],
-      "SES HARM": [
-       {
-        "project": "EN 302 448",
-        "title": "Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in the 11/12/14 GHz frequency bands; Harmonised Standard for access to radio spectrum Tracking Earth Stations operating in the 11/12/14 GHz",
-        "now": "Publication",
-        "date": "2026-12-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51023",
-        "step": [
-         5,
-         true,
-         true
-        ],
-        "prev": null,
-        "also": []
-       },
-       {
-        "project": "EN 302 340",
-        "title": "Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESVs) operating in the 11/12/14 GHz frequency bands allocated to the Fixed Satellite Service (FSS); Harmonised Standard for access to radio spectrum Satellite Earth Stations on board Vessels (ESVs) 11/12/14 GHz (FSS)",
-        "now": "Approval Stage – Closing of approval procedure",
-        "date": "2026-12-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022",
-        "step": null,
-        "prev": [
-         2,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 301 444",
-        "title": "Satellite Earth Stations and Systems (SES); Land Mobile Earth Stations (LMES) and Maritime Mobile Earth Stations (MMES) providing voice and/or data communications, operating in the 1,5 GHz and 1,6 GHz frequency bands; Harmonised Standard for access to radio spectrum LMES operating in the 1,5 GHz and 1,6 GHz L- and extended L-band.",
-        "now": "Drafting Stage – Waiting - see \"Remarks\"",
-        "date": "2026-12-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=63964",
-        "step": [
-         1,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 301 427",
-        "title": "Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) except aeronautical mobile satellite earth stations, operating in the 11/12/14 GHz frequency bands; Harmonised Standard for access to radio spectrum Mobile satellite Earth Stations (MESs) 11/12/14 GHz",
-        "now": "Approval Stage – Closing of approval procedure",
-        "date": "2026-12-15",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013",
-        "step": null,
-        "prev": [
-         2,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ],
-      "ERM WG17": [
-       {
-        "project": "EN 300 422-4",
-        "title": "Part 4: Assistive Listening Devices including: Cochlear Implants, personal sound amplifiers and inductive systems up to 3 GHz; Harmonised Standard for access to radio spectrum Wireless microphones, Audio PMSE up to 3 GHz Part 4 ALD",
-        "now": "Drafting Stage – Final draft",
-        "date": "2026-12-14",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=53882",
-        "step": [
-         1,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/536",
-    "org": "ETSI"
-   },
-   "crumbs": {
-    "en": [
-     "Radio Equipment Directive",
-     "Standards",
-     "M/536",
-     "ETSI"
-    ],
-    "de": [
-     "Funkanlagenrichtlinie",
-     "Normen",
-     "M/536",
-     "ETSI"
-    ]
-   },
-   "added": "2026-12-15"
-  },
-  {
    "id": "forecast/method/2026-W50",
    "kind": "forecast-shift",
    "desk": "Analysis",
@@ -1634,6 +2027,51 @@
     ]
    },
    "added": "2026-12-09"
+  },
+  {
+   "id": "medical-devices-simplification/legislation/A10-0326-2026",
+   "kind": "legislation",
+   "desk": "Legislation",
+   "date": "2026-12-15",
+   "act": "medical-devices-simplification",
+   "kicker": "Simplification of the medical devices rules",
+   "kicker_de": "MDR/IVDR-Vereinfachung",
+   "headline": "Simplification of the medical devices rules: Plenary debate",
+   "deck": "Report A10-0326/2026 of the European Parliament's Committee on Public Health of 4 December 2026 on the proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations, adopted in committee on 3 December 2026; it is the committee's text for the plenary, not Parliament's position yet and not law.",
+   "headline_de": "MDR/IVDR-Vereinfachung: Aussprache im Plenum",
+   "deck_de": "Report A10-0326/2026 of the European Parliament's Committee on Public Health of 4 December 2026 on the proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations, adopted in committee on 3 December 2026; it is the committee's text for the plenary, not Parliament's position yet and not law.",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Procedure",
+     "../procedures/medical-devices-simplification.html"
+    ],
+    [
+     "Document",
+     "https://www.europarl.europa.eu/doceo/document/A-10-2026-0326_EN.pdf"
+    ]
+   ],
+   "items": [],
+   "brief": {
+    "status": "summary",
+    "en": "Unlike the rapporteur's draft, it brings the AI Act and the Cyber Resilience Act into the two Regulations: connected devices would have to meet the CRA's essential cybersecurity and vulnerability handling requirements, devices that are high-risk AI systems get AI-specific safety, documentation and deployer rules and a presumption of conformity from AI Act harmonised standards, and the reporting of actively exploited vulnerabilities and severe incidents moves from 30 days to an initial report within 24 hours, also to the competent authority. The move of both Regulations to Section B of Annex I of the AI Act stays as proposed; elsewhere the report keeps more safeguards than the proposal and adds a pathway for paediatric devices and a presumption of conformity for CE-marked devices.",
+    "de": "Unlike the rapporteur's draft, it brings the AI Act and the Cyber Resilience Act into the two Regulations: connected devices would have to meet the CRA's essential cybersecurity and vulnerability handling requirements, devices that are high-risk AI systems get AI-specific safety, documentation and deployer rules and a presumption of conformity from AI Act harmonised standards, and the reporting of actively exploited vulnerabilities and severe incidents moves from 30 days to an initial report within 24 hours, also to the competent authority. The move of both Regulations to Section B of Annex I of the AI Act stays as proposed; elsewhere the report keeps more safeguards than the proposal and adds a pathway for paediatric devices and a presumption of conformity for CE-marked devices.",
+    "lang": "en"
+   },
+   "score": 36,
+   "deck_lang": "en",
+   "crumbs": {
+    "en": [
+     "Simplification of the medical devices rules",
+     "Legislation"
+    ],
+    "de": [
+     "MDR/IVDR-Vereinfachung",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-17"
   },
   {
    "id": "ehds/hys-18579-27013",
@@ -2266,156 +2704,6 @@
    "added": "2026-12-01"
   },
   {
-   "id": "red/standards/M536/2026-W49",
-   "kind": "standard",
-   "desk": "Standards",
-   "date": "2026-12-03",
-   "act": "red",
-   "kicker": "Radio Equipment Directive",
-   "kicker_de": "Funkanlagenrichtlinie",
-   "headline": "Radio Equipment Directive: 3 standards a step further in week 49",
-   "deck": "3 in the public enquiry on the draft, 1 in drafting. Standardisation request M/536.",
-   "headline_de": "Funkanlagenrichtlinie: 3 Normen in KW 49 einen Schritt weiter",
-   "deck_de": "3 in der Umfrage zum Entwurf, 1 in der Ausarbeitung. Normungsauftrag M/536.",
-   "facts": [
-    "M/536"
-   ],
-   "facts_de": [
-    "M/536"
-   ],
-   "links": [
-    [
-     "Standards on the act page",
-     "../procedures/standardisation.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "EN 304 122: Drafting Stage – Early draft",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73754"
-    },
-    {
-     "label": "EN 302 574-3: Approval Stage – Deliverable approval procedure initiated",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51243"
-    },
-    {
-     "label": "EN 302 574-2: Approval Stage – Deliverable approval procedure initiated",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67519"
-    },
-    {
-     "label": "EN 302 574-1: Approval Stage – Deliverable approval procedure initiated",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67518"
-    }
-   ],
-   "brief": {
-    "status": "rule",
-    "en": "A step further: EN 302 574-3 to Voting prEN; EN 302 574-2 to Voting prEN; EN 302 574-1 to Voting prEN; 1 only changed status within their step (Drafting prEN).",
-    "de": "Einen Schritt weiter: EN 302 574-3 auf Umfrage prEN; EN 302 574-2 auf Umfrage prEN; EN 302 574-1 auf Umfrage prEN; 1 nur mit neuem Status im selben Schritt (Entwurf prEN)."
-   },
-   "score": 25,
-   "tree": {
-    "": {
-     "ETSI": {
-      "SES SCN": [
-       {
-        "project": "EN 304 122",
-        "title": "NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency bands below 7,125 GHz; Harmonised Standard for access to radio spectrum NR-NTN EN below 7,125 GHz",
-        "now": "Drafting Stage – Early draft",
-        "date": "2026-12-03",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73754",
-        "step": [
-         1,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ],
-      "SES HARM": [
-       {
-        "project": "EN 302 574-3",
-        "title": "Satellite Earth Stations and Systems (SES); Mobile Earth Stations (MES) operating in the 1 980 MHz to 2 010 MHz (earth-to-space) and 2 170 MHz to 2 200 MHz (space-to-earth) frequency bands; Part 3: User Equipment (UE) for narrowband systems; Harmonised Standard for access to radio spectrum MES 1980-2010 MHz (earth-to-space) and 2170-2200 MHz (space-to-earth) UE for narrowband systems",
-        "now": "Approval Stage – Deliverable approval procedure initiated",
-        "date": "2026-12-03",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51243",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 302 574-2",
-        "title": "Satellite Earth Stations and Systems (SES); Mobile Earth Stations (MES) operating in the 1 980 MHz to 2 010 MHz (earth-to-space) and 2 170 MHz to 2 200 MHz (space-to-earth) frequency bands; Part 2: User Equipment (UE) for wideband systems; Harmonised Standard for access to radio spectrum Rev EN302 574-2 Conventional CGC",
-        "now": "Approval Stage – Deliverable approval procedure initiated",
-        "date": "2026-12-03",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67519",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 302 574-1",
-        "title": "Satellite Earth Stations and Systems (SES); Mobile Earth Stations (MES) operating in the 1 980 MHz to 2 010 MHz (earth-to-space) and 2 170 MHz to 2 200 MHz (space-to-earth) frequency bands; Part 1: Complementary Ground Component (CGC) for wideband systems; Harmonised Standard for access to radio spectrum rev EN 302 574-1 Conventional CGC",
-        "now": "Approval Stage – Deliverable approval procedure initiated",
-        "date": "2026-12-03",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67518",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/536",
-    "org": "ETSI"
-   },
-   "crumbs": {
-    "en": [
-     "Radio Equipment Directive",
-     "Standards",
-     "M/536",
-     "ETSI"
-    ],
-    "de": [
-     "Funkanlagenrichtlinie",
-     "Normen",
-     "M/536",
-     "ETSI"
-    ]
-   },
-   "added": "2026-12-01"
-  },
-  {
    "id": "chips-act-2/released/2026-12-07",
    "kind": "released",
    "desk": "Documents",
@@ -2614,6 +2902,132 @@
    "added": "2026-12-12"
   },
   {
+   "id": "red/standards/M536/2026-W49",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-03",
+   "act": "red",
+   "kicker": "Radio Equipment Directive",
+   "kicker_de": "Funkanlagenrichtlinie",
+   "headline": "Radio Equipment Directive: 3 standards a step further in week 49",
+   "deck": "3 in the public enquiry on the draft. Standardisation request M/536.",
+   "headline_de": "Funkanlagenrichtlinie: 3 Normen in KW 49 einen Schritt weiter",
+   "deck_de": "3 in der Umfrage zum Entwurf. Normungsauftrag M/536.",
+   "facts": [
+    "M/536"
+   ],
+   "facts_de": [
+    "M/536"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../procedures/standardisation.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "EN 302 574-3: Approval Stage – Deliverable approval procedure initiated",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51243"
+    },
+    {
+     "label": "EN 302 574-2: Approval Stage – Deliverable approval procedure initiated",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67519"
+    },
+    {
+     "label": "EN 302 574-1: Approval Stage – Deliverable approval procedure initiated",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67518"
+    }
+   ],
+   "brief": {
+    "status": "rule",
+    "en": "A step further: EN 302 574-3 to Voting prEN; EN 302 574-2 to Voting prEN; EN 302 574-1 to Voting prEN.",
+    "de": "Einen Schritt weiter: EN 302 574-3 auf Umfrage prEN; EN 302 574-2 auf Umfrage prEN; EN 302 574-1 auf Umfrage prEN."
+   },
+   "score": 24,
+   "tree": {
+    "": {
+     "ETSI": {
+      "SES HARM": [
+       {
+        "project": "EN 302 574-3",
+        "title": "Satellite Earth Stations and Systems (SES); Mobile Earth Stations (MES) operating in the 1 980 MHz to 2 010 MHz (earth-to-space) and 2 170 MHz to 2 200 MHz (space-to-earth) frequency bands; Part 3: User Equipment (UE) for narrowband systems; Harmonised Standard for access to radio spectrum MES 1980-2010 MHz (earth-to-space) and 2170-2200 MHz (space-to-earth) UE for narrowband systems",
+        "now": "Approval Stage – Deliverable approval procedure initiated",
+        "date": "2026-12-03",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51243",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 302 574-2",
+        "title": "Satellite Earth Stations and Systems (SES); Mobile Earth Stations (MES) operating in the 1 980 MHz to 2 010 MHz (earth-to-space) and 2 170 MHz to 2 200 MHz (space-to-earth) frequency bands; Part 2: User Equipment (UE) for wideband systems; Harmonised Standard for access to radio spectrum Rev EN302 574-2 Conventional CGC",
+        "now": "Approval Stage – Deliverable approval procedure initiated",
+        "date": "2026-12-03",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67519",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 302 574-1",
+        "title": "Satellite Earth Stations and Systems (SES); Mobile Earth Stations (MES) operating in the 1 980 MHz to 2 010 MHz (earth-to-space) and 2 170 MHz to 2 200 MHz (space-to-earth) frequency bands; Part 1: Complementary Ground Component (CGC) for wideband systems; Harmonised Standard for access to radio spectrum rev EN 302 574-1 Conventional CGC",
+        "now": "Approval Stage – Deliverable approval procedure initiated",
+        "date": "2026-12-03",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67518",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/536",
+    "org": "ETSI"
+   },
+   "crumbs": {
+    "en": [
+     "Radio Equipment Directive",
+     "Standards",
+     "M/536",
+     "ETSI"
+    ],
+    "de": [
+     "Funkanlagenrichtlinie",
+     "Normen",
+     "M/536",
+     "ETSI"
+    ]
+   },
+   "added": "2026-12-01"
+  },
+  {
    "id": "diversification-instrument/legislation/COM-2026-1181",
    "kind": "legislation",
    "desk": "Legislation",
@@ -2651,6 +3065,98 @@
     ]
    },
    "added": "2026-12-12"
+  },
+  {
+   "id": "ehds/committee/2026-12-17",
+   "kind": "committee",
+   "desk": "Committees",
+   "date": "2026-12-17",
+   "act": "ehds",
+   "kicker": "European Health Data Space Regulation",
+   "kicker_de": "EHDS",
+   "headline": "European Health Data Space Regulation: 3 committee documents",
+   "deck": "Committee on the European Health Data Space.",
+   "headline_de": "EHDS: 3 Ausschussdokumente",
+   "deck_de": "Committee on the European Health Data Space (Titel im Original): Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Committee page",
+     "../procedures/ehds.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+     "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120020/2/consult"
+    },
+    {
+     "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+     "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120026/1/consult"
+    },
+    {
+     "label": "Agenda published: 10th meeting: Committee on the European Health Data Space (EHDS) - 30.09.2026 (2026-09-30)",
+     "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/118226/1/consult"
+    }
+   ],
+   "brief": null,
+   "score": 20,
+   "crumbs": {
+    "en": [
+     "European Health Data Space Regulation",
+     "Committees"
+    ],
+    "de": [
+     "EHDS",
+     "Ausschüsse"
+    ]
+   },
+   "added": "2026-12-17"
+  },
+  {
+   "id": "red/committee/2026-12-17",
+   "kind": "committee",
+   "desk": "Committees",
+   "date": "2026-12-17",
+   "act": "red",
+   "kicker": "Radio Equipment Directive",
+   "kicker_de": "Funkanlagenrichtlinie",
+   "headline": "Radio Equipment Directive: 2 committee documents",
+   "deck": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM).",
+   "headline_de": "Funkanlagenrichtlinie: 2 Ausschussdokumente",
+   "deck_de": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) (Titel im Original): Summary record published: Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) (2025-11-27)",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Committee page",
+     "../procedures/committees.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "Summary record published: Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) (2025-11-27)",
+     "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120264/1/consult"
+    },
+    {
+     "label": "Agenda published: Commission's Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) meeting - 26/11/2026 (2026-11-26)",
+     "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120239/1/consult"
+    }
+   ],
+   "brief": null,
+   "score": 20,
+   "crumbs": {
+    "en": [
+     "Radio Equipment Directive",
+     "Committees"
+    ],
+    "de": [
+     "Funkanlagenrichtlinie",
+     "Ausschüsse"
+    ]
+   },
+   "added": "2026-12-17"
   },
   {
    "id": "csa2/updated/2026-12-11",

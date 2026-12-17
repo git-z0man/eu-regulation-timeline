@@ -1,68 +1,68 @@
 {
  "items": [
   {
-   "date": "2026-12-16",
-   "title": "Standardisation Regulation",
-   "actor": "Committee on Standards",
-   "label": "Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Radio equipment RED (2026-12-01)",
-   "doc": "draft implementing act",
-   "page": "standardisation-regulation.html"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "Standardisation Regulation",
-   "actor": "Committee on Standards",
-   "label": "Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Children's products (2026-12-11)",
-   "doc": "draft implementing act",
-   "page": "standardisation-regulation.html"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "RED",
-   "actor": "BRAN",
-   "label": "EN 303 687 – Harmonised Standard for access to radio spectrum: Drafting Stage – Early draft",
-   "doc": "EN 303 687",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "title": "RED",
    "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
-   "label": "Summary record published: Meeting of the Committee on Telecommunications Conformity Assessment, and Market Surveillance (TCAM) (2026-06-11)",
+   "label": "Summary record published: Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) (2025-11-27)",
    "doc": "summary record",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 302 448 – Satellite Earth Stations and Systems (SES); Earth Stations on Trains (ESTs) operating in t: Publication",
-   "doc": "EN 302 448",
+   "actor": "SES SCN",
+   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Stable draft",
+   "doc": "EN 304 122",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "title": "RED",
    "actor": "SES HARM",
-   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Closing of approval procedure",
+   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Final deliverable adopted for publicatio",
    "doc": "EN 302 340",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 301 444 – Satellite Earth Stations and Systems (SES); Land Mobile Earth Stations (LMES) and Maritime: Drafting Stage – Waiting - see \"Remarks\"",
-   "doc": "EN 301 444",
+   "actor": "MSG TFES",
+   "label": "EN 301 908-13 – Harmonised Standard for access to radio spectrum; Part 13: Evolved Universal Terrestrial R: Drafting Stage – Work item adopted",
+   "doc": "EN 301 908-13",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "title": "RED",
    "actor": "SES HARM",
-   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Closing of approval procedure",
+   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Final deliverable adopted for publicatio",
    "doc": "EN 301 427",
    "page": "committees.html"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "RED",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Agenda published: Commission's Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) meeting - 26/11/2026 (2026-11-26)",
+   "doc": "agenda",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "draft implementing act v2",
+   "page": "ehds.html"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "draft implementing act",
+   "page": "ehds.html"
   }
  ]
 }

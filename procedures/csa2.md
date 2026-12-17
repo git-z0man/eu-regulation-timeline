@@ -1,6 +1,6 @@
 # Legislative procedure – Cybersecurity Act 2 – COM(2026) 11 (proposal)
 
-Procedure 2026/0011(COD), as of 16 Dec 2026.
+Procedure 2026/0011(COD), as of 17 Dec 2026.
 Drawing: [csa2.svg](csa2.svg), [csa2.pdf](csa2.pdf) · Web page: [csa2.html](csa2.html)
 
 ## Status and next steps
@@ -10,7 +10,7 @@ Drawing: [csa2.svg](csa2.svg), [csa2.pdf](csa2.pdf) · Web page: [csa2.html](csa
 - **Council:** working party, latest document 11 Dec 2026
 - **Latest activity:** 14 Dec 2026 · Council: Horizontal Working Party on Cyber Issues: Note on Progress – Presentation by the Presidency doc. (16452/26) (CM 5409/26 REV 1)
 - **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around May 2028 (median; half of the runs Jan 2028 – Jan 2029), [forecast page](../forecast/csa2.html). Next step: EP committee vote. On track until 7 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around May 2028 (median; half of the runs Jan 2028 – Jan 2029), [forecast page](../forecast/csa2.html). Next step: EP committee vote. On track until 7 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
 
 ## Events
 
@@ -57,7 +57,7 @@ Drawing: [csa2.svg](csa2.svg), [csa2.pdf](csa2.pdf) · Web page: [csa2.html](csa
 | 2026-11-10 | European Parliament | IMCO opinion adopted | [PE796.192](https://www.europarl.europa.eu/doceo/document/IMCO-AD-796192_EN.pdf) | EP Open Data API, procedure 2026-0011 (COMMITTEE_ADOPTING_OPINION) |
 | 2026-11-16 | Council | Horizontal Working Party on Cyber Issues: Presidency fourth compromise text Title II (ENISA) – Discussion (WK … | [CM 4987/26](https://data.consilium.europa.eu/doc/document/CM-4987-2026-INIT/en/pdf) | Council register, CM 4987/26 (notice of meeting and provisional agenda) |
 | 2026-11-23 | Council | Horizontal Working Party on Cyber Issues: Discussion WK17271/2026 | [CM 5124/26](https://data.consilium.europa.eu/doc/document/CM-5124-2026-INIT/en/pdf) | Council register, CM 5124/26 (notice of meeting and provisional agenda) |
-| 2026-12-10 | European Parliament | Committee opinion adopted | [EP procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0011%28COD%29) | EP Open Data API, procedure 2026-0011 (COMMITTEE_ADOPTING_OPINION) |
+| 2026-12-10 | European Parliament | BUDG opinion adopted | [PE788.809](https://www.europarl.europa.eu/doceo/document/BUDG-AD-788809_EN.pdf) | EP Open Data API, procedure 2026-0011 (COMMITTEE_ADOPTING_OPINION) |
 | 2026-12-14 | Council | Horizontal Working Party on Cyber Issues: Note on Progress – Presentation by the Presidency doc. (16452/26) | [CM 5409/26 REV 1](https://data.consilium.europa.eu/doc/document/CM-5409-2026-REV-1/en/pdf) | Council register, CM 5409/26 REV 1 (notice of meeting and provisional agenda) |
 
 ## European Parliament committees
@@ -210,10 +210,11 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-27 | [WK 18521/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/106607) | council-compromise | Presidency compromise text of the proposal for a Regulation on the European Union Agency for Cybersecurity (ENISA), the European cybersecurity certification … | not public\* | [Request running ↗](https://www.asktheeu.org/request/council_document_wk_185212026_in) (waiting response) | – | – |
 | 2026-12-02 | [ST 16558/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107523) | council-compromise | Presidency compromise text<br>*Our summary (Not public: not released by the institution and unofficially leaked; we neither publish nor quote it. Our summary describes it in general terms only.):* Comprehensive Presidency compromise text of 2 December 2026 on the whole CSA2 proposal (ENISA, the European cybersecurity certification framework and the security of ICT supply chains, with recitals and annexes), sent by the General Secretariat of the Council to the delegations as ST 16558/26. It brings together the Presidency's texts on all parts of the proposal and revises in particular how high-risk suppliers are designated and which measures follow from that. A working document of the Presidency, not a position of the Council and not law; the text can still change. The Council has released earlier Presidency texts on this file some weeks or months after the meeting, some of them first only in part, with passages on the supply chain part withheld, and in full only later, so whether and when this text will be released officially is uncertain. | not public, leak available\*<br>[copy published by Agence Europe (unofficial, not from an EU register; checked 2026-12-15)](https://aeur.eu/f/ory) | [Request running ↗](https://www.asktheeu.org/request/council_document_st_165582026_in) (waiting response) | – | – |
 | 2026-12-11 | [ST 16452/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109715) | council-note | Information Note | not public\* | – | – | – |
+| 2026-12-14 | [PE788.809](https://www.europarl.europa.eu/doceo/document/BUDG-AD-788809_EN.pdf) | ep-opinion | BUDGETARY ASSESSMENT on the proposal for a regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the … | public | – | – | – |
 
 \* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
 
-3 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
+4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 
 ## Texts as Markdown
 

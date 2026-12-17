@@ -4,62 +4,66 @@
 <defs><pattern id="plan" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><line x1="0" y1="0" x2="0" y2="6" stroke="#cfe2e4" stroke-width="3"/></pattern></defs>
 <text x="24" y="36" font-size="21" font-weight="700" fill="#14181c">Who brought entries into the EU KEV catalogue</text>
 <text x="24" y="60" font-size="14" fill="#454c53">EU KEV entries by source named in the EUVD, before and since 11 Sep 2026</text>
-<text x="24" y="78" font-size="14" fill="#454c53">Data as of 16 Dec 2026.</text>
+<text x="24" y="78" font-size="14" fill="#454c53">Data as of 17 Dec 2026.</text>
 <line x1="204.0" x2="204.0" y1="106" y2="158" stroke="#454c53"/>
 <text x="204.0" y="174" text-anchor="middle" font-size="12" fill="#454c53">0</text>
-<line x1="232.5" x2="232.5" y1="106" y2="158" stroke="#eceff1"/>
-<text x="232.5" y="174" text-anchor="middle" font-size="12" fill="#454c53">5</text>
-<line x1="260.9" x2="260.9" y1="106" y2="158" stroke="#eceff1"/>
-<text x="260.9" y="174" text-anchor="middle" font-size="12" fill="#454c53">10</text>
-<line x1="289.4" x2="289.4" y1="106" y2="158" stroke="#eceff1"/>
-<text x="289.4" y="174" text-anchor="middle" font-size="12" fill="#454c53">15</text>
-<line x1="317.8" x2="317.8" y1="106" y2="158" stroke="#eceff1"/>
-<text x="317.8" y="174" text-anchor="middle" font-size="12" fill="#454c53">20</text>
-<line x1="346.3" x2="346.3" y1="106" y2="158" stroke="#eceff1"/>
-<text x="346.3" y="174" text-anchor="middle" font-size="12" fill="#454c53">25</text>
-<line x1="374.7" x2="374.7" y1="106" y2="158" stroke="#eceff1"/>
-<text x="374.7" y="174" text-anchor="middle" font-size="12" fill="#454c53">30</text>
-<line x1="403.2" x2="403.2" y1="106" y2="158" stroke="#eceff1"/>
-<text x="403.2" y="174" text-anchor="middle" font-size="12" fill="#454c53">35</text>
-<line x1="431.6" x2="431.6" y1="106" y2="158" stroke="#eceff1"/>
-<text x="431.6" y="174" text-anchor="middle" font-size="12" fill="#454c53">40</text>
-<line x1="460.1" x2="460.1" y1="106" y2="158" stroke="#eceff1"/>
-<text x="460.1" y="174" text-anchor="middle" font-size="12" fill="#454c53">45</text>
-<line x1="488.5" x2="488.5" y1="106" y2="158" stroke="#eceff1"/>
-<text x="488.5" y="174" text-anchor="middle" font-size="12" fill="#454c53">50</text>
+<line x1="230.1" x2="230.1" y1="106" y2="158" stroke="#eceff1"/>
+<text x="230.1" y="174" text-anchor="middle" font-size="12" fill="#454c53">5</text>
+<line x1="256.2" x2="256.2" y1="106" y2="158" stroke="#eceff1"/>
+<text x="256.2" y="174" text-anchor="middle" font-size="12" fill="#454c53">10</text>
+<line x1="282.2" x2="282.2" y1="106" y2="158" stroke="#eceff1"/>
+<text x="282.2" y="174" text-anchor="middle" font-size="12" fill="#454c53">15</text>
+<line x1="308.3" x2="308.3" y1="106" y2="158" stroke="#eceff1"/>
+<text x="308.3" y="174" text-anchor="middle" font-size="12" fill="#454c53">20</text>
+<line x1="334.4" x2="334.4" y1="106" y2="158" stroke="#eceff1"/>
+<text x="334.4" y="174" text-anchor="middle" font-size="12" fill="#454c53">25</text>
+<line x1="360.5" x2="360.5" y1="106" y2="158" stroke="#eceff1"/>
+<text x="360.5" y="174" text-anchor="middle" font-size="12" fill="#454c53">30</text>
+<line x1="386.6" x2="386.6" y1="106" y2="158" stroke="#eceff1"/>
+<text x="386.6" y="174" text-anchor="middle" font-size="12" fill="#454c53">35</text>
+<line x1="412.7" x2="412.7" y1="106" y2="158" stroke="#eceff1"/>
+<text x="412.7" y="174" text-anchor="middle" font-size="12" fill="#454c53">40</text>
+<line x1="438.8" x2="438.8" y1="106" y2="158" stroke="#eceff1"/>
+<text x="438.8" y="174" text-anchor="middle" font-size="12" fill="#454c53">45</text>
+<line x1="464.8" x2="464.8" y1="106" y2="158" stroke="#eceff1"/>
+<text x="464.8" y="174" text-anchor="middle" font-size="12" fill="#454c53">50</text>
+<line x1="490.9" x2="490.9" y1="106" y2="158" stroke="#eceff1"/>
+<text x="490.9" y="174" text-anchor="middle" font-size="12" fill="#454c53">55</text>
 <line x1="517.0" x2="517.0" y1="106" y2="158" stroke="#eceff1"/>
-<text x="517.0" y="174" text-anchor="middle" font-size="12" fill="#454c53">55</text>
-<line x1="545.5" x2="545.5" y1="106" y2="158" stroke="#eceff1"/>
-<text x="545.5" y="174" text-anchor="middle" font-size="12" fill="#454c53">60</text>
-<line x1="573.9" x2="573.9" y1="106" y2="158" stroke="#eceff1"/>
-<text x="573.9" y="174" text-anchor="middle" font-size="12" fill="#454c53">65</text>
-<line x1="602.4" x2="602.4" y1="106" y2="158" stroke="#eceff1"/>
-<text x="602.4" y="174" text-anchor="middle" font-size="12" fill="#454c53">70</text>
-<line x1="630.8" x2="630.8" y1="106" y2="158" stroke="#eceff1"/>
-<text x="630.8" y="174" text-anchor="middle" font-size="12" fill="#454c53">75</text>
-<line x1="659.3" x2="659.3" y1="106" y2="158" stroke="#eceff1"/>
-<text x="659.3" y="174" text-anchor="middle" font-size="12" fill="#454c53">80</text>
-<line x1="687.7" x2="687.7" y1="106" y2="158" stroke="#eceff1"/>
-<text x="687.7" y="174" text-anchor="middle" font-size="12" fill="#454c53">85</text>
-<line x1="716.2" x2="716.2" y1="106" y2="158" stroke="#eceff1"/>
-<text x="716.2" y="174" text-anchor="middle" font-size="12" fill="#454c53">90</text>
-<line x1="744.6" x2="744.6" y1="106" y2="158" stroke="#eceff1"/>
-<text x="744.6" y="174" text-anchor="middle" font-size="12" fill="#454c53">95</text>
-<line x1="773.1" x2="773.1" y1="106" y2="158" stroke="#eceff1"/>
-<text x="773.1" y="174" text-anchor="middle" font-size="12" fill="#454c53">100</text>
-<line x1="801.5" x2="801.5" y1="106" y2="158" stroke="#eceff1"/>
-<text x="801.5" y="174" text-anchor="middle" font-size="12" fill="#454c53">105</text>
+<text x="517.0" y="174" text-anchor="middle" font-size="12" fill="#454c53">60</text>
+<line x1="543.1" x2="543.1" y1="106" y2="158" stroke="#eceff1"/>
+<text x="543.1" y="174" text-anchor="middle" font-size="12" fill="#454c53">65</text>
+<line x1="569.2" x2="569.2" y1="106" y2="158" stroke="#eceff1"/>
+<text x="569.2" y="174" text-anchor="middle" font-size="12" fill="#454c53">70</text>
+<line x1="595.2" x2="595.2" y1="106" y2="158" stroke="#eceff1"/>
+<text x="595.2" y="174" text-anchor="middle" font-size="12" fill="#454c53">75</text>
+<line x1="621.3" x2="621.3" y1="106" y2="158" stroke="#eceff1"/>
+<text x="621.3" y="174" text-anchor="middle" font-size="12" fill="#454c53">80</text>
+<line x1="647.4" x2="647.4" y1="106" y2="158" stroke="#eceff1"/>
+<text x="647.4" y="174" text-anchor="middle" font-size="12" fill="#454c53">85</text>
+<line x1="673.5" x2="673.5" y1="106" y2="158" stroke="#eceff1"/>
+<text x="673.5" y="174" text-anchor="middle" font-size="12" fill="#454c53">90</text>
+<line x1="699.6" x2="699.6" y1="106" y2="158" stroke="#eceff1"/>
+<text x="699.6" y="174" text-anchor="middle" font-size="12" fill="#454c53">95</text>
+<line x1="725.7" x2="725.7" y1="106" y2="158" stroke="#eceff1"/>
+<text x="725.7" y="174" text-anchor="middle" font-size="12" fill="#454c53">100</text>
+<line x1="751.8" x2="751.8" y1="106" y2="158" stroke="#eceff1"/>
+<text x="751.8" y="174" text-anchor="middle" font-size="12" fill="#454c53">105</text>
+<line x1="777.8" x2="777.8" y1="106" y2="158" stroke="#eceff1"/>
+<text x="777.8" y="174" text-anchor="middle" font-size="12" fill="#454c53">110</text>
+<line x1="803.9" x2="803.9" y1="106" y2="158" stroke="#eceff1"/>
+<text x="803.9" y="174" text-anchor="middle" font-size="12" fill="#454c53">115</text>
 <line x1="830.0" x2="830.0" y1="106" y2="158" stroke="#eceff1"/>
-<text x="830.0" y="174" text-anchor="middle" font-size="12" fill="#454c53">110</text>
+<text x="830.0" y="174" text-anchor="middle" font-size="12" fill="#454c53">120</text>
 <text x="830" y="98" text-anchor="end" font-size="12" fill="#454c53">entries</text>
 <text x="194" y="139.0" text-anchor="end" font-size="13" fill="#14181c">unknown</text>
-<rect x="204" y="119.0" width="324.4" height="14" fill="#a7b7ba"><title>unknown, before 11 Sep 2026: 57</title></rect>
-<text x="533.4" y="130.0" font-size="12" font-weight="600" fill="#14181c">57</text>
-<rect x="204" y="135.0" width="603.2" height="14" fill="#0b4f57"><title>unknown, since 11 Sep 2026: 106</title></rect>
-<text x="812.2" y="146.0" font-size="12" font-weight="600" fill="#14181c">106</text>
+<rect x="204" y="119.0" width="297.4" height="14" fill="#a7b7ba"><title>unknown, before 11 Sep 2026: 57</title></rect>
+<text x="506.4" y="130.0" font-size="12" font-weight="600" fill="#14181c">57</text>
+<rect x="204" y="135.0" width="599.9" height="14" fill="#0b4f57"><title>unknown, since 11 Sep 2026: 115</title></rect>
+<text x="808.9" y="146.0" font-size="12" font-weight="600" fill="#14181c">115</text>
 <rect x="24" y="191" width="14" height="14" fill="#a7b7ba" stroke="#a7b7ba" stroke-width="1.2"/>
 <text x="44" y="202" font-size="13" fill="#14181c">before 11 Sep 2026</text>
 <rect x="176" y="191" width="14" height="14" fill="#0b4f57" stroke="#0b4f57" stroke-width="1.2"/>
 <text x="196" y="202" font-size="13" fill="#14181c">since 11 Sep 2026</text>
-<text x="24" y="234" font-size="11.5" fill="#5b646b">Source: ENISA, EU Vulnerability Database; full statistics: git-z0man.github.io/single-reporting-platform/euvd/stats.html</text><text x="24" y="251" font-size="11.5" fill="#5b646b">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 16 Dec 2026</text>
+<text x="24" y="234" font-size="11.5" fill="#5b646b">Source: ENISA, EU Vulnerability Database; full statistics: git-z0man.github.io/single-reporting-platform/euvd/stats.html</text><text x="24" y="251" font-size="11.5" fill="#5b646b">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 17 Dec 2026</text>
 </svg>

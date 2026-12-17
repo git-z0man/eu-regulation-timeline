@@ -1,6 +1,149 @@
 {
  "items": [
   {
+   "date": "2026-12-17",
+   "act": "red",
+   "title": "RED",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Summary record published: Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) (2025-11-27)",
+   "doc": "summary record",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120264/1/consult",
+   "key": "C03000-S120264/1",
+   "page": null,
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES SCN",
+   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Stable draft",
+   "doc": "EN 304 122",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73754",
+   "key": "eso-DEN/SES-00475-2026-12-17",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Final deliverable adopted for publicatio",
+   "doc": "EN 302 340",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022",
+   "key": "eso-REN/SES-00436-2026-12-17",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "red",
+   "title": "RED",
+   "actor": "MSG TFES",
+   "label": "EN 301 908-13 – Harmonised Standard for access to radio spectrum; Part 13: Evolved Universal Terrestrial R: Drafting Stage – Work item adopted",
+   "doc": "EN 301 908-13",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79454",
+   "key": "eso-REN/MSG-TFES-1519-2026-12-17",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Final deliverable adopted for publicatio",
+   "doc": "EN 301 427",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013",
+   "key": "eso-REN/SES-00428-2026-12-17",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "red",
+   "title": "RED",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Agenda published: Commission's Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) meeting - 26/11/2026 (2026-11-26)",
+   "doc": "agenda",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120239/1/consult",
+   "key": "C03000-A120239/1",
+   "page": null,
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "ehds",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "draft implementing act v2",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120020/2/consult",
+   "key": "C131500-D120020/2",
+   "page": "ehds",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "ehds",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "draft implementing act",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120026/1/consult",
+   "key": "C131500-D120026/1",
+   "page": "ehds",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "ehds",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Agenda published: 10th meeting: Committee on the European Health Data Space (EHDS) - 30.09.2026 (2026-09-30)",
+   "doc": "agenda",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/118226/1/consult",
+   "key": "C131500-A118226/1",
+   "page": "ehds",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CEN/CLC/JTC 13",
+   "label": "FprEN 40000-1-3:2026 – Cybersecurity requirements for products with digital elements - Part 1-3: Vulnerability ha: Under Approval",
+   "doc": "FprEN 40000-1-3:2026",
+   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81343,25&cs=15781C8F1FFD5C2E76320E51B347858F5",
+   "key": "eso-JT013090-2026-12-17",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-17",
+   "act": "ai-act",
+   "title": "AI Act",
+   "actor": "CEN/CLC/JTC 21",
+   "label": "prEN 18229-1 – Artificial Intelligence – AI system requirements – Part 1: Quality and governance of data : Under Approval",
+   "doc": "prEN 18229-1",
+   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C",
+   "key": "eso-JT021037-2026-12-17",
+   "page": "ai-act",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
    "date": "2026-12-16",
    "act": "standardisation-regulation",
    "title": "Standardisation Regulation",
@@ -28,6 +171,22 @@
   },
   {
    "date": "2026-12-16",
+   "act": "medical-devices-simplification",
+   "actor": "Council",
+   "label": "Released: Council position of 2026-11-20 (General approach), listed as not public since 2026-11-23",
+   "doc": "ST 15342/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15342-2026-INIT/en/pdf",
+   "key": "ST 15342/26-released",
+   "page": "medical-devices-simplification",
+   "type": "Released",
+   "kind": "council-position",
+   "doc_date": "2026-11-20",
+   "doc_title": "General approach",
+   "withheld_since": "2026-11-23",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)"
+  },
+  {
+   "date": "2026-12-16",
    "act": "red",
    "title": "RED",
    "actor": "BRAN",
@@ -38,6 +197,68 @@
    "page": null,
    "type": "Standardisation",
    "hub": null
+  },
+  {
+   "date": "2026-12-16",
+   "act": "product-digitalisation-regulation",
+   "title": "Omnibus IV – Digitalisation and common specifications (Regulation) – COM(2025) 504 (proposal)",
+   "actor": "Signature and publication",
+   "label": "Signature by the Presidents of EP and Council",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0134%28COD%29",
+   "key": "Signature by the Presidents of EP and Council",
+   "page": "product-digitalisation-regulation",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-16",
+   "act": "product-digitalisation-directive",
+   "title": "Omnibus IV – Digitalisation and common specifications (Directive) – COM(2025) 503 (proposal)",
+   "actor": "Signature and publication",
+   "label": "Signature by the Presidents of EP and Council",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0133%28COD%29",
+   "key": "Signature by the Presidents of EP and Council",
+   "page": "product-digitalisation-directive",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-16",
+   "act": "industrial-accelerator-act",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "Council",
+   "label": "Mandate for negotiations with the European Parliament (not public)",
+   "doc": "ST 17079/26",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110648",
+   "key": "ST 17079/26",
+   "page": "industrial-accelerator-act",
+   "type": "Legislation",
+   "listed": "council-position"
+  },
+  {
+   "date": "2026-12-16",
+   "act": "industrial-accelerator-act",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "Council",
+   "label": "Mandate for negotiations with the European Parliament (not public)",
+   "doc": "WK 19686/26",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110706",
+   "key": "WK 19686/26",
+   "page": "industrial-accelerator-act",
+   "type": "Legislation",
+   "listed": "council-position"
+  },
+  {
+   "date": "2026-12-15",
+   "act": "medical-devices-simplification",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "European Parliament",
+   "label": "Plenary debate",
+   "doc": "A10-0326/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0326_EN.pdf",
+   "key": "A10-0326/2026",
+   "page": "medical-devices-simplification",
+   "type": "Legislation"
   },
   {
    "date": "2026-12-15",
@@ -70,36 +291,10 @@
    "act": "red",
    "title": "RED",
    "actor": "SES HARM",
-   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Closing of approval procedure",
-   "doc": "EN 302 340",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022",
-   "key": "eso-REN/SES-00436-2026-12-15",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-12-15",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES HARM",
    "label": "EN 301 444 – Satellite Earth Stations and Systems (SES); Land Mobile Earth Stations (LMES) and Maritime: Drafting Stage – Waiting - see \"Remarks\"",
    "doc": "EN 301 444",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=63964",
    "key": "eso-REN/SES-00461-2026-12-15",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-12-15",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Closing of approval procedure",
-   "doc": "EN 301 427",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013",
-   "key": "eso-REN/SES-00428-2026-12-15",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -582,10 +777,10 @@
    "act": "csa2",
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
    "actor": "European Parliament",
-   "label": "Committee opinion adopted",
-   "doc": "EP procedure file",
-   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0011%28COD%29",
-   "key": "Committee opinion adopted",
+   "label": "BUDG opinion adopted",
+   "doc": "PE788.809",
+   "url": "https://www.europarl.europa.eu/doceo/document/BUDG-AD-788809_EN.pdf",
+   "key": "PE788.809",
    "page": "csa2",
    "type": "Legislation"
   },
@@ -700,7 +895,7 @@
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
    "label": "12th meeting: Committee on the European Health Data Space (EHDS)",
-   "doc": "agenda, draft implementing act",
+   "doc": "agenda, draft implementing act, draft implementing act v2, draft implementing act",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1835/consult",
    "key": "C131500-CMTD(2026)1835",
    "links": [
@@ -711,6 +906,14 @@
     [
      "draft implementing act",
      "https://ec.europa.eu/transparency/comitology-register/screen/documents/120020/1/consult"
+    ],
+    [
+     "draft implementing act v2",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120020/2/consult"
+    ],
+    [
+     "draft implementing act",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120026/1/consult"
     ]
    ],
    "page": "ehds",
@@ -1023,19 +1226,6 @@
    "key": "Committee adopts report and mandate",
    "page": "medical-devices-simplification",
    "type": "Legislation"
-  },
-  {
-   "date": "2026-12-03",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES SCN",
-   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Early draft",
-   "doc": "EN 304 122",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73754",
-   "key": "eso-DEN/SES-00475-2026-12-03",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
   },
   {
    "date": "2026-12-03",
@@ -1506,6 +1696,25 @@
    "key": "eso-REN/SES-00431-2026-11-26",
    "page": null,
    "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-11-26",
+   "act": "red",
+   "title": "RED",
+   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
+   "label": "Commission's Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) meeting - 26/11/2026",
+   "doc": "agenda",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1889/consult",
+   "key": "C03000-CMTD(2026)1889",
+   "links": [
+    [
+     "agenda",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120239/1/consult"
+    ]
+   ],
+   "page": null,
+   "type": "Committees",
    "hub": null
   },
   {
@@ -2049,13 +2258,12 @@
    "act": "medical-devices-simplification",
    "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
    "actor": "Council",
-   "label": "General approach (not public)",
+   "label": "General approach",
    "doc": "ST 15342/26",
-   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/104990",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15342-2026-INIT/en/pdf",
    "key": "ST 15342/26",
    "page": "medical-devices-simplification",
-   "type": "Legislation",
-   "listed": "council-position"
+   "type": "Legislation"
   },
   {
    "date": "2026-11-20",
@@ -2267,19 +2475,6 @@
   },
   {
    "date": "2026-11-19",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CEN/CLC/JTC 13",
-   "label": "FprEN 40000-1-3:2026 – Cybersecurity requirements for products with digital elements - Part 1-3: Vulnerability ha: Under Approval",
-   "doc": "FprEN 40000-1-3:2026",
-   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:81343,25&cs=15781C8F1FFD5C2E76320E51B347858F5",
-   "key": "eso-JT013090-2026-11-19",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-11-19",
    "act": "ai-act",
    "title": "AI Act",
    "actor": "CEN/CLC/JTC 21",
@@ -2300,19 +2495,6 @@
    "doc": "EN 305 550-9",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73777",
    "key": "eso-DEN/ERM-WGUWB-634-2026-11-18",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-11-18",
-   "act": "red",
-   "title": "RED",
-   "actor": "MSG TFES",
-   "label": "EN 301 908-13 – Harmonised Standard for access to radio spectrum; Part 13: Evolved Universal Terrestrial R: Drafting Stage – NSB Adoption vote initiated",
-   "doc": "EN 301 908-13",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79454",
-   "key": "eso-REN/MSG-TFES-1519-2026-11-18",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -5497,10 +5679,14 @@
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
    "label": "10th meeting: Committee on the European Health Data Space (EHDS) - 30.09.2026",
-   "doc": "summary record",
+   "doc": "agenda, summary record",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)94/consult",
    "key": "C131500-CMTD(2026)94",
    "links": [
+    [
+     "agenda",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/118226/1/consult"
+    ],
     [
      "summary record",
      "https://ec.europa.eu/transparency/comitology-register/screen/documents/118652/1/consult"
@@ -6931,7 +7117,7 @@
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "Summary record published: 9th meeting: Committee on the European Health Data Space (EHDS) (2026-06-23)",
+   "label": "Summary record published: 9th meeting: Committee on the European Health Data Space (EHDS) - 23-24/06/2026 (2026-06-23)",
    "doc": "summary record",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/117154/1/consult",
    "key": "C131500-S117154/1",
@@ -7304,7 +7490,7 @@
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "Voting sheet published: 9th meeting: Committee on the European Health Data Space (EHDS) (2026-06-23)",
+   "label": "Voting sheet published: 9th meeting: Committee on the European Health Data Space (EHDS) - 23-24/06/2026 (2026-06-23)",
    "doc": "voting sheet",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/116899/1/consult",
    "key": "C131500-V116899/1",
@@ -7317,7 +7503,7 @@
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "Voting sheet published: 9th meeting: Committee on the European Health Data Space (EHDS) (2026-06-23)",
+   "label": "Voting sheet published: 9th meeting: Committee on the European Health Data Space (EHDS) - 23-24/06/2026 (2026-06-23)",
    "doc": "voting sheet",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/116900/1/consult",
    "key": "C131500-V116900/1",
@@ -7330,7 +7516,7 @@
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "Voting sheet published: 9th meeting: Committee on the European Health Data Space (EHDS) (2026-06-23)",
+   "label": "Voting sheet published: 9th meeting: Committee on the European Health Data Space (EHDS) - 23-24/06/2026 (2026-06-23)",
    "doc": "voting sheet",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/116908/1/consult",
    "key": "C131500-V116908/1",
@@ -7485,7 +7671,7 @@
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "Draft implementing act published: 9th meeting: Committee on the European Health Data Space (EHDS) (2026-06-23)",
+   "label": "Draft implementing act published: 9th meeting: Committee on the European Health Data Space (EHDS) - 23-24/06/2026 (2026-06-23)",
    "doc": "draft implementing act",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/116759/1/consult",
    "key": "C131500-D116759/1",
@@ -7498,7 +7684,7 @@
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "Draft implementing act published: 9th meeting: Committee on the European Health Data Space (EHDS) (2026-06-23)",
+   "label": "Draft implementing act published: 9th meeting: Committee on the European Health Data Space (EHDS) - 23-24/06/2026 (2026-06-23)",
    "doc": "draft implementing act",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/116761/1/consult",
    "key": "C131500-D116761/1",
@@ -7536,7 +7722,7 @@
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "Draft implementing act published: 9th meeting: Committee on the European Health Data Space (EHDS) (2026-06-23)",
+   "label": "Draft implementing act published: 9th meeting: Committee on the European Health Data Space (EHDS) - 23-24/06/2026 (2026-06-23)",
    "doc": "draft implementing act",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/116698/1/consult",
    "key": "C131500-D116698/1",
@@ -7698,7 +7884,7 @@
    "act": "ehds",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "9th meeting: Committee on the European Health Data Space (EHDS)",
+   "label": "9th meeting: Committee on the European Health Data Space (EHDS) - 23-24/06/2026",
    "doc": "agenda, draft implementing act, draft implementing act, draft implementing act, voting sheet, voting sheet, voting sheet, summary record",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)93/consult",
    "key": "C131500-CMTD(2026)93",

@@ -9,7 +9,7 @@ retrieved: '2026-11-19'
 converter: tools/pdf2md.py
 counts:
   recitals: 89
-  articles: 50
+  articles: 54
   annexes: 2
 official_source: https://data.consilium.europa.eu/doc/document/ST-13886-2026-INIT/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -1006,7 +1006,10 @@ Any decision revoking the right to use the label as referred to in the first sub
 
 - (4) Public sector bodies shall ensure that any charges can also be paid online through widely available cross-border payment services, without discrimination based on the place of establishment of the payment service provider, the place of issue of the payment instrument or the location of the payment account within the Union.
 
-++~~4a.~~++ **Article 32la**
+~~4a.~~
+
+<a id="art-32la"></a>
+### Article 32la
 
 ++~~4b.~~++ **Procedure for re-quests for re-use** ++~~4c.~~++ **(1) Public sector bodies shall, through electronic means where possible and** **appropriate, process requests for re-use and shall make the data or document** **available for re-use to the applicant or, if a licence is needed, finalise the licence** **offer to the applicant within a reasonable time that is consistent with the time** **frames laid down for the processing of requests for access to data or documents.**
 
@@ -2013,9 +2016,10 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1a. The following Article 23b is added:**
 
-++~~6b.~~++ **‘Article 23b**
+~~6b.~~ ~~6c.~~
 
-++~~6c.~~++ **National entry point for incident reporting**
+<a id="ins-art-23b"></a>
+### Article 23b – National entry point for incident reporting
 
 - (1) **Member States shall establish and maintain a national entry point supporting** **and facilitating the reporting of incidents and related events under the Union** **legal acts where those Union legal acts provide so.**
 
@@ -2029,9 +2033,10 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1b. The following article 23c is added:**
 
-++~~8.~~++ **‘Article 23c**
+~~8.~~ ~~9.~~
 
-++~~9.~~++ **Harmonising incident notification framework**
+<a id="ins-art-23c"></a>
+### Article 23c – Harmonising incident notification framework
 
 - (1) **By [6 months after the entry into force of this Regulation] the Commission shall** **submit a report to the European Parliament and to the Council outlining** **common elements and differences in definitions, thresholds, deadlines, formats** **and procedures applying to Article 23 of Directive (EU) 2022/2555, Article 19a** **(1a), Article 24 (2a) and Article 45a (3a) of Regulation (EU) 910/2014, Article 33** **(1) of Regulation (EU) 2016/679, Article 19 (1) and (2) of Regulation (EU)** **2022/2554, and Article 15(1) of Directive (EU) 2022/2557.**
 
@@ -2051,9 +2056,10 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1c. The following article 23d is added:**
 
-++~~7b.~~++ **‘Article 23d**
+~~7b.~~ ~~7c.~~
 
-++~~7c.~~++ **Cross-border incident notification**
+<a id="ins-art-23d"></a>
+### Article 23d – Cross-border incident notification
 
 ++~~7d.~~++ **(1) Member States should aim at facilitating cross-border notifications between** **national entry points, where incidents have cross-border impacts.**
 

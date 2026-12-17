@@ -921,15 +921,16 @@ All texts of this act as one file: [guidance-commission-c-2025-8311.zip](downloa
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-12-05_final | final | – | [en](guidance/commission/c-2025-8311/2025-12-05_final.en.md) | [de](guidance/commission/c-2025-8311/2025-12-05_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/c-2025-8311/2025-12-05_final.de.md) | [source](https://ec.europa.eu/newsroom/dae/redirection/document/126321) |
 
-## AI Act transparency guidelines C(2026) 5054
+## AI Act transparency guidelines C/2026/6005
 
-`guidance/commission/c-2026-5054` – Communication to the Commission, Approval of the content of the draft Communication from the Commission, Guidelines on the implementation of the transparency obligations for providers and deployers of AI systems under Article 50 of Regulation (EU) 2024/1689 (AI Act), C(2026) 5054 final of 20 July 2026, with Annex
+`guidance/commission/c-2026-5054` – Communication from the Commission, Guidelines on the implementation of the transparency obligations for certain AI systems under Article 50 of Regulation (EU) 2024/1689 (the AI Act) (C/2026/6005), OJ C, 12.11.2026; content approved as C(2026) 5054 final of 20 July 2026
 
 All texts of this act as one file: [guidance-commission-c-2026-5054.zip](downloads/guidance-commission-c-2026-5054.zip)
 
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-07-20_draft | draft | – | [en](guidance/commission/c-2026-5054/2026-07-20_draft.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/c-2026-5054/2026-07-20_draft.en.md) | [source](https://ec.europa.eu/newsroom/dae/redirection/document/131214) |
+| 2026-11-12_final | final | 52026XC06005 | [en](guidance/commission/c-2026-5054/2026-11-12_final.en.md) | [de](guidance/commission/c-2026-5054/2026-11-12_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/c-2026-5054/2026-11-12_final.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52026XC06005) |
 
 ## CRA guidance C/2026/6013
 
@@ -971,6 +972,26 @@ All texts of this act as one file: [guidance-commission-emc-guide-2025.zip](down
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-04-01_final | final | – | [en](guidance/commission/emc-guide-2025/2025-04-01_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/emc-guide-2025/2025-04-01_final.en.md) | [source](https://single-market-economy.ec.europa.eu/document/download/55bb42ba-3c39-4e50-8299-06bac00aa72d_en?filename=EMC%20GUIDE_%20Rev_8%20Avril_2025_Final.pdf) |
+
+## Impact assessment EPA
+
+`guidance/commission/epa-impact-assessment-2026` – Commission Staff Working Document, Impact Assessment Report, Revision of the New Legislative Framework and revision of Regulation (EU) 2019/1020 on market surveillance and compliance of products, accompanying the document Proposal for a Regulation of the European Parliament and of the Council establishing rules for product compliance, accreditation, and market surveillance, SWD(2026) 1185 final, 10.12.2026
+
+All texts of this act as one file: [guidance-commission-epa-impact-assessment-2026.zip](downloads/guidance-commission-epa-impact-assessment-2026.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10_final | final | 52026SC1185 | [en](guidance/commission/epa-impact-assessment-2026/2026-12-10_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/epa-impact-assessment-2026/2026-12-10_final.en.md) | [source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC1185) |
+
+## Impact assessment summary EPA
+
+`guidance/commission/epa-impact-assessment-summary-2026` – Commission Staff Working Document, Executive Summary of the Impact Assessment Report, Revision of the New Legislative Framework and Revision of Regulation (EU) 2019/1020 on market surveillance and compliance of products, accompanying the document Proposal for a Regulation of the European Parliament and of the Council establishing rules for product compliance, accreditation, and market surveillance, SWD(2026) 1186 final, 10.12.2026
+
+All texts of this act as one file: [guidance-commission-epa-impact-assessment-summary-2026.zip](downloads/guidance-commission-epa-impact-assessment-summary-2026.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10_final | final | 52026SC1186 | [en](guidance/commission/epa-impact-assessment-summary-2026/2026-12-10_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/commission/epa-impact-assessment-summary-2026/2026-12-10_final.en.md) | [source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026SC1186) |
 
 ## GPSR Safety Business Gateway guidelines
 
@@ -3282,6 +3303,7 @@ All texts of this act as one file: [medical-devices-simplification.zip](download
 | 2025-12-16_com-proposal | com-proposal | 52025PC1023 | [en](medical-devices-simplification/2025-12-16_com-proposal.en.md) | [de](medical-devices-simplification/2025-12-16_com-proposal.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:52025PC1023) |
 | 2026-05-28_council-progress-report-st-9114-26 | council-progress-report | ST 9114/26 | [en](medical-devices-simplification/2026-05-28_council-progress-report-st-9114-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-05-28_council-progress-report-st-9114-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-9114-2026-INIT/en/pdf) |
 | 2026-06-30_ep-draft-report-pe787-987 | ep-draft-report | PE787.987 | [en](medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.en.md) | [de](medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-06-30_ep-draft-report-pe787-987.de.md) | [source](https://data.europarl.europa.eu/distribution/reds_iCmRp-Dft/SANT-PR-787987/SANT-PR-787987_de.docx) |
+| 2026-11-20_council-position-st-15342-26 | council-position | ST 15342/26 | [en](medical-devices-simplification/2026-11-20_council-position-st-15342-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-20_council-position-st-15342-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-15342-2026-INIT/en/pdf) |
 | 2026-11-27_council-position-st-16416-26 | council-position | ST 16416/26 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26.en.md) | [de](medical-devices-simplification/2026-11-27_council-position-st-16416-26.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/de/pdf) |
 | 2026-11-27_council-position-st-16416-26-add-1 | council-position | ST 16416/26 ADD 1 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.en.md) | [de](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/de/pdf) |
 | 2026-11-27_council-position-st-16416-26-add-2 | council-position | ST 16416/26 ADD 2 | [en](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.en.md) | [de](medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.de.md) | [source](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-2/de/pdf) |

@@ -1,6 +1,6 @@
 # Legislative procedure – Public Procurement Act – COM(2026) 590 (proposal)
 
-Procedure 2026/0265(COD), as of 16 Dec 2026.
+Procedure 2026/0265(COD), as of 17 Dec 2026.
 Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procurement-act.pdf](public-procurement-act.pdf) · Web page: [public-procurement-act.html](public-procurement-act.html)
 
 ## Status and next steps
@@ -10,7 +10,7 @@ Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procu
 - **Council:** working party, latest document 8 Dec 2026
 - **Latest activity:** 9 Dec 2026 · Council: Working Party on Competitiveness and Growth (Public Procurement): Continuation of the examination of the … (CM 5307/26)
 - **Next steps:** EP: rapporteur's draft report; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Apr 2028 – Nov 2029), [forecast page](../forecast/public-procurement-act.html). Next step: EP committee vote. On track until 17 Nov 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Apr 2028 – Nov 2029), [forecast page](../forecast/public-procurement-act.html). Next step: EP committee vote. On track until 17 Nov 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
 
 ## Events
 
@@ -30,12 +30,12 @@ Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procu
 
 | Committee | Role | Rapporteur | Shadow rapporteurs |
 | --- | --- | --- | --- |
-| IMCO – Internal Market and Consumer Protection | Responsible | [Christian Doleschal](https://www.europarl.europa.eu/meps/en/197473) (EPP), appointed 16 Nov 2026 | [Maria Guzenina](https://www.europarl.europa.eu/meps/en/256803) (S&D), [Jeannette Baljeu](https://www.europarl.europa.eu/meps/en/257003) (Renew) |
+| IMCO – Internal Market and Consumer Protection | Responsible | [Christian Doleschal](https://www.europarl.europa.eu/meps/en/197473) (EPP), appointed 16 Nov 2026 | [Maria Guzenina](https://www.europarl.europa.eu/meps/en/256803) (S&D), [Virginie Joron](https://www.europarl.europa.eu/meps/en/197627) (PfE), [Jeannette Baljeu](https://www.europarl.europa.eu/meps/en/257003) (Renew) |
 | AGRI – Agriculture | Opinion | [Claire Fita](https://www.europarl.europa.eu/meps/en/256906) (S&D), appointed 3 Dec 2026 | – |
 | EMPL – Employment and Social Affairs | Opinion | [Kim Van Sparrentak](https://www.europarl.europa.eu/meps/en/197870) (Greens/EFA), appointed 7 Dec 2026 | [Gheorghe Falcă](https://www.europarl.europa.eu/meps/en/197649) (EPP), [Marianne Vind](https://www.europarl.europa.eu/meps/en/199941) (S&D), [Marie Dauchy](https://www.europarl.europa.eu/meps/en/236050) (PfE), [Mariateresa Vivaldini](https://www.europarl.europa.eu/meps/en/257143) (ECR), [Jana Toom](https://www.europarl.europa.eu/meps/en/124700) (Renew), [Per Clausen](https://www.europarl.europa.eu/meps/en/257023) (The Left) |
 | ENVI – Environment, Climate and Food Safety | Opinion | [Per Clausen](https://www.europarl.europa.eu/meps/en/257023) (The Left), appointed 12 Nov 2026 | [Romana Jerković](https://www.europarl.europa.eu/meps/en/112747) (S&D), [Mathilde Androuët](https://www.europarl.europa.eu/meps/en/197691) (PfE), [Stine Bosse](https://www.europarl.europa.eu/meps/en/257020) (Renew), [Marie Toussaint](https://www.europarl.europa.eu/meps/en/97236) (Greens/EFA) |
-| INTA – International Trade | Opinion | [Catarina Vieira](https://www.europarl.europa.eu/meps/en/257437) (Greens/EFA), appointed 12 Nov 2026 | [Christophe Bay](https://www.europarl.europa.eu/meps/en/261797) (PfE) |
-| ITRE – Industry, Research and Energy | Opinion | [Julie Rechagneux](https://www.europarl.europa.eu/meps/en/256882) (PfE), appointed 12 Oct 2026 | [Davor Ivo Stier](https://www.europarl.europa.eu/meps/en/119435) (EPP), [Georgia Tramacere](https://www.europarl.europa.eu/meps/en/275087) (S&D), [Brigitte Van Den Berg](https://www.europarl.europa.eu/meps/en/256976) (Renew), [Marie Toussaint](https://www.europarl.europa.eu/meps/en/97236) (Greens/EFA), [Marcin Sypniewski](https://www.europarl.europa.eu/meps/en/257070) (ESN) |
+| INTA – International Trade | Opinion | [Catarina Vieira](https://www.europarl.europa.eu/meps/en/257437) (Greens/EFA), appointed 12 Nov 2026 | [Christophe Bay](https://www.europarl.europa.eu/meps/en/261797) (PfE), [João Cotrim De Figueiredo](https://www.europarl.europa.eu/meps/en/257057) (Renew) |
+| ITRE – Industry, Research and Energy | Opinion | [Julie Rechagneux](https://www.europarl.europa.eu/meps/en/256882) (PfE), appointed 12 Oct 2026 | [Mariateresa Vivaldini](https://www.europarl.europa.eu/meps/en/257143) (ECR), [Davor Ivo Stier](https://www.europarl.europa.eu/meps/en/119435) (EPP), [Georgia Tramacere](https://www.europarl.europa.eu/meps/en/275087) (S&D), [Brigitte Van Den Berg](https://www.europarl.europa.eu/meps/en/256976) (Renew), [Marie Toussaint](https://www.europarl.europa.eu/meps/en/97236) (Greens/EFA), [Marina Mesure](https://www.europarl.europa.eu/meps/en/236053) (The Left), [Marcin Sypniewski](https://www.europarl.europa.eu/meps/en/257070) (ESN) |
 | JURI – Legal Affairs | Opinion | [Gheorghe Piperea](https://www.europarl.europa.eu/meps/en/257115) (ECR), appointed 8 Oct 2026 | [Henrik Dahl](https://www.europarl.europa.eu/meps/en/257028) (EPP), [Leire Pajín](https://www.europarl.europa.eu/meps/en/256993) (S&D), [Ton Diepeveen](https://www.europarl.europa.eu/meps/en/256981) (PfE), [Dainius Žalimas](https://www.europarl.europa.eu/meps/en/256807) (Renew), [Sergey Lagodinsky](https://www.europarl.europa.eu/meps/en/197460) (Greens/EFA) |
 | LIBE – Civil Liberties, Justice and Home Affairs | Opinion: decided not to give an opinion | – | – |
 | BUDG – Budgets | Budgetary assessment: decided not to give an opinion | – | – |

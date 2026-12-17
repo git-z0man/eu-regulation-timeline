@@ -10,7 +10,7 @@ Drawing: [dna.svg](dna.svg), [dna.pdf](dna.pdf) · Web page: [dna.html](dna.html
 - **Council:** working party, latest document 11 Dec 2026
 - **Latest activity:** 11 Dec 2026 · Council: Presidency compromise text - Articles 36-45 (ST 17044/26)
 - **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Jun 2028 (median; half of the runs Jan 2028 – Nov 2028), [forecast page](../forecast/dna.html). Next step: EP committee vote. On track until 26 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
+- **Forecast:** Official Journal around Jun 2028 (median; half of the runs Dec 2027 – Nov 2028), [forecast page](../forecast/dna.html). Next step: EP committee vote. On track until 26 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
 
 ## Events
 
