@@ -11689,19 +11689,6 @@
    "page": "ehds",
    "type": "Committees",
    "hub": null
-  },
-  {
-   "date": "2025-12-17",
-   "act": "toy-safety-regulation",
-   "title": "TSR",
-   "actor": "CEN/TC 52",
-   "label": "EN 71-20:2025 – Safety of toys - Part 20: Microbiological safety of toys containing accessible aqueous med: Published",
-   "doc": "EN 71-20:2025",
-   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT:80060&cs=1619827F1CCFD4E3348900E7EFB5B4304",
-   "key": "eso-00052171-2025-12-17",
-   "page": "toy-safety-regulation",
-   "type": "Standardisation",
-   "hub": null
   }
  ]
 }

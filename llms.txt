@@ -351,3 +351,4 @@ Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is 
 - NSR: [2026-10-06_com-proposal](https://git-z0man.github.io/eu-regulation-timeline/texts/standardisation-revision/2026-10-06_com-proposal.en.md), [2026-10-06_com-proposal-st-14141-26](https://git-z0man.github.io/eu-regulation-timeline/texts/standardisation-revision/2026-10-06_com-proposal-st-14141-26.en.md)
 - TSR: [2025-12-12_oj](https://git-z0man.github.io/eu-regulation-timeline/texts/toy-safety-regulation/2025-12-12_oj.en.md)
 - M/589 – C(2022)7410: [2022-10-24_commission-decision](https://git-z0man.github.io/eu-regulation-timeline/texts/toy-safety-regulation/sreq-m589/2022-10-24_commission-decision.en.md)
+- UCC: [2026-09-19_oj](https://git-z0man.github.io/eu-regulation-timeline/texts/ucc/2026-09-19_oj.en.md)

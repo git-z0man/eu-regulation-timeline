@@ -3737,4 +3737,14 @@ All texts of this act as one file: [toy-safety-regulation.zip](downloads/toy-saf
 | --- | --- | --- | --- | --- | --- | --- |
 | 2022-10-24_commission-decision | commission-decision | – | [en](toy-safety-regulation/sreq-m589/2022-10-24_commission-decision.en.md) | [de](toy-safety-regulation/sreq-m589/2022-10-24_commission-decision.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/toy-safety-regulation/sreq-m589/2022-10-24_commission-decision.de.md) | [source](https://ec.europa.eu/transparency/documents-register/detail?ref=C(2022)7410&lang=de) |
 
+## UCC
+
+`ucc` – Regulation (EU) 2026/2108 of the European Parliament and of the Council of 16 September 2026 establishing the Union Customs Code and the European Union Customs Authority, and repealing Regulation (EU) No 952/2013
+
+All texts of this act as one file: [ucc.zip](downloads/ucc.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-09-19_oj | oj | 32026R2108 | [en](ucc/2026-09-19_oj.en.md) | [de](ucc/2026-09-19_oj.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ucc/2026-09-19_oj.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2108) |
+
 Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). If you quote, summarise or adapt it, also with or as an AI system, credit it as: Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0. EU documents keep the credit of their institution, given in their `reuse` line.
