@@ -1,16 +1,16 @@
 # Legislative procedure – Cloud and AI Development Act – COM(2026) 502 (proposal)
 
-Procedure 2026/0138(COD), as of 14 Dec 2026.
+Procedure 2026/0138(COD), as of 18 Dec 2026.
 Drawing: [cloud-ai-development-act.svg](cloud-ai-development-act.svg), [cloud-ai-development-act.pdf](cloud-ai-development-act.pdf) · Web page: [cloud-ai-development-act.html](cloud-ai-development-act.html)
 
 ## Status and next steps
 
 - **Stage:** EP committee stage
 - **Parliament:** draft report 17 Nov 2026
-- **Council:** working party, latest document 4 Dec 2026
-- **Latest activity:** 10 Dec 2026 · European Parliament: JURI committee meeting held: agenda item 12 (OJ-PE798.493)
+- **Council:** working party, latest document 17 Dec 2026
+- **Latest activity:** 17 Dec 2026 · Council: Opinion on the application of the Principles of Subsidiarity and Proportionality (ST 17418/26)
 - **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/cloud-ai-development-act.html). Next step: EP committee vote. On track until 2 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/cloud-ai-development-act.html). Next step: EP committee vote. On track until 2 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
 
 ## Events
 
@@ -133,8 +133,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-25 | [ST 16444/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/105744) | council-note | Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover note from the Romanian Senate | not public\* | – | – | – |
 | 2026-11-26 | [ST 16007/26](https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf) | council-progress-report | Progress report<br>*Our summary:* Progress report on the proposed Cloud and AI Development Act, sent by the General Secretariat of the Council to the Council on 26 November 2026 for the Council to take note of the progress made; it records the Irish Presidency's work in the working party, is not a Council position and contains no legal text. Against the Presidency's report of 13 November 2026 it adds that the second part of the first compromise text, on research and deployment, data centre capacities and the general and final provisions, was presented and discussed in the working party on 24 November 2026, which completes the first Presidency compromise text on the whole proposal; its account of the changes made is otherwise the same. New is the list of issues the Presidency sees on that second part, among them a possible national security and defence exemption in the subject matter, how the Centres for AI relate to the existing European digital innovation hubs, the Commission's power to amend the grand challenges by delegated act, a stronger focus on resilience and cybersecurity, the obligation to establish national cloud and AI strategies, whether data centre acceleration zones could be optional, and the phased dates of application; it does not touch the tracked concepts.<br>*Updated 2026-11-30:* Decided open point applied (rule, r2): the note's reading that the phased approach of point 12(ix) comes from the second part of the compromise text is now marked as not stated in the report and kept as an open point, to be settled against ST 15830/26 or the next public compromise text on Pillars 1 and 2. Summary unchanged. (source: [ST 16007/26](https://data.consilium.europa.eu/doc/document/ST-16007-2026-INIT/de/pdf)) | public | – | – | [en](../texts/cloud-ai-development-act/2026-11-26_council-progress-report-st-16007-26.en.md) [de](../texts/cloud-ai-development-act/2026-11-26_council-progress-report-st-16007-26.de.md) |
 | 2026-12-04 | [ST 16891/26](https://data.consilium.europa.eu/doc/document/ST-16891-2026-INIT/en/pdf) | council-note | Opinion of the European Committee of the Regions (CoR) | public | – | – | – |
+| 2026-12-17 | [ST 17418/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/110799) | council-note | Opinion on the application of the Principles of Subsidiarity and Proportionality | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
 
 3 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

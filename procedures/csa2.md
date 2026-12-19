@@ -212,7 +212,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-11 | [ST 16452/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109715) | council-note | Information Note | not public\* | – | – | – |
 | 2026-12-14 | [PE788.809](https://www.europarl.europa.eu/doceo/document/BUDG-AD-788809_EN.pdf) | ep-opinion | BUDGETARY ASSESSMENT on the proposal for a regulation of the European Parliament and of the Council on the European Union Agency for Cybersecurity (ENISA), the … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
 
 4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

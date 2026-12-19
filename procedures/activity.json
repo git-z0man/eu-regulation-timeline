@@ -1,6 +1,116 @@
 {
  "items": [
   {
+   "date": "2026-12-18",
+   "act": "red",
+   "title": "RED",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 302 510 – Ultra Low Power Active Medical Membrane Implants (ULP-AMI-M) and Peripherals (ULP-AMI-M-P): Drafting Stage – Final draft",
+   "doc": "EN 302 510",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78774",
+   "key": "eso-REN/ERM-WGMED-328-2026-12-18",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-18",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Publication",
+   "doc": "EN 302 340",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022",
+   "key": "eso-REN/SES-00436-2026-12-18",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-18",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES HARM",
+   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Publication",
+   "doc": "EN 301 427",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013",
+   "key": "eso-REN/SES-00428-2026-12-18",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-18",
+   "act": "ehds",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Voting sheet published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "voting sheet",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120282/1/consult",
+   "key": "C131500-V120282/1",
+   "page": "ehds",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-18",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 635",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
+   "key": "eso-DEN/CYBER-EUS-0016-2026-12-18",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-18",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 622 – Cybersecurity requirements for Security information and event management (SIEM) systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 622",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413",
+   "key": "eso-DEN/CYBER-EUS-0010-2026-12-18",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-17",
+   "act": "medical-devices-simplification",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-11-05 (Exchange of views), listed as not public since 2026-11-10",
+   "doc": "ST 14673/26 ADD 1",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14673-2026-ADD-1/en/pdf",
+   "key": "ST 14673/26 ADD 1-released",
+   "page": "medical-devices-simplification",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-11-05",
+   "doc_title": "Exchange of views",
+   "withheld_since": "2026-11-10",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)"
+  },
+  {
+   "date": "2026-12-17",
+   "act": "medical-devices-simplification",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-11-05 (Exchange of views), listed as not public since 2026-11-06",
+   "doc": "ST 14673/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-14673-2026-INIT/en/pdf",
+   "key": "ST 14673/26-released",
+   "page": "medical-devices-simplification",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-11-05",
+   "doc_title": "Exchange of views",
+   "withheld_since": "2026-11-06",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)"
+  },
+  {
    "date": "2026-12-17",
    "act": "red",
    "title": "RED",
@@ -30,37 +140,11 @@
    "date": "2026-12-17",
    "act": "red",
    "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Final deliverable adopted for publicatio",
-   "doc": "EN 302 340",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51022",
-   "key": "eso-REN/SES-00436-2026-12-17",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-12-17",
-   "act": "red",
-   "title": "RED",
    "actor": "MSG TFES",
    "label": "EN 301 908-13 – Harmonised Standard for access to radio spectrum; Part 13: Evolved Universal Terrestrial R: Drafting Stage – Work item adopted",
    "doc": "EN 301 908-13",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79454",
    "key": "eso-REN/MSG-TFES-1519-2026-12-17",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-12-17",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Final deliverable adopted for publicatio",
-   "doc": "EN 301 427",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=51013",
-   "key": "eso-REN/SES-00428-2026-12-17",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -77,6 +161,18 @@
    "page": null,
    "type": "Committees",
    "hub": null
+  },
+  {
+   "date": "2026-12-17",
+   "act": "industrial-accelerator-act",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "European Parliament",
+   "label": "Plenary confirms mandate for trilogues",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0068%28COD%29",
+   "key": "Plenary confirms mandate for trilogues",
+   "page": "industrial-accelerator-act",
+   "type": "Legislation"
   },
   {
    "date": "2026-12-17",
@@ -135,7 +231,7 @@
    "act": "ai-act",
    "title": "AI Act",
    "actor": "CEN/CLC/JTC 21",
-   "label": "prEN 18229-1 – Artificial Intelligence – AI system requirements – Part 1: Quality and governance of data : Under Approval",
+   "label": "prEN 18229-1 – Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data : Under Approval",
    "doc": "prEN 18229-1",
    "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C",
    "key": "eso-JT021037-2026-12-17",
@@ -187,6 +283,30 @@
   },
   {
    "date": "2026-12-16",
+   "act": "medical-devices-simplification",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "European Parliament",
+   "label": "Plenary refers back for trilogues",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404%28COD%29",
+   "key": "Plenary refers back for trilogues",
+   "page": "medical-devices-simplification",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-16",
+   "act": "medical-devices-simplification",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "European Parliament",
+   "label": "Plenary adopts amendments (mandate for trilogues)",
+   "doc": "P10_TA(2026)0433",
+   "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.pdf",
+   "key": "P10_TA(2026)0433",
+   "page": "medical-devices-simplification",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-12-16",
    "act": "red",
    "title": "RED",
    "actor": "BRAN",
@@ -231,19 +351,6 @@
    "doc": "ST 17079/26",
    "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110648",
    "key": "ST 17079/26",
-   "page": "industrial-accelerator-act",
-   "type": "Legislation",
-   "listed": "council-position"
-  },
-  {
-   "date": "2026-12-16",
-   "act": "industrial-accelerator-act",
-   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
-   "actor": "Council",
-   "label": "Mandate for negotiations with the European Parliament (not public)",
-   "doc": "WK 19686/26",
-   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110706",
-   "key": "WK 19686/26",
    "page": "industrial-accelerator-act",
    "type": "Legislation",
    "listed": "council-position"
@@ -678,19 +785,6 @@
    "hub": "standardisation"
   },
   {
-   "date": "2026-12-11",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 622 – Cybersecurity requirements for Security information and event management (SIEM) systems: Approval Stage – EC assessment before WNV received",
-   "doc": "EN 304 622",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74413",
-   "key": "eso-DEN/CYBER-EUS-0010-2026-12-11",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
    "date": "2026-12-10",
    "act": "standardisation-revision",
    "actor": "Council",
@@ -895,7 +989,7 @@
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
    "label": "12th meeting: Committee on the European Health Data Space (EHDS)",
-   "doc": "agenda, draft implementing act, draft implementing act v2, draft implementing act",
+   "doc": "agenda, draft implementing act, draft implementing act v2, draft implementing act, voting sheet",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1835/consult",
    "key": "C131500-CMTD(2026)1835",
    "links": [
@@ -914,6 +1008,10 @@
     [
      "draft implementing act",
      "https://ec.europa.eu/transparency/comitology-register/screen/documents/120026/1/consult"
+    ],
+    [
+     "voting sheet",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120282/1/consult"
     ]
    ],
    "page": "ehds",
@@ -1169,19 +1267,6 @@
    "doc": "EN IEC 62443-4-2:2019/FprAA:2027",
    "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:79973,25&cs=12EF1D4DEF8C65FA0FBFEA3BCA78DEE77",
    "key": "eso-EN IEC 62443-4-2:2019/FprAA:2027-2026-12-04",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-04",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 635",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
-   "key": "eso-DEN/CYBER-EUS-0016-2026-12-04",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
@@ -1474,19 +1559,6 @@
    "doc": "EN 304 118",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73697",
    "key": "eso-DEN/ERM-WGMED-325-2026-11-30",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-11-30",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WGMEDICAL",
-   "label": "EN 302 510 – Ultra Low Power Active Medical Membrane Implants (ULP-AMI-M) and Peripherals (ULP-AMI-M-P): Drafting Stage – Stable draft",
-   "doc": "EN 302 510",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=78774",
-   "key": "eso-REN/ERM-WGMED-328-2026-11-30",
    "page": null,
    "type": "Standardisation",
    "hub": null
@@ -5665,7 +5737,7 @@
    "act": "ai-act",
    "title": "AI Act",
    "actor": "CEN/CLC/JTC 21",
-   "label": "prEN 18229-2 – Artificial Intelligence – AI system requirements – Part 2: Concepts, measures and requirem: Under Enquiry",
+   "label": "prEN 18229-2 – Artificial Intelligence - AI system requirements - Part 2: Concepts, measures and requirem: Under Enquiry",
    "doc": "prEN 18229-2",
    "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80353,25&cs=1A0A0C0DBC7B012D69EA9AAAF8D5DFDA3",
    "key": "eso-JT021036-2026-10-01",
@@ -6085,6 +6157,18 @@
    "hub": null
   },
   {
+   "date": "2026-09-19",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "Signature and publication",
+   "label": "Published in the Official Journal",
+   "doc": "CELEX 32026R2108",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2108",
+   "key": "CELEX 32026R2108",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
    "date": "2026-09-18",
    "act": "csa2",
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
@@ -6167,6 +6251,30 @@
    "hub": null
   },
   {
+   "date": "2026-09-16",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "Signature and publication",
+   "label": "Signature by the Presidents of EP and Council",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0156%28COD%29",
+   "key": "Signature by the Presidents of EP and Council",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-09-16",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "European Parliament",
+   "label": "EP approves the Council position at second reading (Art. 294(7)(a) TFEU)",
+   "doc": "P10_TA(2026)0290",
+   "url": "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0290_EN.pdf",
+   "key": "P10_TA(2026)0290",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
    "date": "2026-09-15",
    "act": "red",
    "title": "RED",
@@ -6215,6 +6323,54 @@
    "url": "https://data.consilium.europa.eu/doc/document/CM-3962-2026-INIT/en/pdf",
    "key": "CM 3962/26",
    "page": "dna",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-09-14",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "European Parliament",
+   "label": "Recommendation for second reading tabled for plenary",
+   "doc": "A10-0232/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0232_EN.pdf",
+   "key": "A10-0232/2026",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-09-14",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "European Parliament",
+   "label": "Plenary debate",
+   "doc": "A10-0232/2026",
+   "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0232_EN.pdf",
+   "key": "A10-0232/2026",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-09-14",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "European Parliament",
+   "label": "Council position announced in plenary; referred to committee for second reading",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0156%28COD%29",
+   "key": "Council position announced in plenary; referred to committee for second reading",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-09-14",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "European Parliament",
+   "label": "Committee adopts recommendation for second reading",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0156%28COD%29",
+   "key": "Committee adopts recommendation for second reading",
+   "page": "ucc",
    "type": "Legislation"
   },
   {
@@ -6682,6 +6838,18 @@
    "url": "https://data.consilium.europa.eu/doc/document/CM-3831-2026-INIT/en/pdf",
    "key": "CM 3831/26",
    "page": "csa2",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-09-04",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "European Parliament",
+   "label": "IMCO draft recommendation for second reading",
+   "doc": "PE792.031",
+   "url": "https://www.europarl.europa.eu/doceo/document/IMCO-PR-792031_EN.pdf",
+   "key": "PE792.031",
+   "page": "ucc",
    "type": "Legislation"
   },
   {
@@ -9772,6 +9940,18 @@
   },
   {
    "date": "2026-04-16",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "European Parliament",
+   "label": "Committee approves provisional agreement",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0156%28COD%29",
+   "key": "Committee approves provisional agreement",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-04-16",
    "act": "industrial-accelerator-act",
    "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
    "actor": "Council",
@@ -9831,6 +10011,30 @@
    "type": "Legislation"
   },
   {
+   "date": "2026-04-14",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "Council",
+   "label": "Confirmation of the final compromise text with a view to agreement",
+   "doc": "ST 7771/26 ADD 1 COR 1",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-7771-2026-ADD-1-COR-1/en/pdf",
+   "key": "ST 7771/26 ADD 1 COR 1",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-04-10",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "Council",
+   "label": "Confirmation of the final compromise text with a view to agreement",
+   "doc": "ST 7771/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-7771-2026-INIT/en/pdf",
+   "key": "ST 7771/26",
+   "page": "ucc",
+   "type": "Legislation"
+  },
+  {
    "date": "2026-04-08",
    "act": "red",
    "title": "RED",
@@ -9855,6 +10059,18 @@
    "page": "ehds",
    "type": "Committees",
    "hub": null
+  },
+  {
+   "date": "2026-03-30",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "Council",
+   "label": "Four column table",
+   "doc": "ST 7698/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-7698-2026-INIT/en/pdf",
+   "key": "ST 7698/26",
+   "page": "ucc",
+   "type": "Legislation"
   },
   {
    "date": "2026-03-30",
@@ -9952,6 +10168,18 @@
    "url": "https://data.consilium.europa.eu/doc/document/WK-4547-2026-INIT/en/pdf",
    "key": "WK 4547/26",
    "page": "digital-omnibus-ai",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-03-26",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "Trilogues (informal)",
+   "label": "Trilogue",
+   "doc": "EP procedure file",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0156%28COD%29",
+   "key": "Trilogue",
+   "page": "ucc",
    "type": "Legislation"
   },
   {
@@ -10420,6 +10648,18 @@
    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0133%28COD%29",
    "key": "Plenary confirms mandate for trilogues",
    "page": "product-digitalisation-directive",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-03-10",
+   "act": "ucc",
+   "title": "Revised Union Customs Code and European Union Customs Authority – Regulation (EU) 2026/2108",
+   "actor": "Council",
+   "label": "Four column table",
+   "doc": "ST 6557/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-6557-2026-INIT/en/pdf",
+   "key": "ST 6557/26",
+   "page": "ucc",
    "type": "Legislation"
   },
   {

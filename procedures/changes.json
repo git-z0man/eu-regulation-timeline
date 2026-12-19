@@ -1,68 +1,68 @@
 {
  "items": [
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "title": "RED",
-   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
-   "label": "Summary record published: Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) (2025-11-27)",
-   "doc": "summary record",
+   "actor": "ERM WGMEDICAL",
+   "label": "EN 302 510 – Ultra Low Power Active Medical Membrane Implants (ULP-AMI-M) and Peripherals (ULP-AMI-M-P): Drafting Stage – Final draft",
+   "doc": "EN 302 510",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-17",
-   "title": "RED",
-   "actor": "SES SCN",
-   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Stable draft",
-   "doc": "EN 304 122",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "title": "RED",
    "actor": "SES HARM",
-   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Approval Stage – Final deliverable adopted for publicatio",
+   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Publication",
    "doc": "EN 302 340",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-17",
-   "title": "RED",
-   "actor": "MSG TFES",
-   "label": "EN 301 908-13 – Harmonised Standard for access to radio spectrum; Part 13: Evolved Universal Terrestrial R: Drafting Stage – Work item adopted",
-   "doc": "EN 301 908-13",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "title": "RED",
    "actor": "SES HARM",
-   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Approval Stage – Final deliverable adopted for publicatio",
+   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Publication",
    "doc": "EN 301 427",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-17",
-   "title": "RED",
-   "actor": "Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM)",
-   "label": "Agenda published: Commission's Telecommunications Conformity Assessment and Market Surveillance Committee (TCAM) meeting - 26/11/2026 (2026-11-26)",
-   "doc": "agenda",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
-   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
-   "doc": "draft implementing act v2",
+   "label": "Voting sheet published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "voting sheet",
    "page": "ehds.html"
   },
   {
+   "date": "2026-12-18",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 635",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 622 – Cybersecurity requirements for Security information and event management (SIEM) systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 622",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
    "date": "2026-12-17",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "Draft implementing act published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
-   "doc": "draft implementing act",
-   "page": "ehds.html"
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-11-05 (Exchange of views), listed as not public since 2026-11-10",
+   "doc": "ST 14673/26 ADD 1",
+   "page": "medical-devices-simplification.html"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-11-05 (Exchange of views), listed as not public since 2026-11-06",
+   "doc": "ST 14673/26",
+   "page": "medical-devices-simplification.html"
   }
  ]
 }

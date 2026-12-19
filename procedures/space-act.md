@@ -187,7 +187,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-11 | [WK 19329/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109418) | council-note | Explanations | not public\* | – | – | – |
 | 2026-12-11 | [WK 19334/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109420) | council-note | Supplementary explanations | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
 
 4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

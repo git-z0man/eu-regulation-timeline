@@ -1,6 +1,6 @@
 # Legislative procedure – Omnibus IV – Digitalisation and common specifications (Directive) – COM(2025) 503 (proposal)
 
-Procedure 2025/0133(COD), as of 17 Dec 2026.
+Procedure 2025/0133(COD), as of 18 Dec 2026.
 Drawing: [product-digitalisation-directive.svg](product-digitalisation-directive.svg), [product-digitalisation-directive.pdf](product-digitalisation-directive.pdf) · Web page: [product-digitalisation-directive.html](product-digitalisation-directive.html)
 
 ## Status and next steps
@@ -10,7 +10,7 @@ Drawing: [product-digitalisation-directive.svg](product-digitalisation-directive
 - **Council:** mandate (ST 13233/25 of 26 Sep 2025)
 - **Latest activity:** 16 Dec 2026 · Signature and publication: Signature by the Presidents of EP and Council
 - **Next steps:** Council approves the EP position (Art. 294(4) TFEU); signature and publication in the OJ
-- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Dec 2026 – Jan 2027), [forecast page](../forecast/product-digitalisation-directive.html). Next step: Official Journal. On track until 15 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
+- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Jan 2027), [forecast page](../forecast/product-digitalisation-directive.html). Next step: Official Journal. On track until 15 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
 
 ## Events
 
@@ -178,7 +178,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-02 | [PE 51/26](https://data.consilium.europa.eu/doc/document/PE-51-2026-INIT/en/pdf) | council-note | Directive of the European Parliament and of the Council amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, … | public | – | – | – |
 | 2026-12-04 | [ST 16719/26](https://data.consilium.europa.eu/doc/document/ST-16719-2026-INIT/en/pdf) | council-note | Draft Directive of the European Parliament and of the Council amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
 
 ## Texts as Markdown
 

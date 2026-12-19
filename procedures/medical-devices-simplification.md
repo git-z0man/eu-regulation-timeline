@@ -1,16 +1,16 @@
 # Legislative procedure – Simplification of the medical devices rules – COM(2025) 1023 (proposal)
 
-Procedure 2025/0404(COD), as of 17 Dec 2026.
+Procedure 2025/0404(COD), as of 18 Dec 2026.
 Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg), [medical-devices-simplification.pdf](medical-devices-simplification.pdf) · Web page: [medical-devices-simplification.html](medical-devices-simplification.html)
 
 ## Status and next steps
 
 - **Stage:** Both mandates adopted
-- **Parliament:** mandate 3 Dec 2026
+- **Parliament:** mandate 16 Dec 2026
 - **Council:** mandate (ST 16416/26 ADD 2 of 27 Nov 2026)
-- **Latest activity:** 15 Dec 2026 · European Parliament: Plenary debate (A10-0326/2026)
+- **Latest activity:** 16 Dec 2026 · European Parliament: Plenary adopts amendments (mandate for trilogues) (P10_TA(2026)0433)
 - **Next steps:** Trilogues between EP, Council and Commission
-- **Forecast:** Official Journal around Jan 2028 (median; half of the runs Sep 2027 – Oct 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: Trilogues can start. On track until 11 Mar 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2027.
+- **Forecast:** Official Journal around Feb 2027 (median; half of the runs Jan 2027 – Apr 2027), [forecast page](../forecast/medical-devices-simplification.html). Next step: Council adoption. On track until 27 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2027.
 
 ## Events
 
@@ -44,6 +44,8 @@ Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg
 | 2026-12-03 | European Parliament | Committee adopts report and mandate | [EP procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404%28COD%29) | EP Open Data API, procedure 2025-0404 (COMMITTEE_ADOPTING_REPORT) |
 | 2026-12-04 | European Parliament | Report tabled for plenary | [A10-0326/2026](https://www.europarl.europa.eu/doceo/document/A-10-2026-0326_EN.pdf) · [en.md](../texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.en.md) [de.md](../texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.de.md) | EP Open Data API, procedure 2025-0404 (TABLING_PLENARY) |
 | 2026-12-15 | European Parliament | Plenary debate | [A10-0326/2026](https://www.europarl.europa.eu/doceo/document/A-10-2026-0326_EN.pdf) · [en.md](../texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.en.md) [de.md](../texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.de.md) | EP Open Data API, procedure 2025-0404 (PLENARY_DEBATE) |
+| 2026-12-16 | European Parliament | Plenary adopts amendments (mandate for trilogues) | [P10_TA(2026)0433](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.pdf) · [en.md](../texts/medical-devices-simplification/2026-12-16_ep-position-p10-ta-2026-0433.en.md) [de.md](../texts/medical-devices-simplification/2026-12-16_ep-position-p10-ta-2026-0433.de.md) | EP Open Data API, procedure 2025-0404 (PLENARY_AMEND) |
+| 2026-12-16 | European Parliament | Plenary refers back for trilogues | [EP procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404%28COD%29) | EP Open Data API, procedure 2025-0404 (PLENARY_REFER_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS) |
 
 ## European Parliament committees
 
@@ -54,6 +56,43 @@ Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg
 | BUDG – Budgets | Budgetary assessment | [Hélder Sousa Silva](https://www.europarl.europa.eu/meps/en/257068) (EPP), appointed 8 Apr 2026 | [Nicolae Ștefănuță](https://www.europarl.europa.eu/meps/en/58766) (Greens/EFA) |
 
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
+
+
+## Plenary votes
+
+### 2026-12-16 – Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices ***I
+
+25 votes: 19 adopted, 6 rejected. Vote on the Commission proposal as amended: adopted, 492 for, 42 against, 104 abstentions; groups in favour: ECR, ESN, NI, PPE, PfE, Renew, S&D, Verts/ALE. Parliament then referred the file back to the committee for negotiations (Rule 60(4)): this is its mandate, not a first-reading position and not law.
+
+| Provision | Amendment | Tabled by | Outcome | For / against / abstain | Groups in favour |
+| --- | --- | --- | --- | --- | --- |
+| [Art. 1 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-1) | Am 2 | Verts/ALE | rejected | show of hands | – |
+| [Art. 1 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-1) | – | committee | adopted | 542 / 19 / 6 | ECR, ESN, NI, PPE, PfE, Renew, S&D, The Left, Verts/ALE |
+| [Art. 1 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-1) | – | committee | adopted | show of hands | – |
+| [Art. 1 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-1) | – | committee | adopted | 489 / 79 / 8 | ECR, ESN, PPE, PfE, Renew, S&D |
+| [Art. 1 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-1) | – | committee | adopted | show of hands | – |
+| [Art. 1 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-1) | – | committee | adopted | 447 / 132 / 23 | ECR, PPE, PfE, Renew, S&D |
+| [Art. 1 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-1) | – | committee | adopted | 508 / 9 / 95 | ECR, ESN, NI, PPE, PfE, Renew, S&D |
+| [Art. 1 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-1) | – | committee | adopted | 434 / 26 / 150 | ECR, ESN, NI, PPE, Renew, S&D |
+| [Art. 2 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-2) | Am 3 | Verts/ALE | rejected | show of hands | – |
+| [Art. 2 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-2) | – | committee | adopted | 620 / 8 / 3 | ECR, ESN, NI, PPE, PfE, Renew, S&D, The Left, Verts/ALE |
+| [Art. 2 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-2) | – | committee | adopted | show of hands | – |
+| [Art. 2 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-2) | – | committee | adopted | 526 / 88 / 14 | ECR, ESN, PPE, PfE, Renew, S&D |
+| [Art. 2 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-2) | – | committee | adopted | show of hands | – |
+| [Art. 2 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-2) | – | committee | adopted | 471 / 136 / 27 | ECR, PPE, PfE, Renew, S&D |
+| [Art. 2 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-2) | – | committee | adopted | 532 / 9 / 91 | ECR, ESN, NI, PPE, PfE, Renew, S&D |
+| [Art. 2 MDR/IVDR simplification](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2025-12-16_com-proposal.en.md#art-2) | – | committee | adopted | 458 / 26 / 151 | ECR, ESN, NI, PPE, Renew, S&D |
+| Amendment by the committee responsible | – | committee | adopted | show of hands | – |
+| Annex 1, § 1, point 1, after point a | Am 4 | Members | rejected | show of hands | – |
+| Annex 1, § 1, point 1, after point a | – | committee | adopted | show of hands | – |
+| Annex 1, § 1, point 7, after point o | Am 5 | Members | rejected | show of hands | – |
+| Annex 1, § 1, point 7, after point o | – | committee | adopted | show of hands | – |
+| After recital 23 | Am 6 | ECR | rejected | show of hands | – |
+| After recital 23 | Am 7 | ECR | rejected | show of hands | – |
+| Commission proposal | – | – | adopted | 492 / 42 / 104 | ECR, ESN, NI, PPE, PfE, Renew, S&D, Verts/ALE |
+| Request for referral back to committee | – | – | adopted | show of hands | – |
+
+Votes by political group; no Member's vote is shown. A group counts as in favour where more of its Members voted for than against. Groups are those the Members belonged to on the day of the sitting (from their memberships, b471); a Member without a group membership that day is in the totals but in no group. Source: European Parliament Open Data Portal, vote results and decisions of the sitting. The outcome of a single amendment, and the vote on the proposal as amended, are not law; Parliament's first-reading position exists only where it closes the reading without a referral back.
 
 
 ## Meetings with interest representatives
@@ -177,8 +216,8 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-10-20 | [WK 16194/26](https://data.consilium.europa.eu/doc/document/WK-16194-2026-INIT/en/pdf) | council-note | Meeting of the Working Party on Pharmaceuticals and Medical Devices - Flash from the Presidency | public | – | 2026-12-03 | – |
 | 2026-10-30 | [WK 16611/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/100829) | council-note | Meeting of the attachés of the Working Party on Pharmaceuticals and Medical Devices - Flash from the Presidency | not public\* | – | – | – |
 | 2026-11-05 | [PE788.813](https://www.europarl.europa.eu/doceo/document/BUDG-AD-788813_EN.pdf) | ep-opinion | BUDGETARY ASSESSMENT on the proposal for a Regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as … | public | – | – | – |
-| 2026-11-05 | [ST 14673/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/101904) | council-note | Exchange of views | not public\* | – | – | – |
-| 2026-11-05 | ST 14673/26 ADD 1 | council-note | Exchange of views | not public\* | – | – | – |
+| 2026-11-05 | [ST 14673/26](https://data.consilium.europa.eu/doc/document/ST-14673-2026-INIT/en/pdf) | council-note | Exchange of views | public | – | 2026-12-17 | – |
+| 2026-11-05 | [ST 14673/26 ADD 1](https://data.consilium.europa.eu/doc/document/ST-14673-2026-ADD-1/en/pdf) | council-note | Exchange of views | public | – | 2026-12-17 | – |
 | 2026-11-09 | [WK 17204/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/102308) | council-note | Presidency Flash for the meeting of the Working Party on Pharmaceuticals and Medical Devices on 12 and 13 November 2026 | not public\* | – | – | – |
 | 2026-11-11 | [WK 17333/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/102785) | council-position | Consolidated version of draft compromise text for General Approach | not public\* | [Request ↗](https://www.asktheeu.org/new/council_of_the_eu?title=Council%20document%20WK%2017333%2F2026%20INIT%20%28Simplification%20of%20the%20medical%20devices%20rules%29&body=Dear%20Council%20of%20the%20European%20Union%2C%0A%0AUnder%20the%20right%20of%20access%20to%20documents%20in%20the%20EU%20treaties%2C%20as%20developed%20in%20Regulation%201049%2F2001%2C%20I%20am%20requesting%20access%20to%20the%20following%20Council%20document%3A%0A%0A-%20WK%2017333%2F2026%20INIT%20of%2011%20November%202026%3A%20Consolidated%20version%20of%20draft%20compromise%20text%20for%20General%20Approach%0A%20%20%28interinstitutional%20file%202025%2F0404%28COD%29%2C%20Simplification%20of%20the%20medical%20devices%20rules%29%0A%0AI%20would%20prefer%20the%20English%20version.%20If%20parts%20of%20the%20document%20are%20covered%20by%20an%20exception%2C%20I%20ask%20for%20access%20to%20the%20remaining%20parts%20%28Article%204%286%29%20of%20Regulation%201049%2F2001%29.%0A%0AYours%20faithfully%2C%0A%0A&tags=council_doc%3AWK-17333-2026-INIT) | – | – |
 | 2026-11-12 | [PE789.887](https://www.europarl.europa.eu/doceo/document/IMCO-AD-789887_EN.pdf) | ep-opinion | Opinion on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards … | public | – | – | – |
@@ -197,8 +236,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-09 | [A10-0326/6-7](https://www.europarl.europa.eu/doceo/document/A-10-2026-0326-AM-006-007_EN.pdf) | ep-amendments | – | public | – | – | – |
 | 2026-12-09 | [ST 16754/26](https://data.consilium.europa.eu/doc/document/ST-16754-2026-INIT/en/pdf) | council-note | Outcome of proceedings | public | – | – | – |
 | 2026-12-15 | [A10-0326/1](https://www.europarl.europa.eu/doceo/document/A-10-2026-0326-AM-001-001_EN.pdf) | ep-amendments | Amendment 001-001 - Oliver Schenk - Report A10-0326/2026 - Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical … | public | – | – | – |
+| 2026-12-16 | [P10_TA(2026)0433](https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.pdf) | ep-position | Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices | public | – | – | [en](../texts/medical-devices-simplification/2026-12-16_ep-position-p10-ta-2026-0433.en.md) [de](../texts/medical-devices-simplification/2026-12-16_ep-position-p10-ta-2026-0433.de.md) |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
 
 3 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 
@@ -216,5 +256,6 @@ Unofficial Markdown conversions for reading, searching and project folders; only
 | 2026-11-27 | council-position | [ST 16416/26 ADD 1](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/en/pdf) | [en](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.en.md) [de](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-1.en.md) |
 | 2026-11-27 | council-position | [ST 16416/26 ADD 2](https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-2/en/pdf) | [en](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.en.md) [de](../texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-11-27_council-position-st-16416-26-add-2.en.md) |
 | 2026-12-04 | ep-report | [A10-0326/2026](https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0326/A-10-2026-0326_en.docx) | [en](../texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.en.md) [de](../texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-12-04_ep-report-a10-0326-2026.en.md) |
+| 2026-12-16 | ep-position | [P10_TA(2026)0433](https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0433_en.docx) | [en](../texts/medical-devices-simplification/2026-12-16_ep-position-p10-ta-2026-0433.en.md) [de](../texts/medical-devices-simplification/2026-12-16_ep-position-p10-ta-2026-0433.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/medical-devices-simplification/2026-12-16_ep-position-p10-ta-2026-0433.en.md) |
 
 Built from public sources only: the EP Open Data API, the Cellar procedure file of the Publications Office, documents the Council register releases, the Comitology Register, the Register of Commission expert groups, eNorm, the Register of Commission documents and the work programmes of CEN-CENELEC and ETSI. Documents that are not public are listed with their state only, never their text. Our own compilation, not an official record and not legal advice. Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). If you quote, summarise or adapt it, also with or as an AI system, credit it as: Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0. EU documents keep the credit of their institution, given in their `reuse` line.

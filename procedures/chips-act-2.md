@@ -10,7 +10,7 @@ Drawing: [chips-act-2.svg](chips-act-2.svg), [chips-act-2.pdf](chips-act-2.pdf) 
 - **Council:** working party, latest document 14 Dec 2026
 - **Latest activity:** 14 Dec 2026 · Council: Working Party on Competitiveness and Growth (Industry) (Chips Act 2.0): Examination of the Presidency … (CM 5401/26 REV 1)
 - **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/chips-act-2.html). Next step: EP committee vote. On track until 13 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
+- **Forecast:** Official Journal around Oct 2028 (median; half of the runs Mar 2028 – Apr 2029), [forecast page](../forecast/chips-act-2.html). Next step: EP committee vote. On track until 13 Sep 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 
@@ -140,7 +140,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-10 | [WK 19299/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109321) | council-note | Presidency flash note for the meetings of the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 | not public\* | – | – | – |
 | 2026-12-14 | [ST 17229/26](https://data.consilium.europa.eu/doc/document/ST-17229-2026-INIT/en/pdf) | council-note | Presentation by Czech National Semiconductor Cluster, z.s. (agenda item 3) at the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-16.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
 
 ## Texts as Markdown
 

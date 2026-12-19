@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-19",
  "views": [
   {
    "key": "all",
@@ -51,10 +51,24 @@
      "top": true
     },
     {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "act": "Industrial Accelerator Act",
-     "text": "Council: Mandate for negotiations with the European Parliament (not public)",
+     "text": "European Parliament: Plenary confirms mandate for trilogues",
      "url": "procedures/industrial-accelerator-act.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-16",
+     "act": "Simplification of the medical devices rules",
+     "text": "European Parliament: Plenary refers back for trilogues",
+     "url": "procedures/medical-devices-simplification.html",
+     "top": true
+    },
+    {
+     "date": "2026-12-16",
+     "act": "Simplification of the medical devices rules",
+     "text": "European Parliament: Plenary adopts amendments (mandate for trilogues)",
+     "url": "procedures/medical-devices-simplification.html",
      "top": true
     },
     {
@@ -62,14 +76,14 @@
      "act": "Industrial Accelerator Act",
      "text": "Council: Mandate for negotiations with the European Parliament (not public)",
      "url": "procedures/industrial-accelerator-act.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-15",
      "act": "Simplification of the medical devices rules",
      "text": "European Parliament: Plenary debate",
      "url": "procedures/medical-devices-simplification.html",
-     "top": true
+     "top": false
     },
     {
      "date": "2026-12-14",
@@ -93,30 +107,16 @@
      "top": false
     },
     {
-     "date": "2026-12-11",
-     "act": "Cybersecurity Act 2",
-     "text": "Council released 1 document listed as not public, incl. Presidency first compromise text Title IV (Security …",
-     "url": "procedures/csa2.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-16",
+     "date": "2026-12-17",
      "act": "Simplification of the medical devices rules",
-     "text": "Council released 2 documents listed as not public, incl. General approach",
+     "text": "Council released 4 documents listed as not public, incl. General approach",
      "url": "procedures/medical-devices-simplification.html",
      "top": false
     },
     {
-     "date": "2026-12-11",
-     "act": "Digital Networks Act",
-     "text": "Council: Presidency compromise text - Articles 36-45 (not public)",
-     "url": "procedures/dna.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "act": "Cyber Resilience Act",
-     "text": "8 standardisation projects moved on, e.g. FprEN 40000-1-3:2026: Under Approval",
+     "text": "8 standardisation projects moved on, e.g. EN 304 635: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": false
     },
@@ -149,9 +149,9 @@
      "top": false
     },
     {
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "act": "Radio Equipment Directive",
-     "text": "9 standardisation projects moved on, e.g. EN 302 340: Approval Stage – Final deliverable adopted for …",
+     "text": "9 standardisation projects moved on, e.g. EN 302 340: Publication",
      "url": "procedures/index.html",
      "top": false
     },
@@ -170,17 +170,10 @@
      "top": false
     },
     {
-     "date": "2026-12-11",
-     "act": "Toy Safety Regulation",
-     "text": "2 standardisation projects moved on, e.g. EN IEC 62115:2020/A1:2026: Published",
-     "url": "procedures/toy-safety-regulation.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-11",
-     "act": "Public Procurement Act",
-     "text": "Council released 2 documents listed as not public",
-     "url": "procedures/public-procurement-act.html",
+     "date": "2026-12-18",
+     "act": "European Health Data Space Regulation",
+     "text": "4 new meetings or documents of committees and expert groups",
+     "url": "procedures/ehds.html",
      "top": false
     },
     {
@@ -191,24 +184,10 @@
      "top": false
     },
     {
-     "date": "2026-12-17",
-     "act": "European Health Data Space Regulation",
-     "text": "4 new meetings or documents of committees and expert groups",
-     "url": "procedures/ehds.html",
-     "top": false
-    },
-    {
      "date": "2026-12-16",
      "act": "Regulation on European standardisation",
-     "text": "3 new meetings or documents of committees and expert groups",
+     "text": "2 new meetings or documents of committees and expert groups",
      "url": "procedures/standardisation-regulation.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-11",
-     "act": "Cybersecurity Act 2",
-     "text": "3 Council PDFs replaced",
-     "url": "procedures/csa2.html",
      "top": false
     }
    ]
@@ -242,16 +221,9 @@
    ],
    "recap": [
     {
-     "date": "2026-12-11",
-     "act": "Cybersecurity Act 2",
-     "text": "Council released 1 document listed as not public, incl. Presidency first compromise text Title IV (Security …",
-     "url": "procedures/csa2.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-17",
+     "date": "2026-12-18",
      "act": "Cyber Resilience Act",
-     "text": "8 standardisation projects moved on, e.g. FprEN 40000-1-3:2026: Under Approval",
+     "text": "8 standardisation projects moved on, e.g. EN 304 635: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": true
     },
@@ -279,16 +251,9 @@
     {
      "date": "2026-12-16",
      "act": "Regulation on European standardisation",
-     "text": "3 new meetings or documents of committees and expert groups",
+     "text": "2 new meetings or documents of committees and expert groups",
      "url": "procedures/standardisation-regulation.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-11",
-     "act": "Cybersecurity Act 2",
-     "text": "3 Council PDFs replaced",
-     "url": "procedures/csa2.html",
-     "top": false
+     "top": true
     }
    ]
   }

@@ -10,7 +10,7 @@ Drawing: [epa.svg](epa.svg), [epa.pdf](epa.pdf) · Web page: [epa.html](epa.html
 - **Council:** working party, latest document 11 Dec 2026
 - **Latest activity:** 11 Dec 2026 · Council: Proposal for a Regulation of the European Parliament and of the Council establishing … (ST 16915/26)
 - **Next steps:** Referral to an EP committee; Council working party
-- **Forecast:** Official Journal around Feb 2029 (median; half of the runs Jul 2028 – Jan 2030), [forecast page](../forecast/epa.html). Next step: Referral to EP committee. On track until 14 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2028.
+- **Forecast:** Official Journal around Jan 2029 (median; half of the runs Jul 2028 – Jan 2030), [forecast page](../forecast/epa.html). Next step: Referral to EP committee. On track until 14 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2028.
 
 ## Events
 
