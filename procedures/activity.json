@@ -11903,32 +11903,6 @@
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
-  },
-  {
-   "date": "2025-12-19",
-   "act": "ehds",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "Summary record published: 4th meeting: Committee on the European Health Data Space (EHDS) (2025-12-05)",
-   "doc": "summary record",
-   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/112105/1/consult",
-   "key": "C131500-S112105/1",
-   "page": "ehds",
-   "type": "Committees",
-   "hub": null
-  },
-  {
-   "date": "2025-12-19",
-   "act": "ehds",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "Agenda published: 4th meeting: Committee on the European Health Data Space (EHDS) (2025-12-05)",
-   "doc": "agenda",
-   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/112104/1/consult",
-   "key": "C131500-A112104/1",
-   "page": "ehds",
-   "type": "Committees",
-   "hub": null
   }
  ]
 }
