@@ -11,7 +11,6 @@ The legislative procedures still under negotiation: where each stands, what happ
 | Q2 2026 | [AI Act](../acts/ai-act.html) | Implementing act adopted, publication pending: Artificial Intelligence Act - arrangements for the conduct of proceedings by the Commission | Commission Register of delegated acts (RegDel) |
 | Q4 2026 | [AI Act](../acts/ai-act.html) | Implementing act planned: Articles 75c – 75d AI Act Implementing Act | Commission Register of delegated acts (RegDel) |
 | Q4 2026 | [NIS-2](../acts/nis2.html) | Implementing act planned: Common incident reporting templates under the NIS2 Directive | Commission Register of delegated acts (RegDel) |
-| 21 Dec 2026 | [CRA](../acts/cra.html) | Formal vote forecast by CEN-CENELEC: prEN 40000-9-1 | CEN-CENELEC work programme |
 | 22 Dec 2026 | [NIS-2](../acts/nis2.html) | Feedback closes: Draft implementing regulation, Common incident reporting templates under the NIS2 Directive | European Commission, "Have your say" |
 | 22 Dec 2026 | [AI Act](../acts/ai-act.html) | ENISA consultation closes: Draft As LLMs evolve from prompt-based tools into autonomous, agentic AI systems, how should organisations secure their use in cybersecurity operations? | ENISA |
 | 24 Dec 2026 | [PPA](public-procurement-act.md) | Feedback closes: Proposal for a regulation, Revision of EU rules on public procurement | European Commission, "Have your say" |

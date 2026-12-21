@@ -10,7 +10,7 @@ converter: tools/pdf2md.py
 counts:
   recitals: 0
   articles: 0
-  annexes: 0
+  annexes: 2
 official_source: https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-2/de/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
 notice: Unofficial Markdown conversion made for reading and searching; conversion errors are possible. Only the official document linked in `official_source` is authentic.
@@ -28,7 +28,8 @@ Die Delegationen erhalten in der Anlage den Kompromissvorschlag des Vorsitzes f�
 
 ++**ANLAGE**++
 
-++**ANHANG I**++
+<a id="annex-i"></a>
+## Anhang I
 
 Die Anhänge I, II, III, VI, VII, VIII, IX, X, XI, XII, XIII, XIV und XV der Verordnung (EU) 2017/745 werden wie folgt geändert:
 
@@ -176,7 +177,8 @@ Bei Produkten, die in sterilem Zustand in Verkehr gebracht werden, wendet der He
 
 13. Anhang XV wird wie folgt geändert: b) Kapitel II wird wie folgt geändert: i) Abschnitt 1.4 erhält folgende Fassung: „1.4. Status des Antrags auf klinische Prüfung (d. h. Erstantrag, Wiedervorlage, wesentliche Änderung);“ ii) Abschnitt 1.6 erhält folgende Fassung: „1.6. bei einer Wiedervorlage des Antrags für ein Produkt, für das bereits ein Antrag eingereicht wurde, das Datum bzw. die Daten und die Referenznummer bzw. die Referenznummern des vorherigen Antrags oder, im Fall einer wesentlichen Änderung, ein Verweis auf den Originalantrag. Der Sponsor macht alle Änderungen gegenüber dem vorhergehenden Antrag kenntlich und begründet diese; insbesondere gibt er an, ob sie infolge von Schlussfolgerungen vorangegangener Überprüfungen der zuständigen Behörde oder der Ethik-Kommission vorgenommen wurden.“
 
-++**ANHANG II**++
+<a id="annex-ii"></a>
+## Anhang II
 
 Die Anhänge I, II, III, VI, VII, IX, X, XI, XII, XIII und XIV der Verordnung (EU) 2017/746 werden wie folgt geändert:
 
