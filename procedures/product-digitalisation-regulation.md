@@ -1,6 +1,6 @@
 # Legislative procedure – Omnibus IV – Digitalisation and common specifications (Regulation) – COM(2025) 504 (proposal)
 
-Procedure 2025/0134(COD), as of 17 Dec 2026.
+Procedure 2025/0134(COD), as of 21 Dec 2026.
 Drawing: [product-digitalisation-regulation.svg](product-digitalisation-regulation.svg), [product-digitalisation-regulation.pdf](product-digitalisation-regulation.pdf) · Web page: [product-digitalisation-regulation.html](product-digitalisation-regulation.html)
 
 ## Status and next steps
@@ -8,9 +8,9 @@ Drawing: [product-digitalisation-regulation.svg](product-digitalisation-regulati
 - **Stage:** EP position adopted
 - **Parliament:** position at first reading 24 Nov 2026
 - **Council:** mandate (ST 13232/25 of 26 Sep 2025)
-- **Latest activity:** 16 Dec 2026 · Signature and publication: Signature by the Presidents of EP and Council
+- **Latest activity:** 18 Dec 2026 · Council: Abstimmungsergebnis – VERORDNUNG DES EUROPÄISCHEN parlaments und des rates zur Änderung … (ST 17474/26)
 - **Next steps:** Council approves the EP position (Art. 294(4) TFEU); signature and publication in the OJ
-- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Dec 2026 – Jan 2027), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Official Journal. On track until 15 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
+- **Forecast:** Official Journal around Jan 2027 (median; half of the runs Jan 2027 – Jan 2027), [forecast page](../forecast/product-digitalisation-regulation.html). Next step: Official Journal. On track until 15 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2026.
 
 ## Events
 
@@ -170,8 +170,9 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-27 | [ST 16470/26](https://data.consilium.europa.eu/doc/document/ST-16470-2026-INIT/en/pdf) | council-note | Vorschlag für eine VERORDNUNG DES EUROPÄISCHEN parlaments und des rates zur Änderung der Verordnungen (EU) Nr. 765/2008, (EU) 2016/424, (EU) 2016/425, (EU) … | public | – | – | – |
 | 2026-12-02 | [PE 52/26](https://data.consilium.europa.eu/doc/document/PE-52-2026-INIT/en/pdf) | council-note | Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and … | public | – | – | – |
 | 2026-12-04 | [ST 16720/26](https://data.consilium.europa.eu/doc/document/ST-16720-2026-INIT/en/pdf) | council-note | Draft Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 … | public | – | – | – |
+| 2026-12-18 | [ST 17474/26](https://data.consilium.europa.eu/doc/document/ST-17474-2026-INIT/en/pdf) | council-note | Abstimmungsergebnis – VERORDNUNG DES EUROPÄISCHEN parlaments und des rates zur Änderung der Verordnungen (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-21.
 
 1 document that the official procedure file listed for this procedure earlier is no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

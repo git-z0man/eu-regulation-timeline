@@ -87,7 +87,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-19 | [WK 17710/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/104529) | council-note | Chapter 4 and 5/Presentation by the Commission | not public\* | – | – | – |
 | 2026-12-16 | [ST 17279/26](https://data.consilium.europa.eu/doc/document/ST-17279-2026-INIT/en/pdf) | council-note | Attendance of third party at the Working Party on Technical Harmonisation on 13 January 2027 - Approval | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-21.
 
 ## Texts as Markdown
 

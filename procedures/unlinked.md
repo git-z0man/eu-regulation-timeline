@@ -7,7 +7,7 @@ Link removed: the day our daily check of the procedure file first missed the doc
 | Link removed | Procedure | Document | Kind | Date | Status | Link was in | Now in | Replaced by | Linked again |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-17 | [Targeted amendment of NIS-2 (simplification, alignment with CSA2)](nis2-amendment.md) | ST 17193/26 REV 1 | agenda | 2026-12-15 | – | Cellar procedure file 2026/12 | – | ST 17193/26 REV 2 | – |
-| 2026-12-17 | [Industrial Accelerator Act](industrial-accelerator-act.md) | ST 17193/26 REV 1 | agenda | 2026-12-15 | – | Cellar procedure file 2026/68 | – | ST 17193/26 REV 2 | – |
+| 2026-12-17 | [Industrial Accelerator Act](industrial-accelerator-act.md) | ST 17193/26 REV 1 | agenda | 2026-12-15 | – | Cellar procedure file 2026/68 | – | ST 17193/26 REV 2 | 2026-12-21 |
 | 2026-12-17 | [Cybersecurity Act 2](csa2.md) | ST 17193/26 REV 1 | agenda | 2026-12-15 | – | Cellar procedure file 2026/11 | – | ST 17193/26 REV 2 | – |
 | 2026-12-16 | [Targeted amendment of NIS-2 (simplification, alignment with CSA2)](nis2-amendment.md) | ST 17193/26 | agenda | 2026-12-14 | – | Cellar procedure file 2026/12 | – | ST 17193/26 REV 1 | – |
 | 2026-12-16 | [Targeted amendment of NIS-2 (simplification, alignment with CSA2)](nis2-amendment.md) | [CM 5437/26](http://publications.europa.eu/resource/cellar/f1c3515a-f589-11f1-a9c0-01aa75ed71a1) | agenda | 2026-12-11 | – | Cellar procedure file 2026/12 | none | – | – |

@@ -14,7 +14,7 @@ Official source: [ENISA website (ad hoc working groups)](https://www.enisa.europ
 
 Tasks:
 
-- The group supports ENISA’s activities in: putting forward analyses, recommendations and good practices that ensure appropriate cybersecurity levels of digital products and services during their planning, design, development, and maintenance; the maintenance of the EU Vulnerability Database, its cooperation with the Common Vulnerabilities and Exposures (CVE) Program, and potential other activities that contribute to serving its stakeholders and providing the expected value based on a delivery of matured services.
+- The group supports ENISA in strengthening cybersecurity across digital products and services and maintaining the EU Vulnerability Database through stakeholder-focused services and collaboration. In particular, the group supports ENISA’s activities in: putting forward analyses, recommendations and good practices that ensure appropriate cybersecurity levels of digital products and services during their planning, design, development, and maintenance; the maintenance of the EU Vulnerability Database, its cooperation with the Common Vulnerabilities and Exposures (CVE) Program, and potential other activities that contribute to serving its stakeholders and providing the expected value based on a delivery of matured services.
 
 ## Documents of the group
 

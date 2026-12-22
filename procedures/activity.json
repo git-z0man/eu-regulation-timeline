@@ -1,6 +1,149 @@
 {
  "items": [
   {
+   "date": "2026-12-21",
+   "act": "red",
+   "title": "RED",
+   "actor": "SES SCN",
+   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Stable draft",
+   "doc": "EN 304 122",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73754",
+   "key": "eso-DEN/SES-00475-2026-12-21",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-21",
+   "act": "red",
+   "title": "RED",
+   "actor": "ATTM TM4",
+   "label": "EN 302 326-2 – Part 2: Harmonised Standard for access to radio spectrum HS Digital Multipoint Radio Equip: Citation in the OJ",
+   "doc": "EN 302 326-2",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67472",
+   "key": "eso-REN/ATTM-0461-2026-12-21",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-21",
+   "act": "red",
+   "title": "RED",
+   "actor": "ERM WG11",
+   "label": "EN 300 328 – Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access : Drafting Stage – Stable draft",
+   "doc": "EN 300 328",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73699",
+   "key": "eso-REN/ERM-WG11-13-2026-12-21",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-21",
+   "act": "digital-decade",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "other document",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/117193/1/consult",
+   "key": "C120400-O117193/1",
+   "page": "digital-decade",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-21",
+   "act": "digital-decade",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "other document",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/117194/1/consult",
+   "key": "C120400-O117194/1",
+   "page": "digital-decade",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-21",
+   "act": "digital-decade",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "other document",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/117195/1/consult",
+   "key": "C120400-O117195/1",
+   "page": "digital-decade",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-21",
+   "act": "digital-decade",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Draft implementing act published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "draft implementing act",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/117188/1/consult",
+   "key": "C120400-D117188/1",
+   "page": "digital-decade",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-21",
+   "act": "digital-decade",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Draft implementing act published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "draft implementing act v2",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/117188/2/consult",
+   "key": "C120400-D117188/2",
+   "page": "digital-decade",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-21",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 636 – Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems: Approval Stage – EC assessment before WNV requested",
+   "doc": "EN 304 636",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
+   "key": "eso-DEN/CYBER-EUS-0020-2026-12-21",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-21",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 625",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
+   "key": "eso-DEN/CYBER-EUS-0017-2026-12-21",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-21",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 621",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
+   "key": "eso-DEN/CYBER-EUS-009-2026-12-21",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
    "date": "2026-12-18",
    "act": "red",
    "title": "RED",
@@ -38,6 +181,54 @@
    "page": null,
    "type": "Standardisation",
    "hub": null
+  },
+  {
+   "date": "2026-12-18",
+   "act": "industrial-accelerator-act",
+   "actor": "Council",
+   "label": "Released: Council compromise of 2026-11-24 (Fourth Presidency compromise text on the draft proposal for a Regulation on establishing …), listed as not public since 2026-11-27",
+   "doc": "WK 18171/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-18171-2026-INIT/en/pdf",
+   "key": "WK 18171/26-released",
+   "page": "industrial-accelerator-act",
+   "type": "Released",
+   "kind": "council-compromise",
+   "doc_date": "2026-11-24",
+   "doc_title": "Fourth Presidency compromise text on the draft proposal for a Regulation on establishing …",
+   "withheld_since": "2026-11-27",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)"
+  },
+  {
+   "date": "2026-12-18",
+   "act": "industrial-accelerator-act",
+   "actor": "Council",
+   "label": "Released: Council compromise of 2026-11-23 (Fourth Presidency compromise text), listed as not public since 2026-11-24",
+   "doc": "ST 15418/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15418-2026-INIT/en/pdf",
+   "key": "ST 15418/26-released",
+   "page": "industrial-accelerator-act",
+   "type": "Released",
+   "kind": "council-compromise",
+   "doc_date": "2026-11-23",
+   "doc_title": "Fourth Presidency compromise text",
+   "withheld_since": "2026-11-24",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)"
+  },
+  {
+   "date": "2026-12-18",
+   "act": "space-act",
+   "actor": "Council",
+   "label": "Released: Council note of 2026-11-20 (EU Space Act - Space-based data - activities - PowerPoint presentation), listed as not public since 2026-11-23",
+   "doc": "WK 18038/26",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-18038-2026-INIT/en/pdf",
+   "key": "WK 18038/26-released",
+   "page": "space-act",
+   "type": "Released",
+   "kind": "council-note",
+   "doc_date": "2026-11-20",
+   "doc_title": "EU Space Act - Space-based data - activities - PowerPoint presentation",
+   "withheld_since": "2026-11-23",
+   "title": "EU Space Act – COM(2025) 335 (proposal)"
   },
   {
    "date": "2026-12-18",
@@ -121,19 +312,6 @@
    "key": "C03000-S120264/1",
    "page": null,
    "type": "Committees",
-   "hub": null
-  },
-  {
-   "date": "2026-12-17",
-   "act": "red",
-   "title": "RED",
-   "actor": "SES SCN",
-   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Stable draft",
-   "doc": "EN 304 122",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73754",
-   "key": "eso-DEN/SES-00475-2026-12-17",
-   "page": null,
-   "type": "Standardisation",
    "hub": null
   },
   {
@@ -440,19 +618,6 @@
    "act": "cra",
    "title": "CRA",
    "actor": "CYBER EUSR",
-   "label": "EN 304 636 – Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems: Drafting Stage – 7 V – EC assessment before EV requested",
-   "doc": "EN 304 636",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
-   "key": "eso-DEN/CYBER-EUS-0020-2026-12-15",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-15",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
    "label": "EN 304 627 – Cybersecurity requirements for routers, modems intended for the connection to the internet: Approval Stage – EC assessment before WNV requested",
    "doc": "EN 304 627",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
@@ -576,19 +741,6 @@
    "key": "CM 5401/26 REV 1",
    "page": "chips-act-2",
    "type": "Legislation"
-  },
-  {
-   "date": "2026-12-14",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 621 – Cybersecurity requirements for Network Management systems: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 621",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
-   "key": "eso-DEN/CYBER-EUS-009-2026-12-14",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
   },
   {
    "date": "2026-12-11",
@@ -772,19 +924,6 @@
    "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)"
   },
   {
-   "date": "2026-12-11",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "prEN 50770-1-1 – Security for Operational Technologies - Part 1: Security Profile for firewalls and intrusi: Under Approval",
-   "doc": "prEN 50770-1-1",
-   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
-   "key": "eso-prEN 50770-1-1-2026-12-11",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
    "date": "2026-12-10",
    "act": "standardisation-revision",
    "actor": "Council",
@@ -847,9 +986,9 @@
    "title": "Digital Networks Act – COM(2026) 16 (proposal)",
    "actor": "European Parliament",
    "label": "IMCO opinion adopted",
-   "doc": "EP procedure file",
-   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0013%28COD%29",
-   "key": "IMCO opinion adopted",
+   "doc": "PE789.906",
+   "url": "https://www.europarl.europa.eu/doceo/document/IMCO-AD-789906_EN.pdf",
+   "key": "PE789.906",
    "page": "dna",
    "type": "Legislation"
   },
@@ -919,6 +1058,19 @@
    "page": "cloud-ai-development-act",
    "type": "Legislation",
    "meeting": true
+  },
+  {
+   "date": "2026-12-10",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "prEN 50770-1-1:2027 – Security for Operational Technologies - Part 1: Security Profile for firewalls (based on E: Under Approval",
+   "doc": "prEN 50770-1-1:2027",
+   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
+   "key": "eso-prEN 50770-1-1:2027-2026-12-10",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
   },
   {
    "date": "2026-12-09",
@@ -1040,19 +1192,6 @@
    "doc": "EN 304 626",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415",
    "key": "eso-DEN/CYBER-EUS-0012-2026-12-08",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-08",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 625",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
-   "key": "eso-DEN/CYBER-EUS-0017-2026-12-08",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
@@ -2036,13 +2175,12 @@
    "act": "industrial-accelerator-act",
    "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
    "actor": "Council",
-   "label": "Fourth Presidency compromise text on the draft proposal for a Regulation on establishing … (not public)",
+   "label": "Fourth Presidency compromise text on the draft proposal for a Regulation on establishing …",
    "doc": "WK 18171/26",
-   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/105426",
+   "url": "https://data.consilium.europa.eu/doc/document/WK-18171-2026-INIT/en/pdf",
    "key": "WK 18171/26",
    "page": "industrial-accelerator-act",
-   "type": "Legislation",
-   "listed": "council-compromise"
+   "type": "Legislation"
   },
   {
    "date": "2026-11-24",
@@ -2129,13 +2267,12 @@
    "act": "industrial-accelerator-act",
    "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
    "actor": "Council",
-   "label": "Fourth Presidency compromise text (not public)",
+   "label": "Fourth Presidency compromise text",
    "doc": "ST 15418/26",
-   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/105318",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-15418-2026-INIT/en/pdf",
    "key": "ST 15418/26",
    "page": "industrial-accelerator-act",
-   "type": "Legislation",
-   "listed": "council-compromise"
+   "type": "Legislation"
   },
   {
    "date": "2026-11-23",
@@ -5091,19 +5228,6 @@
   },
   {
    "date": "2026-10-09",
-   "act": "red",
-   "title": "RED",
-   "actor": "ERM WG11",
-   "label": "EN 300 328 – Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access : Drafting Stage – Stable draft",
-   "doc": "EN 300 328",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=73699",
-   "key": "eso-REN/ERM-WG11-13-2026-10-09",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
-  },
-  {
-   "date": "2026-10-09",
    "act": "ai-act",
    "title": "AI Act",
    "actor": "Artificial Intelligence Committee",
@@ -7742,6 +7866,41 @@
    "type": "Legislation"
   },
   {
+   "date": "2026-07-02",
+   "act": "digital-decade",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers",
+   "doc": "draft implementing act, draft implementing act v2, other document, other document, other document",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1277/consult",
+   "key": "C120400-CMTD(2026)1277",
+   "links": [
+    [
+     "draft implementing act",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/117188/1/consult"
+    ],
+    [
+     "draft implementing act v2",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/117188/2/consult"
+    ],
+    [
+     "other document",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/117193/1/consult"
+    ],
+    [
+     "other document",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/117194/1/consult"
+    ],
+    [
+     "other document",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/117195/1/consult"
+    ]
+   ],
+   "page": "digital-decade",
+   "type": "Committees",
+   "hub": null
+  },
+  {
    "date": "2026-07-01",
    "act": "chips-act-2",
    "title": "Chips Act 2.0 – COM(2026) 504 (proposal)",
@@ -9330,19 +9489,6 @@
    "key": "ST 9121/26",
    "page": "csa2",
    "type": "Legislation"
-  },
-  {
-   "date": "2026-05-12",
-   "act": "red",
-   "title": "RED",
-   "actor": "ATTM TM4",
-   "label": "EN 302 326-2 – Part 2: Harmonised Standard for access to radio spectrum HS Digital Multipoint Radio Equip: Delivery to the EC",
-   "doc": "EN 302 326-2",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=67472",
-   "key": "eso-REN/ATTM-0461-2026-05-12",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
   },
   {
    "date": "2026-05-12",

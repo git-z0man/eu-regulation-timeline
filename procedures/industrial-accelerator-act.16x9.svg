@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#ffffff"/>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family='"Source Sans 3", Helvetica, Arial, sans-serif' x="48" y="48" width="1824" height="984" viewBox="0 0 1800 871" preserveAspectRatio="xMidYMid meet">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family='"Source Sans 3", Helvetica, Arial, sans-serif' x="48" y="48" width="1824" height="984" viewBox="0 0 1800 884" preserveAspectRatio="xMidYMid meet">
 <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:creator>Steffen Zimmermann</dc:creator><dc:source>https://git-z0man.github.io/eu-regulation-timeline/</dc:source><dc:rights>Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0</dc:rights><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/></cc:Work></rdf:RDF></metadata>
-<rect width="1800" height="871" fill="#ffffff"/>
-<g class="procedure" data-route="" data-state="ongoing" data-as_of="2026-12-18">
+<rect width="1800" height="884" fill="#ffffff"/>
+<g class="procedure" data-route="" data-state="ongoing" data-as_of="2026-12-21">
 <text font-size="18" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="28.3">Legislative procedure – Industrial Accelerator Act – COM(2026) 100 (proposal)</tspan></text>
-<text font-size="11" fill="#454c53" text-anchor="start"><tspan x="24.0" y="48.9">Procedure 2026/0068(COD). State as of 18 Dec 2026: steps done and in progress are marked. Upper part: the ordinary legislative procedure (Art. 294 TFEU); lower part: the act&#x27;s procedure over time. Every event cites its source (see industrial-accelerator-act.html).</tspan></text>
+<text font-size="11" fill="#454c53" text-anchor="start"><tspan x="24.0" y="48.9">Procedure 2026/0068(COD). State as of 21 Dec 2026: steps done and in progress are marked. Upper part: the ordinary legislative procedure (Art. 294 TFEU); lower part: the act&#x27;s procedure over time. Every event cites its source (see industrial-accelerator-act.html).</tspan></text>
 <text font-size="13" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="82.5">Ordinary legislative procedure (Art. 294 TFEU)</tspan></text>
 <rect x="1010.0" y="94.0" width="22.0" height="11.0" fill="#e3eeef" stroke="#0f5a63" stroke-width="1.5"/>
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1041.0" y="102.7">route taken / step done</tspan></text>
@@ -75,23 +75,23 @@
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1424.0" y="398.6">phase</tspan></text>
 <line x1="1470.0" y1="388.0" x2="1470.0" y2="403.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1480.0" y="398.6">date of this drawing</tspan></text>
-<line x1="210.0" y1="440.0" x2="210.0" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="343.3" y1="440.0" x2="343.3" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="210.0" y1="440.0" x2="210.0" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="343.3" y1="440.0" x2="343.3" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="343.3" y="435.1">Apr</tspan></text>
-<line x1="472.4" y1="440.0" x2="472.4" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="605.7" y1="440.0" x2="605.7" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="734.8" y1="440.0" x2="734.8" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="472.4" y1="440.0" x2="472.4" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="605.7" y1="440.0" x2="605.7" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="734.8" y1="440.0" x2="734.8" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="734.8" y="435.1">Jul</tspan></text>
-<line x1="868.1" y1="440.0" x2="868.1" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1001.5" y1="440.0" x2="1001.5" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1130.5" y1="440.0" x2="1130.5" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="868.1" y1="440.0" x2="868.1" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1001.5" y1="440.0" x2="1001.5" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1130.5" y1="440.0" x2="1130.5" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="1130.5" y="435.1">Oct</tspan></text>
-<line x1="1263.8" y1="440.0" x2="1263.8" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1392.9" y1="440.0" x2="1392.9" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1526.2" y1="440.0" x2="1526.2" y2="787.0" stroke="#b5bac0" stroke-width="1"/>
+<line x1="1263.8" y1="440.0" x2="1263.8" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1392.9" y1="440.0" x2="1392.9" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1526.2" y1="440.0" x2="1526.2" y2="800.0" stroke="#b5bac0" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle" font-weight="bold"><tspan x="1526.2" y="435.1">Jan 2027</tspan></text>
-<line x1="1659.6" y1="440.0" x2="1659.6" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1780.0" y1="440.0" x2="1780.0" y2="787.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1659.6" y1="440.0" x2="1659.6" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1780.0" y1="440.0" x2="1780.0" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
 <rect x="20.0" y="440.0" width="1760.0" height="50.0" fill="#ffffff" stroke="#eceef0"/>
 <rect x="20.0" y="444.0" width="6.0" height="42.0" fill="#2a78d6" stroke="none"/>
 <text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="468.9">European Commission</tspan></text>
@@ -105,15 +105,15 @@
 <rect x="20.0" y="633.0" width="6.0" height="20.0" fill="#eda100" stroke="none" opacity="0.35"/>
 <text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="646.9">Trilogues (informal)</tspan></text>
 <text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="646.1">no events yet</tspan></text>
-<rect x="20.0" y="657.0" width="1760.0" height="102.0" fill="#ffffff" stroke="#eceef0"/>
-<rect x="20.0" y="661.0" width="6.0" height="94.0" fill="#4a3aa7" stroke="none"/>
-<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="711.9">Council</tspan></text>
-<rect x="20.0" y="759.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
-<rect x="20.0" y="763.0" width="6.0" height="20.0" fill="#454c53" stroke="none" opacity="0.35"/>
-<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="776.9">Signature and publication</tspan></text>
-<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="776.1">no events yet</tspan></text>
-<line x1="1466.0" y1="440.0" x2="1466.0" y2="787.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
-<text font-size="9" fill="#0f5a63" text-anchor="middle" font-weight="bold"><tspan x="1466.0" y="797.1">as of 18 Dec 2026</tspan></text>
+<rect x="20.0" y="657.0" width="1760.0" height="115.0" fill="#ffffff" stroke="#eceef0"/>
+<rect x="20.0" y="661.0" width="6.0" height="107.0" fill="#4a3aa7" stroke="none"/>
+<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="718.4">Council</tspan></text>
+<rect x="20.0" y="772.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
+<rect x="20.0" y="776.0" width="6.0" height="20.0" fill="#454c53" stroke="none" opacity="0.35"/>
+<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="789.9">Signature and publication</tspan></text>
+<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="789.1">no events yet</tspan></text>
+<line x1="1478.9" y1="440.0" x2="1478.9" y2="800.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
+<text font-size="9" fill="#0f5a63" text-anchor="middle" font-weight="bold"><tspan x="1478.9" y="810.1">as of 21 Dec 2026</tspan></text>
 <rect x="218.9" y="453.0" width="253.0" height="12.0" fill="#ffffff"/>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="222.9" y="462.1">04 Mar 2026 · Commission proposal (COM(2026) 100)</tspan></text></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100" target="_blank"><title>4 Mar 2026: Commission proposal – COM(2026) 100</title><polygon points="222.9041095890411,465 230.9041095890411,473 222.9041095890411,481 214.9041095890411,473" fill="#2a78d6" stroke="#14181c" stroke-width="1.5"/></a>
@@ -154,6 +154,8 @@
 <line x1="859.5" y1="738.0" x2="859.5" y2="722.0" stroke="#c3c8cd" stroke-width="1"/>
 <line x1="1005.8" y1="683.0" x2="1005.8" y2="710.0" stroke="#c3c8cd" stroke-width="1"/>
 <line x1="1195.0" y1="738.0" x2="1195.0" y2="722.0" stroke="#c3c8cd" stroke-width="1"/>
+<line x1="1358.5" y1="696.0" x2="1358.5" y2="710.0" stroke="#c3c8cd" stroke-width="1"/>
+<line x1="1362.8" y1="751.0" x2="1362.8" y2="722.0" stroke="#c3c8cd" stroke-width="1"/>
 <rect x="696.4" y="696.0" width="299.4" height="12.0" fill="#ffffff"/>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-10817-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="700.4" y="705.1">23 Jun 2026 · Partial Presidency compromise text (ST 10817/26)</tspan></text></a>
 <rect x="709.3" y="725.0" width="299.4" height="12.0" fill="#ffffff"/>
@@ -170,6 +172,10 @@
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-14387-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1195.0" y="734.1">16 Oct 2026 · Third Presidency compromise text (ST 14387/26)</tspan></text></a>
 <rect x="1191.0" y="738.0" width="365.2" height="12.0" fill="#ffffff"/>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/WK-16104-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1195.0" y="747.1">16 Oct 2026 · Third Presidency compromise text (clean version) (WK 16104/26)</tspan></text></a>
+<rect x="1354.5" y="683.0" width="294.7" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-15418-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1358.5" y="692.1">23 Nov 2026 · Fourth Presidency compromise text (ST 15418/26)</tspan></text></a>
+<rect x="1278.5" y="751.0" width="501.5" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/WK-18171-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1282.5" y="760.1">24 Nov 2026 · Fourth Presidency compromise text on the draft proposal for a Regulation on … (WK 18171/26)</tspan></text></a>
 <text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="274.5" y="704.9">Working Party on Competitiveness and Growth: 17 meetings (16 Mar 2026 – 26 Oct 2026; ● each)</tspan></text>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-1921-2026-REV-1/en/pdf" target="_blank"><title>16 Mar 2026: Working Party on Competitiveness and Growth (Industry): Presentation by the Commission Exchange of views … – CM 1921/26 REV 1</title><polygon points="274.52054794520546,712.5 278.02054794520546,716 274.52054794520546,719.5 271.02054794520546,716" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-2038-2026-INIT/en/pdf" target="_blank"><title>23 Mar 2026: Working Party on Competitiveness and Growth (Industry): Examination of the proposal (doc. ) (7009/26 + ADD 1) – CM 2038/26</title><polygon points="304.6301369863014,712.5 308.1301369863014,716 304.6301369863014,719.5 301.1301369863014,716" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
@@ -196,10 +202,12 @@
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-14387-2026-INIT/en/pdf" target="_blank"><title>16 Oct 2026: Third Presidency compromise text – ST 14387/26</title><polygon points="1195.0136986301368,710.5 1200.5136986301368,716 1195.0136986301368,721.5 1189.5136986301368,716" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/WK-16104-2026-INIT/en/pdf" target="_blank"><title>16 Oct 2026: Third Presidency compromise text (clean version) – WK 16104/26</title><polygon points="1195.0136986301368,710.5 1200.5136986301368,716 1195.0136986301368,721.5 1189.5136986301368,716" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4565-2026-INIT/en/pdf" target="_blank"><title>26 Oct 2026: Working Party on Competitiveness and Growth (Industry) (IAA): Examination of the third Presidency compromise … – CM 4565/26</title><polygon points="1238.027397260274,712.5 1241.527397260274,716 1238.027397260274,719.5 1234.527397260274,716" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<text font-size="11" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="818.9">Notes</tspan></text>
-<text font-size="9" fill="#6f757b" text-anchor="start"><tspan x="24.0" y="836.1">Labels are shortened; the procedure page lists every event in full with its document and source. Sources: EP Open Data API (procedure events), Cellar procedure file, Council register documents and agendas, EUR-Lex. Our own compilation, not an official record.</tspan></text>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-15418-2026-INIT/en/pdf" target="_blank"><title>23 Nov 2026: Fourth Presidency compromise text – ST 15418/26</title><polygon points="1358.4657534246576,710.5 1363.9657534246576,716 1358.4657534246576,721.5 1352.9657534246576,716" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/WK-18171-2026-INIT/en/pdf" target="_blank"><title>24 Nov 2026: Fourth Presidency compromise text on the draft proposal for a Regulation on establishing … – WK 18171/26</title><polygon points="1362.7671232876712,710.5 1368.2671232876712,716 1362.7671232876712,721.5 1357.2671232876712,716" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<text font-size="11" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="831.9">Notes</tspan></text>
+<text font-size="9" fill="#6f757b" text-anchor="start"><tspan x="24.0" y="849.1">Labels are shortened; the procedure page lists every event in full with its document and source. Sources: EP Open Data API (procedure events), Cellar procedure file, Council register documents and agendas, EUR-Lex. Our own compilation, not an official record.</tspan></text>
 </g>
-<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1776.0" y="862.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 18 Dec 2026</tspan></text>
+<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1776.0" y="875.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 21 Dec 2026</tspan></text>
 </svg>
 
 </svg>

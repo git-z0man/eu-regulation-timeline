@@ -2,506 +2,506 @@
   "forecast-ai-act-rule": {
     "pdf": "forecast-ai-act-rule.pdf",
     "png": "forecast-ai-act-rule.png",
-    "svg_sha256": "272034f2741e281e5c95325200840a5f0abe12bfc7a1d424ab3f6de05a0b40f9"
+    "svg_sha256": "be00114901d9371a64df8987b22faa047ed933927774be5e342bcbe7caf80a60"
   },
   "forecast-ai-act-rule-de": {
     "pdf": "forecast-ai-act-rule-de.pdf",
     "png": "forecast-ai-act-rule-de.png",
-    "svg_sha256": "ae3a46d6093369991618c75ad67df1cf46ba019cc7a6a4948c1789d8fa0bc042"
+    "svg_sha256": "b102a13fae6eff7cac72fdca7f408dd6dffafb2e081aac225e05dbe344577322"
   },
   "forecast-chips-act-2": {
     "pdf": "forecast-chips-act-2.pdf",
     "png": "forecast-chips-act-2.png",
-    "svg_sha256": "27850c3234838079cf1161d54cc3ae7f181882b33149536da997c45ab389a314"
+    "svg_sha256": "9b89172ca97f33e8d5c93afe7700bb776dbf5a1aa407560beba74292081f7708"
   },
   "forecast-chips-act-2-chance": {
     "pdf": "forecast-chips-act-2-chance.pdf",
     "png": "forecast-chips-act-2-chance.png",
-    "svg_sha256": "09c284705872c955cf3c4dee38127a4fede044665c699a816ae67c2f47056f5e"
+    "svg_sha256": "6250c3e79429add892f8e41eafa69e5d9e50b546338ac653f5798b5842239991"
   },
   "forecast-chips-act-2-rule": {
     "pdf": "forecast-chips-act-2-rule.pdf",
     "png": "forecast-chips-act-2-rule.png",
-    "svg_sha256": "2628c04fff60b27c58e4bf4b2aaafb67bd2c1860f5e91d72e16b956dd4b3a032"
+    "svg_sha256": "6081312e15c6c1eb4fbf5d390ca630054df291f46fbfadfccec6c8515409ee31"
   },
   "forecast-chips-act-2-rule-de": {
     "pdf": "forecast-chips-act-2-rule-de.pdf",
     "png": "forecast-chips-act-2-rule-de.png",
-    "svg_sha256": "e44d15b48ce815a132714b865620ddcebecb0d2bbff8982df71d47fdf8864d9a"
+    "svg_sha256": "30b4ba278963e00525aecc5132c93a52a41369a2c88359d0a11bf66284d1c530"
   },
   "forecast-cloud-ai-development-act": {
     "pdf": "forecast-cloud-ai-development-act.pdf",
     "png": "forecast-cloud-ai-development-act.png",
-    "svg_sha256": "65bd752cbb9bc27cdd689654a4d9b3a52546073fae3864107487aaeb7576acfd"
+    "svg_sha256": "97c90b501d1b344b6c9b32f606f3509bbfddfed6328908ea7b54d378577086e4"
   },
   "forecast-cloud-ai-development-act-chance": {
     "pdf": "forecast-cloud-ai-development-act-chance.pdf",
     "png": "forecast-cloud-ai-development-act-chance.png",
-    "svg_sha256": "3c231e05173d12d1601ed901fa4a7fb6303bffd02ad7bd85c901c4661705489d"
+    "svg_sha256": "3f6f9ebf18d1dba2ab3af3af5eca3f38fab7c6708323c3d2653cb13c667dcf4b"
   },
   "forecast-cloud-ai-development-act-rule": {
     "pdf": "forecast-cloud-ai-development-act-rule.pdf",
     "png": "forecast-cloud-ai-development-act-rule.png",
-    "svg_sha256": "c78ae9821280f789cfa979affea13b4caea491cf6d96e1f6561dc398f1918c62"
+    "svg_sha256": "0360b69d7fa5e6d3ff90b6de465947affa96da3121dd1b055aa65a87113c53da"
   },
   "forecast-cloud-ai-development-act-rule-de": {
     "pdf": "forecast-cloud-ai-development-act-rule-de.pdf",
     "png": "forecast-cloud-ai-development-act-rule-de.png",
-    "svg_sha256": "b15af7820e29ad3c3adab8db7435d152e4b32169cd50ad03e3dcca3b92aae2f8"
+    "svg_sha256": "deae400b3e7e2f94eba8e8c07ef98e743b2ccba59690f23cf3edb38e0d36961e"
   },
   "forecast-cra-rule": {
     "pdf": "forecast-cra-rule.pdf",
     "png": "forecast-cra-rule.png",
-    "svg_sha256": "48b6b723f368dc8e6252cfcdf718737ac09109f870cc7d19b43f1342fe7af74f"
+    "svg_sha256": "566519285f3fe2ee675ab34fda0225804853c6744f8ea899387747ae5aa51f74"
   },
   "forecast-cra-rule-de": {
     "pdf": "forecast-cra-rule-de.pdf",
     "png": "forecast-cra-rule-de.png",
-    "svg_sha256": "5f38ce1d3bc05f4cdcfc5634e3dd767d060a5a5df043f1be7c65cd89ad0803da"
+    "svg_sha256": "9bdcc6596a0b3cdb86a7deb6a29d1da4bf840bc8c066d9aee6b8e3b5a81e5cb5"
   },
   "forecast-csa2": {
     "pdf": "forecast-csa2.pdf",
     "png": "forecast-csa2.png",
-    "svg_sha256": "fe9c8859ab05ef0e484ce9ac6349f3380de91dd047afd08de3edafd4422d0a9b"
+    "svg_sha256": "936928bb3d9327e2287760fd08782c4b6ebef6759683f86f582fee6e3e16404c"
   },
   "forecast-csa2-chance": {
     "pdf": "forecast-csa2-chance.pdf",
     "png": "forecast-csa2-chance.png",
-    "svg_sha256": "716ee53c73cf76b5fb427ec57a22e7eeae0abd79a5c78d87e8e3cab72c27897f"
+    "svg_sha256": "246037d6bcfa97f3d054ae36a23c8f7435f9ee269cf0f8a8a4f30c6f4f374a02"
   },
   "forecast-csa2-rule": {
     "pdf": "forecast-csa2-rule.pdf",
     "png": "forecast-csa2-rule.png",
-    "svg_sha256": "918dc839989f9736ca5317abae0f679dcf9f8fcaa36a3636c6c3f659187e3466"
+    "svg_sha256": "aeccd4cc528a4b7a16ed437fb5ac17481dd62b9e113d3b2fd687817afc44fea9"
   },
   "forecast-csa2-rule-de": {
     "pdf": "forecast-csa2-rule-de.pdf",
     "png": "forecast-csa2-rule-de.png",
-    "svg_sha256": "55413e1432d1dc44c06d15aac4612f54c0f8793997dcb48e95294b018e6962e1"
+    "svg_sha256": "45853c150f67fc9b4650fb44eb3e1129de80442c095111adb2b061c5394e2586"
   },
   "forecast-digital-omnibus": {
     "pdf": "forecast-digital-omnibus.pdf",
     "png": "forecast-digital-omnibus.png",
-    "svg_sha256": "7336ddb48534ab358d3e9bea05bf8e0d426a711ed7e1296b88babcea46ef2502"
+    "svg_sha256": "47d9f8cbfd74934a832abbd80ac3a25b6d0f60fe4e908bf7bcd712d4ea1ced5e"
   },
   "forecast-digital-omnibus-ai-rule": {
     "pdf": "forecast-digital-omnibus-ai-rule.pdf",
     "png": "forecast-digital-omnibus-ai-rule.png",
-    "svg_sha256": "6812213c53377c118e4a29609268151ac68ab09dd47f647d53d76850f8bf809d"
+    "svg_sha256": "b0b75733f07558a8ebcda269601aaa7b03dd03e2426fbb87aca3230db1ec4f6c"
   },
   "forecast-digital-omnibus-ai-rule-de": {
     "pdf": "forecast-digital-omnibus-ai-rule-de.pdf",
     "png": "forecast-digital-omnibus-ai-rule-de.png",
-    "svg_sha256": "3845b79159e6af1203188e3b9449d073750caf0349435b754a58d04901f3dc85"
+    "svg_sha256": "cc384aec317655d96dd7cabfa29b40a6b51b8c7377a507421cb87a2c60526d79"
   },
   "forecast-digital-omnibus-chance": {
     "pdf": "forecast-digital-omnibus-chance.pdf",
     "png": "forecast-digital-omnibus-chance.png",
-    "svg_sha256": "8f838ddbe023117cc075d86e472427e36e1faf9860539622cb2424afaed69128"
+    "svg_sha256": "8d2b13c05b6a26e3580554bd2b824e0d12815c3fc6907b9a87c0919466bdb32e"
   },
   "forecast-digital-omnibus-rule": {
     "pdf": "forecast-digital-omnibus-rule.pdf",
     "png": "forecast-digital-omnibus-rule.png",
-    "svg_sha256": "dde35b2cfd545b312d58d60014550838852a71d52faa037bea99259d4ea39cc9"
+    "svg_sha256": "e4fecfc140846e1f7f7e7f92c1e4dc48c3c14dc0c6c095e86ea3744be70c80d3"
   },
   "forecast-digital-omnibus-rule-de": {
     "pdf": "forecast-digital-omnibus-rule-de.pdf",
     "png": "forecast-digital-omnibus-rule-de.png",
-    "svg_sha256": "e07f6673b4e0b9390fe1159672219bc8821d5e14c2b7f54f943ce9825434ba40"
+    "svg_sha256": "9cbf539a31958958d8029944c6dc34435b3af2990c7ac5d64a27003d3f72c262"
   },
   "forecast-diversification-instrument": {
     "pdf": "forecast-diversification-instrument.pdf",
     "png": "forecast-diversification-instrument.png",
-    "svg_sha256": "34d99a1ec5b1d6a5f45387d1dacf5445d13823b130823c396c8a6f46e0c1ccdb"
+    "svg_sha256": "7bb1fb4498407ddc5b7a3b2faec1f355e74e4227dc503a5af4ce6b2596e74327"
   },
   "forecast-diversification-instrument-chance": {
     "pdf": "forecast-diversification-instrument-chance.pdf",
     "png": "forecast-diversification-instrument-chance.png",
-    "svg_sha256": "bc4078d77aa879d45b07d35b4d2aec28b71daeae6a874fc0542eb7759a3471d6"
+    "svg_sha256": "26c982a7e29a0249b11d0b0d2f4eb908edc5e26d6037a20b8df2b2ba2fd9cfc1"
   },
   "forecast-diversification-instrument-rule": {
     "pdf": "forecast-diversification-instrument-rule.pdf",
     "png": "forecast-diversification-instrument-rule.png",
-    "svg_sha256": "5fecff1d1186655da6a34d27a3ef945cd130834d76c5a44522722d328c365030"
+    "svg_sha256": "3a9fdd1ebc311a2399ca0301fb4e2a0e464107aa0a5ca8ad5560e11bb855dd2e"
   },
   "forecast-diversification-instrument-rule-de": {
     "pdf": "forecast-diversification-instrument-rule-de.pdf",
     "png": "forecast-diversification-instrument-rule-de.png",
-    "svg_sha256": "02c4c0e7e9eb873a8c7b24996ed3149594cdde5be434a34cd196f49c1067fad1"
+    "svg_sha256": "f7c169a7248671740be7b621fa3181f749b182b4254c5de73cb5c7c1b321e556"
   },
   "forecast-dna": {
     "pdf": "forecast-dna.pdf",
     "png": "forecast-dna.png",
-    "svg_sha256": "52979a72748cd21410ef28e1b209afc95f0e91c424b0eb043392cc6c81c5e3b4"
+    "svg_sha256": "cdc973ee9f507476ffe543df1d1aad6efdeb55622315ba63724ab897a8003f49"
   },
   "forecast-dna-chance": {
     "pdf": "forecast-dna-chance.pdf",
     "png": "forecast-dna-chance.png",
-    "svg_sha256": "43bc95bcd8e499a49ff53b4acd15f0c0d608aff549cedaabd9cde122a64ac4d2"
+    "svg_sha256": "bbffb70864e038c5373117a3556efdf3f22a0440fb2bd8165f3507fb664ed605"
   },
   "forecast-dna-rule": {
     "pdf": "forecast-dna-rule.pdf",
     "png": "forecast-dna-rule.png",
-    "svg_sha256": "af8f2f7b04a31ea531a303b4b225ad802c45b27b937530a3193a5ab29152d5ba"
+    "svg_sha256": "74f872f01639460d20336b7a8e7eb4b4840faf2d6620d4f16cc7c6abaef5e310"
   },
   "forecast-dna-rule-de": {
     "pdf": "forecast-dna-rule-de.pdf",
     "png": "forecast-dna-rule-de.png",
-    "svg_sha256": "58b06046d22b41643c8e5711574e29cd23a20b23b4b237a9bc503e98cb3939c6"
+    "svg_sha256": "2f1b1ba73d9cbfe6c6b4e15c7ee6b26dd0d7f7e1bba4ecdc5f584856f4fe3136"
   },
   "forecast-epa": {
     "pdf": "forecast-epa.pdf",
     "png": "forecast-epa.png",
-    "svg_sha256": "36112ab82cba2e7f84ba6efe5ed14b94f70298d83c75f2184aae5acead18ff1a"
+    "svg_sha256": "3dc2366c63d91be3626cc684358491cbf429d541b55a29968ac049b4947711b0"
   },
   "forecast-epa-chance": {
     "pdf": "forecast-epa-chance.pdf",
     "png": "forecast-epa-chance.png",
-    "svg_sha256": "2cdfd516eebf0c1a19ae31fcac15cf1bf5fd4aa4f7b9a73dc26af661c657ba8f"
+    "svg_sha256": "25a45cfaf53e58861163a5e46d2154c9f3da60974f37b9b9c5d3c90987fc36df"
   },
   "forecast-epa-package": {
     "pdf": "forecast-epa-package.pdf",
     "png": "forecast-epa-package.png",
-    "svg_sha256": "08f067cab155f967d0dbc1a037b3a8876781178192483ab3b1126a2aef194040"
+    "svg_sha256": "b11fa31acd771cbeed5f4d97c01130e81436a98a81a651c830765672fa8ab498"
   },
   "forecast-epa-rule": {
     "pdf": "forecast-epa-rule.pdf",
     "png": "forecast-epa-rule.png",
-    "svg_sha256": "7f12fc0a1c1d1daf402ecf50cf772e69995ca8ad1ff2b55c5de26ea6cdd3a43c"
+    "svg_sha256": "60d555936f5a8d924bec8b06a0a61c61e55703b9b23ece705f5bfec9f026d7b9"
   },
   "forecast-epa-rule-de": {
     "pdf": "forecast-epa-rule-de.pdf",
     "png": "forecast-epa-rule-de.png",
-    "svg_sha256": "da4430389c2909526cdfa2a9348aadae1b90ffb2f5baac193303912405448993"
+    "svg_sha256": "62a554fcb4047eefdcc71458d4ae5a03f3f9739e0a17adf83b1f53144ad8a030"
   },
   "forecast-history": {
     "pdf": "forecast-history.pdf",
     "png": "forecast-history.png",
-    "svg_sha256": "a07d0bc4a5b2cc38439122c6bc26fea4c3edcb06d4d4d62baa1527df1e74c344"
+    "svg_sha256": "062d8f283130aa5e00c872de0562dc397d625d71d7235dfc45ecb992749666b2"
   },
   "forecast-industrial-accelerator-act": {
     "pdf": "forecast-industrial-accelerator-act.pdf",
     "png": "forecast-industrial-accelerator-act.png",
-    "svg_sha256": "c9d4442bbc143022021c8e2ea39bfe033f904068e04ab0b6e0f1bd59568ff956"
+    "svg_sha256": "592a63591eddfc7fa9ce87ccb787054af52c49f77cba45c61bf0c0d57f9ce8ec"
   },
   "forecast-industrial-accelerator-act-chance": {
     "pdf": "forecast-industrial-accelerator-act-chance.pdf",
     "png": "forecast-industrial-accelerator-act-chance.png",
-    "svg_sha256": "bb1f97b6fa0f037bbde373c686c255b1c71f02bbd0dc5d57509c4bc317746dcf"
+    "svg_sha256": "315a680578be7d7c560c1bec781115e38efe4b9561532baf79d06ce97b202067"
   },
   "forecast-industrial-accelerator-act-rule": {
     "pdf": "forecast-industrial-accelerator-act-rule.pdf",
     "png": "forecast-industrial-accelerator-act-rule.png",
-    "svg_sha256": "ea75e215ef7e9e8f0294123ca48425e1f65204c3e3ffd1133267d217282b30cf"
+    "svg_sha256": "065af60bc27ddf94dc856a78d94010b2e6cf105fd34a39d446280f918d00bad3"
   },
   "forecast-industrial-accelerator-act-rule-de": {
     "pdf": "forecast-industrial-accelerator-act-rule-de.pdf",
     "png": "forecast-industrial-accelerator-act-rule-de.png",
-    "svg_sha256": "209ea7379727bee6b1c023a124c7033896116c049a8dff3cffd36aec879ca8f0"
+    "svg_sha256": "421c381dd68c58303d55e7411a4e4a9cf704011ef78b5a425bc9e42f8046214b"
   },
   "forecast-machinery-regulation-rule": {
     "pdf": "forecast-machinery-regulation-rule.pdf",
     "png": "forecast-machinery-regulation-rule.png",
-    "svg_sha256": "1387686fd30838432ca5e20374574fbd35349a2b633c4dfe2e5de9434e046098"
+    "svg_sha256": "451568a1bd82211e327c4eb63b13402f8c0ca5e5211097beaf1fbc920aaaaf59"
   },
   "forecast-machinery-regulation-rule-de": {
     "pdf": "forecast-machinery-regulation-rule-de.pdf",
     "png": "forecast-machinery-regulation-rule-de.png",
-    "svg_sha256": "8032a8d1c3b479542e8c1bd883b7bf2969b88f60346bbc2d28c979c9b26baa73"
+    "svg_sha256": "a910e6f253f3ab557c84e498a9a32ca9fce5386eaa92d41c1f5f14c35db388ce"
   },
   "forecast-market-surveillance-rule": {
     "pdf": "forecast-market-surveillance-rule.pdf",
     "png": "forecast-market-surveillance-rule.png",
-    "svg_sha256": "df6f80ef5af45acb357098aa88fd7d04a0a82eacece0788561edcb8da835f769"
+    "svg_sha256": "84746d5e4817fe0fc20dbc09d1d49560a1bf3c7d9c1917f8f0a603323021be2b"
   },
   "forecast-market-surveillance-rule-de": {
     "pdf": "forecast-market-surveillance-rule-de.pdf",
     "png": "forecast-market-surveillance-rule-de.png",
-    "svg_sha256": "8a4a5b36d5a3828adc0f1a52e183a38f72fb90444b3c09c8f8b9c409ab82acd5"
+    "svg_sha256": "271a24b3ba074a78408334e02287c73b48c446c62135f74339f8c764132e6b6f"
   },
   "forecast-medical-devices-simplification": {
     "pdf": "forecast-medical-devices-simplification.pdf",
     "png": "forecast-medical-devices-simplification.png",
-    "svg_sha256": "85fabc5cf903b4b13feaf5793362ab3f69d96816fbb8e4ab53a70a7a02a340d3"
+    "svg_sha256": "ced061ff9620675d012b4b9c1a5ccfdda2a0271e9dc09998dc891189ac0687b0"
   },
   "forecast-medical-devices-simplification-chance": {
     "pdf": "forecast-medical-devices-simplification-chance.pdf",
     "png": "forecast-medical-devices-simplification-chance.png",
-    "svg_sha256": "684b89be08b544a50cb0e683ce3f41a9a1f25196c570fd798ebeb562aa4827c4"
+    "svg_sha256": "31904473a95e40c288c989acd3faf52d17c6aebca8b51e626795932395d13759"
   },
   "forecast-medical-devices-simplification-rule": {
     "pdf": "forecast-medical-devices-simplification-rule.pdf",
     "png": "forecast-medical-devices-simplification-rule.png",
-    "svg_sha256": "5cd3d52b7b750c83cbfb791c6293456dbcfef17f8c1c627f1c93239d3f7d8fd5"
+    "svg_sha256": "ffc53f2e19815abfbaf39bb5ff1324bc237535b3a7d84a61b6e96a82ae9c618d"
   },
   "forecast-medical-devices-simplification-rule-de": {
     "pdf": "forecast-medical-devices-simplification-rule-de.pdf",
     "png": "forecast-medical-devices-simplification-rule-de.png",
-    "svg_sha256": "65a15db85959f065c4577d260ebb2c8ba25bcdcd63f768aaa50fcd61369932f5"
+    "svg_sha256": "d36b0b87d4539a4920825f30880b512b2dbdaf4daa5eb66f98bc9bd8ce6cc9a6"
   },
   "forecast-nis2-amendment": {
     "pdf": "forecast-nis2-amendment.pdf",
     "png": "forecast-nis2-amendment.png",
-    "svg_sha256": "c9dc32086fc10bca316b11cca258dcff5aa6b34a6c628cac367b08d91b3749e9"
+    "svg_sha256": "89dfc1a98c73d75cbd9e265910b967b150cc10f2116f36a40bd5bbd54d949e24"
   },
   "forecast-nis2-amendment-chance": {
     "pdf": "forecast-nis2-amendment-chance.pdf",
     "png": "forecast-nis2-amendment-chance.png",
-    "svg_sha256": "ddbd71c7797622d2d70ece2bb7003b355c8a0bccbbc41aa96ce591b1ff645794"
+    "svg_sha256": "5e6d531b5907db806572d44dd53d5c30ea66c8419da7f2c07aa982190eaf359c"
   },
   "forecast-nis2-amendment-rule": {
     "pdf": "forecast-nis2-amendment-rule.pdf",
     "png": "forecast-nis2-amendment-rule.png",
-    "svg_sha256": "63a4d344958dec2b5c9460df98994b67f4cefa5b11b6873fac39ada6fb9bac77"
+    "svg_sha256": "dfd411f62109af7092caf3b8947be7d1b4051d2fce7dbab1c68c26142cd61da8"
   },
   "forecast-nis2-amendment-rule-de": {
     "pdf": "forecast-nis2-amendment-rule-de.pdf",
     "png": "forecast-nis2-amendment-rule-de.png",
-    "svg_sha256": "0f808d57acf107496cca3238d5e80757313699f9e1a3e135a2ca29821025cdac"
+    "svg_sha256": "9ed3f8981d1754f7ace23738c5734955fb801b00d1bea64ec562bccea23928a2"
   },
   "forecast-nis2-rule": {
     "pdf": "forecast-nis2-rule.pdf",
     "png": "forecast-nis2-rule.png",
-    "svg_sha256": "6bb3ff67aef86754e9e7073af498e721767ed2a5d96f6a81897f6588dfade573"
+    "svg_sha256": "b6a84771a99efe2379af2a0515c03c6fee477952b741964d5ac8e7af60bc1d9a"
   },
   "forecast-nis2-rule-de": {
     "pdf": "forecast-nis2-rule-de.pdf",
     "png": "forecast-nis2-rule-de.png",
-    "svg_sha256": "624ff9d845905025d64ef9d7bc9dde8f77773b5a5f15e285a480ff4101d6e40b"
+    "svg_sha256": "69c2de2f165f4293aa07b00007190868f9c2835db23b75866ed5f8757607b787"
   },
   "forecast-overview": {
     "pdf": "forecast-overview.pdf",
     "png": "forecast-overview.png",
-    "svg_sha256": "3f23bded9e30cec85f70dfc4670f50a97ffdbc3c2a500c7e0b2178740ac243ec"
+    "svg_sha256": "23e5dd46eae335e38685d7d987e8027c6f5881f721b49ed686319ea971a7bddf"
   },
   "forecast-overview-no-election": {
     "pdf": "forecast-overview-no-election.pdf",
     "png": "forecast-overview-no-election.png",
-    "svg_sha256": "f16adc58b3cbd449a7ce835e89f4d12f5e91427e96d8243f123961a8b4e25856"
+    "svg_sha256": "bb6ae8fef10a7bd39f2234ea4a65b75b5f37c0bf4b9525b07c5dd68dca282674"
   },
   "forecast-product-digitalisation-directive": {
     "pdf": "forecast-product-digitalisation-directive.pdf",
     "png": "forecast-product-digitalisation-directive.png",
-    "svg_sha256": "9260d3f63ccdb4190ce77fdbd6cf495dd7603c37e252c1dc7c20d26764cf05e2"
+    "svg_sha256": "fa64677fb7ec45c504be1c20173965ee4ed345e339e937af5db2f5199e022c4e"
   },
   "forecast-product-digitalisation-directive-chance": {
     "pdf": "forecast-product-digitalisation-directive-chance.pdf",
     "png": "forecast-product-digitalisation-directive-chance.png",
-    "svg_sha256": "26d0837a0722cb23ad898f555d76dd456e4986c85b3dc26f0bba0e57296e2be3"
+    "svg_sha256": "80e2d04ccb8038e36e91b7eaf67d96ef04a966745dc959241cb05ff0d62a1561"
   },
   "forecast-product-digitalisation-directive-rule": {
     "pdf": "forecast-product-digitalisation-directive-rule.pdf",
     "png": "forecast-product-digitalisation-directive-rule.png",
-    "svg_sha256": "e025cec5eb845265fba5aa9af33db2efcb3a77f8778d95b08e1a2b99e7dfbd95"
+    "svg_sha256": "6807c660f69ef6591b7f64f80d86bb5ce8d39bcb8c1b8d6816c2a8b75e6d7f40"
   },
   "forecast-product-digitalisation-directive-rule-de": {
     "pdf": "forecast-product-digitalisation-directive-rule-de.pdf",
     "png": "forecast-product-digitalisation-directive-rule-de.png",
-    "svg_sha256": "1c20fd48f53839fb4f9c429122b3c2d6622275aff00f032c9de274887d62b903"
+    "svg_sha256": "b5fa278ad1a220dc0ba32a073c0d16df23974619acc93379df91314a79fa44b7"
   },
   "forecast-product-digitalisation-regulation": {
     "pdf": "forecast-product-digitalisation-regulation.pdf",
     "png": "forecast-product-digitalisation-regulation.png",
-    "svg_sha256": "afaaefa98dce23e753623fc1b755f4307d1493da94af448fb7521fa159a36379"
+    "svg_sha256": "c39a5a59bbd29840dad1ca77b9b2d3a6839312f8023c2076ce06dbd8babac406"
   },
   "forecast-product-digitalisation-regulation-chance": {
     "pdf": "forecast-product-digitalisation-regulation-chance.pdf",
     "png": "forecast-product-digitalisation-regulation-chance.png",
-    "svg_sha256": "b1163907a06a39a9dd777828772abb37fe99cbc50c3b8cf97ff3ab96bde362bf"
+    "svg_sha256": "ed77d2dedec562a96b29e94014abd4f30c2b821824be7e0c73c4444107e549b3"
   },
   "forecast-product-digitalisation-regulation-rule": {
     "pdf": "forecast-product-digitalisation-regulation-rule.pdf",
     "png": "forecast-product-digitalisation-regulation-rule.png",
-    "svg_sha256": "787ec9520eb76c31d0bebbf86f9abf2e79a28d25277f06bd96de554d1a0124f4"
+    "svg_sha256": "6ec382e926a3ea268792428e94c1c5ec8b904d33c5bcdbf93bbcb79508fca04c"
   },
   "forecast-product-digitalisation-regulation-rule-de": {
     "pdf": "forecast-product-digitalisation-regulation-rule-de.pdf",
     "png": "forecast-product-digitalisation-regulation-rule-de.png",
-    "svg_sha256": "7d4b2db12db422e935d2c086a56e5f9abdc4c6f61f70bdd638c6f71416040a57"
+    "svg_sha256": "1bfcab1c9c68aba8f25c1c9131fe92f225dbf1116944b32bfd4cb3d794a2193f"
   },
   "forecast-public-procurement-act": {
     "pdf": "forecast-public-procurement-act.pdf",
     "png": "forecast-public-procurement-act.png",
-    "svg_sha256": "f79f69282eea48921e0ae68b81698ffc3696acf9c0547bbb0f38a24fd5fbc009"
+    "svg_sha256": "abf95b15a039dbf654c16970aa53590ed0a918d4e39033f9384820d13bc9e11e"
   },
   "forecast-public-procurement-act-chance": {
     "pdf": "forecast-public-procurement-act-chance.pdf",
     "png": "forecast-public-procurement-act-chance.png",
-    "svg_sha256": "a13baf167457cb1bdc4ea2b3ee12ac80c7894e7ad897c495943a208aefed54c9"
+    "svg_sha256": "a00989e61e02efee4a109b360cc2cf86c5f1623b297362203708f54c67c7ecad"
   },
   "forecast-public-procurement-act-rule": {
     "pdf": "forecast-public-procurement-act-rule.pdf",
     "png": "forecast-public-procurement-act-rule.png",
-    "svg_sha256": "8f3bcbd1ef4cd2194fb0377b4f8dcd26efcac5a21f78a2a0c4eb168cd7cb725a"
+    "svg_sha256": "729b0ca0f14c279425fbbac8630b72c699e03e964644c198377068a79d3f8fc2"
   },
   "forecast-public-procurement-act-rule-de": {
     "pdf": "forecast-public-procurement-act-rule-de.pdf",
     "png": "forecast-public-procurement-act-rule-de.png",
-    "svg_sha256": "a1cda81901927d25bf90863227c52df733dd484dcd2a0536159a445826d21bcc"
+    "svg_sha256": "66e4d8a393a713d2f820be53ff54b8d085b7354c9b904f45babe4a42f83f096b"
   },
   "forecast-quantum-act": {
     "pdf": "forecast-quantum-act.pdf",
     "png": "forecast-quantum-act.png",
-    "svg_sha256": "8942ac357b68ad752a80e3eaec1bf0377f7edc8684361623349f0414b806e262"
+    "svg_sha256": "c602e96d773aeef500bb0421d62809966a3c5bad3066569a9c382b805d95cead"
   },
   "forecast-quantum-act-chance": {
     "pdf": "forecast-quantum-act-chance.pdf",
     "png": "forecast-quantum-act-chance.png",
-    "svg_sha256": "eac48c4d91edbd14829c5bc6aaaac7f7581e6e46272f6e0aef12e002a289aa71"
+    "svg_sha256": "3a8de315d8181912bdcd96338b5f0f9b4c624771a63faac6f9b8733ec45c2c37"
   },
   "forecast-quantum-act-rule": {
     "pdf": "forecast-quantum-act-rule.pdf",
     "png": "forecast-quantum-act-rule.png",
-    "svg_sha256": "9632e66d3620b7f5e82cfc17436830d9639e6ec2d5446a339cb1cc6ae91ca0ac"
+    "svg_sha256": "9a6e2c7871673899f5e57c892ef80de02015803fd13020e98feecb51571d5a84"
   },
   "forecast-quantum-act-rule-de": {
     "pdf": "forecast-quantum-act-rule-de.pdf",
     "png": "forecast-quantum-act-rule-de.png",
-    "svg_sha256": "89a769f4745e9171ee1f6b324cf3da0af77ac6615ec1ea45a4f02ba0be42bfb3"
+    "svg_sha256": "5b463309aa4f1549cbd4477625d4e60dcfe219896a107df8dd01fce85e1a9cb3"
   },
   "forecast-space-act": {
     "pdf": "forecast-space-act.pdf",
     "png": "forecast-space-act.png",
-    "svg_sha256": "e108d56dd54bed632fc58164dc4957ffa96d1d1f0edb41aaf5553f84c256018b"
+    "svg_sha256": "c9a2b7f6828393d38e214b1c72de1139d5b151d28693f0357d2a0ecd17d65e18"
   },
   "forecast-space-act-chance": {
     "pdf": "forecast-space-act-chance.pdf",
     "png": "forecast-space-act-chance.png",
-    "svg_sha256": "f01db62c0417c997e4ed5107eaf5d73d8d6cdba34649f3a4dcec508509c13125"
+    "svg_sha256": "bafeaba122606b328bed3b5d5f30a5de9b97126a549e483b7507af8c9e4da325"
   },
   "forecast-space-act-rule": {
     "pdf": "forecast-space-act-rule.pdf",
     "png": "forecast-space-act-rule.png",
-    "svg_sha256": "671c233328de6c39accb1fdc43448d52967b84de5fe809bc94c1de2b215c0228"
+    "svg_sha256": "7fedd10aef23a7389fef37079b725171fd6f75438b8aa5c2e65666339c80720f"
   },
   "forecast-space-act-rule-de": {
     "pdf": "forecast-space-act-rule-de.pdf",
     "png": "forecast-space-act-rule-de.png",
-    "svg_sha256": "274e8f95e5168d317cbe8833f51756fdb908b607dde8895e5d39e4c5a9df97c9"
+    "svg_sha256": "f28a06c57e9f5a13c693ff2b909a5ba8b97455b9957b4117993077600cbbd53b"
   },
   "forecast-standardisation-revision": {
     "pdf": "forecast-standardisation-revision.pdf",
     "png": "forecast-standardisation-revision.png",
-    "svg_sha256": "06a99fe18cf1cb9c685eec7571a476900bb7e8485a85e927e7cea42c483829d4"
+    "svg_sha256": "16204b34bdcb8d9abe830fc972bd7bde54008395fbc743075e371e97ed20a0ed"
   },
   "forecast-standardisation-revision-chance": {
     "pdf": "forecast-standardisation-revision-chance.pdf",
     "png": "forecast-standardisation-revision-chance.png",
-    "svg_sha256": "840e25f2a946d2f561e3b3799b1db0fad7dfd6e50e6b0743bac459f6e104dd3d"
+    "svg_sha256": "f668d7a8b4c266ee42bd8594911eea387206514a9722d8cbf4efc0a77cb54d8d"
   },
   "forecast-standardisation-revision-rule": {
     "pdf": "forecast-standardisation-revision-rule.pdf",
     "png": "forecast-standardisation-revision-rule.png",
-    "svg_sha256": "58f58cde38c937bb165ed280bac700c437e8130fca1e66b1060851b6b213b0ca"
+    "svg_sha256": "aad98769ac07174675536cce1dfe9d3299e34e4cf5746dec5fd39b3fc9e337c6"
   },
   "forecast-standardisation-revision-rule-de": {
     "pdf": "forecast-standardisation-revision-rule-de.pdf",
     "png": "forecast-standardisation-revision-rule-de.png",
-    "svg_sha256": "d74310ac2ebba200c251540447ae3806222b61d94edc68f4a46618a3641fee73"
+    "svg_sha256": "a26fb257d503b8e195d15caacb71b52c2abe0d3c5dde7385e9b07348df7ae622"
   },
   "method-backtest-size": {
     "pdf": "method-backtest-size.pdf",
     "png": "method-backtest-size.png",
-    "svg_sha256": "748af2aa98e549a610825ce69d69bca0a1c3418d3b5e6f1f463b6dd2023c8a6b"
+    "svg_sha256": "e03bf78150403b45d678bb5edc487ab8163a8bbe1462988598100c8b391e70b2"
   },
   "method-backtest-size-de": {
     "pdf": "method-backtest-size-de.pdf",
     "png": "method-backtest-size-de.png",
-    "svg_sha256": "59f7b4934360cfd3b572829d437d729af3e1f024e28d63bab4d74c0b28aa8dc6"
+    "svg_sha256": "240c12f813ffe0847cbeb8c08f692bda2f9d3058e96918d77deb5700b5ca7cf0"
   },
   "method-c-index": {
     "pdf": "method-c-index.pdf",
     "png": "method-c-index.png",
-    "svg_sha256": "c9ecbe3eb801dfdb71b5283e2fc1f778dc217d1fae53ba230cff5242772a6b72"
+    "svg_sha256": "358915e5e27cb3eaf7ac09be1eb3064910427ae793e5d0d3f5c6cf464330d4c5"
   },
   "method-c-index-de": {
     "pdf": "method-c-index-de.pdf",
     "png": "method-c-index-de.png",
-    "svg_sha256": "04a3d0c2f373df59db0aa762da84e764fe67fe139d46688a95b89a48e640718a"
+    "svg_sha256": "267bf70cb693780f8657f3c05855c33717e8c62d8dc1a1d6dd6f10e408acc716"
   },
   "method-candidates": {
     "pdf": "method-candidates.pdf",
     "png": "method-candidates.png",
-    "svg_sha256": "94dca63ddf0f930a41f6fb837ba59adf277c4a94a560974c2cad37e84dd1c7dd"
+    "svg_sha256": "904a4f081c2e5a61062ec24f84805f6c817289e72db3fa8065a94224ee315fa8"
   },
   "method-candidates-de": {
     "pdf": "method-candidates-de.pdf",
     "png": "method-candidates-de.png",
-    "svg_sha256": "87a37cde59916bfcb3597fe550869634c9e304c12fbfd70a66f94d22d03dfea8"
+    "svg_sha256": "1b9b7e7b90ec18725d347dcafca54af590b010b5e3b694373de26e9e9e02941b"
   },
   "method-criteria": {
     "pdf": "method-criteria.pdf",
     "png": "method-criteria.png",
-    "svg_sha256": "d5c9159b10da8a6b05cc8ae890a579ebe424d8e82609e59ee9fc4cbc126beb1d"
+    "svg_sha256": "0c3004b4d7bdf2d86c9acb6216cd09ecee189694e51c448672db374c2099cd36"
   },
   "method-criteria-de": {
     "pdf": "method-criteria-de.pdf",
     "png": "method-criteria-de.png",
-    "svg_sha256": "15e5db0db1eabff2c3290afe7989ffff2bb01635e4fc9a7901147090668389fc"
+    "svg_sha256": "b31e35d91ecf404d44cd3a2e289d919a4441c87f6f8605cd76e951f4997babbd"
   },
   "method-deadline-scatter": {
     "pdf": "method-deadline-scatter.pdf",
     "png": "method-deadline-scatter.png",
-    "svg_sha256": "f0ec38565e1aee402171641b4132c2f7dac9e977d081cf0af42c7d5f2b27dcb2"
+    "svg_sha256": "63a6f1e2a442abf1926a165d2a6cbf8934c2792a037501017e1f7d71e7b0ad92"
   },
   "method-deadline-scatter-de": {
     "pdf": "method-deadline-scatter-de.pdf",
     "png": "method-deadline-scatter-de.png",
-    "svg_sha256": "e97f82c77e3c497b54c665febde796feff51e130d3ae4fb2ae565a673bdad173"
+    "svg_sha256": "b9408654c1e0a4d9eedaae5a1f6a82977acfaef3f9191161c542206e8d4c828e"
   },
   "method-election-deadline": {
     "pdf": "method-election-deadline.pdf",
     "png": "method-election-deadline.png",
-    "svg_sha256": "fed73a993d222ddc5ab99f1141c4b70839f7c211c3e5b6d377943f2d61d2c28a"
+    "svg_sha256": "963172870313cc8ae0571a75713608e19eae4cde6a81ea60de2d0b63e8711556"
   },
   "method-election-deadline-de": {
     "pdf": "method-election-deadline-de.pdf",
     "png": "method-election-deadline-de.png",
-    "svg_sha256": "1aff1b3b3923ec8bc887f5422c331a6e835a99c11210c6f4d640fef213f2cd4e"
+    "svg_sha256": "5e267894703d227150d4655577e0afa0dfd03b4b4498724a6bf46f76fe548e52"
   },
   "method-further-back": {
     "pdf": "method-further-back.pdf",
     "png": "method-further-back.png",
-    "svg_sha256": "26d67d01c553a3d03e68ca471cc651951ba10024d27c4abdefadc62888d2eab9"
+    "svg_sha256": "601faa1845d68083f6ecf2af514d21c8f752fdf63f5271176a638e42c620c22d"
   },
   "method-further-back-de": {
     "pdf": "method-further-back-de.pdf",
     "png": "method-further-back-de.png",
-    "svg_sha256": "d23a08f0f22a5dbe2a5aa563faee9172f7a87e9ee8b950ddfb649d41520bbdc4"
+    "svg_sha256": "d0663e28dc29dad9724c6abd31651271522f4cfdd38d62afa41c9ff916e3919f"
   },
   "method-rule-of-thumb": {
     "pdf": "method-rule-of-thumb.pdf",
     "png": "method-rule-of-thumb.png",
-    "svg_sha256": "a4f6cf91ce766b708d23b668c0e420a350ce8f9bda1f4007e8633fe7b02064d1"
+    "svg_sha256": "6c1077431290c5d91110d6492d49f62b8d64c8133e47c4b271353d1f415f80c9"
   },
   "method-rule-of-thumb-de": {
     "pdf": "method-rule-of-thumb-de.pdf",
     "png": "method-rule-of-thumb-de.png",
-    "svg_sha256": "062eab3959cb53d9d144ef4a69e4d50e36242a1512b883ec1a14df3928081033"
+    "svg_sha256": "c663e3ee415d3668d816ec7191ca67603fc86613e634991816a3619a67556768"
   },
   "method-rule-of-thumb-elections": {
     "pdf": "method-rule-of-thumb-elections.pdf",
     "png": "method-rule-of-thumb-elections.png",
-    "svg_sha256": "a79a44c2a48bcffaf05c96621f3d61aae12ff7bb4229c4044e834be61fe592d4"
+    "svg_sha256": "8b28dd558b2b288c5e7c21fc0f76f53e209c3bb1a39858fff9aaf3f0645fbf3a"
   },
   "method-rule-of-thumb-elections-de": {
     "pdf": "method-rule-of-thumb-elections-de.pdf",
     "png": "method-rule-of-thumb-elections-de.png",
-    "svg_sha256": "821d93c9dab84cd202d3de0df8496e38c3f9af841fa86816030ed2b5863e6643"
+    "svg_sha256": "9f08c742cf4e64619659beb40b6469e867ad561546232d8500cde92c60acc5bb"
   },
   "method-size-trend": {
     "pdf": "method-size-trend.pdf",
     "png": "method-size-trend.png",
-    "svg_sha256": "d4e24bf949d5fc9d51efdccbac78f2c12ca77680cdcdc6aa3f5cf02e767c4221"
+    "svg_sha256": "826dc0ae9d346bc0d91c20634ae6fb5639f40321be92e98ecaa9f5be0fa78b7c"
   },
   "method-size-trend-de": {
     "pdf": "method-size-trend-de.pdf",
     "png": "method-size-trend-de.png",
-    "svg_sha256": "d603648f62c7299dfbe616cb87b59f982f3097c123c0d8eab643afca064f43a8"
+    "svg_sha256": "478db444fdec6d0bfe63bcae1ca8035101de79ee941f6ca6117c543bf9ba2245"
   },
   "nlf-overview": {
     "pdf": "nlf-overview.pdf",
     "png": "nlf-overview.png",
-    "svg_sha256": "4d58c377a3fdae48a26f0e6f3575494d409e81b4957ba575e398f68b9366137d"
+    "svg_sha256": "ad6245d911f6b4a90351397d88a8a024e9bfc9202c893359b49b565b4166d882"
   }
 }

@@ -21,7 +21,7 @@ Comitology committees of Member State representatives give opinions on draft imp
 | [Cybersecurity Act 2](csa2.md) | [ENISA AHWG 5G](committee-enisa-ahwg-5g.md) | ENISA ad hoc working group | 0 | – | – |
 | [Cybersecurity Act 2](csa2.md) | [ENISA AHWG Cybersecurity Market](committee-enisa-ahwg-market.md) | ENISA ad hoc working group | 0 | – | – |
 | [Cybersecurity Act amendment on managed security services](csa-managed-security-services.md) | [ENISA AHWG EUMSS](committee-enisa-ahwg-eumss.md) | ENISA ad hoc working group | 0 | – | – |
-| [Digital Decade Policy Programme 2030](digital-decade.md) | [Digital Decade Committee](committee-c120400.md) | Comitology committee | 8 | 2026-10-16 | – |
+| [Digital Decade Policy Programme 2030](digital-decade.md) | [Digital Decade Committee](committee-c120400.md) | Comitology committee | 9 | 2026-10-16 | – |
 | [Ecodesign for Sustainable Products Regulation](espr.md) | [Ecodesign for Sustainable Products Committee](committee-c130300.md) | Comitology committee | 5 | 2026-06-30 | – |
 | [Ecodesign for Sustainable Products Regulation](espr.md) | [Ecodesign Forum](committee-e03969.md) | Expert group | 8 | 2026-11-06 | 2027-01-18 |
 | [Electromagnetic Compatibility Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0030) – No legislative procedure page; applies from 2016-04-20; [meetings](#electromagnetic-compatibility-directive) | [Committee on Electromagnetic Compatibility](committee-c48300.md) | Comitology committee | 0 | – | – |
@@ -33,7 +33,7 @@ Comitology committees of Member State representatives give opinions on draft imp
 | [Machinery Directive](machinery-directive.md) | [Machinery Committee](committee-c00200.md) | Comitology committee | 0 | – | – |
 | [Machinery Regulation](machinery-regulation.md) | [Machinery Committee](committee-c128700.md) | Comitology committee | 1 | 2024-06-27 | – |
 | [Machinery Regulation](machinery-regulation.md) | [Commission Expert Group on Machinery](committee-e03676.md) | Expert group | 7 | 2026-10-22 | – |
-| [Market Surveillance Regulation](market-surveillance.md) | [Committee on market surveillance and compliance of products](committee-c52400.md) | Comitology committee | 1 | 2024-06-27 | – |
+| [Market Surveillance Regulation](market-surveillance.md) | [Committee on market surveillance and compliance of products](committee-c52400.md) | Comitology committee | 2 | 2024-06-27 | 2027-02-04 |
 | [Market Surveillance Regulation](market-surveillance.md) | [IMP-EG](committee-e02798.md) | Expert group | 0 | – | – |
 | [NIS 2 Directive](nis2.md) | [Cybersecurity Committee](committee-c127400.md) | Comitology committee | 3 | 2024-10-02 | – |
 | [NIS 2 Directive](nis2.md) | [NIS Cooperation Group](committee-nis-cg.md) | Group set up by the act | 12 | 2026-11-25 | – |

@@ -139,6 +139,16 @@ All texts of this act as one file: [ai-act.zip](downloads/ai-act.zip)
 | --- | --- | --- | --- | --- | --- | --- |
 | 2025-06-23_commission-decision | commission-decision | – | [en](ai-act/sreq-m613/2025-06-23_commission-decision.en.md) | [de](ai-act/sreq-m613/2025-06-23_commission-decision.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ai-act/sreq-m613/2025-06-23_commission-decision.de.md) | [source](https://ec.europa.eu/transparency/documents-register/detail?ref=C(2025)3871&lang=de) |
 
+## M/613 Amd 1 – C(2026)9072
+
+`ai-act/sreq-m613-amd1` – COMMISSION IMPLEMENTING DECISION of 11.12.2026 amending Implementing Decision C(2025)3871 as regards the deadline for the adoption of harmonised standards and of the final report, and the end of validity of the standardisation request
+
+All texts of this act as one file: [ai-act.zip](downloads/ai-act.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-11_commission-decision | commission-decision | – | [en](ai-act/sreq-m613-amd1/2026-12-11_commission-decision.en.md) | [de](ai-act/sreq-m613-amd1/2026-12-11_commission-decision.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ai-act/sreq-m613-amd1/2026-12-11_commission-decision.de.md) | [source](https://ec.europa.eu/transparency/documents-register/detail?ref=C(2026)9072&lang=de) |
+
 ## Chips Act 2.0
 
 `chips-act-2` – Proposal for a Regulation on a framework of measures for strengthening the Union's semiconductor ecosystem, repealing Regulation (EU) 2023/1781 (Chips Act 2.0)
@@ -3102,6 +3112,8 @@ All texts of this act as one file: [industrial-accelerator-act.zip](downloads/in
 | 2026-09-09_ep-draft-report-pe792-067 | ep-draft-report | PE792.067 | [en](industrial-accelerator-act/2026-09-09_ep-draft-report-pe792-067.en.md) | [de](industrial-accelerator-act/2026-09-09_ep-draft-report-pe792-067.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/industrial-accelerator-act/2026-09-09_ep-draft-report-pe792-067.de.md) | [source](https://data.europarl.europa.eu/distribution/reds_iCmRp-Dft/CJ80-PR-792067/CJ80-PR-792067_de.docx) |
 | 2026-10-16_council-compromise-st-14387-26 | council-compromise | ST 14387/26 | [en](industrial-accelerator-act/2026-10-16_council-compromise-st-14387-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/industrial-accelerator-act/2026-10-16_council-compromise-st-14387-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-14387-2026-INIT/en/pdf) |
 | 2026-10-16_council-compromise-wk-16104-26 | council-compromise | WK 16104/26 | [en](industrial-accelerator-act/2026-10-16_council-compromise-wk-16104-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/industrial-accelerator-act/2026-10-16_council-compromise-wk-16104-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/WK-16104-2026-INIT/en/pdf) |
+| 2026-11-23_council-compromise-st-15418-26 | council-compromise | ST 15418/26 | [en](industrial-accelerator-act/2026-11-23_council-compromise-st-15418-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/industrial-accelerator-act/2026-11-23_council-compromise-st-15418-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-15418-2026-INIT/en/pdf) |
+| 2026-11-24_council-compromise-wk-18171-26 | council-compromise | WK 18171/26 | [en](industrial-accelerator-act/2026-11-24_council-compromise-wk-18171-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/industrial-accelerator-act/2026-11-24_council-compromise-wk-18171-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/WK-18171-2026-INIT/en/pdf) |
 | 2026-12-14_ep-report-a10-0349-2026 | ep-report | A10-0349/2026 | [en](industrial-accelerator-act/2026-12-14_ep-report-a10-0349-2026.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/industrial-accelerator-act/2026-12-14_ep-report-a10-0349-2026.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0349/A-10-2026-0349_en.docx) |
 
 ## IMERA directive

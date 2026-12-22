@@ -12,10 +12,10 @@ The site is built and kept up to date with an AI model (Claude, by Anthropic). C
 
 | Period | USD | Routines | Working sessions |
 | --- | ---: | ---: | ---: |
-| Last 7 days | 493.44 | 201.65 | 291.79 |
-| Last 30 days | 2,093.89 | 926.54 | 1,167.36 |
-| December 2026 | 1,129.73 | 535.08 | 594.65 |
-| Since 7 Nov 2026 | 4,368.87 | 1,384.53 | 2,984.34 |
+| Last 7 days | 487.10 | 200.61 | 286.49 |
+| Last 30 days | 2,120.07 | 948.58 | 1,171.48 |
+| December 2026 | 1,171.50 | 572.72 | 598.77 |
+| Since 7 Nov 2026 | 4,410.64 | 1,422.17 | 2,988.47 |
 
 Recorded since 2026-11-07; the time spent on the project is not counted.
 

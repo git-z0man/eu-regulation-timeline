@@ -10,7 +10,7 @@ Drawing: [quantum-act.svg](quantum-act.svg), [quantum-act.pdf](quantum-act.pdf) 
 - **Council:** working party, latest document 11 Dec 2026
 - **Latest activity:** 11 Dec 2026 · Council: Quantum Act - Presentation by the Commission (WK 19438/26)
 - **Next steps:** Referral to an EP committee; Council working party
-- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2028.
+- **Forecast:** Official Journal around Dec 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Oct 2028.
 
 ## Events
 
@@ -35,7 +35,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-04 | [WK 18837/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107984) | council-note | Impact Assessment indicative check list | not public\* | – | – | – |
 | 2026-12-11 | [WK 19438/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109801) | council-note | Quantum Act - Presentation by the Commission | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-18.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-21.
 
 ## Texts as Markdown
 

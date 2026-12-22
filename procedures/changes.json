@@ -1,68 +1,68 @@
 {
  "items": [
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "title": "RED",
-   "actor": "ERM WGMEDICAL",
-   "label": "EN 302 510 – Ultra Low Power Active Medical Membrane Implants (ULP-AMI-M) and Peripherals (ULP-AMI-M-P): Drafting Stage – Final draft",
-   "doc": "EN 302 510",
+   "actor": "SES SCN",
+   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Stable draft",
+   "doc": "EN 304 122",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 302 340 – Satellite Earth Stations and Systems (SES); Satellite Earth Stations on board Vessels (ESV: Publication",
-   "doc": "EN 302 340",
+   "actor": "ATTM TM4",
+   "label": "EN 302 326-2 – Part 2: Harmonised Standard for access to radio spectrum HS Digital Multipoint Radio Equip: Citation in the OJ",
+   "doc": "EN 302 326-2",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "title": "RED",
-   "actor": "SES HARM",
-   "label": "EN 301 427 – Satellite Earth Stations and Systems (SES); Low data rate Mobile Earth Stations (MES) exce: Publication",
-   "doc": "EN 301 427",
+   "actor": "ERM WG11",
+   "label": "EN 300 328 – Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access : Drafting Stage – Stable draft",
+   "doc": "EN 300 328",
    "page": "committees.html"
   },
   {
-   "date": "2026-12-18",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "Voting sheet published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
-   "doc": "voting sheet",
-   "page": "ehds.html"
+   "date": "2026-12-21",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "other document",
+   "page": "digital-decade.html"
   },
   {
-   "date": "2026-12-18",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 635",
-   "page": "../acts/cra.html#standardisation"
+   "date": "2026-12-21",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "other document",
+   "page": "digital-decade.html"
   },
   {
-   "date": "2026-12-18",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 622 – Cybersecurity requirements for Security information and event management (SIEM) systems: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 622",
-   "page": "../acts/cra.html#standardisation"
+   "date": "2026-12-21",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "other document",
+   "page": "digital-decade.html"
   },
   {
-   "date": "2026-12-17",
-   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
-   "actor": "Council",
-   "label": "Released: Council note of 2026-11-05 (Exchange of views), listed as not public since 2026-11-10",
-   "doc": "ST 14673/26 ADD 1",
-   "page": "medical-devices-simplification.html"
+   "date": "2026-12-21",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Draft implementing act published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "draft implementing act",
+   "page": "digital-decade.html"
   },
   {
-   "date": "2026-12-17",
-   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
-   "actor": "Council",
-   "label": "Released: Council note of 2026-11-05 (Exchange of views), listed as not public since 2026-11-06",
-   "doc": "ST 14673/26",
-   "page": "medical-devices-simplification.html"
+   "date": "2026-12-21",
+   "title": "DDPP",
+   "actor": "Digital Decade Committee",
+   "label": "Draft implementing act published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
+   "doc": "draft implementing act v2",
+   "page": "digital-decade.html"
   }
  ]
 }
