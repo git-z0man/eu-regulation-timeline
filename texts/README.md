@@ -359,6 +359,7 @@ All texts of this act as one file: [csa2.zip](downloads/csa2.zip)
 | 2026-09-22_council-compromise-wk-14487-26 | council-compromise | WK 14487/26 | [en](csa2/2026-09-22_council-compromise-wk-14487-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/csa2/2026-09-22_council-compromise-wk-14487-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/WK-14487-2026-INIT/en/pdf) |
 | 2026-09-22_council-note-wk-14500-26 | council-note | WK 14500/26 | [en](csa2/2026-09-22_council-note-wk-14500-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/csa2/2026-09-22_council-note-wk-14500-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/WK-14500-2026-INIT/en/pdf) |
 | 2026-09-22_council-note-wk-14500-26-upd-2026-09-22 | council-note | WK 14500/26 | [en](csa2/2026-09-22_council-note-wk-14500-26-upd-2026-09-22.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/csa2/2026-09-22_council-note-wk-14500-26-upd-2026-09-22.en.md) | [source](https://data.consilium.europa.eu/doc/document/WK-14500-2026-INIT/en/pdf) |
+| 2026-10-23_council-compromise-wk-16145-26 | council-compromise | WK 16145/26 | [en](csa2/2026-10-23_council-compromise-wk-16145-26.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/csa2/2026-10-23_council-compromise-wk-16145-26.en.md) | [source](https://data.consilium.europa.eu/doc/document/WK-16145-2026-INIT/en/pdf) |
 
 ## CSOA
 

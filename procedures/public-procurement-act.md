@@ -10,7 +10,7 @@ Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procu
 - **Council:** working party, latest document 17 Dec 2026
 - **Latest activity:** 17 Dec 2026 · Council: Presentation by the Irish Presidency and the incoming Lithuanian Presidency on the … (WK 19715/26)
 - **Next steps:** EP: rapporteur's draft report; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Nov 2028 (median; half of the runs May 2028 – Nov 2029), [forecast page](../forecast/public-procurement-act.html). Next step: EP committee vote. On track until 17 Nov 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Nov 2028 (median; half of the runs Apr 2028 – Nov 2029), [forecast page](../forecast/public-procurement-act.html). Next step: EP committee vote. On track until 17 Nov 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 
@@ -121,7 +121,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-08 | [WK 19051/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108678) | council-note | Public Procurement Act: Proposal for a Regulation of the European Parliament and of the Council on public contracts and concessions, repealing Directives … | not public\* | Release expected about 2027-01-04 | – | – |
 | 2026-12-17 | [WK 19715/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/110822) | council-note | Presentation by the Irish Presidency and the incoming Lithuanian Presidency on the priorities for the Working Party on Competitiveness and Growth (Public … | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-21.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-22.
 
 4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

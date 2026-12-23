@@ -10,7 +10,7 @@ Drawing: [diversification-instrument.svg](diversification-instrument.svg), [dive
 - **Council:** working party, latest document 9 Dec 2026
 - **Latest activity:** 9 Dec 2026 · European Commission: Commission proposal (COM(2026) 1181)
 - **Next steps:** Referral to an EP committee; Council working party
-- **Forecast:** Official Journal around Oct 2028 (median; half of the runs May 2028 – Oct 2029), [forecast page](../forecast/diversification-instrument.html). Next step: Referral to EP committee. On track until 20 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Sep 2028.
+- **Forecast:** Official Journal around Oct 2028 (median; half of the runs Apr 2028 – Oct 2029), [forecast page](../forecast/diversification-instrument.html). Next step: Referral to EP committee. On track until 20 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Sep 2028.
 
 ## Events
 

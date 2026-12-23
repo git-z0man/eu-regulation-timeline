@@ -35,7 +35,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-04 | [WK 18837/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/107984) | council-note | Impact Assessment indicative check list | not public\* | – | – | – |
 | 2026-12-11 | [WK 19438/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/109801) | council-note | Quantum Act - Presentation by the Commission | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-21.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-22.
 
 ## Texts as Markdown
 

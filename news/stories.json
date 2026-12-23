@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-22",
- "previous": "2026-12-21",
+ "edition": "2026-12-23",
+ "previous": "2026-12-22",
  "stories": [
   {
    "id": "epa/proposal",
@@ -36,7 +36,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 91,
+   "score": 89,
    "crumbs": {
     "en": [
      "European Product Act",
@@ -81,7 +81,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 74,
+   "score": 72,
    "crumbs": {
     "en": [
      "Diversification Instrument",
@@ -120,7 +120,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 61,
+   "score": 59,
    "crumbs": {
     "en": [
      "Cybersecurity Act 2",
@@ -168,7 +168,7 @@
     }
    ],
    "brief": null,
-   "score": 60,
+   "score": 58,
    "crumbs": {
     "en": [
      "Industrial Accelerator Act",
@@ -219,7 +219,7 @@
     "en": "The procedure reached a new step: Parliament's vote (before: Referral to EP committee).",
     "de": "Das Verfahren hat einen neuen Schritt erreicht: Abstimmung im Plenum des Parlaments (zuvor: Überweisung an den Ausschuss des Parlaments)."
    },
-   "score": 60,
+   "score": 58,
    "ladder": {
     "place": {
      "en": [
@@ -274,7 +274,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 58,
+   "score": 56,
    "not_public": true,
    "crumbs": {
     "en": [
@@ -319,7 +319,7 @@
     "de": "It is the committee's report A10-0326/2026 with a few corrections only, among them the condition on Regulation (EC) No 1394/2007 for products with substances of human origin and the wording of the 90-day limit for the on-site assessment of an applicant notified body. It therefore keeps the committee's links to the AI Act and the Cyber Resilience Act: connected devices would have to meet the CRA's essential cybersecurity and vulnerability handling requirements, devices that are high-risk AI systems get AI-specific requirements, and actively exploited vulnerabilities and severe incidents would be reported within 24 hours through Eudamed.",
     "lang": "en"
    },
-   "score": 58,
+   "score": 56,
    "deck_lang": "en",
    "crumbs": {
     "en": [
@@ -359,7 +359,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 58,
+   "score": 56,
    "crumbs": {
     "en": [
      "Simplification of the medical devices rules",
@@ -371,6 +371,100 @@
     ]
    },
    "added": "2026-12-19"
+  },
+  {
+   "id": "csa2/released/2026-12-21",
+   "kind": "released",
+   "desk": "Documents",
+   "date": "2026-12-21",
+   "act": "csa2",
+   "kicker": "Cybersecurity Act 2",
+   "kicker_de": "CSA2",
+   "headline": "Council releases 1 Cybersecurity Act 2 document",
+   "deck": "1 compromise text: Presidency second compromise text Title IV (Security of ICT Supply Chains). Listed as not public since 26 Oct 2026; now public in the register.",
+   "headline_de": "Rat gibt 1 Dokument zu CSA2 frei",
+   "deck_de": "1 Kompromisstext: Presidency second compromise text Title IV (Security of ICT Supply Chains). Seit 26. Okt. 2026 als nicht öffentlich geführt, jetzt im Ratsregister abrufbar.",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Procedure",
+     "../procedures/csa2.html"
+    ]
+   ],
+   "items": [
+    {
+     "type": "compromise text",
+     "type_de": "Kompromisstext",
+     "rank": 0,
+     "ref": "WK 16145/26",
+     "date": "2026-10-23",
+     "title": "Presidency second compromise text Title IV (Security of ICT Supply Chains)",
+     "url": "https://data.consilium.europa.eu/doc/document/WK-16145-2026-INIT/en/pdf"
+    }
+   ],
+   "brief": null,
+   "score": 56,
+   "crumbs": {
+    "en": [
+     "Cybersecurity Act 2",
+     "Legislation"
+    ],
+    "de": [
+     "CSA2",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-23"
+  },
+  {
+   "id": "cra/enisa-survey-enisa-sme-cra-investments-survey-2026",
+   "kind": "consultation",
+   "desk": "Legislation",
+   "date": "2026-12-18",
+   "act": "cra",
+   "kicker": "Cyber Resilience Act",
+   "kicker_de": "CRA",
+   "headline": "Cyber Resilience Act: ENISA survey open",
+   "deck": "ENISA SME CRA Investments Survey 2026: ENISA collects data.",
+   "headline_de": "CRA: ENISA-Umfrage offen",
+   "deck_de": "ENISA SME CRA Investments Survey 2026: ENISA erhebt Daten.",
+   "facts": [
+    "ENISA",
+    "Survey"
+   ],
+   "facts_de": [
+    "ENISA",
+    "Umfrage"
+   ],
+   "links": [
+    [
+     "Act page",
+     "../acts/cra.html"
+    ],
+    [
+     "Survey",
+     "https://ec.europa.eu/eusurvey/runner/SME_CRA_Investments_2026"
+    ],
+    [
+     "Announcement",
+     "https://www.linkedin.com/posts/european-union-agency-for-cybersecurity-enisa_cra-enisa-smes-activity-7539677513350987776-yLUO"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 55,
+   "crumbs": {
+    "en": [
+     "Cyber Resilience Act",
+     "Legislation"
+    ],
+    "de": [
+     "CRA",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-23"
   },
   {
    "id": "industrial-accelerator-act/forecast/shift/2026-W51",
@@ -410,7 +504,7 @@
     "en": "The procedure reached a new step: Trilogues can start (before: Referral to EP committee).",
     "de": "Das Verfahren hat einen neuen Schritt erreicht: Beginn der Trilogverhandlungen (zuvor: Überweisung an den Ausschuss des Parlaments)."
    },
-   "score": 56,
+   "score": 54,
    "ladder": {
     "place": {
      "en": [
@@ -466,7 +560,7 @@
     "de": "Against the Commission proposal it extends Union origin to EFTA content, replaces the automatic equivalence of free trade and procurement partners by \"trusted partners\" named by delegated act, with a fast track for countries meeting five criteria and procedures against circumvention, and lets operators owned from third countries take part in covered procurement with a certificate of eligibility. It lowers the foreign investment threshold to EUR 70 million and the control threshold to 20 %, requires the 49 % cap or a joint venture and a rising share of Union workers, and sets the cost derogations at 20 to 40 % until sector-specific thresholds are adopted. For high-risk suppliers it widens the auction exclusion of the Net-Zero Industry Act amendments to uninterruptible power supplies, power conversion systems and energy management systems, but, as the deletion marks of the converted text read, keeps only supply and design, development or production in the rule for support schemes.",
     "lang": "en"
    },
-   "score": 54,
+   "score": 52,
    "deck_lang": "en",
    "crumbs": {
     "en": [
@@ -524,7 +618,7 @@
     "en": "The new deadlines are conditional. Art. 2: if CEN or Cenelec “indicates that it does not accept the amendments set out in Article 1 of this Decision, in accordance with Article 10(3) of Regulation (EU) No 1025/2012, this Decision shall cease to apply and Implementing Decision C(2025)3871 in its version of 23 June 2025 shall continue to apply.” Harmonised standards developed under the request give a presumption of conformity once cited in the Official Journal; the deadlines bind the standardisation organisations, not manufacturers.",
     "de": "Die neuen Fristen gelten unter Vorbehalt. Art. 2: „Nimmt das CEN oder das Cenelec die in Artikel 1 des vorliegenden Beschlusses genannten Änderungen gemäß Artikel 10 Absatz 3 der Verordnung (EU) Nr. 1025/2012 nicht an, so tritt dieser Beschluss außer Kraft, und der Durchführungsbeschluss C(2025) 3871 in seiner Fassung vom 23. Juni 2025 gilt weiterhin.“ Harmonisierte Normen aus dem Auftrag begründen eine Konformitätsvermutung, sobald sie im Amtsblatt genannt sind; die Fristen binden die Normungsorganisationen, nicht die Hersteller."
    },
-   "score": 53,
+   "score": 51,
    "ladder": {
     "request": "M/613",
     "org": null
@@ -583,7 +677,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 50,
+   "score": 48,
    "crumbs": {
     "en": [
      "Cyber Resilience Act",
@@ -595,6 +689,90 @@
     ]
    },
    "added": "2026-12-22"
+  },
+  {
+   "id": "ai-act/standards/M613/2026-W52",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-22",
+   "act": "ai-act",
+   "kicker": "Artificial Intelligence Act",
+   "kicker_de": "KI-VO",
+   "headline": "Artificial Intelligence Act: 1 standard a step further this week",
+   "deck": "Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data sets in AI. The standard is in drafting of the final text (step 4 of 8: Drafting EN).",
+   "headline_de": "KI-VO: 1 Norm diese Woche einen Schritt weiter",
+   "deck_de": "Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data sets in AI. Die Norm ist in der Ausarbeitung des Endtexts (Schritt 4 von 8: Entwurf EN).",
+   "facts": [
+    "M/613",
+    "Request expires 28 Feb 2027"
+   ],
+   "facts_de": [
+    "M/613",
+    "Auftrag läuft aus 28. Feb. 2027"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../acts/ai-act.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "prEN 18229-1: Under Approval",
+     "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C"
+    }
+   ],
+   "brief": {
+    "status": "rule",
+    "en": "A step further: prEN 18229-1 to Drafting EN.",
+    "de": "Einen Schritt weiter: prEN 18229-1 auf Entwurf EN."
+   },
+   "score": 47,
+   "tree": {
+    "": {
+     "CEN-CENELEC": {
+      "CEN/CLC/JTC 21": [
+       {
+        "project": "prEN 18229-1",
+        "title": "Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data sets in AI",
+        "now": "Under Approval",
+        "date": "2026-12-22",
+        "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C",
+        "step": [
+         3,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/613",
+    "org": "CEN-CENELEC"
+   },
+   "crumbs": {
+    "en": [
+     "Artificial Intelligence Act",
+     "Standards",
+     "M/613",
+     "CEN-CENELEC"
+    ],
+    "de": [
+     "KI-VO",
+     "Normen",
+     "M/613",
+     "CEN-CENELEC"
+    ]
+   },
+   "added": "2026-12-23"
   },
   {
    "id": "cra/standards/M606/2026-W51",
@@ -653,7 +831,7 @@
     "en": "1 only changed status within their step (Voting prEN); 5 without an earlier status on record (EN 304 635, EN 304 622, FprEN 40000-1-3:2026 …).",
     "de": "1 nur mit neuem Status im selben Schritt (Umfrage prEN); 5 ohne früheren Stand in den Daten (EN 304 635, EN 304 622, FprEN 40000-1-3:2026 …)."
    },
-   "score": 48,
+   "score": 46,
    "tree": {
     "vertical": {
      "ETSI": {
@@ -800,7 +978,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 46,
+   "score": 44,
    "crumbs": {
     "en": [
      "Digital Networks Act",
@@ -809,6 +987,184 @@
     "de": [
      "DNA",
      "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-22"
+  },
+  {
+   "id": "cra/standards/M606/2026-W52",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-22",
+   "act": "cra",
+   "kicker": "Cyber Resilience Act",
+   "kicker_de": "CRA",
+   "headline": "Cyber Resilience Act: 3 CEN-CENELEC and 3 ETSI standards with a new status this week",
+   "deck": "1 in the public enquiry on the draft, 3 in drafting. Standardisation request M/606.",
+   "headline_de": "CRA: 3 CEN-CENELEC- und 3 ETSI-Normen mit neuem Status diese Woche",
+   "deck_de": "1 in der Umfrage zum Entwurf, 3 in der Ausarbeitung. Normungsauftrag M/606.",
+   "facts": [
+    "M/606",
+    "Request expires 30 Nov 2027"
+   ],
+   "facts_de": [
+    "M/606",
+    "Auftrag läuft aus 30. Nov. 2027"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../acts/cra.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "prEN 50770-4: Under Drafting",
+     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81652,25&cs=17583FCAF37D99F9A7028E7956E422300"
+    },
+    {
+     "label": "prEN 50770-3: Under Drafting",
+     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81651,25&cs=1837AABAB3786CCFE6D25A2AB9BB4C78D"
+    },
+    {
+     "label": "prEN 50770-2: Under Drafting",
+     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81650,25&cs=104E404C05717FFC5BCCAD860A2799EC6"
+    },
+    {
+     "label": "EN 304 636: Approval Stage – EC assessment before WNV requested",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859"
+    },
+    {
+     "label": "EN 304 625: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860"
+    },
+    {
+     "label": "EN 304 621: Approval Stage – Draft Review after PE",
+     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412"
+    }
+   ],
+   "brief": {
+    "status": "rule",
+    "en": "1 only changed status within their step (Voting prEN); 5 without an earlier status on record (prEN 50770-4, prEN 50770-3, prEN 50770-2 …).",
+    "de": "1 nur mit neuem Status im selben Schritt (Umfrage prEN); 5 ohne früheren Stand in den Daten (prEN 50770-4, prEN 50770-3, prEN 50770-2 …)."
+   },
+   "score": 44,
+   "tree": {
+    "other": {
+     "CEN-CENELEC": {
+      "CLC/TC 65X": [
+       {
+        "project": "prEN 50770-4",
+        "title": "(prEN 50770-4) Security for Operational Technologies - Part 4: Security Profile for products with digital elements with the function of virtual private network (VPN)",
+        "now": "Under Drafting",
+        "date": "2026-12-22",
+        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81652,25&cs=17583FCAF37D99F9A7028E7956E422300",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "prEN 50770-3",
+        "title": "(prEN 50770-3) Security for Operational Technologies - Part 3: Security Profile for physical and virtual network interfaces (based on EN IEC 62443)",
+        "now": "Under Drafting",
+        "date": "2026-12-22",
+        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81651,25&cs=1837AABAB3786CCFE6D25A2AB9BB4C78D",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       },
+       {
+        "project": "prEN 50770-2",
+        "title": "(prEN 50770-2) Security for Operational Technologies - Part 2: Security Profile for network management systems (based on EN IEC 62443)",
+        "now": "Under Drafting",
+        "date": "2026-12-22",
+        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81650,25&cs=104E404C05717FFC5BCCAD860A2799EC6",
+        "step": [
+         1,
+         false,
+         true
+        ],
+        "prev": null,
+        "also": []
+       }
+      ]
+     }
+    },
+    "vertical": {
+     "ETSI": {
+      "CYBER EUSR": [
+       {
+        "project": "EN 304 636",
+        "title": "Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems",
+        "now": "Approval Stage – EC assessment before WNV requested",
+        "date": "2026-12-21",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
+        "step": [
+         2,
+         false,
+         true
+        ],
+        "prev": [
+         2,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 625",
+        "title": "Cybersecurity requirements for physical and virtual network interfaces",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-21",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       },
+       {
+        "project": "EN 304 621",
+        "title": "Cybersecurity requirements for Network Management systems",
+        "now": "Approval Stage – Draft Review after PE",
+        "date": "2026-12-21",
+        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
+        "step": null,
+        "prev": [
+         3,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/606",
+    "org": null
+   },
+   "crumbs": {
+    "en": [
+     "Cyber Resilience Act",
+     "Standards",
+     "M/606"
+    ],
+    "de": [
+     "CRA",
+     "Normen",
+     "M/606"
     ]
    },
    "added": "2026-12-22"
@@ -851,7 +1207,7 @@
     "en": "On 25 Mar 2026, when the procedure reached its current step, the median of publication in the Official Journal was 25 Aug 2027; it held within 14 days only if the step came by 16 Dec 2026. The step is overdue: the median now stands at 7 Mar 2028. If the step came on 17 Dec 2026, the median would be 16 Sep 2027.",
     "de": "Am 25. März 2026, als das Verfahren seinen jetzigen Schritt erreichte, lag der Median der Veröffentlichung im Amtsblatt beim 25. Aug. 2027; er hielt sich nur dann innerhalb von 14 Tagen, wenn der Schritt bis 16. Dez. 2026 kam. Der Schritt steht aus: der Median liegt jetzt beim 7. März 2028. Käme der Schritt am 17. Dez. 2026, läge der Median beim 16. Sept. 2027."
    },
-   "score": 45,
+   "score": 43,
    "ladder": {
     "place": {
      "en": [
@@ -916,7 +1272,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 44,
+   "score": 42,
    "crumbs": {
     "en": [
      "Quantum Act",
@@ -969,7 +1325,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 44,
+   "score": 42,
    "crumbs": {
     "en": [
      "Cyber Resilience Act",
@@ -1008,7 +1364,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 43,
+   "score": 41,
    "crumbs": {
     "en": [
      "Omnibus IV – Digitalisation and common specifications (Directive)",
@@ -1047,7 +1403,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 43,
+   "score": 41,
    "crumbs": {
     "en": [
      "Omnibus IV – Digitalisation and common specifications (Regulation)",
@@ -1061,350 +1417,49 @@
    "added": "2026-12-17"
   },
   {
-   "id": "cra/standards/M606/2026-W52",
-   "kind": "standard",
-   "desk": "Standards",
+   "id": "chips-act-2/released/2026-12-21",
+   "kind": "released",
+   "desk": "Documents",
    "date": "2026-12-21",
-   "act": "cra",
-   "kicker": "Cyber Resilience Act",
-   "kicker_de": "CRA",
-   "headline": "Cyber Resilience Act: 3 ETSI standards with a new status this week",
-   "deck": "1 in the public enquiry on the draft. Standardisation request M/606.",
-   "headline_de": "CRA: 3 ETSI-Normen mit neuem Status diese Woche",
-   "deck_de": "1 in der Umfrage zum Entwurf. Normungsauftrag M/606.",
-   "facts": [
-    "M/606",
-    "Request expires 30 Nov 2027"
-   ],
-   "facts_de": [
-    "M/606",
-    "Auftrag läuft aus 30. Nov. 2027"
-   ],
+   "act": "chips-act-2",
+   "kicker": "Chips Act 2.0",
+   "kicker_de": "Chips-Gesetz 2.0",
+   "headline": "Council releases 1 Chips Act 2.0 document",
+   "deck": "1 note: Presidency flash note for the month of December 2026. Listed as not public since 9 Dec 2026; now public in the register.",
+   "headline_de": "Rat gibt 1 Dokument zu Chips-Gesetz 2.0 frei",
+   "deck_de": "1 Vermerk: Presidency flash note for the month of December 2026. Seit 9. Dez. 2026 als nicht öffentlich geführt, jetzt im Ratsregister abrufbar.",
+   "facts": [],
+   "facts_de": [],
    "links": [
     [
-     "Standards on the act page",
-     "../acts/cra.html"
+     "Procedure",
+     "../procedures/chips-act-2.html"
     ]
    ],
    "items": [
     {
-     "label": "EN 304 636: Approval Stage – EC assessment before WNV requested",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859"
-    },
-    {
-     "label": "EN 304 625: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860"
-    },
-    {
-     "label": "EN 304 621: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412"
+     "type": "note",
+     "type_de": "Vermerk",
+     "rank": 8,
+     "ref": "WK 18508/26",
+     "date": "2026-11-27",
+     "title": "Presidency flash note for the month of December 2026",
+     "url": "https://data.consilium.europa.eu/doc/document/WK-18508-2026-INIT/en/pdf"
     }
    ],
-   "brief": {
-    "status": "rule",
-    "en": "1 only changed status within their step (Voting prEN); 2 without an earlier status on record (EN 304 625, EN 304 621).",
-    "de": "1 nur mit neuem Status im selben Schritt (Umfrage prEN); 2 ohne früheren Stand in den Daten (EN 304 625, EN 304 621)."
-   },
+   "brief": null,
    "score": 41,
-   "tree": {
-    "vertical": {
-     "ETSI": {
-      "CYBER EUSR": [
-       {
-        "project": "EN 304 636",
-        "title": "Cybersecurity requirements for firewalls, intrusion detection and/or prevention systems",
-        "now": "Approval Stage – EC assessment before WNV requested",
-        "date": "2026-12-21",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
-        "step": [
-         2,
-         false,
-         true
-        ],
-        "prev": [
-         2,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 625",
-        "title": "Cybersecurity requirements for physical and virtual network interfaces",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-21",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 621",
-        "title": "Cybersecurity requirements for Network Management systems",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-21",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74412",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/606",
-    "org": "ETSI"
-   },
    "crumbs": {
     "en": [
-     "Cyber Resilience Act",
-     "Standards",
-     "M/606",
-     "ETSI"
+     "Chips Act 2.0",
+     "Legislation"
     ],
     "de": [
-     "CRA",
-     "Normen",
-     "M/606",
-     "ETSI"
+     "Chips-Gesetz 2.0",
+     "Gesetzgebung"
     ]
    },
-   "added": "2026-12-22"
-  },
-  {
-   "id": "ai-act/standards/M613/2026-W51",
-   "kind": "standard",
-   "desk": "Standards",
-   "date": "2026-12-17",
-   "act": "ai-act",
-   "kicker": "Artificial Intelligence Act",
-   "kicker_de": "KI-VO",
-   "headline": "Artificial Intelligence Act: 1 standard a step further in week 51",
-   "deck": "Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data sets in AI. The standard is in drafting of the final text (step 4 of 8: Drafting EN).",
-   "headline_de": "KI-VO: 1 Norm in KW 51 einen Schritt weiter",
-   "deck_de": "Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data sets in AI. Die Norm ist in der Ausarbeitung des Endtexts (Schritt 4 von 8: Entwurf EN).",
-   "facts": [
-    "M/613",
-    "Request expires 28 Feb 2027"
-   ],
-   "facts_de": [
-    "M/613",
-    "Auftrag läuft aus 28. Feb. 2027"
-   ],
-   "links": [
-    [
-     "Standards on the act page",
-     "../acts/ai-act.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "prEN 18229-1: Under Approval",
-     "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C"
-    }
-   ],
-   "brief": {
-    "status": "rule",
-    "en": "A step further: prEN 18229-1 to Drafting EN.",
-    "de": "Einen Schritt weiter: prEN 18229-1 auf Entwurf EN."
-   },
-   "score": 39,
-   "tree": {
-    "": {
-     "CEN-CENELEC": {
-      "CEN/CLC/JTC 21": [
-       {
-        "project": "prEN 18229-1",
-        "title": "Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data sets in AI",
-        "now": "Under Approval",
-        "date": "2026-12-17",
-        "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C",
-        "step": [
-         3,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/613",
-    "org": "CEN-CENELEC"
-   },
-   "crumbs": {
-    "en": [
-     "Artificial Intelligence Act",
-     "Standards",
-     "M/613",
-     "CEN-CENELEC"
-    ],
-    "de": [
-     "KI-VO",
-     "Normen",
-     "M/613",
-     "CEN-CENELEC"
-    ]
-   },
-   "added": "2026-12-17"
-  },
-  {
-   "id": "cra/standards/M606/2026-W50",
-   "kind": "standard",
-   "desk": "Standards",
-   "date": "2026-12-10",
-   "act": "cra",
-   "kicker": "Cyber Resilience Act",
-   "kicker_de": "CRA",
-   "headline": "Cyber Resilience Act: 1 standard a step further in week 50",
-   "deck": "1 in adoption, 1 in drafting of the final text. Standardisation request M/606.",
-   "headline_de": "CRA: 1 Norm in KW 50 einen Schritt weiter",
-   "deck_de": "1 in der Annahme, 1 in der Ausarbeitung des Endtexts. Normungsauftrag M/606.",
-   "facts": [
-    "M/606",
-    "Request expires 30 Nov 2027"
-   ],
-   "facts_de": [
-    "M/606",
-    "Auftrag läuft aus 30. Nov. 2027"
-   ],
-   "links": [
-    [
-     "Standards on the act page",
-     "../acts/cra.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "prEN 50770-1-1:2027: Under Approval",
-     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562"
-    },
-    {
-     "label": "EN IEC 62443-4-1:2018/FprAA:2027: Under Approval",
-     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC"
-    },
-    {
-     "label": "EN 304 626: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415"
-    },
-    {
-     "label": "EN 304 619: Approval Stage – Draft Review after PE",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411"
-    }
-   ],
-   "brief": {
-    "status": "rule",
-    "en": "A step further: prEN 50770-1-1:2027 to Drafting EN; 3 without an earlier status on record (EN IEC 62443-4-1:2018/FprAA:2027, EN 304 626, EN 304 619).",
-    "de": "Einen Schritt weiter: prEN 50770-1-1:2027 auf Entwurf EN; 3 ohne früheren Stand in den Daten (EN IEC 62443-4-1:2018/FprAA:2027, EN 304 626, EN 304 619)."
-   },
-   "score": 38,
-   "tree": {
-    "other": {
-     "CEN-CENELEC": {
-      "CLC/TC 65X": [
-       {
-        "project": "prEN 50770-1-1:2027",
-        "title": "Security for Operational Technologies - Part 1: Security Profile for firewalls (based on EN IEC 62443)",
-        "now": "Under Approval",
-        "date": "2026-12-10",
-        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
-        "step": [
-         3,
-         false,
-         true
-        ],
-        "prev": [
-         1,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN IEC 62443-4-1:2018/FprAA:2027",
-        "title": "Security for industrial automation and control systems - Part 4-1: Secure product development lifecycle requirements",
-        "now": "Under Approval",
-        "date": "2026-12-08",
-        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81487,25&cs=14F38BA6AE92BD8FF392D24ED5CD248BC",
-        "step": [
-         5,
-         false,
-         false
-        ],
-        "prev": null,
-        "also": []
-       }
-      ]
-     }
-    },
-    "vertical": {
-     "ETSI": {
-      "CYBER EUSR": [
-       {
-        "project": "EN 304 626",
-        "title": "Cybersecurity requirements for operating systems",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-08",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415",
-        "step": null,
-        "prev": [
-         3,
-         false,
-         true
-        ],
-        "also": []
-       },
-       {
-        "project": "EN 304 619",
-        "title": "Cybersecurity requirements for software that searches for, removes, or quarantines malicious software",
-        "now": "Approval Stage – Draft Review after PE",
-        "date": "2026-12-08",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
-        "step": null,
-        "prev": [
-         2,
-         false,
-         true
-        ],
-        "also": []
-       }
-      ]
-     }
-    }
-   },
-   "ladder": {
-    "request": "M/606",
-    "org": null
-   },
-   "crumbs": {
-    "en": [
-     "Cyber Resilience Act",
-     "Standards",
-     "M/606"
-    ],
-    "de": [
-     "CRA",
-     "Normen",
-     "M/606"
-    ]
-   },
-   "added": "2026-12-07"
+   "added": "2026-12-23"
   },
   {
    "id": "industrial-accelerator-act/released/2026-12-18",
@@ -1446,8 +1501,13 @@
      "url": "https://data.consilium.europa.eu/doc/document/ST-15418-2026-INIT/en/pdf"
     }
    ],
-   "brief": null,
-   "score": 37,
+   "brief": {
+    "status": "summary",
+    "en": "WK 18171/26: Working document of the Presidency of 24 November 2026 (WK 18171/26): the clean version of the fourth Presidency compromise text on the Industrial Accelerator Act proposal, that is the text of ST 15418/26 of 23 November 2026 with its changes applied and without marks; a Presidency draft, not law, which can still change. ST 15418/26: Fourth Presidency compromise text of 23 November 2026 (ST 15418/26) on the Industrial Accelerator Act proposal, sent by the General Secretariat of the Council to delegations for the working party meeting of 27 November 2026 and marked against the third compromise text (ST 14387/26); a Presidency draft, not law, which can still change.",
+    "de": "WK 18171/26: Working document of the Presidency of 24 November 2026 (WK 18171/26): the clean version of the fourth Presidency compromise text on the Industrial Accelerator Act proposal, that is the text of ST 15418/26 of 23 November 2026 with its changes applied and without marks; a Presidency draft, not law, which can still change. ST 15418/26: Fourth Presidency compromise text of 23 November 2026 (ST 15418/26) on the Industrial Accelerator Act proposal, sent by the General Secretariat of the Council to delegations for the working party meeting of 27 November 2026 and marked against the third compromise text (ST 14387/26); a Presidency draft, not law, which can still change.",
+    "lang": "en"
+   },
+   "score": 35,
    "crumbs": {
     "en": [
      "Industrial Accelerator Act",
@@ -1492,7 +1552,7 @@
     }
    ],
    "brief": null,
-   "score": 37,
+   "score": 35,
    "crumbs": {
     "en": [
      "EU Space Act",
@@ -1546,7 +1606,7 @@
     }
    ],
    "brief": null,
-   "score": 36,
+   "score": 34,
    "crumbs": {
     "en": [
      "New Standardisation Regulation",
@@ -1600,7 +1660,7 @@
     }
    ],
    "brief": null,
-   "score": 35,
+   "score": 33,
    "crumbs": {
     "en": [
      "Simplification of the medical devices rules",
@@ -1643,7 +1703,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 33,
+   "score": 31,
    "not_public": true,
    "crumbs": {
     "en": [
@@ -1693,7 +1753,7 @@
     "en": "The forecast now starts from the next step.",
     "de": "Die Prognose geht jetzt vom nächsten Schritt aus."
    },
-   "score": 33,
+   "score": 31,
    "ladder": {
     "place": {
      "en": [
@@ -1754,7 +1814,7 @@
     "en": "The forecast now starts from the next step.",
     "de": "Die Prognose geht jetzt vom nächsten Schritt aus."
    },
-   "score": 33,
+   "score": 31,
    "ladder": {
     "place": {
      "en": [
@@ -1819,7 +1879,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 33,
+   "score": 31,
    "crumbs": {
     "en": [
      "EU Space Act",
@@ -1869,7 +1929,7 @@
     "de": "ST 15342/26: Note of the General Secretariat of the Council of 20 November 2026 inviting the Permanent Representatives Committee to examine the Irish Presidency's compromise text on the proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations and to submit it to the Council (EPSCO, Health) with a view to a general approach on 8 December 2026; the compromise text itself is set out in the addenda ADD 1 and ADD 2, and it can still change.",
     "lang": "en"
    },
-   "score": 33,
+   "score": 31,
    "crumbs": {
     "en": [
      "Simplification of the medical devices rules",
@@ -1945,7 +2005,7 @@
     "en": "3 only changed status within their step (Drafting prEN); 5 without an earlier status on record (EN 302 340, EN 301 427, EN 301 908-13 …).",
     "de": "3 nur mit neuem Status im selben Schritt (Entwurf prEN); 5 ohne früheren Stand in den Daten (EN 302 340, EN 301 427, EN 301 908-13 …)."
    },
-   "score": 33,
+   "score": 31,
    "tree": {
     "": {
      "ETSI": {
@@ -2136,7 +2196,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 31,
+   "score": 29,
    "crumbs": {
     "en": [
      "European Product Act",
@@ -2189,7 +2249,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 31,
+   "score": 29,
    "crumbs": {
     "en": [
      "Chips Act 2.0",
@@ -2234,7 +2294,7 @@
     }
    ],
    "brief": null,
-   "score": 31,
+   "score": 29,
    "crumbs": {
     "en": [
      "Industrial Accelerator Act",
@@ -2279,7 +2339,7 @@
     }
    ],
    "brief": null,
-   "score": 29,
+   "score": 27,
    "crumbs": {
     "en": [
      "Simplification of the medical devices rules",
@@ -2331,7 +2391,7 @@
     "en": "The procedures did not move: the method of the forecast changed, and with it the median of publication of each act listed.",
     "de": "Nicht die Verfahren haben sich bewegt, sondern die Methode der Prognose, und mit ihr der Median der Veröffentlichung jedes genannten Rechtsakts."
    },
-   "score": 28,
+   "score": 26,
    "ladder": {
     "place": {
      "en": [
@@ -2390,7 +2450,7 @@
     "en": "The forecast now starts from the next step.",
     "de": "Die Prognose geht jetzt vom nächsten Schritt aus."
    },
-   "score": 28,
+   "score": 26,
    "ladder": {
     "place": {
      "en": [
@@ -2414,50 +2474,6 @@
     ]
    },
    "added": "2026-12-19"
-  },
-  {
-   "id": "space-act/compromise/ST-16985-26",
-   "kind": "compromise",
-   "desk": "Legislation",
-   "date": "2026-12-08",
-   "act": "space-act",
-   "kicker": "EU Space Act",
-   "kicker_de": "EU-Weltraumgesetz",
-   "headline": "EU Space Act · Council Presidency: revised compromise text",
-   "deck": "Presidency compromise text: the Presidency's proposal, not the Council's position.",
-   "headline_de": "EU-Weltraumgesetz · Präsidentschaft: Überarbeiteter Kompromisstext",
-   "deck_de": "Titel im Original: Revised Presidency compromise text. Vorschlag der Präsidentschaft, nicht die Position des Rates.",
-   "facts": [
-    "Draft, not law"
-   ],
-   "facts_de": [
-    "Entwurf, kein Recht"
-   ],
-   "links": [
-    [
-     "Procedure",
-     "../procedures/space-act.html"
-    ],
-    [
-     "Document",
-     "https://www.parlament.gv.at/gegenstand/XXVIII/EU/108847"
-    ]
-   ],
-   "items": [],
-   "brief": null,
-   "score": 27,
-   "not_public": true,
-   "crumbs": {
-    "en": [
-     "EU Space Act",
-     "Legislation"
-    ],
-    "de": [
-     "EU-Weltraumgesetz",
-     "Gesetzgebung"
-    ]
-   },
-   "added": "2026-12-09"
   },
   {
    "id": "medical-devices-simplification/legislation/A10-0326-2026",
@@ -2490,7 +2506,7 @@
     "de": "Unlike the rapporteur's draft, it brings the AI Act and the Cyber Resilience Act into the two Regulations: connected devices would have to meet the CRA's essential cybersecurity and vulnerability handling requirements, devices that are high-risk AI systems get AI-specific safety, documentation and deployer rules and a presumption of conformity from AI Act harmonised standards, and the reporting of actively exploited vulnerabilities and severe incidents moves from 30 days to an initial report within 24 hours, also to the competent authority. The move of both Regulations to Section B of Annex I of the AI Act stays as proposed; elsewhere the report keeps more safeguards than the proposal and adds a pathway for paediatric devices and a presumption of conformity for CE-marked devices.",
     "lang": "en"
    },
-   "score": 26,
+   "score": 24,
    "deck_lang": "en",
    "crumbs": {
     "en": [
@@ -2547,7 +2563,7 @@
     "en": "1 only changed status within their step (Drafting prEN); 2 without an earlier status on record (EN 302 326-2, EN 300 328).",
     "de": "1 nur mit neuem Status im selben Schritt (Entwurf prEN); 2 ohne früheren Stand in den Daten (EN 302 326-2, EN 300 328)."
    },
-   "score": 26,
+   "score": 24,
    "tree": {
     "": {
      "ETSI": {
@@ -2623,6 +2639,90 @@
    "added": "2026-12-22"
   },
   {
+   "id": "cra/standards/M606/2026-W50",
+   "kind": "standard",
+   "desk": "Standards",
+   "date": "2026-12-10",
+   "act": "cra",
+   "kicker": "Cyber Resilience Act",
+   "kicker_de": "CRA",
+   "headline": "Cyber Resilience Act: 1 standard a step further in week 50",
+   "deck": "Security for Operational Technologies - Part 1: Security Profile for firewalls (based on EN IEC 62443). The standard is in drafting of the final text (step 4 of 8: Drafting EN).",
+   "headline_de": "CRA: 1 Norm in KW 50 einen Schritt weiter",
+   "deck_de": "Security for Operational Technologies - Part 1: Security Profile for firewalls (based on EN IEC 62443). Die Norm ist in der Ausarbeitung des Endtexts (Schritt 4 von 8: Entwurf EN).",
+   "facts": [
+    "M/606",
+    "Request expires 30 Nov 2027"
+   ],
+   "facts_de": [
+    "M/606",
+    "Auftrag läuft aus 30. Nov. 2027"
+   ],
+   "links": [
+    [
+     "Standards on the act page",
+     "../acts/cra.html"
+    ]
+   ],
+   "items": [
+    {
+     "label": "prEN 50770-1-1:2027: Under Approval",
+     "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562"
+    }
+   ],
+   "brief": {
+    "status": "rule",
+    "en": "A step further: prEN 50770-1-1:2027 to Drafting EN.",
+    "de": "Einen Schritt weiter: prEN 50770-1-1:2027 auf Entwurf EN."
+   },
+   "score": 23,
+   "tree": {
+    "other": {
+     "CEN-CENELEC": {
+      "CLC/TC 65X": [
+       {
+        "project": "prEN 50770-1-1:2027",
+        "title": "Security for Operational Technologies - Part 1: Security Profile for firewalls (based on EN IEC 62443)",
+        "now": "Under Approval",
+        "date": "2026-12-10",
+        "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
+        "step": [
+         3,
+         false,
+         true
+        ],
+        "prev": [
+         1,
+         false,
+         true
+        ],
+        "also": []
+       }
+      ]
+     }
+    }
+   },
+   "ladder": {
+    "request": "M/606",
+    "org": "CEN-CENELEC"
+   },
+   "crumbs": {
+    "en": [
+     "Cyber Resilience Act",
+     "Standards",
+     "M/606",
+     "CEN-CENELEC"
+    ],
+    "de": [
+     "CRA",
+     "Normen",
+     "M/606",
+     "CEN-CENELEC"
+    ]
+   },
+   "added": "2026-12-07"
+  },
+  {
    "id": "ehds/hys-18579-27013",
    "kind": "consultation",
    "desk": "Legislation",
@@ -2654,7 +2754,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 24,
+   "score": 22,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -2705,7 +2805,7 @@
     "en": "The step came in time: the median of publication held within its tolerance; the forecast now starts from the next step.",
     "de": "Der Schritt kam rechtzeitig: der Median der Veröffentlichung blieb in seiner Toleranz; die Prognose geht jetzt vom nächsten Schritt aus."
    },
-   "score": 24,
+   "score": 22,
    "ladder": {
     "place": {
      "en": [
@@ -2771,7 +2871,7 @@
     }
    ],
    "brief": null,
-   "score": 23,
+   "score": 21,
    "crumbs": {
     "en": [
      "Public Procurement Act",
@@ -2815,8 +2915,13 @@
      "url": "https://data.consilium.europa.eu/doc/document/ST-15830-2026-INIT/en/pdf"
     }
    ],
-   "brief": null,
-   "score": 21,
+   "brief": {
+    "status": "summary",
+    "en": "ST 15830/26: Second part of the first compromise text of the Irish Presidency of 16 November 2026 on the proposed Cloud and AI Development Act, covering Pillars 1 and 2 (Articles 1 to 15, 45 to 48, Annex I and related recitals), for the Council working party of 24 November 2026; it is the Presidency's draft, not a Council position, and can still change.",
+    "de": "ST 15830/26: Second part of the first compromise text of the Irish Presidency of 16 November 2026 on the proposed Cloud and AI Development Act, covering Pillars 1 and 2 (Articles 1 to 15, 45 to 48, Annex I and related recitals), for the Council working party of 24 November 2026; it is the Presidency's draft, not a Council position, and can still change.",
+    "lang": "en"
+   },
+   "score": 19,
    "crumbs": {
     "en": [
      "Cloud and AI Development Act",
@@ -2867,7 +2972,7 @@
     "en": "Formal title: Commission Implementing Regulation on data quality requirements for the registration of personal electronic health data.",
     "de": "Förmlicher Titel: Commission Implementing Regulation on data quality requirements for the registration of personal electronic health data."
    },
-   "score": 21,
+   "score": 19,
    "deck_lang": "en",
    "crumbs": {
     "en": [
@@ -2907,7 +3012,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 19,
+   "score": 17,
    "crumbs": {
     "en": [
      "Cybersecurity Act 2",
@@ -2946,7 +3051,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 18,
+   "score": 16,
    "not_public": true,
    "crumbs": {
     "en": [
@@ -2999,7 +3104,7 @@
     "en": "1 only changed status within their step (Voting EN); 1 without an earlier status on record (EN 304 660).",
     "de": "1 nur mit neuem Status im selben Schritt (Abstimmung EN); 1 ohne früheren Stand in den Daten (EN 304 660)."
    },
-   "score": 15,
+   "score": 13,
    "tree": {
     "": {
      "ETSI": {
@@ -3099,7 +3204,7 @@
     }
    ],
    "brief": null,
-   "score": 15,
+   "score": 13,
    "tree": {
     "": {
      "CEN-CENELEC": {
@@ -3182,7 +3287,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 14,
+   "score": 12,
    "crumbs": {
     "en": [
      "Diversification Instrument",
@@ -3217,7 +3322,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 12,
+   "score": 10,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -3265,7 +3370,7 @@
     }
    ],
    "brief": null,
-   "score": 10,
+   "score": 8,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -3309,7 +3414,7 @@
     }
    ],
    "brief": null,
-   "score": 10,
+   "score": 8,
    "crumbs": {
     "en": [
      "Radio Equipment Directive",
@@ -3357,7 +3462,7 @@
     }
    ],
    "brief": null,
-   "score": 8,
+   "score": 6,
    "crumbs": {
     "en": [
      "Cybersecurity Act 2",
@@ -3401,7 +3506,7 @@
     }
    ],
    "brief": null,
-   "score": 8,
+   "score": 6,
    "crumbs": {
     "en": [
      "Regulation on European standardisation",
@@ -3440,7 +3545,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 4,
+   "score": 2,
    "crumbs": {
     "en": [
      "Chips Act 2.0",
@@ -3496,7 +3601,7 @@
     }
    ],
    "brief": null,
-   "score": 3,
+   "score": 1,
    "crumbs": {
     "en": [
      "Digital Decade Policy Programme 2030",
@@ -3531,7 +3636,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": -2,
+   "score": -4,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -3566,7 +3671,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": -2,
+   "score": -4,
    "crumbs": {
     "en": [
      "Regulation on European standardisation",
@@ -3601,7 +3706,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": -4,
+   "score": -6,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -3640,7 +3745,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": -6,
+   "score": -8,
    "crumbs": {
     "en": [
      "Public Procurement Act",
@@ -3652,76 +3757,6 @@
     ]
    },
    "added": "2026-12-12"
-  },
-  {
-   "id": "ehds/committee/2026-12-08",
-   "kind": "committee",
-   "desk": "Committees",
-   "date": "2026-12-08",
-   "act": "ehds",
-   "kicker": "European Health Data Space Regulation",
-   "kicker_de": "EHDS",
-   "headline": "12th meeting: Committee on the European Health Data Space (EHDS)",
-   "deck": "Committee on the European Health Data Space.",
-   "headline_de": "EHDS: Ausschussdokument veröffentlicht",
-   "deck_de": "Committee on the European Health Data Space (Titel im Original): 12th meeting: Committee on the European Health Data Space (EHDS)",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Committee page",
-     "../procedures/ehds.html"
-    ]
-   ],
-   "items": [],
-   "brief": null,
-   "score": -8,
-   "crumbs": {
-    "en": [
-     "European Health Data Space Regulation",
-     "Committees"
-    ],
-    "de": [
-     "EHDS",
-     "Ausschüsse"
-    ]
-   },
-   "added": "2026-12-10"
-  },
-  {
-   "id": "standardisation-regulation/committee/2026-12-08",
-   "kind": "committee",
-   "desk": "Committees",
-   "date": "2026-12-08",
-   "act": "standardisation-regulation",
-   "kicker": "Regulation on European standardisation",
-   "kicker_de": "Normungs-VO",
-   "headline": "33rd meeting of the Committee on standards: summary record published",
-   "deck": "Committee on Standards.",
-   "headline_de": "Normungs-VO: Protokoll einer Ausschusssitzung veröffentlicht",
-   "deck_de": "Committee on Standards (Titel im Original): Summary record published: 33rd meeting of the Committee on standards (2026-11-27)",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Committee page",
-     "../procedures/standardisation-regulation.html"
-    ]
-   ],
-   "items": [],
-   "brief": null,
-   "score": -8,
-   "crumbs": {
-    "en": [
-     "Regulation on European standardisation",
-     "Committees"
-    ],
-    "de": [
-     "Normungs-VO",
-     "Ausschüsse"
-    ]
-   },
-   "added": "2026-12-09"
   },
   {
    "id": "red/committee/2026-12-15",
@@ -3754,7 +3789,7 @@
     }
    ],
    "brief": null,
-   "score": -9,
+   "score": -11,
    "crumbs": {
     "en": [
      "Radio Equipment Directive",
@@ -3769,20 +3804,6 @@
   }
  ],
  "ahead": [
-  {
-   "date": "2026-12-22",
-   "act": "NIS 2 Directive",
-   "text": "Feedback closes: Draft implementing regulation, Common incident reporting templates under the NIS2 Directive",
-   "url": "../acts/nis2.html",
-   "top": true
-  },
-  {
-   "date": "2026-12-22",
-   "act": "Artificial Intelligence Act",
-   "text": "ENISA consultation closes: Draft As LLMs evolve from prompt-based tools into autonomous, agentic AI systems …",
-   "url": "../acts/ai-act.html",
-   "top": true
-  },
   {
    "date": "2026-12-24",
    "act": "Public Procurement Act",

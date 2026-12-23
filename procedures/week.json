@@ -1,25 +1,11 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "views": [
   {
    "key": "all",
    "label": "All acts",
    "note": "All acts we follow",
    "ahead": [
-    {
-     "date": "2026-12-22",
-     "act": "NIS 2 Directive",
-     "text": "Feedback closes: Draft implementing regulation, Common incident reporting templates under the NIS2 Directive",
-     "url": "acts/nis2.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-22",
-     "act": "Artificial Intelligence Act",
-     "text": "ENISA consultation closes: Draft As LLMs evolve from prompt-based tools into autonomous, agentic AI systems …",
-     "url": "acts/ai-act.html",
-     "top": true
-    },
     {
      "date": "2026-12-24",
      "act": "Public Procurement Act",
@@ -72,16 +58,16 @@
      "top": false
     },
     {
-     "date": "2026-12-15",
-     "act": "Simplification of the medical devices rules",
-     "text": "European Parliament: Plenary debate",
-     "url": "procedures/medical-devices-simplification.html",
+     "date": "2026-12-21",
+     "act": "Cybersecurity Act 2",
+     "text": "Council released 1 document listed as not public, incl. Presidency second compromise text Title IV (Security …",
+     "url": "procedures/csa2.html",
      "top": false
     },
     {
      "date": "2026-12-18",
      "act": "Industrial Accelerator Act",
-     "text": "Council released 3 documents listed as not public, incl. Fourth Presidency compromise text on the draft …",
+     "text": "Council released 2 documents listed as not public, incl. Fourth Presidency compromise text on the draft …",
      "url": "procedures/industrial-accelerator-act.html",
      "top": false
     },
@@ -93,7 +79,7 @@
      "top": false
     },
     {
-     "date": "2026-12-21",
+     "date": "2026-12-22",
      "act": "Cyber Resilience Act",
      "text": "9 standardisation projects moved on, e.g. EN 304 636: Approval Stage – EC assessment before WNV requested",
      "url": "acts/cra.html#standardisation",
@@ -107,7 +93,7 @@
      "top": false
     },
     {
-     "date": "2026-12-17",
+     "date": "2026-12-22",
      "act": "Artificial Intelligence Act",
      "text": "Standardisation: prEN 18229-1: Under Approval",
      "url": "acts/ai-act.html#standardisation",
@@ -116,8 +102,15 @@
     {
      "date": "2026-12-21",
      "act": "Radio Equipment Directive",
-     "text": "10 standardisation projects moved on, e.g. EN 302 326-2: Citation in the OJ",
+     "text": "8 standardisation projects moved on, e.g. EN 302 326-2: Citation in the OJ",
      "url": "procedures/index.html",
+     "top": false
+    },
+    {
+     "date": "2026-12-21",
+     "act": "Chips Act 2.0",
+     "text": "Council released 1 document listed as not public",
+     "url": "procedures/chips-act-2.html",
      "top": false
     },
     {
@@ -144,7 +137,7 @@
     {
      "date": "2026-12-17",
      "act": "Radio Equipment Directive",
-     "text": "4 new meetings or documents of committees and expert groups",
+     "text": "2 new meetings or documents of committees and expert groups",
      "url": "procedures/index.html",
      "top": false
     },
@@ -161,25 +154,17 @@
    "key": "cybersecurity",
    "label": "Cybersecurity",
    "note": "Only the acts of the timeline view “Cybersecurity incl. NIS-2” and the proposals that change them",
-   "ahead": [
+   "ahead": [],
+   "recap": [
     {
-     "date": "2026-12-22",
-     "act": "NIS 2 Directive",
-     "text": "Feedback closes: Draft implementing regulation, Common incident reporting templates under the NIS2 Directive",
-     "url": "acts/nis2.html",
+     "date": "2026-12-21",
+     "act": "Cybersecurity Act 2",
+     "text": "Council released 1 document listed as not public, incl. Presidency second compromise text Title IV (Security …",
+     "url": "procedures/csa2.html",
      "top": true
     },
     {
      "date": "2026-12-22",
-     "act": "Artificial Intelligence Act",
-     "text": "ENISA consultation closes: Draft As LLMs evolve from prompt-based tools into autonomous, agentic AI systems …",
-     "url": "acts/ai-act.html",
-     "top": true
-    }
-   ],
-   "recap": [
-    {
-     "date": "2026-12-21",
      "act": "Cyber Resilience Act",
      "text": "9 standardisation projects moved on, e.g. EN 304 636: Approval Stage – EC assessment before WNV requested",
      "url": "acts/cra.html#standardisation",
@@ -193,7 +178,7 @@
      "top": true
     },
     {
-     "date": "2026-12-17",
+     "date": "2026-12-22",
      "act": "Artificial Intelligence Act",
      "text": "Standardisation: prEN 18229-1: Under Approval",
      "url": "acts/ai-act.html#standardisation",

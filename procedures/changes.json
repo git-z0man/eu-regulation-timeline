@@ -1,6 +1,38 @@
 {
  "items": [
   {
+   "date": "2026-12-22",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "prEN 50770-4 – (prEN 50770-4) Security for Operational Technologies - Part 4: Security Profile for produc: Under Drafting",
+   "doc": "prEN 50770-4",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "prEN 50770-3 – (prEN 50770-3) Security for Operational Technologies - Part 3: Security Profile for physic: Under Drafting",
+   "doc": "prEN 50770-3",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "prEN 50770-2 – (prEN 50770-2) Security for Operational Technologies - Part 2: Security Profile for networ: Under Drafting",
+   "doc": "prEN 50770-2",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "AI Act",
+   "actor": "CEN/CLC/JTC 21",
+   "label": "prEN 18229-1 – Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data : Under Approval",
+   "doc": "prEN 18229-1",
+   "page": "../acts/ai-act.html#standardisation"
+  },
+  {
    "date": "2026-12-21",
    "title": "RED",
    "actor": "SES SCN",
@@ -30,38 +62,6 @@
    "actor": "Digital Decade Committee",
    "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
    "doc": "other document",
-   "page": "digital-decade.html"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "DDPP",
-   "actor": "Digital Decade Committee",
-   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
-   "doc": "other document",
-   "page": "digital-decade.html"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "DDPP",
-   "actor": "Digital Decade Committee",
-   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
-   "doc": "other document",
-   "page": "digital-decade.html"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "DDPP",
-   "actor": "Digital Decade Committee",
-   "label": "Draft implementing act published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
-   "doc": "draft implementing act",
-   "page": "digital-decade.html"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "DDPP",
-   "actor": "Digital Decade Committee",
-   "label": "Draft implementing act published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
-   "doc": "draft implementing act v2",
    "page": "digital-decade.html"
   }
  ]
