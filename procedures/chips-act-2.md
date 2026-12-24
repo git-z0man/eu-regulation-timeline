@@ -1,6 +1,6 @@
 # Legislative procedure – Chips Act 2.0 – COM(2026) 504 (proposal)
 
-Procedure 2026/0139(COD), as of 22 Dec 2026.
+Procedure 2026/0139(COD), as of 23 Dec 2026.
 Drawing: [chips-act-2.svg](chips-act-2.svg), [chips-act-2.pdf](chips-act-2.pdf) · Web page: [chips-act-2.html](chips-act-2.html)
 
 ## Status and next steps
@@ -141,7 +141,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-14 | [PE797.386](https://www.europarl.europa.eu/doceo/document/JURI-AD-797386_EN.pdf) | ep-opinion | Opinion on the proposal for a regulation of the European Parliament and of the Council on a framework of measures for strengthening the Union’s semiconductor … | public | – | – | – |
 | 2026-12-14 | [ST 17229/26](https://data.consilium.europa.eu/doc/document/ST-17229-2026-INIT/en/pdf) | council-note | Presentation by Czech National Semiconductor Cluster, z.s. (agenda item 3) at the Working Party on Competitiveness and Growth (Industry) on 14 December 2026 | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-22.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-23.
 
 ## Texts as Markdown
 

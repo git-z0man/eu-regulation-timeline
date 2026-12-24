@@ -1,6 +1,6 @@
 # Legislative procedure – New Standardisation Regulation – COM(2026) 780 (proposal)
 
-Procedure 2026/0307(COD), as of 18 Dec 2026.
+Procedure 2026/0307(COD), as of 23 Dec 2026.
 Drawing: [standardisation-revision.svg](standardisation-revision.svg), [standardisation-revision.pdf](standardisation-revision.pdf) · Web page: [standardisation-revision.html](standardisation-revision.html)
 
 ## Status and next steps
@@ -9,7 +9,7 @@ Drawing: [standardisation-revision.svg](standardisation-revision.svg), [standard
 - **Parliament:** in committee since 26 Nov 2026
 - **Council:** working party, latest document 16 Dec 2026
 - **Latest activity:** 16 Dec 2026 · Council: Attendance of third party at the Working Party on Technical Harmonisation on 13 January … (ST 17279/26)
-- **Next steps:** EP: rapporteur's draft report; Council: working party towards a negotiating mandate
+- **Next steps:** 18 Mar 2027: Deadline for tabling amendments in committee (EP forecast); EP: rapporteur's draft report; Council: working party towards a negotiating mandate
 - **Forecast:** Official Journal around Sep 2028 (median; half of the runs Apr 2028 – Oct 2029), [forecast page](../forecast/standardisation-revision.html). Next step: EP committee vote. On track until 7 Oct 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
@@ -25,7 +25,7 @@ Drawing: [standardisation-revision.svg](standardisation-revision.svg), [standard
 
 | Committee | Role | Rapporteur | Shadow rapporteurs |
 | --- | --- | --- | --- |
-| IMCO – Internal Market and Consumer Protection | Responsible | [Christel Schaldemose](https://www.europarl.europa.eu/meps/en/37312) (S&D), appointed 19 Nov 2026 | – |
+| IMCO – Internal Market and Consumer Protection | Responsible | [Christel Schaldemose](https://www.europarl.europa.eu/meps/en/37312) (S&D), appointed 19 Nov 2026 | [Aura Salla](https://www.europarl.europa.eu/meps/en/98219) (EPP), [Luke Ming Flanagan](https://www.europarl.europa.eu/meps/en/124985) (The Left) |
 | BUDG – Budgets | Budgetary assessment: decided not to give an opinion | – | – |
 
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
@@ -87,7 +87,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-11-19 | [WK 17710/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/104529) | council-note | Chapter 4 and 5/Presentation by the Commission | not public\* | – | – | – |
 | 2026-12-16 | [ST 17279/26](https://data.consilium.europa.eu/doc/document/ST-17279-2026-INIT/en/pdf) | council-note | Attendance of third party at the Working Party on Technical Harmonisation on 13 January 2027 - Approval | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-22.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-23.
 
 ## Texts as Markdown
 

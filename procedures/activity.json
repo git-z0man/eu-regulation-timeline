@@ -1,6 +1,45 @@
 {
  "items": [
   {
+   "date": "2026-12-23",
+   "act": "red",
+   "title": "RED",
+   "actor": "MSG TFES",
+   "label": "EN 301 908-25 – Harmonised Standard for access to radio spectrum; Part 25: New Radio (NR) User Equipment (: Drafting Stage – Mature draft sent to EC and recognised o",
+   "doc": "EN 301 908-25",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74271",
+   "key": "eso-REN/MSG-TFES-1513-2026-12-23",
+   "page": null,
+   "type": "Standardisation",
+   "hub": null
+  },
+  {
+   "date": "2026-12-23",
+   "act": "ehds",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Summary record published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "summary record",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120436/1/consult",
+   "key": "C131500-S120436/1",
+   "page": "ehds",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-23",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 625",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
+   "key": "eso-DEN/CYBER-EUS-0017-2026-12-23",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
    "date": "2026-12-22",
    "act": "cra",
    "title": "CRA",
@@ -197,19 +236,6 @@
    "doc": "EN 304 636",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74859",
    "key": "eso-DEN/CYBER-EUS-0020-2026-12-21",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-21",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 625",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
-   "key": "eso-DEN/CYBER-EUS-0017-2026-12-21",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
@@ -1212,7 +1238,7 @@
    "title": "EHDS",
    "actor": "Committee on the European Health Data Space",
    "label": "12th meeting: Committee on the European Health Data Space (EHDS)",
-   "doc": "agenda, draft implementing act, draft implementing act v2, draft implementing act, voting sheet",
+   "doc": "agenda, draft implementing act, draft implementing act v2, draft implementing act, voting sheet, summary record",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)1835/consult",
    "key": "C131500-CMTD(2026)1835",
    "links": [
@@ -1235,6 +1261,10 @@
     [
      "voting sheet",
      "https://ec.europa.eu/transparency/comitology-register/screen/documents/120282/1/consult"
+    ],
+    [
+     "summary record",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/120436/1/consult"
     ]
    ],
    "page": "ehds",
@@ -7993,19 +8023,6 @@
    "key": "PE787.987",
    "page": "medical-devices-simplification",
    "type": "Legislation"
-  },
-  {
-   "date": "2026-06-30",
-   "act": "red",
-   "title": "RED",
-   "actor": "MSG TFES",
-   "label": "EN 301 908-25 – Harmonised Standard for access to radio spectrum; Part 25: New Radio (NR) User Equipment (: Drafting Stage – Mature draft",
-   "doc": "EN 301 908-25",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74271",
-   "key": "eso-REN/MSG-TFES-1513-2026-06-30",
-   "page": null,
-   "type": "Standardisation",
-   "hub": null
   },
   {
    "date": "2026-06-30",

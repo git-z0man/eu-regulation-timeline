@@ -172,7 +172,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-04 | [ST 16720/26](https://data.consilium.europa.eu/doc/document/ST-16720-2026-INIT/en/pdf) | council-note | Draft Regulation of the European Parliament and of the Council amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 … | public | – | – | – |
 | 2026-12-18 | [ST 17474/26](https://data.consilium.europa.eu/doc/document/ST-17474-2026-INIT/en/pdf) | council-note | Abstimmungsergebnis – VERORDNUNG DES EUROPÄISCHEN parlaments und des rates zur Änderung der Verordnungen (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-22.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-23.
 
 1 document that the official procedure file listed for this procedure earlier is no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

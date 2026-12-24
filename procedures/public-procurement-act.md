@@ -1,15 +1,15 @@
 # Legislative procedure – Public Procurement Act – COM(2026) 590 (proposal)
 
-Procedure 2026/0265(COD), as of 21 Dec 2026.
+Procedure 2026/0265(COD), as of 23 Dec 2026.
 Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procurement-act.pdf](public-procurement-act.pdf) · Web page: [public-procurement-act.html](public-procurement-act.html)
 
 ## Status and next steps
 
 - **Stage:** EP committee stage
 - **Parliament:** in committee since 11 Nov 2026
-- **Council:** working party, latest document 17 Dec 2026
-- **Latest activity:** 17 Dec 2026 · Council: Presentation by the Irish Presidency and the incoming Lithuanian Presidency on the … (WK 19715/26)
-- **Next steps:** EP: rapporteur's draft report; Council: working party towards a negotiating mandate
+- **Council:** working party, latest document 22 Dec 2026
+- **Latest activity:** 22 Dec 2026 · Council: [12969/26, ADDs 1-5 - COM(2026) 590] - Opinion on the application of the Principles of … (ST 17525/26)
+- **Next steps:** 6 Apr 2027: Deadline for tabling amendments in committee (EP forecast); EP: rapporteur's draft report; Council: working party towards a negotiating mandate
 - **Forecast:** Official Journal around Nov 2028 (median; half of the runs Apr 2028 – Nov 2029), [forecast page](../forecast/public-procurement-act.html). Next step: EP committee vote. On track until 17 Nov 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
@@ -119,9 +119,11 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-02 | WK 18680/26 | council-note | Working Party Meeting on Competitiveness and Growth (Public Procurement) on 9 - 10 December 2026 - Presidency Flash | not public\* | – | – | – |
 | 2026-12-07 | [ST 16893/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108371) | council-note | Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover note from the Senate of the Parliament of the Czech Republic | not public\* | – | – | – |
 | 2026-12-08 | [WK 19051/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108678) | council-note | Public Procurement Act: Proposal for a Regulation of the European Parliament and of the Council on public contracts and concessions, repealing Directives … | not public\* | Release expected about 2027-01-04 | – | – |
-| 2026-12-17 | [WK 19715/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/110822) | council-note | Presentation by the Irish Presidency and the incoming Lithuanian Presidency on the priorities for the Working Party on Competitiveness and Growth (Public … | not public\* | – | – | – |
+| 2026-12-17 | [WK 19715/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/110822) | council-note | Working Party on Competitiveness and Growth (Public Procurement) on 9 and 10 December 2026 - Presentation by the Presidency and the forthcoming LT Presidency | not public\* | – | – | – |
+| 2026-12-22 | [ST 17525/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/111450) | council-note | [12969/26, ADDs 1-5 - COM(2026) 590] - Opinion on the application of the Principles of Subsidiarity and Proportionality | not public\* | – | – | – |
+| 2026-12-22 | [ST 17542/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/111453) | council-note | [12969/26, ADDs 1-5 - COM(2026) 590] - Opinion on the application of the Principles of Subsidiarity and Proportionality | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-22.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-23.
 
 4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "date": "2026-12-23",
+   "title": "RED",
+   "actor": "MSG TFES",
+   "label": "EN 301 908-25 – Harmonised Standard for access to radio spectrum; Part 25: New Radio (NR) User Equipment (: Drafting Stage – Mature draft sent to EC and recognised o",
+   "doc": "EN 301 908-25",
+   "page": "committees.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "EHDS",
+   "actor": "Committee on the European Health Data Space",
+   "label": "Summary record published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
+   "doc": "summary record",
+   "page": "ehds.html"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 625",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
    "date": "2026-12-22",
    "title": "CRA",
    "actor": "CLC/TC 65X",
@@ -39,30 +63,6 @@
    "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Stable draft",
    "doc": "EN 304 122",
    "page": "committees.html"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "RED",
-   "actor": "ATTM TM4",
-   "label": "EN 302 326-2 – Part 2: Harmonised Standard for access to radio spectrum HS Digital Multipoint Radio Equip: Citation in the OJ",
-   "doc": "EN 302 326-2",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "RED",
-   "actor": "ERM WG11",
-   "label": "EN 300 328 – Data transmission equipment operating in the 2,4 GHz band; Harmonised Standard for access : Drafting Stage – Stable draft",
-   "doc": "EN 300 328",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "DDPP",
-   "actor": "Digital Decade Committee",
-   "label": "Other document published: Written procedure on a draft measure subject to the examination procedure pursuant to Article 5 under Regulation (EU) No 182/2011 of the European Parliament and of the Council of 16 February 2011 laying down the rules and general principles concerning mechanisms for control by Member States of the Commission’s exercise of implementing powers (2026-07-02)",
-   "doc": "other document",
-   "page": "digital-decade.html"
   }
  ]
 }

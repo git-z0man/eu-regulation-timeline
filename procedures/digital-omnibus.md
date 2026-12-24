@@ -10,7 +10,7 @@ Drawing: [digital-omnibus.svg](digital-omnibus.svg), [digital-omnibus.pdf](digit
 - **Council:** mandate (ST 14756/26 of 22 Oct 2026)
 - **Latest activity:** 11 Dec 2026 · Council: AOB item for the meeting of the General Affairs Council on 15 December 2026 Omnibus … (ST 16354/26)
 - **Next steps:** EP committee report and mandate; then trilogues
-- **Forecast:** Official Journal around Apr 2028 (median; half of the runs Mar 2028 – Mar 2029), [forecast page](../forecast/digital-omnibus.html). Next step: EP committee vote. On track until 4 Jan 2027, 13 days from the data date (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Apr 2028 (median; half of the runs Mar 2028 – Jan 2029), [forecast page](../forecast/digital-omnibus.html). Next step: EP committee vote. On track until 4 Jan 2027, 12 days from the data date (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 
@@ -216,7 +216,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-07 | [ST 16371/26](https://data.consilium.europa.eu/doc/document/ST-16371-2026-INIT/en/pdf) | council-note | Simplification a) 2026 Annual Overview Report b) Annual Progress Reports - Presentation by the Commission - Exchange of views | public | – | – | – |
 | 2026-12-11 | [ST 16354/26](https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf) | council-note | AOB item for the meeting of the General Affairs Council on 15 December 2026 Omnibus simplification packages: progress report - Information from the Presidency | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-22.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-23.
 
 6 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 
