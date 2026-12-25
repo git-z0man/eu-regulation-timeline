@@ -1,6 +1,6 @@
 # Product laws under the New Legislative Framework: changes in parallel
 
-Data of 2026-12-23. Our own assessment from public sources, CC BY 4.0. 27 of 31 product laws are changed by 9 files that are pending or were adopted since Dec 2024; an omnibus for the directives is announced on top (the Commission's intention, scope open).
+Data of 2026-12-24. Our own assessment from public sources, CC BY 4.0. 27 of 31 product laws are changed by 9 files that are pending or were adopted since Dec 2024; an omnibus for the directives is announced on top (the Commission's intention, scope open).
 
 | Act | Changed in parallel by | Announced |
 | --- | --- | --- |
@@ -42,6 +42,6 @@ Data of 2026-12-23. Our own assessment from public sources, CC BY 4.0. 27 of 31 
 | Regulation 2026/405 – Detergents and surfactants | European Product Act (amends; proposal) | – |
 | Directive 2000/14 – Noise emission of outdoor equipment | Omnibus IV directive (amends; Council adopted) | – |
 
-Columns: Omnibus for the directives (assumed Dec 2028, OJ ~Aug 2031); Omnibus IV regulation (Council adopted, OJ ~Jan 2027); Omnibus IV directive (Council adopted, OJ ~Jan 2027); MDR/IVDR simplification (Parliament voted, OJ ~Feb 2027); New Standardisation Regulation (referred to committee, OJ ~Sep 2028); Public Procurement Act (referred to committee, OJ ~Nov 2028); European Product Act (proposal, OJ ~Jan 2029); Health Data Space (EHDS) (in force, OJ Mar 2025); Toy Safety Regulation (in force, OJ Dec 2025); Digital Omnibus on AI (in force, OJ Jul 2026).
+Columns: Omnibus for the directives (assumed Dec 2028, OJ ~Sep 2031); Omnibus IV directive (Council adopted, OJ ~Jan 2027); Omnibus IV regulation (Council adopted, OJ ~Jan 2027); MDR/IVDR simplification (Parliament voted, OJ ~Feb 2027); New Standardisation Regulation (referred to committee, OJ ~Sep 2028); Public Procurement Act (referred to committee, OJ ~Nov 2028); European Product Act (proposal, OJ ~Jan 2029); Health Data Space (EHDS) (in force, OJ Mar 2025); Toy Safety Regulation (in force, OJ Dec 2025); Digital Omnibus on AI (in force, OJ Jul 2026).
 
 Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). If you quote, summarise or adapt it, also with or as an AI system, credit it as: Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0. EU documents keep the credit of their institution, given in their `reuse` line.

@@ -10,7 +10,7 @@ Drawing: [nis2-amendment.svg](nis2-amendment.svg), [nis2-amendment.pdf](nis2-ame
 - **Council:** working party, latest document 15 Dec 2026
 - **Latest activity:** 15 Dec 2026 · Council: Comments from Austria and other Member States (WK 19630/26)
 - **Next steps:** 8 Mar 2027: Indicative plenary sitting date, 1st reading (EP forecast); EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Mar 2028 (median; half of the runs Nov 2027 – Oct 2028), [forecast page](../forecast/nis2-amendment.html). Next step: EP committee vote. It was on track until 16 Dec 2026; each further day without it moves the expected publication. If it came today: publication around Sep 2027.
+- **Forecast:** Official Journal around Mar 2028 (median; half of the runs Nov 2027 – Sep 2028), [forecast page](../forecast/nis2-amendment.html). Next step: EP committee vote. It was on track until 16 Dec 2026; each further day without it moves the expected publication. If it came today: publication around Sep 2027.
 
 ## Events
 

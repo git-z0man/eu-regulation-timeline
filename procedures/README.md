@@ -18,8 +18,8 @@ The legislative procedures still under negotiation: where each stands, what happ
 | 31 Jan 2027 | [CRA](../acts/cra.html) | M/606: deadline for the ESOs to adopt the requested standards (items 16–41), extended from 2026-10-30 by M/606 Amd 1 (subject to the ESOs' acceptance) | Amending decision C(2026)7861, Annex (deadlines) |
 | 4 Feb 2027 | [MSR](../acts/market-surveillance.html) | Committee on market surveillance and compliance of products: Seventeenth meeting of the Committee on market surveillance and compliance of products | Comitology Register |
 | 8 Feb 2027 | [CRA](../acts/cra.html) | Formal vote forecast by CEN-CENELEC: EN IEC 62443-3-3:2019/prAA | CEN-CENELEC work programme |
-| 17 Feb 2027 | [NSR](standardisation-revision.md) | Feedback closes: Proposal for a regulation, Revision of the Standardisation Regulation | European Commission, "Have your say" |
-| 17 Feb 2027 | [Reg. 765/2008](accreditation-regulation.md) | Feedback closes: Proposal for a regulation, Revision of Regulation (EU)2019/1020 on market surveillance and compliance of products | European Commission, "Have your say" |
+| 18 Feb 2027 | [NSR](standardisation-revision.md) | Feedback closes: Proposal for a regulation, Revision of the Standardisation Regulation | European Commission, "Have your say" |
+| 18 Feb 2027 | [EPA](epa.md) | Feedback closes: Proposal for a regulation, Revision of Regulation (EU)2019/1020 on market surveillance and compliance of products | European Commission, "Have your say" |
 | 28 Feb 2027 | [ESPR](espr.md) | Feedback closes: Call for evidence (impact assessment), Ecodesign requirements on product repairability | European Commission, "Have your say" |
 | 28 Feb 2027 | [ESPR](espr.md) | Feedback closes: Public consultation, Ecodesign requirements on product repairability | European Commission, "Have your say" |
 | 28 Feb 2027 | [AI Act](../acts/ai-act.html) | M/613: deadline for the ESOs to adopt the requested standards (items 1–10), extended from 2025-08-31 by M/613 Amd 1 (subject to the ESOs' acceptance) | Amending decision C(2026)9072, Annex (deadlines) |

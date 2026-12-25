@@ -1,6 +1,97 @@
 {
  "items": [
   {
+   "date": "2026-12-24",
+   "act": "nzia",
+   "title": "NZIA",
+   "actor": "Energy Union Committee",
+   "label": "Voting sheet published: XI. Meeting of the Energy Union Committee - 9 June 2026 (2026-06-09)",
+   "doc": "voting sheet",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/116518/1/consult",
+   "key": "C51000-V116518/1",
+   "page": "nzia",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-24",
+   "act": "nzia",
+   "title": "NZIA",
+   "actor": "Energy Union Committee",
+   "label": "Summary record published: XI. Meeting of the Energy Union Committee - 9 June 2026 (2026-06-09)",
+   "doc": "summary record",
+   "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/116599/1/consult",
+   "key": "C51000-S116599/1",
+   "page": "nzia",
+   "type": "Committees",
+   "hub": null
+  },
+  {
+   "date": "2026-12-24",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 635",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
+   "key": "eso-DEN/CYBER-EUS-0016-2026-12-24",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-24",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 623 – Cybersecurity requirements for boot managers: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 623",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
+   "key": "eso-DEN/CYBER-EUS-008-2026-12-24",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-24",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 620 – Cybersecurity requirements for Virtual Private Networks (VPNs): Approval Stage – Draft Review after PE",
+   "doc": "EN 304 620",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74409",
+   "key": "eso-DEN/CYBER-EUS-005-2026-12-24",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-24",
+   "act": "ai-act",
+   "title": "AI Act",
+   "actor": "CEN/CLC/JTC 21",
+   "label": "prEN 18229-2 – Artificial Intelligence - AI system requirements - Part 2: Concepts, measures and requirem: Under Approval",
+   "doc": "prEN 18229-2",
+   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80353,25&cs=1A0A0C0DBC7B012D69EA9AAAF8D5DFDA3",
+   "key": "eso-JT021036-2026-12-24",
+   "page": "ai-act",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
+   "date": "2026-12-24",
+   "act": "ai-act",
+   "title": "AI Act",
+   "actor": "CEN/CLC/JTC 21",
+   "label": "prEN 18229-1 – Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data : Under Enquiry",
+   "doc": "prEN 18229-1",
+   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C",
+   "key": "eso-JT021037-2026-12-24",
+   "page": "ai-act",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
    "date": "2026-12-23",
    "act": "red",
    "title": "RED",
@@ -75,19 +166,6 @@
    "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81650,25&cs=104E404C05717FFC5BCCAD860A2799EC6",
    "key": "eso-prEN 50770-2-2026-12-22",
    "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-22",
-   "act": "ai-act",
-   "title": "AI Act",
-   "actor": "CEN/CLC/JTC 21",
-   "label": "prEN 18229-1 – Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data : Under Approval",
-   "doc": "prEN 18229-1",
-   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80364,25&cs=16B97AF755CF36534FF119CB9782A0D1C",
-   "key": "eso-JT021037-2026-12-22",
-   "page": "ai-act",
    "type": "Standardisation",
    "hub": "standardisation"
   },
@@ -352,19 +430,6 @@
    "page": "ehds",
    "type": "Committees",
    "hub": null
-  },
-  {
-   "date": "2026-12-18",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 635",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74858",
-   "key": "eso-DEN/CYBER-EUS-0016-2026-12-18",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
   },
   {
    "date": "2026-12-18",
@@ -719,19 +784,6 @@
    "doc": "EN 304 627",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74416",
    "key": "eso-DEN/CYBER-EUS-0013-2026-12-15",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-15",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 623 – Cybersecurity requirements for boot managers: Approval Stage – EC assessment before WNV received",
-   "doc": "EN 304 623",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74414",
-   "key": "eso-DEN/CYBER-EUS-008-2026-12-15",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
@@ -2533,19 +2585,6 @@
    "doc": "EN 304 624",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74837",
    "key": "eso-DEN/CYBER-EUS-0015-2026-11-23",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-11-23",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 620 – Cybersecurity requirements for Virtual Private Networks (VPNs): Approval Stage – Draft Review after PE",
-   "doc": "EN 304 620",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74409",
-   "key": "eso-DEN/CYBER-EUS-005-2026-11-23",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
@@ -5957,19 +5996,6 @@
    "hub": "standardisation"
   },
   {
-   "date": "2026-10-01",
-   "act": "ai-act",
-   "title": "AI Act",
-   "actor": "CEN/CLC/JTC 21",
-   "label": "prEN 18229-2 – Artificial Intelligence - AI system requirements - Part 2: Concepts, measures and requirem: Under Enquiry",
-   "doc": "prEN 18229-2",
-   "url": "https://standards.cencenelec.eu/ords/f?p=205:110:::::FSP_PROJECT,FSP_LANG_ID:80353,25&cs=1A0A0C0DBC7B012D69EA9AAAF8D5DFDA3",
-   "key": "eso-JT021036-2026-10-01",
-   "page": "ai-act",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
    "date": "2026-09-30",
    "act": "ehds",
    "title": "EHDS",
@@ -8825,7 +8851,7 @@
    "title": "NZIA",
    "actor": "Energy Union Committee",
    "label": "XI. Meeting of the Energy Union Committee - 9 June 2026",
-   "doc": "agenda, draft implementing act, draft implementing act v2",
+   "doc": "agenda, draft implementing act, draft implementing act v2, voting sheet, summary record",
    "url": "https://ec.europa.eu/transparency/comitology-register/screen/meetings/CMTD(2026)900/consult",
    "key": "C51000-CMTD(2026)900",
    "links": [
@@ -8840,6 +8866,14 @@
     [
      "draft implementing act v2",
      "https://ec.europa.eu/transparency/comitology-register/screen/documents/115885/2/consult"
+    ],
+    [
+     "voting sheet",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/116518/1/consult"
+    ],
+    [
+     "summary record",
+     "https://ec.europa.eu/transparency/comitology-register/screen/documents/116599/1/consult"
     ]
    ],
    "page": "nzia",

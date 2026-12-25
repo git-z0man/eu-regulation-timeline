@@ -10,7 +10,7 @@ Drawing: [medical-devices-simplification.svg](medical-devices-simplification.svg
 - **Council:** mandate (ST 16416/26 ADD 2 of 27 Nov 2026)
 - **Latest activity:** 21 Dec 2026 · Council: Presidency Flash for the meeting of the Working Party on Pharmaceuticals and Medical … (WK 19626/26)
 - **Next steps:** Trilogues between EP, Council and Commission
-- **Forecast:** Official Journal around Feb 2027 (median; half of the runs Jan 2027 – Feb 2028), [forecast page](../forecast/medical-devices-simplification.html). Next step: Council adoption. On track until 27 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2027.
+- **Forecast:** Official Journal around Feb 2027 (median; half of the runs Jan 2027 – Sep 2027), [forecast page](../forecast/medical-devices-simplification.html). Next step: Council adoption. On track until 27 Jan 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2027.
 
 ## Events
 

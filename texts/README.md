@@ -740,6 +740,16 @@ All texts of this act as one file: [guidance-bsi-nis2-curriculum-geschaeftsleitu
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-10-28_final | final | – | – | [de](guidance/bsi/nis2-curriculum-geschaeftsleitungsschulung/2026-10-28_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-curriculum-geschaeftsleitungsschulung/2026-10-28_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/NIS-2/nis-2-curriculum-geschaeftsleitungsschulung.pdf?__blob=publicationFile&v=6) |
 
+## BSI decision tree, does an entity fall under NIS-2
+
+`guidance/bsi/nis2-entscheidungsbaum` – Entscheidungsbaum der NIS-2-Betroffenheitsprüfung
+
+All texts of this act as one file: [guidance-bsi-nis2-entscheidungsbaum.zip](downloads/guidance-bsi-nis2-entscheidungsbaum.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23_final | final | – | – | [de](guidance/bsi/nis2-entscheidungsbaum/2026-12-23_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-entscheidungsbaum/2026-12-23_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/NIS-2/nis-2-betroffenheit-entscheidungsbaum.pdf?__blob=publicationFile) |
+
 ## BSI training guide for management
 
 `guidance/bsi/nis2-geschaeftsleitungsschulung` – Schulung für Geschäftsleitungen. Handreichung für die Empfehlung zur Schulungspflicht für Geschäftsleitungen wichtiger Einrichtungen und besonders wichtiger Einrichtungen nach dem BSI-Gesetz, Version 1.0

@@ -10,7 +10,7 @@ Drawing: [digital-omnibus.svg](digital-omnibus.svg), [digital-omnibus.pdf](digit
 - **Council:** mandate (ST 14756/26 of 22 Oct 2026)
 - **Latest activity:** 11 Dec 2026 · Council: AOB item for the meeting of the General Affairs Council on 15 December 2026 Omnibus … (ST 16354/26)
 - **Next steps:** EP committee report and mandate; then trilogues
-- **Forecast:** Official Journal around Apr 2028 (median; half of the runs Mar 2028 – Jan 2029), [forecast page](../forecast/digital-omnibus.html). Next step: EP committee vote. On track until 4 Jan 2027, 12 days from the data date (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Apr 2028 (median; half of the runs Mar 2028 – Jan 2029), [forecast page](../forecast/digital-omnibus.html). Next step: EP committee vote. On track until 4 Jan 2027, 11 days from the data date (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
 
 ## Events
 

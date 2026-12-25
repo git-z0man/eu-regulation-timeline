@@ -1,67 +1,67 @@
 {
  "items": [
   {
+   "date": "2026-12-24",
+   "title": "NZIA",
+   "actor": "Energy Union Committee",
+   "label": "Voting sheet published: XI. Meeting of the Energy Union Committee - 9 June 2026 (2026-06-09)",
+   "doc": "voting sheet",
+   "page": "nzia.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "NZIA",
+   "actor": "Energy Union Committee",
+   "label": "Summary record published: XI. Meeting of the Energy Union Committee - 9 June 2026 (2026-06-09)",
+   "doc": "summary record",
+   "page": "nzia.html"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 635 – Cybersecurity requirements for Virtualisation Execution Stack (VES) and Container Executio: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 635",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 623 – Cybersecurity requirements for boot managers: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 623",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 620 – Cybersecurity requirements for Virtual Private Networks (VPNs): Approval Stage – Draft Review after PE",
+   "doc": "EN 304 620",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "AI Act",
+   "actor": "CEN/CLC/JTC 21",
+   "label": "prEN 18229-2 – Artificial Intelligence - AI system requirements - Part 2: Concepts, measures and requirem: Under Approval",
+   "doc": "prEN 18229-2",
+   "page": "../acts/ai-act.html#standardisation"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "AI Act",
+   "actor": "CEN/CLC/JTC 21",
+   "label": "prEN 18229-1 – Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data : Under Enquiry",
+   "doc": "prEN 18229-1",
+   "page": "../acts/ai-act.html#standardisation"
+  },
+  {
    "date": "2026-12-23",
    "title": "RED",
    "actor": "MSG TFES",
    "label": "EN 301 908-25 – Harmonised Standard for access to radio spectrum; Part 25: New Radio (NR) User Equipment (: Drafting Stage – Mature draft sent to EC and recognised o",
    "doc": "EN 301 908-25",
-   "page": "committees.html"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "EHDS",
-   "actor": "Committee on the European Health Data Space",
-   "label": "Summary record published: 12th meeting: Committee on the European Health Data Space (EHDS) (2026-12-08)",
-   "doc": "summary record",
-   "page": "ehds.html"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 625",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "prEN 50770-4 – (prEN 50770-4) Security for Operational Technologies - Part 4: Security Profile for produc: Under Drafting",
-   "doc": "prEN 50770-4",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "prEN 50770-3 – (prEN 50770-3) Security for Operational Technologies - Part 3: Security Profile for physic: Under Drafting",
-   "doc": "prEN 50770-3",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "prEN 50770-2 – (prEN 50770-2) Security for Operational Technologies - Part 2: Security Profile for networ: Under Drafting",
-   "doc": "prEN 50770-2",
-   "page": "../acts/cra.html#standardisation"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "AI Act",
-   "actor": "CEN/CLC/JTC 21",
-   "label": "prEN 18229-1 – Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data : Under Approval",
-   "doc": "prEN 18229-1",
-   "page": "../acts/ai-act.html#standardisation"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "RED",
-   "actor": "SES SCN",
-   "label": "EN 304 122 – NR-NTN (New Radio Non Terrestrial Networks) capable User Equipment operating in Frequency : Drafting Stage – Stable draft",
-   "doc": "EN 304 122",
    "page": "committees.html"
   }
  ]

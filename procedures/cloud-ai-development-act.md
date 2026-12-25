@@ -147,7 +147,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-18 | PE799.816 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council establishing a framework of measures for strengthening Europe’s cloud and AI ecosystem … | public status unknown | – | – | – |
 | 2026-12-18 | PE799.817 | ep-amendments | Proposal for a Regulation of the European Parliament and of the Council establishing a framework of measures for strengthening Europe’s cloud and AI ecosystem … | public status unknown | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-23.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-24.
 
 3 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 
