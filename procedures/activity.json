@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "date": "2026-12-25",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "prEN 50770-1-1:2027 – Security for Operational Technologies - Part 1: Security Profile for firewalls (based on E: Under Approval",
+   "doc": "prEN 50770-1-1:2027",
+   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
+   "key": "eso-prEN 50770-1-1:2027-2026-12-25",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
    "date": "2026-12-24",
    "act": "nzia",
    "title": "NZIA",
@@ -1207,19 +1220,6 @@
    "page": "cloud-ai-development-act",
    "type": "Legislation",
    "meeting": true
-  },
-  {
-   "date": "2026-12-10",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CLC/TC 65X",
-   "label": "prEN 50770-1-1:2027 – Security for Operational Technologies - Part 1: Security Profile for firewalls (based on E: Under Approval",
-   "doc": "prEN 50770-1-1:2027",
-   "url": "https://standards.cencenelec.eu/ords/f?p=305:110:::::FSP_PROJECT,FSP_LANG_ID:81649,25&cs=13322EAD4BB9270452A937D8259179562",
-   "key": "eso-prEN 50770-1-1:2027-2026-12-10",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
   },
   {
    "date": "2026-12-09",
@@ -5208,6 +5208,18 @@
   },
   {
    "date": "2026-10-14",
+   "act": "industrial-accelerator-act",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "Consultative bodies",
+   "label": "Committee of the Regions opinion",
+   "doc": "CELEX 52026IR0993",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026IR0993",
+   "key": "CELEX 52026IR0993",
+   "page": "industrial-accelerator-act",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-10-14",
    "act": "cra",
    "title": "CRA",
    "actor": "CLC/TC 65X",
@@ -5263,6 +5275,30 @@
    "doc_title": "Second Presidency compromise text (compare version of doc ST 12236/26 REV1 to the …",
    "withheld_since": "2026-09-25",
    "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)"
+  },
+  {
+   "date": "2026-10-13",
+   "act": "dna",
+   "title": "Digital Networks Act – COM(2026) 16 (proposal)",
+   "actor": "Consultative bodies",
+   "label": "Committee of the Regions opinion",
+   "doc": "CELEX 52026IR0983",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026IR0983",
+   "key": "CELEX 52026IR0983",
+   "page": "dna",
+   "type": "Legislation"
+  },
+  {
+   "date": "2026-10-13",
+   "act": "csa2",
+   "title": "Cybersecurity Act 2 – COM(2026) 11 (proposal)",
+   "actor": "Consultative bodies",
+   "label": "Committee of the Regions opinion",
+   "doc": "CELEX 52026IR0983",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026IR0983",
+   "key": "CELEX 52026IR0983",
+   "page": "csa2",
+   "type": "Legislation"
   },
   {
    "date": "2026-10-12",

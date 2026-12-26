@@ -1,6 +1,14 @@
 {
  "items": [
   {
+   "date": "2026-12-25",
+   "title": "CRA",
+   "actor": "CLC/TC 65X",
+   "label": "prEN 50770-1-1:2027 – Security for Operational Technologies - Part 1: Security Profile for firewalls (based on E: Under Approval",
+   "doc": "prEN 50770-1-1:2027",
+   "page": "../acts/cra.html#standardisation"
+  },
+  {
    "date": "2026-12-24",
    "title": "NZIA",
    "actor": "Energy Union Committee",
@@ -55,14 +63,6 @@
    "label": "prEN 18229-1 – Artificial Intelligence - AI system requirements - Part 1: Quality and governance of data : Under Enquiry",
    "doc": "prEN 18229-1",
    "page": "../acts/ai-act.html#standardisation"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "RED",
-   "actor": "MSG TFES",
-   "label": "EN 301 908-25 – Harmonised Standard for access to radio spectrum; Part 25: New Radio (NR) User Equipment (: Drafting Stage – Mature draft sent to EC and recognised o",
-   "doc": "EN 301 908-25",
-   "page": "committees.html"
   }
  ]
 }

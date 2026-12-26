@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-26",
  "views": [
   {
    "key": "all",
@@ -15,16 +15,9 @@
      "top": true
     },
     {
-     "date": "2026-12-18",
-     "act": "Industrial Accelerator Act",
-     "text": "Council released 2 documents listed as not public, incl. Fourth Presidency compromise text on the draft …",
-     "url": "procedures/industrial-accelerator-act.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. EN 304 635: Approval Stage – Draft Review after PE",
+     "text": "10 standardisation projects moved on, e.g. prEN 50770-1-1:2027: Under Approval",
      "url": "acts/cra.html#standardisation",
      "top": true
     },
@@ -38,7 +31,7 @@
     {
      "date": "2026-12-23",
      "act": "Radio Equipment Directive",
-     "text": "7 standardisation projects moved on, e.g. EN 302 326-2: Citation in the OJ",
+     "text": "4 standardisation projects moved on, e.g. EN 302 326-2: Citation in the OJ",
      "url": "procedures/index.html",
      "top": true
     },
@@ -47,14 +40,7 @@
      "act": "Chips Act 2.0",
      "text": "Council released 1 document listed as not public",
      "url": "procedures/chips-act-2.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-18",
-     "act": "EU Space Act",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/space-act.html",
-     "top": false
+     "top": true
     },
     {
      "date": "2026-12-24",
@@ -66,7 +52,7 @@
     {
      "date": "2026-12-23",
      "act": "European Health Data Space Regulation",
-     "text": "2 new meetings or documents of committees and expert groups",
+     "text": "Committee on the European Health Data Space: Summary record published: 12th meeting: Committee on the …",
      "url": "procedures/ehds.html",
      "top": false
     },
@@ -93,9 +79,9 @@
      "top": true
     },
     {
-     "date": "2026-12-24",
+     "date": "2026-12-25",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. EN 304 635: Approval Stage – Draft Review after PE",
+     "text": "10 standardisation projects moved on, e.g. prEN 50770-1-1:2027: Under Approval",
      "url": "acts/cra.html#standardisation",
      "top": true
     },

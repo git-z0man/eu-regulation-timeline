@@ -179,7 +179,7 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-04 | [ST 16719/26](https://data.consilium.europa.eu/doc/document/ST-16719-2026-INIT/en/pdf) | council-note | Draft Directive of the European Parliament and of the Council amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, … | public | – | – | – |
 | 2026-12-18 | [ST 17478/26](https://data.consilium.europa.eu/doc/document/ST-17478-2026-INIT/en/pdf) | council-note | Abstimmungsergebnis – RICHTLINIE DES EUROPÄISCHEN parlaments und des rates zur Änderung der Richtlinien 2000/14/EG, 2011/65/EU, 2013/53/EU, 2014/29/EU, … | public | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-23.
+\* Not public: the registers are checked again daily until the document is released; last check 2026-12-25.
 
 ## Texts as Markdown
 

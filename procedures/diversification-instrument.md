@@ -1,6 +1,6 @@
 # Legislative procedure – Diversification Instrument (high-risk dependencies) – COM(2026) 1181 (proposal)
 
-Procedure 2026/0389(COD), as of 23 Dec 2026.
+Procedure 2026/0389(COD), as of 25 Dec 2026.
 Drawing: [diversification-instrument.svg](diversification-instrument.svg), [diversification-instrument.pdf](diversification-instrument.pdf) · Web page: [diversification-instrument.html](diversification-instrument.html)
 
 ## Status and next steps
