@@ -274,6 +274,7 @@ Our own work (timeline, procedure pages, drawings, ratings, forecast, notes) is 
 - ENISA Secure by Design and Default Playbook: [2026-07-30_final](https://git-z0man.github.io/eu-regulation-timeline/texts/guidance/enisa/secure-by-design-default-playbook/2026-07-30_final.en.md)
 - Security Architecture Requirements for Smart Cards and Similar Devices: [2026-03-09_final](https://git-z0man.github.io/eu-regulation-timeline/texts/guidance/enisa/security-architecture-requirements-smart-cards-similar-devices/2026-03-09_final.en.md)
 - ENISA Single Programming Document 2026-2028: [2026-01-27_final](https://git-z0man.github.io/eu-regulation-timeline/texts/guidance/enisa/single-programming-document-2026-2028/2026-01-27_final.en.md)
+- ENISA Single Programming Document 2027-2029: [2026-12-18_final](https://git-z0man.github.io/eu-regulation-timeline/texts/guidance/enisa/single-programming-document-2027-2029/2026-12-18_final.en.md)
 - SME CRA Survey Report: [2026-06-24_final](https://git-z0man.github.io/eu-regulation-timeline/texts/guidance/enisa/sme-cra-survey-report/2026-06-24_final.en.md)
 - SME Cyber Resilience Maturity Assessment Model: [2026-07-13_final](https://git-z0man.github.io/eu-regulation-timeline/texts/guidance/enisa/sme-cyber-resilience-maturity-assessment-model/2026-07-13_final.en.md)
 - Star Methodology: [2025-12-19_final](https://git-z0man.github.io/eu-regulation-timeline/texts/guidance/enisa/star-methodology/2025-12-19_final.en.md)

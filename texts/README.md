@@ -2882,6 +2882,16 @@ All texts of this act as one file: [guidance-enisa-single-programming-document-2
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-01-27_final | final | – | [en](guidance/enisa/single-programming-document-2026-2028/2026-01-27_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/enisa/single-programming-document-2026-2028/2026-01-27_final.en.md) | [source](https://www.enisa.europa.eu/sites/default/files/2026-01/ENISA_Single%20Programming_Document_2026.pdf) |
 
+## ENISA Single Programming Document 2027-2029
+
+`guidance/enisa/single-programming-document-2027-2029` – ENISA Single Programming Document 2027-2029
+
+All texts of this act as one file: [guidance-enisa-single-programming-document-2027-2029.zip](downloads/guidance-enisa-single-programming-document-2027-2029.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18_final | final | – | [en](guidance/enisa/single-programming-document-2027-2029/2026-12-18_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/enisa/single-programming-document-2027-2029/2026-12-18_final.en.md) | [source](https://www.enisa.europa.eu/sites/default/files/2026-12/ENISA_SPD_2027-2029.pdf) |
+
 ## SME CRA Survey Report
 
 `guidance/enisa/sme-cra-survey-report` – SME CRA Survey Report

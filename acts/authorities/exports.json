@@ -32,21 +32,21 @@
   "enisa-agreements": {
     "pdf": "enisa-agreements.pdf",
     "png": "enisa-agreements.png",
-    "svg_sha256": "205589edb24e17cc4d0186204d8f379b7d1b960382a06b76cd879def107dbfe8"
+    "svg_sha256": "7288de15aaf6ba2109b22dd30e19d7f96653f5a3f27fad08ba5ea8c8a204a8fc"
   },
   "enisa-outlook": {
     "pdf": "enisa-outlook.pdf",
     "png": "enisa-outlook.png",
-    "svg_sha256": "dc536b9849c77272d9e405fc8df1f9f6a5ba8700a00230b0d3cec3d56d3b1418"
+    "svg_sha256": "3402015de2e958a4cf57a7cbd3d423b80c78f4a263d3bd0daf600add086ebba1"
   },
   "enisa-revenue": {
     "pdf": "enisa-revenue.pdf",
     "png": "enisa-revenue.png",
-    "svg_sha256": "5abc17cd4c44e35345f3ed7e8421edc5c8027a64392cf1da1dad41267fd61167"
+    "svg_sha256": "a82051c6ee3bf6a8c797f6d183bd3d74c126065f614653e34d5a0ae70d6322cd"
   },
   "enisa-staff": {
     "pdf": "enisa-staff.pdf",
     "png": "enisa-staff.png",
-    "svg_sha256": "49eb12fbd89a1feed471f4b6118fbde413b94e21d60128303006fc35255f58d6"
+    "svg_sha256": "704dc624c251fd5cb9de80fa60532ae4da52292264b6c43decb2eb2299688951"
   }
 }

@@ -1,6 +1,6 @@
 # Regulation Desk
 
-Edition of 2026-12-26: the stories of the last 14 days, most important first. Every story links to its official source. Drafts are not law. New since the edition of 2026-12-25: marked *new*.
+Edition of 2026-12-27: the stories of the last 14 days, most important first. Every story links to its official source. Drafts are not law. New since the edition of 2026-12-26: marked *new*.
 
 - 2026-12-17 · Legislation · Industrial Accelerator Act: [Industrial Accelerator Act: Plenary confirms mandate for trilogues](../procedures/industrial-accelerator-act.html). European Parliament.
 - 2026-12-18 · Analysis · Simplification of the medical devices rules: [Simplification of the medical devices rules: forecast earlier by 10 months](../forecast/medical-devices-simplification.html). Median of publication in the Official Journal now Feb 2027; reported on 24 Nov 2026 as Dec 2027. *What it means:* The procedure reached a new step: Parliament's vote (before: Referral to EP committee).
