@@ -10,7 +10,7 @@ Drawing: [quantum-act.svg](quantum-act.svg), [quantum-act.pdf](quantum-act.pdf) 
 - **Council:** working party, latest document 22 Dec 2026
 - **Latest activity:** 22 Dec 2026 · Council: Presidency flash note for the working party on competitiveness and growth (COMPGRO)/ … (WK 19843/26)
 - **Next steps:** Referral to an EP committee; Council working party
-- **Forecast:** Official Journal around Dec 2028 (median; half of the runs Jun 2028 – Dec 2029), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Nov 2028.
+- **Forecast:** Official Journal around Dec 2028 (median; half of the runs Aug 2028 – Jan 2030), [forecast page](../forecast/quantum-act.html). Next step: Referral to EP committee. On track until 3 Feb 2027 (if it came later, the expected publication would move). If it came today: publication around Nov 2028.
 
 ## Events
 

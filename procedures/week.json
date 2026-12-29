@@ -1,23 +1,24 @@
 {
- "as_of": "2026-12-28",
+ "as_of": "2026-12-29",
  "views": [
   {
    "key": "all",
    "label": "All acts",
    "note": "All acts we follow",
-   "ahead": [],
+   "ahead": [
+    {
+     "date": "2027-01-04",
+     "act": "European Health Data Space Regulation",
+     "text": "Feedback closes: Draft implementing regulation, European Health Data Space – Data Quality and Utility Label",
+     "url": "procedures/ehds.html",
+     "top": true
+    }
+   ],
    "recap": [
     {
-     "date": "2026-12-21",
-     "act": "Cybersecurity Act 2",
-     "text": "Council released 1 document listed as not public, incl. Presidency second compromise text Title IV (Security …",
-     "url": "procedures/csa2.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-25",
+     "date": "2026-12-28",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. prEN 50770-1-1:2027: Under Approval",
+     "text": "9 standardisation projects moved on, e.g. EN 304 619: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": true
     },
@@ -29,39 +30,25 @@
      "top": true
     },
     {
-     "date": "2026-12-23",
-     "act": "Radio Equipment Directive",
-     "text": "4 standardisation projects moved on, e.g. EN 302 326-2: Citation in the OJ",
-     "url": "procedures/index.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-21",
-     "act": "Chips Act 2.0",
-     "text": "Council released 1 document listed as not public",
-     "url": "procedures/chips-act-2.html",
-     "top": true
-    },
-    {
      "date": "2026-12-24",
      "act": "Net Zero Industry Act",
      "text": "2 new meetings or documents of committees and expert groups",
      "url": "procedures/nzia.html",
-     "top": false
+     "top": true
+    },
+    {
+     "date": "2026-12-23",
+     "act": "Radio Equipment Directive",
+     "text": "1 standardisation project moved on",
+     "url": "procedures/index.html",
+     "top": true
     },
     {
      "date": "2026-12-23",
      "act": "European Health Data Space Regulation",
      "text": "Committee on the European Health Data Space: Summary record published: 12th meeting: Committee on the …",
      "url": "procedures/ehds.html",
-     "top": false
-    },
-    {
-     "date": "2026-12-21",
-     "act": "Digital Decade Policy Programme 2030",
-     "text": "5 new meetings or documents of committees and expert groups",
-     "url": "procedures/digital-decade.html",
-     "top": false
+     "top": true
     }
    ]
   },
@@ -72,16 +59,9 @@
    "ahead": [],
    "recap": [
     {
-     "date": "2026-12-21",
-     "act": "Cybersecurity Act 2",
-     "text": "Council released 1 document listed as not public, incl. Presidency second compromise text Title IV (Security …",
-     "url": "procedures/csa2.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-25",
+     "date": "2026-12-28",
      "act": "Cyber Resilience Act",
-     "text": "10 standardisation projects moved on, e.g. prEN 50770-1-1:2027: Under Approval",
+     "text": "9 standardisation projects moved on, e.g. EN 304 619: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": true
     },

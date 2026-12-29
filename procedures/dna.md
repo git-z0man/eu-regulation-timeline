@@ -10,7 +10,7 @@ Drawing: [dna.svg](dna.svg), [dna.pdf](dna.pdf) · Web page: [dna.html](dna.html
 - **Council:** working party, latest document 11 Dec 2026
 - **Latest activity:** 15 Dec 2026 · European Parliament: Opinion on the proposal for a regulation of the European Parliament and of the Council on … (PE789.906)
 - **Next steps:** EP: amendments and committee vote on the report and mandate; Council: working party towards a negotiating mandate
-- **Forecast:** Official Journal around Jun 2028 (median; half of the runs Dec 2027 – Jan 2029), [forecast page](../forecast/dna.html). Next step: EP committee vote. On track until 26 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Dec 2027.
+- **Forecast:** Official Journal around Jun 2028 (median; half of the runs Jan 2028 – Jan 2029), [forecast page](../forecast/dna.html). Next step: EP committee vote. On track until 26 Apr 2027 (if it came later, the expected publication would move). If it came today: publication around Jan 2028.
 
 ## Events
 

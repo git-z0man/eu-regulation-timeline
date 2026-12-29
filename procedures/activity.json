@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "date": "2026-12-28",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 619 – Cybersecurity requirements for software that searches for, removes, or quarantines malicio: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 619",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
+   "key": "eso-DEN/CYBER-EUS-0018-2026-12-28",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
    "date": "2026-12-25",
    "act": "cra",
    "title": "CRA",
@@ -1345,19 +1358,6 @@
    "doc": "EN 304 626",
    "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74415",
    "key": "eso-DEN/CYBER-EUS-0012-2026-12-08",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
-  },
-  {
-   "date": "2026-12-08",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 619 – Cybersecurity requirements for software that searches for, removes, or quarantines malicio: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 619",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74411",
-   "key": "eso-DEN/CYBER-EUS-0018-2026-12-08",
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
