@@ -12,12 +12,12 @@
   "forecast-chips-act-2": {
     "pdf": "forecast-chips-act-2.pdf",
     "png": "forecast-chips-act-2.png",
-    "svg_sha256": "2685f6438b1fc00d62f9e4164c70af13d0a623ad56d52fa85ba74011c4255d1b"
+    "svg_sha256": "b110c6c73af4e96511b182a1d414e373f73a45ff78c58ecdbefd2bf99474eff7"
   },
   "forecast-chips-act-2-chance": {
     "pdf": "forecast-chips-act-2-chance.pdf",
     "png": "forecast-chips-act-2-chance.png",
-    "svg_sha256": "6c3dceada57eed3032753391b20e9611116cbc022d0d7cd4b27044aa623340b5"
+    "svg_sha256": "38c17b6982f29fe756d921b6daf8eab89f092b23d7e82c458c3b53bf2c356eb6"
   },
   "forecast-chips-act-2-rule": {
     "pdf": "forecast-chips-act-2-rule.pdf",
@@ -32,12 +32,12 @@
   "forecast-cloud-ai-development-act": {
     "pdf": "forecast-cloud-ai-development-act.pdf",
     "png": "forecast-cloud-ai-development-act.png",
-    "svg_sha256": "4693182203ccc68436cdd83a9db42a55fd8f9be81e14ad64e65eb0851b3caacf"
+    "svg_sha256": "46eeebcd8e0b0774a990f810e35dd60a4866e59567748377763faa6c82274ae3"
   },
   "forecast-cloud-ai-development-act-chance": {
     "pdf": "forecast-cloud-ai-development-act-chance.pdf",
     "png": "forecast-cloud-ai-development-act-chance.png",
-    "svg_sha256": "132775a0a09e847f363ead0ec27059c9d4e5d521cb1888a12c06eb43c4dba268"
+    "svg_sha256": "fe0e7a23cb221ce635ce5025d562a48f60f503caefe1d2ef98a73ef40cce8a5e"
   },
   "forecast-cloud-ai-development-act-rule": {
     "pdf": "forecast-cloud-ai-development-act-rule.pdf",
@@ -182,12 +182,12 @@
   "forecast-industrial-accelerator-act": {
     "pdf": "forecast-industrial-accelerator-act.pdf",
     "png": "forecast-industrial-accelerator-act.png",
-    "svg_sha256": "2ecdd61bc6186e2df4481b99e93fed1e79a4cd554e1b61b509e4045a7bcb6f66"
+    "svg_sha256": "5e1072c19d7f7c264f42b640f128c319fee55ca61c2a9592178a3202efaca2ee"
   },
   "forecast-industrial-accelerator-act-chance": {
     "pdf": "forecast-industrial-accelerator-act-chance.pdf",
     "png": "forecast-industrial-accelerator-act-chance.png",
-    "svg_sha256": "3a0659228c56817d61cc56251a6ce6f17c295164ee7150300828021d5f625a59"
+    "svg_sha256": "2179ac5beffda811649c4ddcac0c29f0968ed3e718e0b066243c38d4e67d8565"
   },
   "forecast-industrial-accelerator-act-rule": {
     "pdf": "forecast-industrial-accelerator-act-rule.pdf",
@@ -222,12 +222,12 @@
   "forecast-medical-devices-simplification": {
     "pdf": "forecast-medical-devices-simplification.pdf",
     "png": "forecast-medical-devices-simplification.png",
-    "svg_sha256": "fd1815bfd25394682709733e9b679f5b35f4f0b706177c4d4b73417f6bdf20ef"
+    "svg_sha256": "6fa844eb270318c374c4a700662c0aa17110fd1c89fa8834d2837036045e14c8"
   },
   "forecast-medical-devices-simplification-chance": {
     "pdf": "forecast-medical-devices-simplification-chance.pdf",
     "png": "forecast-medical-devices-simplification-chance.png",
-    "svg_sha256": "d7d91c5eb2f3f50cfb0c7cba1b50bb1ad3bd3cbbb36f4b6408a9d2ccf303d52f"
+    "svg_sha256": "591f9c08712ef56b43900cec6dedfd382b1759af762bec732c46feba8eb5deba"
   },
   "forecast-medical-devices-simplification-rule": {
     "pdf": "forecast-medical-devices-simplification-rule.pdf",
@@ -272,12 +272,12 @@
   "forecast-overview": {
     "pdf": "forecast-overview.pdf",
     "png": "forecast-overview.png",
-    "svg_sha256": "3e6f7553df65a9f8080295c95c8de37fba45e0260019e0d10464ce9d4ae51159"
+    "svg_sha256": "ee90c67a5533783a5a9fc5bdf42ca4e6fbcaf4fe73e1322ba656f501faea2cc7"
   },
   "forecast-overview-no-election": {
     "pdf": "forecast-overview-no-election.pdf",
     "png": "forecast-overview-no-election.png",
-    "svg_sha256": "d19f0e56467d9dfb9b6b2d7632abb7a4438b8f44126b9a24642183b0828962dc"
+    "svg_sha256": "2dcea5cfdd2c4c18326194196332e22f3ca0fd920e880114a0091ffdc0dcd2a4"
   },
   "forecast-product-digitalisation-directive": {
     "pdf": "forecast-product-digitalisation-directive.pdf",
@@ -287,7 +287,7 @@
   "forecast-product-digitalisation-directive-chance": {
     "pdf": "forecast-product-digitalisation-directive-chance.pdf",
     "png": "forecast-product-digitalisation-directive-chance.png",
-    "svg_sha256": "388ac8b70c5910eeed7f41d250b22e479b848e99359c3715a0c026ba3e72bb43"
+    "svg_sha256": "6da15be73d428c83f6520afa63c6ce307d10a138783d6a267ad998f9f8fde6f5"
   },
   "forecast-product-digitalisation-directive-rule": {
     "pdf": "forecast-product-digitalisation-directive-rule.pdf",
@@ -322,32 +322,32 @@
   "forecast-public-procurement-act": {
     "pdf": "forecast-public-procurement-act.pdf",
     "png": "forecast-public-procurement-act.png",
-    "svg_sha256": "87ccf58a2b4e7b70e0914cafdb857e4c25596b49219a5e0028de5b172577413b"
+    "svg_sha256": "1972462b30257020dd8d848c64887de27ed5eb6fcfb14f922848afee50aa944f"
   },
   "forecast-public-procurement-act-chance": {
     "pdf": "forecast-public-procurement-act-chance.pdf",
     "png": "forecast-public-procurement-act-chance.png",
-    "svg_sha256": "0a85d84e244bf99f7a68db214a83b7f1e6edd3f809c37d0b73e4b9e88a92cc80"
+    "svg_sha256": "d37945181547a6825178671a9641370ea6abd117f900d156bb7cfeb6d2c67597"
   },
   "forecast-public-procurement-act-rule": {
     "pdf": "forecast-public-procurement-act-rule.pdf",
     "png": "forecast-public-procurement-act-rule.png",
-    "svg_sha256": "90298a2bd0701d4b55d3ea16ac5f61fe7ae23d3c3a4544f5485ddaf73821e3bd"
+    "svg_sha256": "3db69dd0126f82e6c24aac777685a4377d6460b587be69ca0ee3b5184eb748f9"
   },
   "forecast-public-procurement-act-rule-de": {
     "pdf": "forecast-public-procurement-act-rule-de.pdf",
     "png": "forecast-public-procurement-act-rule-de.png",
-    "svg_sha256": "c647df16c1ae8e9a0558a535a5d8bac1b44c3b72f9bb4fac970ef55924ea3f6c"
+    "svg_sha256": "92bb8225c066b6281a47aaf2fbdb3fdf85af664ddc0088f496a77f0117cf413d"
   },
   "forecast-quantum-act": {
     "pdf": "forecast-quantum-act.pdf",
     "png": "forecast-quantum-act.png",
-    "svg_sha256": "da5f4143b484876fc49b2cf82689e278ac2e2c072d159db8b316962c04b88313"
+    "svg_sha256": "ccf7401635db0d2595ecc4908b3372d015eac3309ea4ee1b7159135026dba109"
   },
   "forecast-quantum-act-chance": {
     "pdf": "forecast-quantum-act-chance.pdf",
     "png": "forecast-quantum-act-chance.png",
-    "svg_sha256": "1c40285d65be1b7ef874e09fcd3d824e500a9aa7421973cc74c95d946153dadc"
+    "svg_sha256": "690108566d422c795ee2d6c9b985e0cb28fb3df5a5b857e148ef18e8ca81e931"
   },
   "forecast-quantum-act-rule": {
     "pdf": "forecast-quantum-act-rule.pdf",
@@ -382,12 +382,12 @@
   "forecast-standardisation-revision": {
     "pdf": "forecast-standardisation-revision.pdf",
     "png": "forecast-standardisation-revision.png",
-    "svg_sha256": "414c2033e826d8d65325982632c4b8af343b57ead01b6eea80502b2de0c090cd"
+    "svg_sha256": "ae29c2c555649c80f6b7a5c13d4be0c25220b26e29d18d29ec9bc79a3db60d6d"
   },
   "forecast-standardisation-revision-chance": {
     "pdf": "forecast-standardisation-revision-chance.pdf",
     "png": "forecast-standardisation-revision-chance.png",
-    "svg_sha256": "b12c612e1ecace6a25dcaeec6ddeca61bc4e499a57c589b06a72eb01c8f43459"
+    "svg_sha256": "7a89e778df26994f7e9f6b90d6d5679d6815f46dadb096af15273624183f3299"
   },
   "forecast-standardisation-revision-rule": {
     "pdf": "forecast-standardisation-revision-rule.pdf",

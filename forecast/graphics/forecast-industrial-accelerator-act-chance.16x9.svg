@@ -25,13 +25,13 @@
 <line x1="666.5" y1="18" x2="666.5" y2="264" class="gr"/>
 <text x="670.5" y="282" class="ink" font-weight="600">2031</text>
 <rect x="422.4" y="18" width="64.5" height="246" fill="url(#hatch-72)"/>
-<path d="M56.0,264.0 L68.2,264.0 L80.0,264.0 L92.2,264.0 L104.4,262.0 L115.4,260.8 L127.5,253.9 L139.3,242.1 L151.5,233.5 L163.3,225.4 L175.5,196.8 L187.7,178.4 L199.5,154.8 L211.7,131.4 L223.5,109.3 L235.7,95.2 L247.8,71.1 L259.2,55.9 L271.4,51.2 L283.2,49.2 L295.4,46.3 L307.2,41.6 L319.4,38.9 L331.6,38.9 L343.4,37.9 L355.6,37.9 L367.3,37.9 L379.5,37.9 L391.7,37.9 L402.7,37.9 L414.9,37.9 L426.7,37.9 L438.9,37.9 L450.7,37.9 L462.9,37.9 L475.1,37.9 L486.9,37.9 L499.0,37.9 L510.8,36.4 L523.0,36.4 L535.2,35.2 L546.2,35.2 L558.4,31.8 L570.2,31.8 L582.4,31.8 L594.2,30.3 L606.4,30.3 L618.6,30.3 L630.3,28.8 L642.5,28.8 L654.3,28.8 L666.5,28.8 L678.7,27.3 L689.7,27.3 L701.9,27.3 L713.7,25.4 L725.9,25.4 L737.7,25.4 L749.9,25.4 L762.0,25.4 L773.8,25.4 L786.0,25.4 L797.8,25.4 L810.0,25.4" fill="none" class="c1" stroke-width="2.5"/>
+<path d="M56.0,264.0 L68.2,264.0 L80.0,264.0 L92.2,264.0 L104.4,262.0 L115.4,260.8 L127.5,253.9 L139.3,242.1 L151.5,233.0 L163.3,224.9 L175.5,196.1 L187.7,177.7 L199.5,154.3 L211.7,130.9 L223.5,108.8 L235.7,94.8 L247.8,71.1 L259.2,56.1 L271.4,51.2 L283.2,49.5 L295.4,46.5 L307.2,41.6 L319.4,38.9 L331.6,38.9 L343.4,37.9 L355.6,37.9 L367.3,37.9 L379.5,37.9 L391.7,37.9 L402.7,37.9 L414.9,37.9 L426.7,37.9 L438.9,37.9 L450.7,37.9 L462.9,37.9 L475.1,37.9 L486.9,37.9 L499.0,37.9 L510.8,36.2 L523.0,36.2 L535.2,35.5 L546.2,35.5 L558.4,32.0 L570.2,32.0 L582.4,32.0 L594.2,30.3 L606.4,30.3 L618.6,30.3 L630.3,28.8 L642.5,28.8 L654.3,28.8 L666.5,28.8 L678.7,27.1 L689.7,27.1 L701.9,27.1 L713.7,25.4 L725.9,25.4 L737.7,25.4 L749.9,25.4 L762.0,25.4 L773.8,25.4 L786.0,25.4 L797.8,25.4 L810.0,25.4" fill="none" class="c1" stroke-width="2.5"/>
 <text x="818.0" y="29.4" class="ink">Official Journal</text>
 <rect x="50.0" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 0 % published before Oct 2026"/>
 <rect x="86.2" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 0 % published before Jan 2027"/>
 <rect x="121.5" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 4 % published before Apr 2027"/>
 <rect x="157.3" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 16 % published before Jul 2027"/>
-<rect x="193.5" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 44 % published before Oct 2027"/>
+<rect x="193.5" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 45 % published before Oct 2027"/>
 <rect x="229.7" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 69 % published before Jan 2028"/>
 <rect x="265.4" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 86 % published before Apr 2028"/>
 <rect x="301.2" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 90 % published before Jul 2028"/>
@@ -40,7 +40,7 @@
 <rect x="408.9" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 92 % published before Apr 2029"/>
 <rect x="444.7" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 92 % published before Jul 2029"/>
 <rect x="480.9" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 92 % published before Oct 2029"/>
-<rect x="517.0" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 92 % published before Jan 2030"/>
+<rect x="517.0" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 93 % published before Jan 2030"/>
 <rect x="552.4" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 94 % published before Apr 2030"/>
 <rect x="588.2" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 95 % published before Jul 2030"/>
 <rect x="624.3" y="18" width="12" height="246" fill="transparent" data-tip="Official Journal: 96 % published before Oct 2030"/>

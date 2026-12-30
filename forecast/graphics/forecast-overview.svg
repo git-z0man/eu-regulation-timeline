@@ -52,7 +52,7 @@
 <text x="238" y="204.0" text-anchor="end" font-weight="600" class="ink lnk"><title>MDR/IVDR simplification</title>MDR/IVDR simplification</text>
 <text x="238" y="220.0" text-anchor="end" font-size="11" class="mu">Parliament voted since 16 Dec 2026</text>
 <rect x="288.3" y="204.0" width="270.6" height="6" class="b80" data-tip="MDR/IVDR simplification: median Feb 2027; half of the runs Jan 2027 to Mar 2028; eight in ten Jan 2027 to Dec 2028"/>
-<rect x="296.3" y="198.0" width="156.5" height="18" class="b50" data-tip="MDR/IVDR simplification: median Feb 2027; half of the runs Jan 2027 to Mar 2028; eight in ten Jan 2027 to Dec 2028"/>
+<rect x="296.3" y="198.0" width="158.1" height="18" class="b50" data-tip="MDR/IVDR simplification: median Feb 2027; half of the runs Jan 2027 to Mar 2028; eight in ten Jan 2027 to Dec 2028"/>
 <circle cx="304.0" cy="207.0" r="7" class="med" stroke-width="3" data-tip="MDR/IVDR simplification: median Feb 2027; half of the runs Jan 2027 to Mar 2028; eight in ten Jan 2027 to Dec 2028"/>
 <text x="304.0" y="230.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Feb 2027</text>
 <text x="238" y="262.0" text-anchor="end" font-weight="600" class="ink lnk"><title>EU Space Act</title>EU Space Act</text>
@@ -63,7 +63,7 @@
 <text x="383.9" y="288.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Sep 2027</text>
 <text x="238" y="320.0" text-anchor="end" font-weight="600" class="ink lnk"><title>Industrial Accelerator Act</title>Industrial Accelerator Act</text>
 <text x="238" y="336.0" text-anchor="end" font-size="11" class="mu">in trilogues since 17 Dec 2026</text>
-<rect x="331.1" y="320.0" width="155.8" height="6" class="b80" data-tip="Industrial Accelerator Act: median Oct 2027; half of the runs Jul 2027 to Jan 2028; eight in ten May 2027 to Jun 2028"/>
+<rect x="336.5" y="320.0" width="150.4" height="6" class="b80" data-tip="Industrial Accelerator Act: median Oct 2027; half of the runs Jul 2027 to Jan 2028; eight in ten May 2027 to Jun 2028"/>
 <rect x="363.3" y="314.0" width="71.9" height="18" class="b50" data-tip="Industrial Accelerator Act: median Oct 2027; half of the runs Jul 2027 to Jan 2028; eight in ten May 2027 to Jun 2028"/>
 <circle cx="392.4" cy="323.0" r="7" class="med" stroke-width="3" data-tip="Industrial Accelerator Act: median Oct 2027; half of the runs Jul 2027 to Jan 2028; eight in ten May 2027 to Jun 2028"/>
 <text x="392.4" y="346.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Oct 2027</text>
@@ -93,14 +93,14 @@
 <text x="488.8" y="578.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Jun 2028</text>
 <text x="238" y="610.0" text-anchor="end" font-weight="600" class="ink lnk"><title>New Standardisation Regulation</title>New Standardisation Regulation</text>
 <text x="238" y="626.0" text-anchor="end" font-size="11" class="mu">referred to committee since 26 Nov 2026</text>
-<rect x="418.0" y="610.0" width="383.5" height="6" class="b80" data-tip="New Standardisation Regulation: median Sep 2028; half of the runs Apr 2028 to Oct 2029; eight in ten Dec 2027 to Sep 2030"/>
-<rect x="468.5" y="604.0" width="209.3" height="18" class="b50" data-tip="New Standardisation Regulation: median Sep 2028; half of the runs Apr 2028 to Oct 2029; eight in ten Dec 2027 to Sep 2030"/>
-<circle cx="529.4" cy="613.0" r="7" class="med" stroke-width="3" data-tip="New Standardisation Regulation: median Sep 2028; half of the runs Apr 2028 to Oct 2029; eight in ten Dec 2027 to Sep 2030"/>
+<rect x="418.0" y="610.0" width="393.8" height="6" class="b80" data-tip="New Standardisation Regulation: median Sep 2028; half of the runs Apr 2028 to Oct 2029; eight in ten Dec 2027 to Oct 2030"/>
+<rect x="468.5" y="604.0" width="209.3" height="18" class="b50" data-tip="New Standardisation Regulation: median Sep 2028; half of the runs Apr 2028 to Oct 2029; eight in ten Dec 2027 to Oct 2030"/>
+<circle cx="529.4" cy="613.0" r="7" class="med" stroke-width="3" data-tip="New Standardisation Regulation: median Sep 2028; half of the runs Apr 2028 to Oct 2029; eight in ten Dec 2027 to Oct 2030"/>
 <text x="529.4" y="636.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Sep 2028</text>
 <text x="238" y="668.0" text-anchor="end" font-weight="600" class="ink lnk"><title>Cloud and AI Development Act</title>Cloud and AI Development Act</text>
 <text x="238" y="684.0" text-anchor="end" font-size="11" class="mu">referred to committee since 17 Sep 2026</text>
 <rect x="403.5" y="668.0" width="427.5" height="6" class="b80" data-tip="Cloud and AI Development Act: median Oct 2028; half of the runs Mar 2028 to Apr 2029; eight in ten Nov 2027 to Nov 2030"/>
-<rect x="454.4" y="662.0" width="149.2" height="18" class="b50" data-tip="Cloud and AI Development Act: median Oct 2028; half of the runs Mar 2028 to Apr 2029; eight in ten Nov 2027 to Nov 2030"/>
+<rect x="454.7" y="662.0" width="148.9" height="18" class="b50" data-tip="Cloud and AI Development Act: median Oct 2028; half of the runs Mar 2028 to Apr 2029; eight in ten Nov 2027 to Nov 2030"/>
 <circle cx="532.8" cy="671.0" r="7" class="med" stroke-width="3" data-tip="Cloud and AI Development Act: median Oct 2028; half of the runs Mar 2028 to Apr 2029; eight in ten Nov 2027 to Nov 2030"/>
 <text x="532.8" y="694.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Oct 2028</text>
 <text x="238" y="726.0" text-anchor="end" font-weight="600" class="ink lnk"><title>Diversification Instrument</title>Diversification Instrument</text>
@@ -119,8 +119,8 @@
 <text x="238" y="858.0" text-anchor="end" font-size="11" class="mu">referred to committee since 11 Nov 2026</text>
 <rect x="416.5" y="842.0" width="435.5" height="6" class="b80" data-tip="Public Procurement Act: median Nov 2028; half of the runs May 2028 to Nov 2029; eight in ten Dec 2027 to Jan 2031"/>
 <rect x="473.5" y="836.0" width="212.8" height="18" class="b50" data-tip="Public Procurement Act: median Nov 2028; half of the runs May 2028 to Nov 2029; eight in ten Dec 2027 to Jan 2031"/>
-<circle cx="548.5" cy="845.0" r="7" class="med" stroke-width="3" data-tip="Public Procurement Act: median Nov 2028; half of the runs May 2028 to Nov 2029; eight in ten Dec 2027 to Jan 2031"/>
-<text x="548.5" y="868.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Nov 2028</text>
+<circle cx="548.9" cy="845.0" r="7" class="med" stroke-width="3" data-tip="Public Procurement Act: median Nov 2028; half of the runs May 2028 to Nov 2029; eight in ten Dec 2027 to Jan 2031"/>
+<text x="548.9" y="868.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Nov 2028</text>
 <text x="238" y="900.0" text-anchor="end" font-weight="600" class="ink lnk"><title>Quantum Act</title>Quantum Act</text>
 <text x="238" y="916.0" text-anchor="end" font-size="11" class="mu">proposal since 25 Nov 2026</text>
 <rect x="454.7" y="900.0" width="529.3" height="6" class="b80" data-tip="Quantum Act: median Dec 2028; half of the runs Aug 2028 to Jan 2030; eight in ten Mar 2028 to Jun 2032"/>

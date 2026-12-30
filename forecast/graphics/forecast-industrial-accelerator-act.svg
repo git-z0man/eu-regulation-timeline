@@ -49,12 +49,12 @@
 <circle cx="279.5" cy="247.0" r="6" class="fx" data-tip="Trilogues can start: 17 Dec 2026"/>
 <text x="289.5" y="251.0" font-size="12" class="ink">Dec 2026</text>
 <text x="238" y="318.0" text-anchor="end" font-weight="600" class="ink lnk">Provisional agreement</text>
-<rect x="306.6" y="318.0" width="110.2" height="6" class="b80" data-tip="Provisional agreement: median Jun 2027; half of the runs Apr 2027 to Oct 2027; eight in ten Feb 2027 to Dec 2027"/>
-<rect x="319.6" y="312.0" width="71.6" height="18" class="b50" data-tip="Provisional agreement: median Jun 2027; half of the runs Apr 2027 to Oct 2027; eight in ten Feb 2027 to Dec 2027"/>
-<circle cx="343.0" cy="321.0" r="7" class="med" stroke-width="3" data-tip="Provisional agreement: median Jun 2027; half of the runs Apr 2027 to Oct 2027; eight in ten Feb 2027 to Dec 2027"/>
-<text x="343.0" y="344.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Jun 2027</text>
+<rect x="306.6" y="318.0" width="110.2" height="6" class="b80" data-tip="Provisional agreement: median May 2027; half of the runs Apr 2027 to Oct 2027; eight in ten Feb 2027 to Dec 2027"/>
+<rect x="319.6" y="312.0" width="71.6" height="18" class="b50" data-tip="Provisional agreement: median May 2027; half of the runs Apr 2027 to Oct 2027; eight in ten Feb 2027 to Dec 2027"/>
+<circle cx="341.5" cy="321.0" r="7" class="med" stroke-width="3" data-tip="Provisional agreement: median May 2027; half of the runs Apr 2027 to Oct 2027; eight in ten Feb 2027 to Dec 2027"/>
+<text x="341.5" y="344.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">May 2027</text>
 <text x="238" y="392.0" text-anchor="end" font-weight="600" class="ink lnk">Official Journal</text>
-<rect x="331.1" y="392.0" width="155.8" height="6" class="b80" data-tip="Official Journal: median Oct 2027; half of the runs Jul 2027 to Jan 2028; eight in ten May 2027 to Jun 2028"/>
+<rect x="336.5" y="392.0" width="150.4" height="6" class="b80" data-tip="Official Journal: median Oct 2027; half of the runs Jul 2027 to Jan 2028; eight in ten May 2027 to Jun 2028"/>
 <rect x="363.3" y="386.0" width="71.9" height="18" class="b50" data-tip="Official Journal: median Oct 2027; half of the runs Jul 2027 to Jan 2028; eight in ten May 2027 to Jun 2028"/>
 <circle cx="392.4" cy="395.0" r="7" class="med" stroke-width="3" data-tip="Official Journal: median Oct 2027; half of the runs Jul 2027 to Jan 2028; eight in ten May 2027 to Jun 2028"/>
 <text x="392.4" y="418.0" text-anchor="middle" font-size="12" font-weight="600" class="ink">Oct 2027</text>

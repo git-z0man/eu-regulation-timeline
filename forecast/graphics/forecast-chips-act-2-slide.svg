@@ -42,12 +42,12 @@
 <text x="340.0" y="150.2" font-size="17" class="ink">Jun 2026</text>
 <text x="318" y="311.6" text-anchor="end" font-weight="600" class="ink lnk">EP committee vote</text>
 <rect x="413.6" y="311.6" width="213.4" height="6" class="b80" data-tip="EP committee vote: median Jun 2027; half of the runs Apr 2027 to Sep 2027; eight in ten Feb 2027 to Feb 2028"/>
-<rect x="442.4" y="305.6" width="83.6" height="18" class="b50" data-tip="EP committee vote: median Jun 2027; half of the runs Apr 2027 to Sep 2027; eight in ten Feb 2027 to Feb 2028"/>
-<circle cx="471.3" cy="314.6" r="7" class="med" stroke-width="3" data-tip="EP committee vote: median Jun 2027; half of the runs Apr 2027 to Sep 2027; eight in ten Feb 2027 to Feb 2028"/>
-<text x="471.3" y="342.6" text-anchor="middle" font-size="17" font-weight="600" class="ink">Jun 2027</text>
+<rect x="441.9" y="305.6" width="84.2" height="18" class="b50" data-tip="EP committee vote: median Jun 2027; half of the runs Apr 2027 to Sep 2027; eight in ten Feb 2027 to Feb 2028"/>
+<circle cx="470.7" cy="314.6" r="7" class="med" stroke-width="3" data-tip="EP committee vote: median Jun 2027; half of the runs Apr 2027 to Sep 2027; eight in ten Feb 2027 to Feb 2028"/>
+<text x="470.7" y="342.6" text-anchor="middle" font-size="17" font-weight="600" class="ink">Jun 2027</text>
 <text x="318" y="480.0" text-anchor="end" font-weight="600" class="ink lnk">Trilogues can start</text>
-<rect x="433.2" y="480.0" width="242.2" height="6" class="b80" data-tip="Trilogues can start: median Jul 2027; half of the runs May 2027 to Nov 2027; eight in ten Mar 2027 to May 2028"/>
-<rect x="458.6" y="474.0" width="101.5" height="18" class="b50" data-tip="Trilogues can start: median Jul 2027; half of the runs May 2027 to Nov 2027; eight in ten Mar 2027 to May 2028"/>
+<rect x="433.8" y="480.0" width="246.8" height="6" class="b80" data-tip="Trilogues can start: median Jul 2027; half of the runs May 2027 to Nov 2027; eight in ten Mar 2027 to May 2028"/>
+<rect x="458.6" y="474.0" width="102.1" height="18" class="b50" data-tip="Trilogues can start: median Jul 2027; half of the runs May 2027 to Nov 2027; eight in ten Mar 2027 to May 2028"/>
 <circle cx="499.0" cy="483.0" r="7" class="med" stroke-width="3" data-tip="Trilogues can start: median Jul 2027; half of the runs May 2027 to Nov 2027; eight in ten Mar 2027 to May 2028"/>
 <text x="499.0" y="511.0" text-anchor="middle" font-size="17" font-weight="600" class="ink">Jul 2027</text>
 <text x="318" y="648.4" text-anchor="end" font-weight="600" class="ink lnk">Provisional agreement</text>
