@@ -24,11 +24,11 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **7806/26** **Interinstitutional File:** ++**2025/0335 (COD)**++ **ESPACE 52** **MI 303** **ENV 294** **CODEC 560** **EU-GNSS 13** **CSCGNSS 11** **CSCGMES 3** **IND 219** **CYBER 151** **COMPET 385** **HYBRID 42** **PROCIV 65** ++**NOTE**++ From: General Secretariat of the Council To: Delegations No. Cion doc.: 10935/25 + ADD 1 Subject: Regulation on the safety, resilience and sustainability of space activities in the Union (EU Space Act) - Presidency compromise text - clean version
 
-Delegations will find in the Annex the Presidency text with a view to the meeting of 21 April 2026, in clean version to facilitate readability.
+Delegations will find in the ++Annex++ the Presidency text with a view to the meeting of 21 April 2026, in clean version to facilitate readability.
 
-Please note that the numbering of the Commission proposal remains unchanged until the end of negotiations. The lawyer-linguist will insert the correct numbering and cross-references after final agreement.
+Please note that the ++numbering++ of the Commission proposal remains unchanged until the end of negotiations. The lawyer-linguist will insert the correct numbering and cross-references after final agreement.
 
-It is understood that all delegations have entered a scrutiny reservation.
+It is understood that all delegations have entered a ++scrutiny reservation++.
 
 ++**ANNEX**++
 

@@ -578,7 +578,7 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
 <div class="sitefoot">EU regulation timeline, a private project by <a href="about.html">Steffen Zimmermann</a> · <a href="LICENSE.md">CC BY 4.0</a></div></main></div>
 
 <script type="application/json" id="data">{
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "horizon": {
   "start": "2024-01-01",
   "end": "2031-01-01"
@@ -900,10 +900,18 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
       {
        "date": "2024-10-17",
        "label": "Transposition",
-       "obligation": true,
+       "obligation": false,
        "url": "http://data.europa.eu/eli/dir/2022/2555/oj",
        "art": "Art. 41",
        "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/nis2/2022-12-27_oj.en.md#art-41"
+      },
+      {
+       "date": "2025-12-06",
+       "label": "Germany: BSIG (NIS-2) in force",
+       "obligation": true,
+       "url": null,
+       "art": null,
+       "md": null
       },
       {
        "date": "2026-01-20",
@@ -1004,6 +1012,14 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
      ],
      "milestones": [
       {
+       "date": "2019-06-27",
+       "label": "In force",
+       "obligation": false,
+       "url": "http://data.europa.eu/eli/reg/2019/881/oj",
+       "art": "Art. 69",
+       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/csa/2019-06-07_oj.en.md#art-69"
+      },
+      {
        "date": "2026-01-20",
        "label": "CSA2 proposal",
        "obligation": false,
@@ -1071,9 +1087,9 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
        "view": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/ai-act/2024-07-12_oj.de.md"
       }
      ],
-     "criticality": "prepare",
-     "reason": "obligations start 02 Aug 2028",
-     "note": "AI safety components in machines are high-risk (Annex I); rules apply from 2 Aug 2028 after the Omnibus.",
+     "criticality": "operate",
+     "reason": "applies",
+     "note": "Machines are in Section B of Annex I since the AI Omnibus (Reg. 2026/1744); for AI that is high-risk as a safety component of a machine only Art. 6(1), 60a and 102 to 112 AI Act apply. Its requirements come into the Machinery Regulation by delegated acts applying by 2 Aug 2028 (see Machinery Reg.).",
      "phases": [
       {
        "state": "in-force",
@@ -1122,7 +1138,7 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
       {
        "date": "2028-08-02",
        "label": "High-risk in products",
-       "obligation": true,
+       "obligation": false,
        "url": "http://data.europa.eu/eli/reg/2026/1744/oj",
        "art": "Art. 1 Digital Omnibus on AI",
        "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/digital-omnibus-ai/2026-07-24_oj.en.md#art-1"
@@ -1413,11 +1429,11 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
      "milestones": [
       {
        "date": "2026-12-09",
-       "label": "Transposition",
+       "label": "Products placed from 9 Dec 2026",
        "obligation": true,
        "url": "http://data.europa.eu/eli/dir/2024/2853/oj",
-       "art": "Art. 22",
-       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/pld/2024-11-18_oj.en.md#art-22"
+       "art": "Art. 2",
+       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/pld/2024-11-18_oj.en.md#art-2"
       }
      ],
      "related": [
@@ -1646,7 +1662,16 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
        "to": null
       }
      ],
-     "milestones": [],
+     "milestones": [
+      {
+       "date": "2021-07-16",
+       "label": "Applies",
+       "obligation": true,
+       "url": "http://data.europa.eu/eli/reg/2019/1020/oj",
+       "art": "Art. 44",
+       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/market-surveillance/2019-06-25_oj.en.md#art-44"
+      }
+     ],
      "related": [
       {
        "id": "epa",
@@ -1898,7 +1923,7 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
       {
        "id": "product-digitalisation-regulation",
        "title": "Digitalisation and common specifications in product legislation (Regulation)",
-       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504",
+       "url": "http://data.europa.eu/eli/reg/2026/2810/oj",
        "row": "digitalisation",
        "page": "acts/product-digitalisation-regulation.html"
       }
@@ -1918,79 +1943,68 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
      "label": "Digitalisation & common specs",
      "group": "Product framework",
      "name": "Omnibus IV – Digitalisation and common specifications (Regulation)",
-     "act_title": "Proposal for a Regulation amending Regulations (EU) No 765/2008, (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications",
-     "names": "product-digitalisation-regulation Omnibus IV – Digitalisation and common specifications (Regulation) Digitalisation and common specifications in product legislation (Regulation) 52025PC0504",
-     "act_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504",
+     "act_title": "Regulation (EU) 2026/2810 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications",
+     "names": "product-digitalisation-regulation Omnibus IV – Digitalisation and common specifications (Regulation) Digitalisation and common specifications in product legislation (Regulation) 32026R2810",
+     "act_url": "http://data.europa.eu/eli/reg/2026/2810/oj",
      "act_md": [
       {
        "lang": "en",
-       "url": "texts/product-digitalisation-regulation/2025-05-21_com-proposal.en.md",
-       "view": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2025-05-21_com-proposal.en.md"
+       "url": "texts/product-digitalisation-regulation/2026-12-29_oj.en.md",
+       "view": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-12-29_oj.en.md"
       },
       {
        "lang": "de",
-       "url": "texts/product-digitalisation-regulation/2025-05-21_com-proposal.de.md",
-       "view": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2025-05-21_com-proposal.de.md"
+       "url": "texts/product-digitalisation-regulation/2026-12-29_oj.de.md",
+       "view": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-12-29_oj.de.md"
       }
      ],
-     "criticality": "monitor",
-     "reason": "proposal or legislative procedure",
-     "note": "Agreed 9 Jun 2026, applies 30 months after entry into force. Digital declaration of conformity and instructions; common specifications; amends the Machinery Regulation.",
+     "criticality": "prepare",
+     "reason": "obligations start 13 Jul 2029",
+     "note": "Regulation (EU) 2026/2810 and Directive (EU) 2026/2867, published 29 Dec 2026. Digital declaration of conformity and instructions for machinery from 13 Jul 2029, for EMC, LVD and RED products from 19 Jul 2029 (paper on request up to 24 months after purchase); common specifications where harmonised standards are missing.",
      "phases": [
       {
-       "state": "procedure",
-       "from": "2025-05-21",
-       "to": "2027-06-30"
+       "state": "in-force",
+       "from": "2027-01-18",
+       "to": "2029-07-13"
+      },
+      {
+       "state": "applicable",
+       "from": "2029-07-13",
+       "to": null
       }
      ],
      "milestones": [
       {
-       "date": "2025-05-21",
-       "label": "COM(2025) 503/504",
+       "date": "2026-12-29",
+       "label": "Published (Reg. 2026/2810",
        "obligation": false,
-       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504",
-       "art": null,
-       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2025-05-21_com-proposal.en.md"
+       "url": "http://data.europa.eu/eli/reg/2026/2810/oj",
+       "art": "Art. 8",
+       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-12-29_oj.en.md#art-8"
       },
       {
-       "date": "2025-09-24",
-       "label": "Council mandate",
+       "date": "2029-01-19",
+       "label": "Directive: transposition, common specifications",
        "obligation": false,
-       "url": "https://data.consilium.europa.eu/doc/document/ST-13018-2025-INIT/en/pdf",
-       "art": null,
-       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2025-09-19_council-position-st-13018-25.en.md"
+       "url": "http://data.europa.eu/eli/dir/2026/2867/oj",
+       "art": "Art. 15 Omnibus IV – Digitalisation and common specifications (Directive)",
+       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-directive/2026-12-29_oj.en.md#art-15"
       },
       {
-       "date": "2026-03-11",
-       "label": "EP mandate",
-       "obligation": false,
-       "url": "https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0024/A-10-2026-0024_en.docx",
-       "art": null,
-       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-02-17_ep-report-a10-0024-2026.en.md"
+       "date": "2029-07-13",
+       "label": "Digital DoC and information (Machinery Reg.)",
+       "obligation": true,
+       "url": "http://data.europa.eu/eli/reg/2026/2810/oj",
+       "art": "Art. 8",
+       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-12-29_oj.en.md#art-8"
       },
       {
-       "date": "2026-06-09",
-       "label": "Agreement",
-       "obligation": false,
-       "url": "https://data.consilium.europa.eu/doc/document/ST-10482-2026-REV-2/en/pdf",
-       "art": null,
-       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-directive/2026-06-24_council-confirmation-st-10482-26-rev-2.en.md"
-      },
-      {
-       "date": "2026-11-24",
-       "label": "EP position",
-       "obligation": false,
-       "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0385_en.docx",
-       "art": null,
-       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-11-24_ep-position-p10-ta-2026-0385.en.md"
-      },
-      {
-       "date": "2026-12-11",
-       "label": "Council adoption",
-       "obligation": false,
-       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504",
-       "art": null,
-       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2025-05-21_com-proposal.en.md"
+       "date": "2029-07-19",
+       "label": "Digital DoC and information (EMC, LVD, RED)",
+       "obligation": true,
+       "url": "http://data.europa.eu/eli/dir/2026/2867/oj",
+       "art": "Art. 15 Omnibus IV – Digitalisation and common specifications (Directive)",
+       "md": "https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-directive/2026-12-29_oj.en.md#art-15"
       }
      ],
      "related": [
@@ -2002,9 +2016,16 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
        "page": "acts/machinery-regulation.html"
       },
       {
+       "id": "espr",
+       "title": "Ecodesign for Sustainable Products Regulation",
+       "url": "http://data.europa.eu/eli/reg/2024/1781/oj",
+       "row": null,
+       "page": null
+      },
+      {
        "id": "product-digitalisation-directive",
        "title": "Digitalisation and common specifications in product legislation (Directive)",
-       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0503",
+       "url": "http://data.europa.eu/eli/dir/2026/2867/oj",
        "row": null,
        "page": "acts/product-digitalisation-directive.html"
       },
@@ -2027,13 +2048,13 @@ html { scrollbar-color: color-mix(in srgb, var(--s-ink) 35%, transparent) transp
       {
        "title": "Omnibus IV – Digitalisation and common specifications (Regulation)",
        "procedure": "2025/0134(COD)",
-       "state": "ongoing",
+       "state": "completed",
        "url": "procedures/product-digitalisation-regulation.html"
       },
       {
        "title": "Omnibus IV – Digitalisation and common specifications (Directive)",
        "procedure": "2025/0133(COD)",
-       "state": "ongoing",
+       "state": "completed",
        "url": "procedures/product-digitalisation-directive.html"
       }
      ],

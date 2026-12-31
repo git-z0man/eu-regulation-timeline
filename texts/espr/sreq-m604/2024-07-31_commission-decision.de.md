@@ -213,7 +213,8 @@ Referenzangaben Frist für die Annahme durch die europäischen Normungsorganisat
 <a id="annex-ii"></a>
 ## Anhang II – Anforderungen an die Normen gemäß Artikel 1
 
-TEIL A. ALLGEMEINE ANFORDERUNGEN AN DIE IN ANHANG I AUFGEFÜHRTEN NORMEN
+<a id="annex-ii-part-a"></a>
+### Teil A – ALLGEMEINE ANFORDERUNGEN AN DIE IN ANHANG I AUFGEFÜHRTEN NORMEN
 
 1. Definitionen und allgemeine technische Anforderungen, die durch die Normen unterstützt werden sollen
 
@@ -299,7 +300,8 @@ k) Produktpässe müssen so gestaltet und eingesetzt werden, dass ein hohes Maß
 
 2.10. Die Schnittstellen zwischen den acht Modulen müssen in einer Metastruktur dargestellt werden, um zu gewährleisten, dass unterschiedliche Normen, die die gleiche Funktion erfüllen, verwendet werden können und die Änderung einer Norm innerhalb eines Moduls keine Änderung anderer Module erfordert.
 
-TEIL B. SPEZIFISCHE ANFORDERUNGEN AN DIE IN ANHANG I AUFGEFÜHRTEN NORMEN
+<a id="annex-ii-part-b"></a>
+### Teil B – SPEZIFISCHE ANFORDERUNGEN AN DIE IN ANHANG I AUFGEFÜHRTEN NORMEN
 
 1. Normen für eindeutige Kennungen
 

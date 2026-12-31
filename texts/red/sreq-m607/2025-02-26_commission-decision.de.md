@@ -203,7 +203,8 @@ Nr. Angabe der Referenz Frist für die Annahme durch die europäische Normungsor
 <a id="annex-ii"></a>
 ## Anhang II – Anforderungen an die europäischen Normen gemäß Artikel 1
 
-Teil A. Nichttechnische Anforderungen an die in Anhang I aufgeführten europäischen Normen
+<a id="annex-ii-part-a"></a>
+### Teil A – Nichttechnische Anforderungen an die in Anhang I aufgeführten europäischen Normen
 
 1. Allgemeine Vorschriften
 
@@ -241,7 +242,8 @@ e) sie dürfen die Konformität mit den Normen nicht von verwaltungstechnischen 
 
 2.4. Jede europäische Norm, die auf der Grundlage des in Artikel 1 dieses Beschlusses genannten Auftrags ausgearbeitet wird, muss sich auf diesen Beschluss beziehen.
 
-Teil B. Technische Anforderungen an die in Anhang I aufgeführten europäischen Normen
+<a id="annex-ii-part-b"></a>
+### Teil B – Technische Anforderungen an die in Anhang I aufgeführten europäischen Normen
 
 1. Allgemeine Vorschriften
 

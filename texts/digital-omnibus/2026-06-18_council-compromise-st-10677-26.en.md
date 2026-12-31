@@ -24,7 +24,7 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **10677/26** **Interinstitutional File:** ++**2025/0360 (COD)**++ **LIMITE** **SIMPL 148** **ANTICI 154** **DATAPROTECT 208** **CYBER 300** **TELECOM 326** **PROCIV 137** **COMPET 785** **MI 655** **CODEC 1212** ++**NOTE**++ From: General Secretariat of the Council To: Delegations Subject: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulations (EU) 2016/1679, (EU) 2018/1724, (EU) 2018/1725, (EU) 2023/2854, (EU) 2024/1689 and Directives 2002/58/EC, (EU) 2022/2555 and (EU) 2022/2557 as regards the simplification of the digital legislative framework, and repealing Regulations (EU) 2018/1807, (EU) 2019/1150, (EU) 2022/868, and Directive (EU) 2019/1024 (Digital Omnibus) - Presidency revised compromise text
 
-Following the AGS meeting of 15 June 2026, and to facilitate their preparation, delegations will find attached the updated compromise text on the Digital Omnibus which the Presidency intends to present at Coreper on 26 June 2026. Changes compared to the previous compromise text (ST 10426/26) appear as underlined.
+Following the AGS meeting of 15 June 2026, and to facilitate their preparation, delegations will find attached the updated compromise text on the Digital Omnibus which the Presidency intends to present at Coreper on 26 June 2026. Changes compared to the previous compromise text (ST 10426/26) appear as ++underlined++.
 
 The Coreper note together with the compromise text will be issued on Monday 22 June 2026.
 
@@ -392,21 +392,21 @@ Chapter VIIc of this Regulation **establishes a set of minimum rules** **governi
 
 - (c) the following points (28a) and (28b) are inserted:
 
-‘(28a) ‘bodies governed by public law’ means bodies ++~~as defined in Article 2(1)(4) of~~++ ++~~Directive 2014/24/EU.~~++ that have all of the following characteristics:
+‘(28a) ‘bodies governed by public law’ means bodies ++~~as defined in Article 2(1)(4) of~~++ ++~~Directive 2014/24/EU.~~++ ++that have all of the following characteristics:++
 
-  - (a) they are established for the specific purpose of meeting needs in the general interest, not having an industrial or commercial character;
+  - (a) ++they are established for the specific purpose of meeting needs in the++ ++general interest, not having an industrial or commercial character;++
 
-  - (b) they have legal personality;
+  - (b) ++they have legal personality;++
 
-  - (c) they are financed, for the most part by the State++**, national**++, regional or local authorities, or by other bodies governed by public law; or are subject to management supervision by those authorities or bodies; or have an administrative, managerial or supervisory board, more than half of whose members are appointed by the State++**, national**++, regional or local authorities, or by other bodies governed by public law;
+  - (c) ++they are financed, for the most part by the State++++**, national**++++, regional or++ ++local authorities, or by other bodies governed by public law; or are++ ++subject to management supervision by those authorities or bodies; or++ ++have an administrative, managerial or supervisory board, more than half++ ++of whose members are appointed by the State++++**, national**++++, regional or local++ ++authorities, or by other bodies governed by public law;++
 
-  - (28b) ‘public undertaking’ means any undertaking ++~~as defined in Article 4(2) of~~++ ++~~Directive 2014/25/EU~~++ over which a public sector body may exercise directly or indirectly a dominant influence by virtue of their ownership of it, their financial participation therein, or the rules which govern it. A dominant influence on the part of the public sector bodies shall be presumed in any of the following cases in which those bodies, directly or indirectly:
+  - (28b) ‘public undertaking’ means any undertaking ++~~as defined in Article 4(2) of~~++ ++~~Directive 2014/25/EU~~++ ++over which a public sector body may exercise directly or++ ++indirectly a dominant influence by virtue of their ownership of it, their++ ++financial participation therein, or the rules which govern it++. ++A dominant++ ++influence on the part of the public sector bodies shall be presumed in any of the++ ++following cases in which those bodies, directly or indirectly:++
 
-    - (a) hold the majority of the undertaking's subscribed capital;
+    - (a) ++hold the majority of the undertaking's subscribed capital;++
 
-    - (b) control the majority of the votes attaching to shares issued by the undertaking;
+    - (b) ++control the majority of the votes attaching to shares issued by the++ ++undertaking;++
 
-    - (c) can appoint more than half of the undertaking's administrative, management or supervisory body;;’
+    - (c) ++can appoint more than half of the undertaking's administrative,++ ++management or supervisory body;;’++
 
 - (e) **~~(d)~~** the following **point (38a) is** **~~points (38a) and (38b) are~~** inserted:
 
@@ -482,11 +482,11 @@ Chapter VIIc of this Regulation **establishes a set of minimum rules** **governi
 
 3. in Article 4, paragraph 8 is replaced by the following:
 
-‘8. **~~In exceptional circumstances,~~** **Where** **~~where~~** the data holder who is a trade secret holder is able to demonstrate that, despite the technical and organisational measures taken by the user pursuant to paragraph 6 of this Article, it is **~~highly~~** likely to suffer serious economic damage from the disclosure of trade secrets or that the disclosure of trade secrets to the user poses a high risk of unlawful acquisition, use, or disclosure to third country entities, or entities established in the Union under the direct or indirect control of such entities, which are subject to jurisdictions offering weaker or non-equivalent protection compared to that under Union law, that data holder may refuse **~~on a case-by-case basis~~** a request for access to the specific data in question. That demonstration ++~~may be~~++ shall be duly substantiated on the basis of objective elements, such as the enforceability of trade secrets protection in third countries, the nature and level of confidentiality of the data requested, and the uniqueness and novelty of the connected product. It shall be provided in writing to the user without undue delay. Where the data holder refuses to share data pursuant to this paragraph, it shall notify the competent authority designated pursuant to Article 37. **The Commission shall issue guidelines, in consultation with the European** **Data Innovation Board (EDIB), on the application of this paragraph, such as** **the assessment of serious economic damage, and the enforceability of trade** **secrets protection in third countries.** **~~;’~~**
+‘8. **~~In exceptional circumstances,~~** **Where** **~~where~~** the data holder who is a trade secret holder is able to demonstrate that, despite the technical and organisational measures taken by the user pursuant to paragraph 6 of this Article, it is **~~highly~~** likely to suffer serious economic damage from the disclosure of trade secrets or that the disclosure of trade secrets to the user poses a high risk of unlawful acquisition, use, or disclosure to third country entities, or entities established in the Union under the direct or indirect control of such entities, which are subject to jurisdictions offering weaker or non-equivalent protection compared to that under Union law, that data holder may refuse **~~on a case-by-case basis~~** a request for access to the specific data in question. That demonstration ++~~may be~~++ ++shall be duly++ substantiated on the basis of objective elements, such as the enforceability of trade secrets protection in third countries, the nature and level of confidentiality of the data requested, and the uniqueness and novelty of the connected product. It shall be provided in writing to the user without undue delay. Where the data holder refuses to share data pursuant to this paragraph, it shall notify the competent authority designated pursuant to Article 37. **The Commission shall issue guidelines, in consultation with the European** **Data Innovation Board (EDIB), on the application of this paragraph, such as** **the assessment of serious economic damage, and the enforceability of trade** **secrets protection in third countries.** **~~;’~~**
 
 4. in Article 5, paragraph 11 is replaced by the following:
 
-‘11. **~~In exceptional circumstances,~~** **Where** **~~where~~** the data holder who is a trade secret holder is able to demonstrate that, despite the technical and organisational measures taken by the third party pursuant to paragraph 9 of this Article, it is **~~highly~~** likely to suffer serious economic damage from the disclosure of trade secrets or that the disclosure of trade secrets to the third party poses a high risk of unlawful acquisition, use, or disclosure to third country entities, or entities established in the Union under the direct or indirect control of such entities, which are subject to jurisdictions offering weaker or non-equivalent protection compared to that under Union law, that data holder may refuse **~~on a case-by-case basis~~** a request for access to the specific data in question. That demonstration ++~~may be~~++ shall be duly substantiated on the basis of objective elements, such as the enforceability of trade secrets protection in third countries, the nature and level of confidentiality of the data requested, and the uniqueness and novelty of the connected product. It shall be provided in writing to the third party without undue delay. Where the data holder refuses to share data pursuant to this paragraph, it shall notify the competent authority designated pursuant to Article 37. **The Commission shall issue guidelines, in consultation with the** **European Data Innovation Board (EDIB), on the application of this paragraph,** **such as the assessment of serious economic damage, and the enforceability of** **trade secrets protection in third countries.'** **~~;~~**
+‘11. **~~In exceptional circumstances,~~** **Where** **~~where~~** the data holder who is a trade secret holder is able to demonstrate that, despite the technical and organisational measures taken by the third party pursuant to paragraph 9 of this Article, it is **~~highly~~** likely to suffer serious economic damage from the disclosure of trade secrets or that the disclosure of trade secrets to the third party poses a high risk of unlawful acquisition, use, or disclosure to third country entities, or entities established in the Union under the direct or indirect control of such entities, which are subject to jurisdictions offering weaker or non-equivalent protection compared to that under Union law, that data holder may refuse **~~on a case-by-case basis~~** a request for access to the specific data in question. That demonstration ++~~may be~~++ ++shall be duly++ substantiated on the basis of objective elements, such as the enforceability of trade secrets protection in third countries, the nature and level of confidentiality of the data requested, and the uniqueness and novelty of the connected product. It shall be provided in writing to the third party without undue delay. Where the data holder refuses to share data pursuant to this paragraph, it shall notify the competent authority designated pursuant to Article 37. **The Commission shall issue guidelines, in consultation with the** **European Data Innovation Board (EDIB), on the application of this paragraph,** **such as the assessment of serious economic damage, and the enforceability of** **trade secrets protection in third countries.'** **~~;~~**
 
 **4a. in Article 11 paragraph 1 is replaced by the following:**
 
@@ -922,7 +922,7 @@ Any decision revoking the right to use the label as referred to in the first sub
 
 - (4) Public sector bodies shall ensure that any charges can also be paid online through widely available cross-border payment services, without discrimination based on the place of establishment of the payment service provider, the place of issue of the payment instrument or the location of the payment account within the Union.
 
-~~4a.~~ ~~4b.~~
+++~~4a.~~++ ++~~4b.~~++
 
 <a id="art-32la"></a>
 ### Article 32la – Procedure for re-quests for re-use

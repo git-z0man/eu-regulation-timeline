@@ -54,11 +54,11 @@ i) On provisions related to the Data Act, Recital 14 has been amended to align t
 
 ii) On provisions related to e-Privacy, the so-called “whitelist” of purposes for which consent is not required for the placing of cookies has been further clarified, in particular concerning audience measurement, and an additional purpose has been added allowing for the placing of cookies without consent for the purpose of measuring the performance of contextual advertising. Furthermore, the compromise text tasks the Commission to reviewing and assessing the use of privacy-enhancing technologies, with a view to provide incentives and legal certainty for service providers in deploying such technologies. Overall, the compromise text modernises the applicable rules for the placing of cookies online, adapting to current practice and looking at innovative technologies, while reducing the number of instances when cookie banners will pop up for users online. For example, if a user refuses consent, a new request for consent for the same purpose shall not be made for a period of at least four months. iii) On provisions related to the GDPR, the dedicated Article on processing in the context of the development and operation of AI has been further complemented with an explicit reference to the right to object, and the corresponding recital clarifies the applicability of the legitimate interest lawful ground for such processing, as well as the possibility for public authorities to rely on the public interest lawful ground for the development and operation of AI. A clarification has been added to the definition of ‘scientific research’, stating in the operative part of the text that it does not exclude that the research may also aim to further a commercial interest. The new exemption from information obligations under Article 13 of the GDPR has been further streamlined and simplified. The compromise also further clarifies the interpretative recital in relation to the transfers of data to third countries under the derogations for specific situations, including in the context of international data exchange between tax administrations. Finally, the dedicated new Article 25a on pseudonymisation and the identification of natural persons has been further adjusted, with an explicit reference to security measures and wording alignments to ensure clarity and legal certainty in its application.
 
-12. In the latest Presidency compromise text in Annex which includes the above adjustments in response to delegations’ requests, changes as compared to the Commission’s proposal are indicated in **bold** and ~~strikethrough~~. Changes as compared to the previous compromise text ^(5) issued on 21 September 2026 are underlined. Changes compared to the previous version of the Coreper note ^(6) are highlighted in yellow.
+12. In the latest ++Presidency compromise text++ in ++Annex++ which includes the above adjustments in response to delegations’ requests, changes as compared to the Commission’s proposal are indicated in **bold** and ~~strikethrough~~. Changes as compared to the previous compromise text ^(5) issued on 21 September 2026 are ++underlined++. Changes compared to the previous version of the Coreper note ^(6) are highlighted in yellow.
 
 **III.** ++**CONCLUSION**++
 
-13. In view of the above, the Permanent Representatives Committee is therefore invited to agree on the text of the mandate for negotiations with the European Parliament, as set out in the Annex to this Note, to enable the Presidency to conduct those negotiations.
+13. In view of the above, the ++Permanent Representatives Committee++ is therefore invited to agree on the text of the mandate for negotiations with the European Parliament, as set out in the Annex to this Note, to enable the Presidency to conduct those negotiations.
 
 14. In accordance with the approach to legislative transparency endorsed by Coreper on 14 July 2023, and in full consistency with Regulation (EC) 1049/2001 and the Council's Rules of Procedure, the text of the mandate thus agreed will be made public unless the Permanent Representatives Committee objects.
 
@@ -1008,7 +1008,7 @@ Any decision revoking the right to use the label as referred to in the first sub
 
 - (4) Public sector bodies shall ensure that any charges can also be paid online through widely available cross-border payment services, without discrimination based on the place of establishment of the payment service provider, the place of issue of the payment instrument or the location of the payment account within the Union.
 
-~~4a.~~
+++~~4a.~~++
 
 <a id="art-32la"></a>
 ### Article 32la
@@ -1565,7 +1565,7 @@ Regulation (EU) 2016/679 is amended as follows:
 
   - ~~(37)~~ **~~‘online interface’ means an online interface as defined in Article 3(m) of~~** **~~Regulation (EU) 2022/2065.’~~**
 
-  - (38) **'** **~~“~~** scientific research**'** **~~”~~** means any research **conducted** **~~which can also support~~** **~~innovation, such as technological development and demonstration. These~~** **~~actions shall contribute to existing scientific knowledge or apply existing~~** **~~knowledge in novel ways, be carried out~~** with the aim of contributing to the growth of **society's** **~~society´s~~** general knowledge and wellbeing**, generating** **new or complementing existing scientific knowledge, following a** **methodological and systematic approach consistent with standards of the** **relevant scientific field, including** **~~and adhere to~~** ethical standards**, and** **producing verifiable and transparent results in an autonomous and** **independent manner** **~~in the relevant research area.~~** ++**.**++ This does not exclude that the research may also aim to further a commercial interest **~~.~~** ++**.’**++
+  - (38) **'** **~~“~~** scientific research**'** **~~”~~** means any research **conducted** **~~which can also support~~** **~~innovation, such as technological development and demonstration. These~~** **~~actions shall contribute to existing scientific knowledge or apply existing~~** **~~knowledge in novel ways, be carried out~~** with the aim of contributing to the growth of **society's** **~~society´s~~** general knowledge and wellbeing**, generating** **new or complementing existing scientific knowledge, following a** **methodological and systematic approach consistent with standards of the** **relevant scientific field, including** **~~and adhere to~~** ethical standards**, and** **producing verifiable and transparent results in an autonomous and** **independent manner** **~~in the relevant research area.~~** ++**.**++ ++This does not exclude++ ++that the research may also aim to further a commercial interest++ **~~.~~** ++**.’**++
 
 2. Article 5 (1)(b) is replaced by the following:
 
@@ -1770,10 +1770,8 @@ The controller shall bear the burden of demonstrating that the request is manife
 
 - ~~(7)~~ **~~Paragraph 6 shall apply from [OP: please insert the date = 48 months following~~** **~~the date of entry into force of this Regulation].~~**
 
-<a id="ins-art-88"></a>
-### Article 88 – bis ~~88c~~
-
-Processing in the context of the development and operation of AI
+<a id="ins-art-88c"></a>
+### Article ~~88c~~ 88 bis – Processing in the context of the development and operation of AI
 
 - (1) **~~Where~~** **The** **~~the~~** processing of personal data **~~is necessary for the interests of the~~** **~~controller~~** in the context of the development and operation of an AI system **or of** **~~as~~** **~~defined in Article 3, point (1), of Regulation (EU) 2024/1689 or~~** an AI model, **~~such processing~~** may be **carried out for a** **~~pursued for~~** legitimate **interest of the** **controller or a third party in accordance with** **~~interests within the meaning of~~** Article 6(1)(f) of **this** Regulation **~~(EU) 2016/679, where appropriate, except where~~** **~~other Union or national laws explicitly require consent, and where such~~** **~~interests are overridden by the interests, or fundamental rights and freedoms of~~** **~~the data subject which require protection of personal data, in particular where~~** **~~the data subject is a child~~**.
 
@@ -1808,7 +1806,7 @@ Regulation (EU) 2018/1725 is amended as follows:
 
   - ~~(28)~~ **~~‘online interface’ means an online interface as defined in Article 3(m) of~~** **~~Regulation (EU) 2022/2065;~~**
 
-(**27** **~~29~~**) **'** **~~“~~** scientific research**'** **~~”~~** means any research **~~which can also support~~** **~~innovation, such as technological development and demonstration. These~~** **~~actions shall contribute to existing scientific knowledge or apply existing~~** **~~knowledge in novel ways, be carried out~~** with the aim of contributing to the growth of **society's** **~~society´s~~** general knowledge and wellbeing**, generating** **new or complementing existing scientific knowledge, following a** **methodological and systematic approach consistent with standards of the** **relevant scientific field, including** **~~and adhere to~~** ethical standards**, and** **producing verifiable and transparent results conducted in an autonomous** **and independent manner** **~~in the relevant research area.~~** ++**.**++ This does not exclude that the research may also aim to further a commercial interest **~~.~~** ++**.’**++
+(**27** **~~29~~**) **'** **~~“~~** scientific research**'** **~~”~~** means any research **~~which can also support~~** **~~innovation, such as technological development and demonstration. These~~** **~~actions shall contribute to existing scientific knowledge or apply existing~~** **~~knowledge in novel ways, be carried out~~** with the aim of contributing to the growth of **society's** **~~society´s~~** general knowledge and wellbeing**, generating** **new or complementing existing scientific knowledge, following a** **methodological and systematic approach consistent with standards of the** **relevant scientific field, including** **~~and adhere to~~** ethical standards**, and** **producing verifiable and transparent results conducted in an autonomous** **and independent manner** **~~in the relevant research area.~~** ++**.**++ ++This does not++ ++exclude that the research may also aim to further a commercial interest++ **~~.~~** ++**.’**++
 
 2. Article 4 (1)(b) is replaced by the following:
 
@@ -2018,7 +2016,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1a. The following Article 23b is added:**
 
-~~6b.~~ ~~6c.~~
+++~~6b.~~++ ++~~6c.~~++
 
 <a id="ins-art-23b"></a>
 ### Article 23b – National entry point for incident reporting
@@ -2035,7 +2033,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1b. The following article 23c is added:**
 
-~~8.~~ ~~9.~~
+++~~8.~~++ ++~~9.~~++
 
 <a id="ins-art-23c"></a>
 ### Article 23c – Harmonising incident notification framework
@@ -2058,7 +2056,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1c. The following article 23d is added:**
 
-~~7b.~~ ~~7c.~~
+++~~7b.~~++ ++~~7c.~~++
 
 <a id="ins-art-23d"></a>
 ### Article 23d – Cross-border incident notification

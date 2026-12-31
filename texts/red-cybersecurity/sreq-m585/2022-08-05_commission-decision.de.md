@@ -205,7 +205,8 @@ Nr. Referenzangaben Frist für die Annahme durch die europäischen Normungsorgan
 <a id="annex-ii"></a>
 ## Anhang II – Anforderungen an die harmonisierten Normen gemäß Artikel 1
 
-Teil A: Allgemeine Anforderungen an die in Anhang I aufgeführten harmonisierten Normen
+<a id="annex-ii-part-a"></a>
+### Teil A – Allgemeine Anforderungen an die in Anhang I aufgeführten harmonisierten Normen
 
 1. Rechtliche Anforderungen, die durch die harmonisierten Normen unterstützt werden sollen
 
@@ -247,7 +248,8 @@ f) dass sie die Konformität mit den Normen nicht von verwaltungstechnischen ode
 
 1.7. Jede harmonisierte Norm muss eine Bezugnahme auf diesen Beschluss enthalten.
 
-Teil B: Spezifische Anforderungen an die in Anhang I aufgeführten harmonisierten Normen
+<a id="annex-ii-part-b"></a>
+### Teil B – Spezifische Anforderungen an die in Anhang I aufgeführten harmonisierten Normen
 
 1. Anforderungen an alle harmonisierten Normen
 

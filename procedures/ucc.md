@@ -69,6 +69,46 @@ Drawing: [ucc.svg](ucc.svg), [ucc.pdf](ucc.pdf) · Web page: [ucc.html](ucc.html
 Source: EP Open Data API (participations) and the Legislative Observatory (joint committee, opinions declined); names link to each Member's page on the EP website. The API names no committee for shadow rapporteurs; they are assigned by the EP's order of participants, which groups each committee.
 
 
+## Meetings with interest representatives
+
+126 meetings published by 21 Members between 4 Jul 2023 and 15 Jul 2026: 150 contacts with organisations, among them 52 distinct organisations in the Transparency Register.
+
+![Meetings with interest representatives per month](../acts/lobby/lobby-ucc.svg)
+
+- **By year:** 2023: 29, 2024: 19, 2025: 65, 2026: 13
+- **By the Member's role:** Rapporteur 72, Shadow rapporteur 36, Other member 8, Shadow rapporteur for opinion 8, Committee chair 1, Rapporteur for opinion 1
+- **By kind of contact:** Companies & groups 47, Trade and business associations 45, Not matched to the register 24, Non-governmental organisations, platforms and networks and similar 15, Organisations without register link on the MEP's list 8, Natural persons (not named) 3, Professional consultancies 3, Public bodies (not in the register) 2, Trade unions and professional associations 2, Other organisations, public or mixed entities 1
+- **European Commission:** no meeting found whose subject names this act
+
+| Organisation (Transparency Register) | Category | Meetings |
+| --- | --- | --- |
+| Bureau Européen des Unions de Consommateurs (9505781573-45) | Non-governmental organisations, platforms and networks and similar | 14 |
+| FedEx Express BE BV (833656146084-28) | Companies & groups | 9 |
+| Amazon Europe Core SARL (366117914426-10) | Companies & groups | 6 |
+| American Chamber of Commerce to the European Union (5265780509-97) | Trade and business associations | 6 |
+| Alibaba Group (288124335633-28) | Companies & groups | 4 |
+| BUSINESSEUROPE (3978240953-79) | Trade and business associations | 4 |
+| Ecommerce Europe (867433111414-11) | Trade and business associations | 4 |
+| eBay EU liaison office (40386322300-77) | Companies & groups | 4 |
+| CLECAT - European Association for Forwarding, Transport, Logistic and Customs Services (684985491-01) | Trade and business associations | 3 |
+| DHL Group (48544465107-88) | Companies & groups | 3 |
+
+| Member | Role | Meetings |
+| --- | --- | --- |
+| [GOTINK Dirk](https://www.europarl.europa.eu/meps/en/97399) | Rapporteur | 64 |
+| [CAVAZZINI Anna](https://www.europarl.europa.eu/meps/en/86793) | Committee chair, Shadow rapporteur | 13 |
+| [BALJEU Jeannette](https://www.europarl.europa.eu/meps/en/257003) | Shadow rapporteur | 10 |
+| [CLUNE Deirdre](https://www.europarl.europa.eu/meps/en/124988) | Rapporteur | 8 |
+| [GRAPINI Maria](https://www.europarl.europa.eu/meps/en/124785) | Shadow rapporteur, Shadow rapporteur for opinion | 6 |
+| [HOOGEVEEN Michiel](https://www.europarl.europa.eu/meps/en/218349) | Shadow rapporteur for opinion | 4 |
+| [BRICMONT Saskia](https://www.europarl.europa.eu/meps/en/197470) | Rapporteur for opinion, Shadow rapporteur, Shadow rapporteur for opinion | 3 |
+| [CAMPOMENOSI Marco](https://www.europarl.europa.eu/meps/en/35016) | Shadow rapporteur | 2 |
+| [CHAIBI Leila](https://www.europarl.europa.eu/meps/en/197529) | Shadow rapporteur | 2 |
+| [JORON Virginie](https://www.europarl.europa.eu/meps/en/197627) | Shadow rapporteur | 2 |
+
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0156%28COD%29), read 19 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 18 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 19 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+
+
 ## Documents
 
 Every document the Council register, the EU database of the Parliament of Austria or the EP lists for the procedure, with its state: public documents link to the official file; documents that are not public link to their entry in the Austrian database where there is one (metadata only). Status: public; not public; not public, leak available (an unofficial copy is known to circulate outside the institutions; it is neither published nor quoted here). Released: when a document listed as not public was released, by the date of the Council's public PDF (a technical date) or else the day our daily check found it public. Access, our estimate for a Council document that is not public: Request opens a prefilled request on AsktheEU, which the reader sends under their own name and which is then public there; Request running links a request already made there for the document, with its state (a reply not yet classified by the requester can be the institution's automatic receipt), and a finished one shows its outcome (e.g. Request rejected); Release expected gives the day by which this register usually releases such a document; Released on request after n days links the AsktheEU request that got a document released, counted from the day it was sent to the day of the reply; – means nothing to ask for (public, or no position text).

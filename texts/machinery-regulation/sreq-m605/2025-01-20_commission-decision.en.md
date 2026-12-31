@@ -438,9 +438,8 @@ including automated and remote operation, as well as the methodology for measuri
 <a id="annex-ii"></a>
 ## Annex II – Requirements for the harmonised standards and European standardisation deliverables referred to in Article 1
 
-Part A
-
-General requirements for harmonised standards and European standardisation deliverables, listed in Tables 1 and 2 of Annex I
+<a id="annex-ii-part-a"></a>
+### Part A – General requirements for harmonised standards and European standardisation deliverables, listed in Tables 1 and 2 of Annex I
 
 1. Legal requirements to be supported by the harmonised standards, whether new, revised, amended or meant to recast an existing harmonised standard or European standardisation deliverable
 
@@ -496,9 +495,8 @@ It shall include hazards that might arise during the lifecycle of the machinery 
 
 Normative references included in a harmonised standard shall be specific and clear and ensure identification of all the essential health and safety requirements covered by the referenced standard. Where a harmonised standard refers to another standard, or a clause in that standard, and that standard or clause contains further normative references (i.e. normative reference chain), the whole normative reference chain shall be clear and specific. Normative reference chains shall however be limited whenever possible. Normative references to standards in the clauses, which by virtue of the normative referencing give presumption of conformity with the essential health and safety requirements for machinery products set out in Regulation (EU) 2023/1230, shall be dated.
 
-Part B
-
-Specific requirements for the revision of existing harmonised standards and European standardisation deliverables under the standardisation domains listed in Table 2 of
+<a id="annex-ii-part-b"></a>
+### Part B – Specific requirements for the revision of existing harmonised standards and European standardisation deliverables under the standardisation domains listed in Table 2 of
 
 Annex I
 

@@ -6,11 +6,11 @@
 <text font-size="20" fill="#222222" text-anchor="start" font-family='"Source Serif 4", Georgia, serif' font-weight="600"><tspan x="24.0" y="29.0">EU digital and product regulation – Machinery builder</tspan></text>
 </g>
 <g class="tl-sub">
-<text font-size="11" fill="#555555" text-anchor="start"><tspan x="24.0" y="48.9">Manufacturer of machinery with software, connectivity or AI functions, selling in the EU. As of 30 Dec 2026. An orientation for planning, not legal advice.</tspan></text>
+<text font-size="11" fill="#555555" text-anchor="start"><tspan x="24.0" y="48.9">Manufacturer of machinery with software, connectivity or AI functions, selling in the EU. As of 31 Dec 2026. An orientation for planning, not legal advice.</tspan></text>
 </g>
 <g class="tl-span" data-top="88" data-bottom="1102" data-kx="1480" data-width="1500">
-<rect x="789.2" y="88.0" width="169.9" height="1014.0" fill="#e3eeef" stroke="none" opacity="0.7"/>
-<text font-size="10" fill="#0f5a63" text-anchor="start" font-weight="bold"><tspan x="789.2" y="81.5">as of 30 Dec 2026 · shaded: the next 12 months</tspan></text>
+<rect x="789.7" y="88.0" width="169.9" height="1014.0" fill="#e3eeef" stroke="none" opacity="0.7"/>
+<text font-size="10" fill="#0f5a63" text-anchor="start" font-weight="bold"><tspan x="789.7" y="81.5">as of 31 Dec 2026 · shaded: the next 12 months</tspan></text>
 <line x1="280.0" y1="88.0" x2="280.0" y2="1102.0" stroke="#d0d4d8" stroke-width="1"/>
 <line x1="450.3" y1="88.0" x2="450.3" y2="1102.0" stroke="#d0d4d8" stroke-width="1"/>
 <line x1="620.2" y1="88.0" x2="620.2" y2="1102.0" stroke="#d0d4d8" stroke-width="1"/>
@@ -64,10 +64,12 @@
 <a xlink:href="http://data.europa.eu/eli/dir/2022/2555/oj" target="_blank"><rect x="280.0" y="261.0" width="135.4" height="14.0" fill="#d5eadc" stroke="#357150"/></a>
 <a xlink:href="http://data.europa.eu/eli/dir/2022/2555/oj" target="_blank"><rect x="415.4" y="261.0" width="1054.7" height="14.0" fill="#4f9a6a" stroke="#357150"/></a>
 <a xlink:href="http://data.europa.eu/eli/dir/2022/2555/oj" target="_blank"><title>pending amendment</title><rect x="629.1" y="278.0" width="415.2" height="5.0" fill="#d5eadc" stroke="#357150" stroke-dasharray="6 3" stroke-width="1"/></a>
-<a xlink:href="http://data.europa.eu/eli/dir/2022/2555/oj" target="_blank"><title>Transposition: 17 Oct 2024 (Art. 41)</title><polygon points="414.97604380561256,262.0 420.97604380561256,268.0 414.97604380561256,274.0 408.97604380561256,268.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
+<a xlink:href="http://data.europa.eu/eli/dir/2022/2555/oj" target="_blank"><title>Transposition: 17 Oct 2024 (Art. 41)</title><polygon points="414.97604380561256,262.0 420.97604380561256,268.0 414.97604380561256,274.0 408.97604380561256,268.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="http://data.europa.eu/eli/dir/2022/2555/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="411.0" y="256.0">Transposition</tspan></text></a>
+<g><title>Germany: BSIG (NIS-2) in force: 06 Dec 2025</title><polygon points="608.1314168377824,262.0 614.1314168377824,268.0 608.1314168377824,274.0 602.1314168377824,268.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></g>
+<text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="604.1" y="256.0">Germany: BSIG (NIS-2) in force</tspan></text>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0013" target="_blank"><title>Amendment proposal: 20 Jan 2026</title><polygon points="629.0759753593429,262.0 635.0759753593429,268.0 629.0759753593429,274.0 623.0759753593429,268.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0013" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="625.1" y="256.0">Amendment proposal</tspan></text></a>
+<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0013" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="533.1" y="288.0">Amendment proposal</tspan></text></a>
 <line x1="20.0" y1="292.0" x2="1480.0" y2="292.0" stroke="#eceef0" stroke-width="1"/>
 </g>
 <g class="tl-row" data-row="csa" data-group="Cybersecurity" data-y="292" data-h="48" data-compact="48">
@@ -75,6 +77,7 @@
 <a xlink:href="http://data.europa.eu/eli/reg/2019/881/oj" target="_blank"><text font-size="11" fill="#222222" text-anchor="start"><tspan x="36.0" y="319.9">CSA 2019/881 → CSA2</tspan></text></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2019/881/oj" target="_blank"><rect x="280.0" y="309.0" width="1190.1" height="14.0" fill="#4a78c2" stroke="#2f5a9e"/></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2019/881/oj" target="_blank"><title>pending amendment</title><rect x="629.1" y="326.0" width="415.2" height="5.0" fill="#dce6f6" stroke="#2f5a9e" stroke-dasharray="6 3" stroke-width="1"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2019/881/oj" target="_blank"><title>In force: 27 Jun 2019 (Art. 69)</title><polygon points="280.0,310.0 286.0,316.0 280.0,322.0 274.0,316.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0011" target="_blank"><title>CSA2 proposal: 20 Jan 2026</title><polygon points="629.0759753593429,310.0 635.0759753593429,316.0 629.0759753593429,322.0 623.0759753593429,316.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0011" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="625.1" y="304.0">CSA2 proposal</tspan></text></a>
 <line x1="20.0" y1="340.0" x2="1480.0" y2="340.0" stroke="#eceef0" stroke-width="1"/>
@@ -84,10 +87,10 @@
 <text font-size="12" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="24.0" y="360.2">AI and digital</tspan></text>
 </g>
 <g class="tl-row" data-row="ai-act" data-group="AI and digital" data-y="370" data-h="48" data-compact="48">
-<g><title>prepare: obligations start 02 Aug 2028</title><rect x="20.0" y="389.0" width="10.0" height="10.0" fill="#e8a33d" stroke="none"/></g>
+<g><title>operate: applies</title><rect x="20.0" y="389.0" width="10.0" height="10.0" fill="#4f9a6a" stroke="none"/></g>
 <a xlink:href="http://data.europa.eu/eli/reg/2024/1689/oj" target="_blank"><text font-size="11" fill="#222222" text-anchor="start"><tspan x="36.0" y="397.9">AI Act – Reg. 2024/1689</tspan></text></a>
-<a xlink:href="http://data.europa.eu/eli/reg/2024/1689/oj" target="_blank"><rect x="379.1" y="387.0" width="86.1" height="14.0" fill="#f9e6c4" stroke="#b07520"/></a>
-<a xlink:href="http://data.europa.eu/eli/reg/2024/1689/oj" target="_blank"><rect x="465.2" y="387.0" width="1004.9" height="14.0" fill="#e8a33d" stroke="#b07520"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2024/1689/oj" target="_blank"><rect x="379.1" y="387.0" width="86.1" height="14.0" fill="#d5eadc" stroke="#357150"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2024/1689/oj" target="_blank"><rect x="465.2" y="387.0" width="1004.9" height="14.0" fill="#4f9a6a" stroke="#357150"/></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2024/1689/oj" target="_blank"><title>Prohibitions: 02 Feb 2025 (Art. 113)</title><polygon points="465.242984257358,388.0 471.242984257358,394.0 465.242984257358,400.0 459.242984257358,394.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2024/1689/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="461.2" y="382.0">Prohibitions</tspan></text></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2024/1689/oj" target="_blank"><title>GPAI: 02 Aug 2025 (Art. 113)</title><polygon points="549.4866529774127,388.0 555.4866529774127,394.0 549.4866529774127,400.0 543.4866529774127,394.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
@@ -96,7 +99,7 @@
 <a xlink:href="http://data.europa.eu/eli/reg/2026/1744/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="711.2" y="382.0">AI Omnibus</tspan></text></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2026/1744/oj" target="_blank"><title>High-risk Annex III: 02 Dec 2027 (Art. 1)</title><polygon points="946.0369609856263,388.0 952.0369609856263,394.0 946.0369609856263,400.0 940.0369609856263,394.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2026/1744/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="942.0" y="414.0">High-risk Annex III</tspan></text></a>
-<a xlink:href="http://data.europa.eu/eli/reg/2026/1744/oj" target="_blank"><title>High-risk in products: 02 Aug 2028 (Art. 1)</title><polygon points="1059.6030116358659,388.0 1065.6030116358659,394.0 1059.6030116358659,400.0 1053.6030116358659,394.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2026/1744/oj" target="_blank"><title>High-risk in products: 02 Aug 2028 (Art. 1)</title><polygon points="1059.6030116358659,388.0 1065.6030116358659,394.0 1059.6030116358659,400.0 1053.6030116358659,394.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2026/1744/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="1055.6" y="382.0">High-risk in products</tspan></text></a>
 <line x1="20.0" y1="418.0" x2="1480.0" y2="418.0" stroke="#eceef0" stroke-width="1"/>
 </g>
@@ -120,7 +123,7 @@
 <a xlink:href="http://data.europa.eu/eli/reg/2023/1230/oj" target="_blank"><rect x="280.0" y="513.0" width="519.0" height="14.0" fill="#f6d3d0" stroke="#a4302a"/></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2023/1230/oj" target="_blank"><rect x="799.0" y="513.0" width="671.2" height="14.0" fill="#d94841" stroke="#a4302a"/></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2023/1230/oj" target="_blank"><title>Applies: 20 Jan 2027 (Art. 54)</title><polygon points="798.9596167008898,514.0 804.9596167008898,520.0 798.9596167008898,526.0 792.9596167008898,520.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
-<a xlink:href="http://data.europa.eu/eli/reg/2023/1230/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.2" y="508.0">Applies</tspan></text></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2023/1230/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.7" y="508.0">Applies</tspan></text></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2026/1744/oj" target="_blank"><title>AI safety requirements: 02 Aug 2028 (Art. 3)</title><polygon points="1059.6030116358659,514.0 1065.6030116358659,520.0 1059.6030116358659,526.0 1053.6030116358659,520.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2026/1744/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="1055.6" y="540.0">AI safety requirements</tspan></text></a>
 <line x1="20.0" y1="544.0" x2="1480.0" y2="544.0" stroke="#eceef0" stroke-width="1"/>
@@ -130,8 +133,8 @@
 <a xlink:href="http://data.europa.eu/eli/dir/2024/2853/oj" target="_blank"><text font-size="11" fill="#222222" text-anchor="start"><tspan x="36.0" y="571.9">PLD – Dir. 2024/2853</tspan></text></a>
 <a xlink:href="http://data.europa.eu/eli/dir/2024/2853/oj" target="_blank"><rect x="439.2" y="561.0" width="340.2" height="14.0" fill="#f6d3d0" stroke="#a4302a"/></a>
 <a xlink:href="http://data.europa.eu/eli/dir/2024/2853/oj" target="_blank"><rect x="779.4" y="561.0" width="690.7" height="14.0" fill="#d94841" stroke="#a4302a"/></a>
-<a xlink:href="http://data.europa.eu/eli/dir/2024/2853/oj" target="_blank"><title>Transposition: 09 Dec 2026 (Art. 22)</title><polygon points="779.4113620807666,562.0 785.4113620807666,568.0 779.4113620807666,574.0 773.4113620807666,568.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
-<a xlink:href="http://data.europa.eu/eli/dir/2024/2853/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.2" y="556.0">Transposition</tspan></text></a>
+<a xlink:href="http://data.europa.eu/eli/dir/2024/2853/oj" target="_blank"><title>Products placed from 9 Dec 2026: 09 Dec 2026 (Art. 2)</title><polygon points="779.4113620807666,562.0 785.4113620807666,568.0 779.4113620807666,574.0 773.4113620807666,568.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
+<a xlink:href="http://data.europa.eu/eli/dir/2024/2853/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.7" y="556.0">Products placed from 9 Dec 2026</tspan></text></a>
 <line x1="20.0" y1="592.0" x2="1480.0" y2="592.0" stroke="#eceef0" stroke-width="1"/>
 </g>
 <g class="tl-row" data-row="gpsr" data-group="Product framework" data-y="592" data-h="48" data-compact="48">
@@ -156,6 +159,7 @@
 <g><title>operate: applies</title><rect x="20.0" y="707.0" width="10.0" height="10.0" fill="#4f9a6a" stroke="none"/></g>
 <a xlink:href="http://data.europa.eu/eli/reg/2019/1020/oj" target="_blank"><text font-size="11" fill="#222222" text-anchor="start"><tspan x="36.0" y="715.9">MSR – Reg. 2019/1020</tspan></text></a>
 <a xlink:href="http://data.europa.eu/eli/reg/2019/1020/oj" target="_blank"><rect x="280.0" y="705.0" width="1190.1" height="14.0" fill="#4f9a6a" stroke="#357150"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2019/1020/oj" target="_blank"><title>Applies: 16 Jul 2021 (Art. 44)</title><polygon points="280.0,706.0 286.0,712.0 280.0,718.0 274.0,712.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
 <line x1="20.0" y1="736.0" x2="1480.0" y2="736.0" stroke="#eceef0" stroke-width="1"/>
 </g>
 <g class="tl-row" data-row="epa" data-group="Product framework" data-y="736" data-h="48" data-compact="48">
@@ -165,7 +169,7 @@
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184" target="_blank"><title>EP resolution: 21 Oct 2025</title><polygon points="586.7214236824093,754.0 592.7214236824093,760.0 586.7214236824093,766.0 580.7214236824093,760.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="582.7" y="748.0">EP resolution</tspan></text></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184" target="_blank"><title>Proposal: 10 Dec 2026</title><polygon points="779.8767967145791,754.0 785.8767967145791,760.0 779.8767967145791,766.0 773.8767967145791,760.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.2" y="780.0">Proposal</tspan></text></a>
+<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.7" y="780.0">Proposal</tspan></text></a>
 <line x1="20.0" y1="784.0" x2="1480.0" y2="784.0" stroke="#eceef0" stroke-width="1"/>
 </g>
 <g class="tl-row" data-row="standardisation" data-group="Product framework" data-y="784" data-h="48" data-compact="48">
@@ -177,21 +181,17 @@
 <line x1="20.0" y1="832.0" x2="1480.0" y2="832.0" stroke="#eceef0" stroke-width="1"/>
 </g>
 <g class="tl-row" data-row="digitalisation" data-group="Product framework" data-y="832" data-h="48" data-compact="48">
-<g><title>monitor: proposal or legislative procedure</title><rect x="20.0" y="851.0" width="10.0" height="10.0" fill="#4a78c2" stroke="none"/></g>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504" target="_blank"><text font-size="11" fill="#222222" text-anchor="start"><tspan x="36.0" y="859.9">Digitalisation &amp; common specs</tspan></text></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504" target="_blank"><rect x="515.5" y="849.0" width="358.4" height="14.0" fill="url(#hatch-7a8b8e)" stroke="#2f5a9e" stroke-dasharray="6 3" stroke-width="1.2"/></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504" target="_blank"><title>COM(2025) 503/504: 21 May 2025</title><polygon points="515.5099247091034,850.0 521.5099247091034,856.0 515.5099247091034,862.0 509.5099247091034,856.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="511.5" y="844.0">COM(2025) 503/504</tspan></text></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-13018-2025-INIT/en/pdf" target="_blank"><title>Council mandate: 24 Sep 2025</title><polygon points="574.1546885694729,850.0 580.1546885694729,856.0 574.1546885694729,862.0 568.1546885694729,856.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-13018-2025-INIT/en/pdf" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="570.2" y="876.0">Council mandate</tspan></text></a>
-<a xlink:href="https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0024/A-10-2026-0024_en.docx" target="_blank"><title>EP mandate: 11 Mar 2026</title><polygon points="652.3477070499657,850.0 658.3477070499657,856.0 652.3477070499657,862.0 646.3477070499657,856.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0024/A-10-2026-0024_en.docx" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="648.3" y="844.0">EP mandate</tspan></text></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-10482-2026-REV-2/en/pdf" target="_blank"><title>Agreement: 09 Jun 2026</title><polygon points="694.2368240930869,850.0 700.2368240930869,856.0 694.2368240930869,862.0 688.2368240930869,856.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-10482-2026-REV-2/en/pdf" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="690.2" y="876.0">Agreement</tspan></text></a>
-<a xlink:href="https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0385_en.docx" target="_blank"><title>EP position: 24 Nov 2026</title><polygon points="772.4298425735798,850.0 778.4298425735798,856.0 772.4298425735798,862.0 766.4298425735798,856.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0385_en.docx" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.2" y="844.0">EP position</tspan></text></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504" target="_blank"><title>Council adoption: 11 Dec 2026</title><polygon points="780.3422313483916,850.0 786.3422313483916,856.0 780.3422313483916,862.0 774.3422313483916,856.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.2" y="876.0">Council adoption</tspan></text></a>
+<g><title>prepare: obligations start 13 Jul 2029</title><rect x="20.0" y="851.0" width="10.0" height="10.0" fill="#e8a33d" stroke="none"/></g>
+<a xlink:href="http://data.europa.eu/eli/reg/2026/2810/oj" target="_blank"><text font-size="11" fill="#222222" text-anchor="start"><tspan x="36.0" y="859.9">Digitalisation &amp; common specs</tspan></text></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2026/2810/oj" target="_blank"><rect x="798.0" y="849.0" width="422.1" height="14.0" fill="#f9e6c4" stroke="#b07520"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2026/2810/oj" target="_blank"><rect x="1220.2" y="849.0" width="249.9" height="14.0" fill="#e8a33d" stroke="#b07520"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2026/2810/oj" target="_blank"><title>Published (Reg. 2026/2810: 29 Dec 2026 (Art. 8)</title><polygon points="788.7200547570158,850.0 794.7200547570158,856.0 788.7200547570158,862.0 782.7200547570158,856.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2026/2810/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.7" y="844.0">Published (Reg. 2026/2810</tspan></text></a>
+<a xlink:href="http://data.europa.eu/eli/dir/2026/2867/oj" target="_blank"><title>Directive: transposition, common specifications: 19 Jan 2029 (Art. 15)</title><polygon points="1138.7268993839834,850.0 1144.7268993839834,856.0 1138.7268993839834,862.0 1132.7268993839834,856.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
+<a xlink:href="http://data.europa.eu/eli/dir/2026/2867/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="1134.7" y="876.0">Directive: transposition, common specifications</tspan></text></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2026/2810/oj" target="_blank"><title>Digital DoC and information (Machinery Reg.): 13 Jul 2029 (Art. 8)</title><polygon points="1220.1779603011637,850.0 1226.1779603011637,856.0 1220.1779603011637,862.0 1214.1779603011637,856.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
+<a xlink:href="http://data.europa.eu/eli/reg/2026/2810/oj" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="1216.2" y="844.0">Digital DoC and information (Machinery Reg.)</tspan></text></a>
+<a xlink:href="http://data.europa.eu/eli/dir/2026/2867/oj" target="_blank"><title>Digital DoC and information (EMC, LVD, RED): 19 Jul 2029 (Art. 15)</title><polygon points="1222.9705681040382,850.0 1228.9705681040382,856.0 1222.9705681040382,862.0 1216.9705681040382,856.0" fill="#14181c" stroke="#ffffff" stroke-width="1.5"/></a>
 <line x1="20.0" y1="880.0" x2="1480.0" y2="880.0" stroke="#eceef0" stroke-width="1"/>
 </g>
 <g class="tl-group" data-group="Industrial policy" data-y="880" data-h="30">
@@ -223,9 +223,9 @@
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100" target="_blank"><title>Proposal: 04 Mar 2026</title><polygon points="649.0896646132786,1024.0 655.0896646132786,1030.0 649.0896646132786,1036.0 643.0896646132786,1030.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="645.1" y="1018.0">Proposal</tspan></text></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100" target="_blank"><title>Council mandate: 16 Dec 2026</title><polygon points="782.6694045174538,1024.0 788.6694045174538,1030.0 782.6694045174538,1036.0 776.6694045174538,1030.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.2" y="1050.0">Council mandate</tspan></text></a>
+<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.7" y="1050.0">Council mandate</tspan></text></a>
 <a xlink:href="https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0349/A-10-2026-0349_en.docx" target="_blank"><title>EP mandate: 17 Dec 2026</title><polygon points="783.1348391512663,1024.0 789.1348391512663,1030.0 783.1348391512663,1036.0 777.1348391512663,1030.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0349/A-10-2026-0349_en.docx" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.2" y="1018.0">EP mandate</tspan></text></a>
+<a xlink:href="https://data.europarl.europa.eu/distribution/reds_iPlRp/A-10-2026-0349/A-10-2026-0349_en.docx" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.7" y="1018.0">EP mandate</tspan></text></a>
 <line x1="20.0" y1="1054.0" x2="1480.0" y2="1054.0" stroke="#eceef0" stroke-width="1"/>
 </g>
 <g class="tl-row" data-row="quantum" data-group="Industrial policy" data-y="1054" data-h="48" data-compact="48">
@@ -235,11 +235,11 @@
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0965" target="_blank"><title>Announced (Work Programme 2026): 21 Oct 2025</title><polygon points="586.7214236824093,1072.0 592.7214236824093,1078.0 586.7214236824093,1084.0 580.7214236824093,1078.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0965" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="582.7" y="1066.0">Announced (Work Programme 2026)</tspan></text></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0965" target="_blank"><title>Proposal: 25 Nov 2026</title><polygon points="772.8952772073922,1072.0 778.8952772073922,1078.0 772.8952772073922,1084.0 766.8952772073922,1078.0" fill="#ffffff" stroke="#222222" stroke-width="1.5"/></a>
-<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0965" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.2" y="1098.0">Proposal</tspan></text></a>
+<a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0965" target="_blank"><text font-size="9" fill="#222222" text-anchor="start" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" paint-order="stroke"><tspan x="797.7" y="1098.0">Proposal</tspan></text></a>
 <line x1="20.0" y1="1102.0" x2="1480.0" y2="1102.0" stroke="#eceef0" stroke-width="1"/>
 </g>
 <g class="tl-span">
-<line x1="789.2" y1="88.0" x2="789.2" y2="1102.0" stroke="#0f5a63" stroke-width="2"/>
+<line x1="789.7" y1="88.0" x2="789.7" y2="1102.0" stroke="#0f5a63" stroke-width="2"/>
 </g>
 <g class="tl-foot">
 <text font-size="11" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="1136.8">Rating</tspan></text>
@@ -264,6 +264,6 @@
 <text font-size="10" fill="#222222" text-anchor="start"><tspan x="950.4" y="1160.5">milestone</tspan></text>
 <polygon points="1207.2,1151 1213.2,1157 1207.2,1163 1201.2,1157" fill="#14181c" stroke="#14181c" stroke-width="1.5"/>
 <text font-size="10" fill="#222222" text-anchor="start"><tspan x="1221.2" y="1160.5">obligations start</tspan></text>
-<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1476.0" y="1183.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 30 Dec 2026</tspan></text>
+<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1476.0" y="1183.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 31 Dec 2026</tspan></text>
 </g>
 </svg>

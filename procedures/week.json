@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "views": [
   {
    "key": "all",
@@ -18,7 +18,7 @@
     {
      "date": "2026-12-28",
      "act": "Cyber Resilience Act",
-     "text": "6 standardisation projects moved on, e.g. EN 304 619: Approval Stage – Draft Review after PE",
+     "text": "5 standardisation projects moved on, e.g. EN 304 619: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": true
     },
@@ -35,20 +35,6 @@
      "text": "2 new meetings or documents of committees and expert groups",
      "url": "procedures/nzia.html",
      "top": true
-    },
-    {
-     "date": "2026-12-23",
-     "act": "Radio Equipment Directive",
-     "text": "1 standardisation project moved on",
-     "url": "procedures/index.html",
-     "top": true
-    },
-    {
-     "date": "2026-12-23",
-     "act": "European Health Data Space Regulation",
-     "text": "Committee on the European Health Data Space: Summary record published: 12th meeting: Committee on the …",
-     "url": "procedures/ehds.html",
-     "top": true
     }
    ]
   },
@@ -61,7 +47,7 @@
     {
      "date": "2026-12-28",
      "act": "Cyber Resilience Act",
-     "text": "6 standardisation projects moved on, e.g. EN 304 619: Approval Stage – Draft Review after PE",
+     "text": "5 standardisation projects moved on, e.g. EN 304 619: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": true
     },

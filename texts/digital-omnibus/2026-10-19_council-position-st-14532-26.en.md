@@ -60,11 +60,11 @@ ii) On provisions related to the GDPR, the amendment to Article 97 on the Commis
 
 13. Overall, the Presidency considers that the compromise text reaches a balanced approach on the basis of the different views expressed by delegations, delivering swift and concrete simplification gains for businesses, while preserving protections for individuals and organisations within the digital ecosystem. The consolidation of the Data Acquis is further clarified, notably concerning the requests for data re-use and the protection of trade secrets. The Presidency also highlights that, building upon the Commission proposal, the compromise text includes a series of amendments to the GDPR, with a view to streamline and simplify the application of data protection rules, including in the context of the development and operation of artificial intelligence. The rules applicable for the placing of cookies online have been further clarified under the ePrivacy Directive, with a new exemption from consent requirement for the measurement of contextual advertising, as well as modernised rules aiming at reducing the number of cookie banners online.
 
-14. In the latest Presidency compromise text in Annex which includes the above adjustments in response to delegations’ requests, changes as compared to the Commission’s proposal are indicated in **bold** and ~~strikethrough~~. Changes as compared to the previous compromise text ^(5) issued on 5 October 2026 are underlined.
+14. In the latest ++Presidency compromise text++ in ++Annex++ which includes the above adjustments in response to delegations’ requests, changes as compared to the Commission’s proposal are indicated in **bold** and ~~strikethrough~~. Changes as compared to the previous compromise text ^(5) issued on 5 October 2026 are ++underlined++.
 
 **IV.** ++**CONCLUSION**++
 
-15. In view of the above, the Permanent Representatives Committee is therefore invited to agree on the text of the mandate for negotiations with the European Parliament, as set out in the Annex to this note, to enable the Presidency to conduct those negotiations.
+15. In view of the above, the ++Permanent Representatives Committee++ is therefore invited to agree on the text of the mandate for negotiations with the European Parliament, as set out in the Annex to this note, to enable the Presidency to conduct those negotiations.
 
 16. In accordance with the approach to legislative transparency endorsed by Coreper on 14 July 2023, and in full consistency with Regulation (EC) 1049/2001 and the Council's Rules of Procedure, the text of the mandate thus agreed will be made public unless the Permanent Representatives Committee objects.
 
@@ -1014,7 +1014,7 @@ Any decision revoking the right to use the label as referred to in the first sub
 
 - (4) Public sector bodies shall ensure that any charges can also be paid online through widely available cross-border payment services, without discrimination based on the place of establishment of the payment service provider, the place of issue of the payment instrument or the location of the payment account within the Union.
 
-~~4a.~~ ~~4b.~~
+++~~4a.~~++ ++~~4b.~~++
 
 <a id="art-32la"></a>
 ### Article 32la – Procedure for re-quests for re-use
@@ -1776,10 +1776,8 @@ The controller shall bear the burden of demonstrating that the request is manife
 
 - ~~(7)~~ **~~Paragraph 6 shall apply from [OP: please insert the date = 48 months following~~** **~~the date of entry into force of this Regulation].~~**
 
-<a id="ins-art-88"></a>
-### Article 88 – bis ~~88c~~
-
-Processing in the context of the development and operation of AI
+<a id="ins-art-88c"></a>
+### Article ~~88c~~ 88 bis – Processing in the context of the development and operation of AI
 
 - (1) **~~Where~~** **The** **~~the~~** processing of personal data **~~is necessary for the interests of the~~** **~~controller~~** in the context of the development and operation of an AI system **or of** **~~as~~** **~~defined in Article 3, point (1), of Regulation (EU) 2024/1689 or~~** an AI model, **~~such processing~~** may be **carried out for a** **~~pursued for~~** legitimate **interest of the** **controller or a third party in accordance with** **~~interests within the meaning of~~** Article 6(1)(f) of **this** Regulation **~~(EU) 2016/679, where appropriate, except where~~** **~~other Union or national laws explicitly require consent, and where such~~** **~~interests are overridden by the interests, or fundamental rights and freedoms of~~** **~~the data subject which require protection of personal data, in particular where~~** **~~the data subject is a child~~**.
 
@@ -2024,7 +2022,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1a. The following Article 23b is added:**
 
-~~6b.~~ ~~6c.~~
+++~~6b.~~++ ++~~6c.~~++
 
 <a id="ins-art-23b"></a>
 ### Article 23b – National entry point for incident reporting
@@ -2041,7 +2039,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1b. The following article 23c is added:**
 
-~~8.~~ ~~9.~~
+++~~8.~~++ ++~~9.~~++
 
 <a id="ins-art-23c"></a>
 ### Article 23c – Harmonising incident notification framework
@@ -2064,7 +2062,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1c. The following article 23d is added:**
 
-~~7b.~~
+++~~7b.~~++
 
 <a id="ins-art-23d"></a>
 ### Article 23d

@@ -211,7 +211,8 @@ Reference information Deadline for the adoption by the ESOs
 <a id="annex-ii"></a>
 ## Annex II – Requirements for the standards referred to in Article 1
 
-PART A. GENERAL REQUIREMENTS FOR STANDARDS LISTED IN ANNEX I
+<a id="annex-ii-part-a"></a>
+### Part A – GENERAL REQUIREMENTS FOR STANDARDS LISTED IN ANNEX I
 
 1. Definitions and general technical requirements to be supported by the standards
 
@@ -299,7 +300,8 @@ PART A. GENERAL REQUIREMENTS FOR STANDARDS LISTED IN ANNEX I
 
 2.10. The interfaces between the eight modules shall be presented in a meta-structure to ensure the possibility that different standards fulfilling the same function can be used and that the change of a standard within one module does not make it necessary to lead change other modules.
 
-PART B. SPECIFIC REQUIREMENTS FOR THE STANDARDS LISTED IN ANNEX I
+<a id="annex-ii-part-b"></a>
+### Part B – SPECIFIC REQUIREMENTS FOR THE STANDARDS LISTED IN ANNEX I
 
 1. Standard(s) on unique identifiers
 

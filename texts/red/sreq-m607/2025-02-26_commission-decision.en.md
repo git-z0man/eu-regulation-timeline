@@ -203,7 +203,8 @@ No Reference information Deadline for the adoption by the European standardisati
 <a id="annex-ii"></a>
 ## Annex II – Requirements for the European standards referred to in Article 1
 
-Part A. Non-technical requirements for the European standards listed in Annex I
+<a id="annex-ii-part-a"></a>
+### Part A – Non-technical requirements for the European standards listed in Annex I
 
 1. General requirements
 
@@ -239,7 +240,8 @@ Part A. Non-technical requirements for the European standards listed in Annex I
 
 2.4. Each European standard developed on the basis of the request referred to in Article 1 of this Decision shall refer to this Decision.
 
-Part B. Technical requirements for the European standards listed in Annex I
+<a id="annex-ii-part-b"></a>
+### Part B – Technical requirements for the European standards listed in Annex I
 
 1. General requirements
 

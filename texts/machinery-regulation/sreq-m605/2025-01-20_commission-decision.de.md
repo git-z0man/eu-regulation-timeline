@@ -438,9 +438,8 @@ einschließlich automatisierten Betriebs und Fernbedienung, sowie die Verfahren 
 <a id="annex-ii"></a>
 ## Anhang II – Anforderungen an die harmonisierten Normen und europäischen Normungsprodukte gemäß Artikel 1
 
-Teil A
-
-Allgemeine Anforderungen an die in Anhang I Tabelle 1 und Tabelle 2 aufgeführten harmonisierten Normen und europäischen Normungsprodukte
+<a id="annex-ii-part-a"></a>
+### Teil A – Allgemeine Anforderungen an die in Anhang I Tabelle 1 und Tabelle 2 aufgeführten harmonisierten Normen und europäischen Normungsprodukte
 
 1. Von den harmonisierten Normen zu unterstützende rechtliche Anforderungen unabhängig davon, ob es sich um neue, überarbeitete, geänderte oder auf eine Neufassung einer bestehenden harmonisierten Norm oder eines europäischen Normungsprodukts gerichtete Anforderungen handelt
 
@@ -494,9 +493,8 @@ Dies muss Gefahren einschließen, die während des Lebenszyklus des Maschinenpro
 
 In einer harmonisierten Norm enthaltene normative Verweise müssen spezifisch und klar sein und die Identifizierung aller grundlegenden Sicherheits- und Gesundheitsschutzanforderungen gewährleisten, die von der betreffenden Norm abgedeckt werden. Enthält eine harmonisierte Norm einen Verweis auf eine andere Norm oder eine Vorschrift in dieser Norm und enthält diese Norm oder diese Vorschrift weitere normative Verweise (eine sogenannte „Kette“ normativer Verweise), so muss die gesamte Kette der Verweise eindeutig und spezifisch sein. Das Anführen von Ketten normativer Verweise ist jedoch nach Möglichkeit zu begrenzen. Normative Verweise auf Normen in den Vorschriften, die aufgrund der normativen Bezugnahme die Vermutung der Konformität mit den grundlegenden Sicherheits- und Gesundheitsschutzanforderungen für Maschinenprodukte gemäß der Verordnung (EU) 2023/1230 begründen, müssen datiert sein.
 
-Teil B
-
-Spezifische Anforderungen an die Überarbeitung bestehender harmonisierter Normen und europäischer Normungsprodukte im Rahmen der in Anhang I Tabelle 2 aufgeführten Normungsbereiche
+<a id="annex-ii-part-b"></a>
+### Teil B – Spezifische Anforderungen an die Überarbeitung bestehender harmonisierter Normen und europäischer Normungsprodukte im Rahmen der in Anhang I Tabelle 2 aufgeführten Normungsbereiche
 
 1. Für alle Normen und europäischen Normungsprodukte geltende Anforderungen
 

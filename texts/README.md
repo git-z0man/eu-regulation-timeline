@@ -750,6 +750,26 @@ All texts of this act as one file: [guidance-bsi-nis2-entscheidungsbaum.zip](dow
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-23_final | final | – | – | [de](guidance/bsi/nis2-entscheidungsbaum/2026-12-23_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-entscheidungsbaum/2026-12-23_final.de.md) | [source](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/NIS-2/nis-2-betroffenheit-entscheidungsbaum.pdf?__blob=publicationFile) |
 
+## BSI NIS-2 FAQ
+
+`guidance/bsi/nis2-faq` – Fragen und Antworten zu NIS-2
+
+All texts of this act as one file: [guidance-bsi-nis2-faq.zip](downloads/guidance-bsi-nis2-faq.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-30_final | final | – | – | [de](guidance/bsi/nis2-faq/2026-12-30_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-faq/2026-12-30_final.de.md) | [source](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-FAQ/NIS-2-FAQ-allgemein/FAQ-zu-NIS-2_node.html) |
+
+## BSI NIS-2 sector FAQ
+
+`guidance/bsi/nis2-faq-sektorspezifisch` – Sektorspezifische Fragen und Antworten zu NIS-2
+
+All texts of this act as one file: [guidance-bsi-nis2-faq-sektorspezifisch.zip](downloads/guidance-bsi-nis2-faq-sektorspezifisch.zip)
+
+| Version | Stage | Document | EN | DE | Read | Official source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-30_final | final | – | – | [de](guidance/bsi/nis2-faq-sektorspezifisch/2026-12-30_final.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/bsi/nis2-faq-sektorspezifisch/2026-12-30_final.de.md) | [source](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-FAQ/NIS-2-FAQ-sektorspezifisch/NIS-2-Sektorspezifische-FAQ_node.html) |
+
 ## BSI training guide for management
 
 `guidance/bsi/nis2-geschaeftsleitungsschulung` – Schulung für Geschäftsleitungen. Handreichung für die Empfehlung zur Schulungspflicht für Geschäftsleitungen wichtiger Einrichtungen und besonders wichtiger Einrichtungen nach dem BSI-Gesetz, Version 1.0
@@ -2860,6 +2880,7 @@ All texts of this act as one file: [guidance-enisa-secure-by-design-default-play
 
 | Version | Stage | Document | EN | DE | Read | Official source |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-03-24_draft | draft | – | [en](guidance/enisa/secure-by-design-default-playbook/2026-03-24_draft.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/enisa/secure-by-design-default-playbook/2026-03-24_draft.en.md) | [source](https://www.enisa.europa.eu/sites/default/files/2026-03/ENISA_Secure_By_Design_and_Default_Playbook_v0.4_draft_for_consultation.pdf) |
 | 2026-07-30_final | final | – | [en](guidance/enisa/secure-by-design-default-playbook/2026-07-30_final.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/guidance/enisa/secure-by-design-default-playbook/2026-07-30_final.en.md) | [source](https://www.enisa.europa.eu/sites/default/files/2026-07/ENISA_Secure_By_Design_and_Default_Playbook_v1.pdf) |
 
 ## Security Architecture Requirements for Smart Cards and Similar Devices
@@ -3506,7 +3527,7 @@ All texts of this act as one file: [pld.zip](downloads/pld.zip)
 
 ## Omnibus IV – Digitalisation and common specifications (Directive)
 
-`product-digitalisation-directive` – Proposal for a Directive amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards digitalisation and common specifications
+`product-digitalisation-directive` – Directive (EU) 2026/2867 of the European Parliament and of the Council of 16 December 2026 amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards digitalisation and common specifications
 
 All texts of this act as one file: [product-digitalisation-directive.zip](downloads/product-digitalisation-directive.zip)
 
@@ -3532,10 +3553,11 @@ All texts of this act as one file: [product-digitalisation-directive.zip](downlo
 | 2026-06-24_council-confirmation-st-10482-26-rev-2 | council-confirmation | ST 10482/26 REV 2 | [en](product-digitalisation-directive/2026-06-24_council-confirmation-st-10482-26-rev-2.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-directive/2026-06-24_council-confirmation-st-10482-26-rev-2.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-10482-2026-REV-2/en/pdf) |
 | 2026-06-26_agreed-text-pe790-896 | agreed-text | PE790.896 | [en](product-digitalisation-directive/2026-06-26_agreed-text-pe790-896.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-directive/2026-06-26_agreed-text-pe790-896.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iTrInag/IMCO-AG-790896/IMCO-AG-790896_en.docx) |
 | 2026-11-24_ep-position-p10-ta-2026-0384 | ep-position | P10_TA(2026)0384 | [en](product-digitalisation-directive/2026-11-24_ep-position-p10-ta-2026-0384.en.md) | [de](product-digitalisation-directive/2026-11-24_ep-position-p10-ta-2026-0384.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-directive/2026-11-24_ep-position-p10-ta-2026-0384.de.md) | [source](https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0384_de.docx) |
+| 2026-12-29_oj | oj | 32026L2867 | [en](product-digitalisation-directive/2026-12-29_oj.en.md) | [de](product-digitalisation-directive/2026-12-29_oj.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-directive/2026-12-29_oj.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026L2867) |
 
 ## Omnibus IV – Digitalisation and common specifications (Regulation)
 
-`product-digitalisation-regulation` – Proposal for a Regulation amending Regulations (EU) No 765/2008, (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications
+`product-digitalisation-regulation` – Regulation (EU) 2026/2810 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications
 
 All texts of this act as one file: [product-digitalisation-regulation.zip](downloads/product-digitalisation-regulation.zip)
 
@@ -3564,6 +3586,7 @@ All texts of this act as one file: [product-digitalisation-regulation.zip](downl
 | 2026-06-24_council-confirmation-st-10482-26-rev-2 | council-confirmation | ST 10482/26 REV 2 | [en](product-digitalisation-regulation/2026-06-24_council-confirmation-st-10482-26-rev-2.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-06-24_council-confirmation-st-10482-26-rev-2.en.md) | [source](https://data.consilium.europa.eu/doc/document/ST-10482-2026-REV-2/en/pdf) |
 | 2026-06-26_agreed-text-pe790-900 | agreed-text | PE790.900 | [en](product-digitalisation-regulation/2026-06-26_agreed-text-pe790-900.en.md) | – | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-06-26_agreed-text-pe790-900.en.md) | [source](https://data.europarl.europa.eu/distribution/reds_iTrInag/IMCO-AG-790900/IMCO-AG-790900_en.docx) |
 | 2026-11-24_ep-position-p10-ta-2026-0385 | ep-position | P10_TA(2026)0385 | [en](product-digitalisation-regulation/2026-11-24_ep-position-p10-ta-2026-0385.en.md) | [de](product-digitalisation-regulation/2026-11-24_ep-position-p10-ta-2026-0385.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-11-24_ep-position-p10-ta-2026-0385.de.md) | [source](https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0385_de.docx) |
+| 2026-12-29_oj | oj | 32026R2810 | [en](product-digitalisation-regulation/2026-12-29_oj.en.md) | [de](product-digitalisation-regulation/2026-12-29_oj.de.md) | [GitHub](https://github.com/git-z0man/eu-regulation-timeline/blob/main/texts/product-digitalisation-regulation/2026-12-29_oj.de.md) | [source](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R2810) |
 
 ## PPA
 

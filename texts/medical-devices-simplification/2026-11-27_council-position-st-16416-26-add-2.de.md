@@ -24,7 +24,7 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **16416/26** **ADD 2** **Interinstitutionelles Dossier:** ++**2025/0404(COD)**++ **SAN 833** **PHARM 210** **MI 1270** **COMPET 1439** **CODEC 2285** ++**VERMERK**++ Absender: Generalsekretariat des Rates Empfänger: Rat Betr.: Vorschlag für eine VERORDNUNG DES EUROPÄISCHEN PARLAMENTS UND DES RATES zur Änderung der Verordnungen (EU) 2017/745 und (EU) 2017/746 zwecks Vereinfachung der Vorschriften über Medizinprodukte und In-vitro-Diagnostika und Reduzierung des mit ihnen verbundenen Aufwands sowie zur Änderung der Verordnung (EU) 2022/123 hinsichtlich der Unterstützung der Expertengremien für Medizinprodukte durch die Europäische Arzneimittel-Agentur und zur Änderung der Verordnung (EU) 2024/1689 hinsichtlich der in ihrem Anhang I enthaltenen Liste der Harmonisierungsrechtsvorschriften der Union – Allgemeine Ausrichtung
 
-Die Delegationen erhalten in der Anlage den Kompromissvorschlag des Vorsitzes für die Anhänge des eingangs genannten Vorschlags.
+Die Delegationen erhalten in der ++Anlage++ den Kompromissvorschlag des Vorsitzes für die Anhänge des eingangs genannten Vorschlags.
 
 ++**ANLAGE**++
 

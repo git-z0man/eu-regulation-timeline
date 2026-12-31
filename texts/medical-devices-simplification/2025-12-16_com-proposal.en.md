@@ -541,9 +541,7 @@ Regulation (EU) 2017/745 is amended as follows:
 - (3) Articles 3 and 4 are replaced by the following:
 
 <a id="ins-art-3"></a>
-### ‘Article 3
-
-Amendment and implementation of certain definitions
+### ‘Article 3 – Amendment and implementation of certain definitions
 
   - 1. The Commission is empowered to adopt delegated acts in accordance with Article 115 in order to amend the definition of well-established technology device set out in Article 2, point (72), in the light of technical and scientific progress and taking into account definitions agreed at Union and international level.
 
@@ -569,9 +567,7 @@ Amendment and implementation of certain definitions
 - (4) the following Article 4a is inserted:
 
 <a id="ins-art-4a"></a>
-### ‘Article 4a
-
-Opinion on and determination of the regulatory status of a product
+### ‘Article 4a – Opinion on and determination of the regulatory status of a product
 
   - 1. A competent authority, a notified body, a manufacturer, a developer of a product or the Commission may submit a substantiated request for an opinion from an expert panel referred to in Article 106 on the question whether a specific product, or category or group of products, falls within the definitions of ‘medical device’ or ‘accessory for a medical device’, or whether a product falls within the scope of Annex XVI or is an accessory for a product listed in that Annex. Where, in such a request, the requester considers that the product in question is a device, the request shall also specify the proposed classification of the device in accordance with Article 51 and Annex VIII.
 
@@ -742,9 +738,7 @@ Opinion on and determination of the regulatory status of a product
 - (15) Article 17 is replaced by the following:
 
 <a id="ins-art-17"></a>
-### ‘Article 17
-
-Single-use devices and reprocessing of devices that are not for single use
+### ‘Article 17 – Single-use devices and reprocessing of devices that are not for single use
 
   - 1. A device shall only be intended for single-use where the manufacturer, in light of the design, construction, material, chemical, physical and biological properties of the device, cannot ensure that the device continues to meet the relevant safety and performance requirements when reused in accordance with its intended purpose after appropriate reprocessing. The manufacturer’s justification of an indication of single use shall be part of the technical documentation referred to in Annex II.
 
@@ -829,9 +823,7 @@ Single-use devices and reprocessing of devices that are not for single use
 - (21) Article 29 is replaced by the following:
 
 <a id="ins-art-29"></a>
-### ‘Article 29
-
-Registration of devices and systems or procedure packs
+### ‘Article 29 – Registration of devices and systems or procedure packs
 
   - 1. Before placing a device, other than a custom-made device or investigational device, on the market, the manufacturer shall provide the Basic UDI-DI to the UDI database together with the other core data elements referred to in Part B of Annex VI related to that device, as applicable. The manufacturer shall keep the information provided to the UDI database updated.
 
@@ -956,9 +948,7 @@ Registration of devices and systems or procedure packs
 - (30) Article 39 is replaced by the following:
 
 <a id="ins-art-39"></a>
-### ‘Article 39
-
-Assessment of the application
+### ‘Article 39 – Assessment of the application
 
   - 1. The authority responsible for notified bodies shall within 30 days check that the application referred to in Article 38 is complete and shall request the applicant to provide any missing information. Once the application is complete, that authority shall send it to the Commission.
 
@@ -1035,9 +1025,7 @@ Assessment of the application
 - (32) the following Article 40a is inserted:
 
 <a id="ins-art-40a"></a>
-### ‘Article 40a
-
-Funding of activities related to designation and monitoring of notified bodies
+### ‘Article 40a – Funding of activities related to designation and monitoring of notified bodies
 
   - 1. Conformity assessment bodies and notified bodies shall pay a fee for the assessment of their application for designation and their monitoring, including the costs for the involvement of experts nominated in accordance with Article 40 in those assessment and monitoring activities.
 
@@ -1162,9 +1150,7 @@ Funding of activities related to designation and monitoring of notified bodies
 - (40) Articles 49 and 50 are replaced by the following:
 
 <a id="ins-art-49"></a>
-### ‘Article 49
-
-Coordination of notified bodies
+### ‘Article 49 – Coordination of notified bodies
 
   - 1. The Commission shall ensure that appropriate coordination and cooperation between notified bodies is put in place and operated in the form of a coordination group of notified bodies in the field of medical devices, including in vitro diagnostic medical devices. The coordination group shall meet on a regular basis, at least annually, and report to the MDCG.
 
@@ -1220,9 +1206,7 @@ Coordination of notified bodies
 - (42) the following Articles 51a and 51b are inserted:
 
 <a id="ins-art-51a"></a>
-### ‘Article 51a
-
-Classification in the event of a dispute between manufacturer and notified body
+### ‘Article 51a – Classification in the event of a dispute between manufacturer and notified body
 
   - 1. A manufacturer or a notified body may refer any dispute between them arising from the application of Annex VIII to the competent authority of the Member State in which the manufacturer has its registered place of business. In cases where the manufacturer has no registered place of business in the Union and has not yet designated an authorised representative, the matter shall be referred to the competent authority of the Member State in which the authorised representative referred to in Section 2.2, second paragraph, point (b), last indent, of Annex IX has its registered place of business.
 
@@ -1300,9 +1284,7 @@ Classification in the event of a dispute between manufacturer and notified body
 - (44) the following Articles 52a and 52b are inserted:
 
 <a id="ins-art-52a"></a>
-### ‘Article 52a
-
-Conformity assessment of breakthrough devices and of orphan devices
+### ‘Article 52a – Conformity assessment of breakthrough devices and of orphan devices
 
   - 1. For the conformity assessment of breakthrough devices and orphan devices, for which a notified body is involved in the conformity assessment, the procedures laid down in Article 52 shall apply subject to the specific arrangements set out in this Article.
 
@@ -1360,9 +1342,7 @@ Conformity assessment of breakthrough devices and of orphan devices
 - (46) Articles 54 and 55 are replaced by the following:
 
 <a id="ins-art-54"></a>
-### ‘Article 54
-
-Clinical evaluation consultation procedure for certain high-risk devices
+### ‘Article 54 – Clinical evaluation consultation procedure for certain high-risk devices
 
   - 1. In addition to the procedures applicable pursuant to Article 52, a notified body shall follow the procedure regarding clinical evaluation consultation as specified in Section 5.1 of Annex IX or as referred to in Section 6 of Annex X, as applicable, when performing a conformity assessment of class III implantable devices, other than custom-made devices.
 
@@ -1458,9 +1438,7 @@ Clinical evaluation consultation procedure for certain high-risk devices
 - (50) the following Articles 59a, 59b and 59c are inserted:
 
 <a id="ins-art-59a"></a>
-### ‘Article 59a
-
-Derogations from certain requirements in the event of a serious cross-border threat to health, disaster or crisis
+### ‘Article 59a – Derogations from certain requirements in the event of a serious cross-border threat to health, disaster or crisis
 
   - 1. Upon a duly justified request by the manufacturer, a competent authority may authorise for a limited period of time, by way of derogation from the relevant provisions in Annexes II, III, IX, X and XI, an exemption from the requirements related to changes to the manufacturing, design or intended purpose of a CE marked device, where it is in the interest of public health, patient safety or patient health, in either of the following circumstances:
 
@@ -1505,9 +1483,8 @@ Derogations from certain requirements in the event of a serious cross-border thr
 
   - 7. The Member State shall inform the Commission and the MDCG about the establishment of a regulatory sandbox and keep them informed about its implementation and outcome.
 
-**Article 59c**
-
-Union regulatory sandboxes
+<a id="ins-art-59c"></a>
+### Article 59c – Union regulatory sandboxes
 
   - 1. The Commission, on its own initiative or upon a substantiated request by a Member State, may establish, by means of implementing acts for a limited time and pursuant to a specific plan, Union regulatory sandboxes, which shall inform whether the existing requirements appropriately regulate a specific type of device with particular characteristics or emerging technologies, and there is a risk that the existing requirements:
 
@@ -1656,9 +1633,7 @@ Union regulatory sandboxes
 - (63) the following Article 79a is inserted:
 
 <a id="ins-art-79a"></a>
-### ‘Article 79a
-
-Clinical investigations in combined studies
+### ‘Article 79a – Clinical investigations in combined studies
 
     Clinical investigations that are part of combined studies, and which are subject to authorisation in accordance with Article 62, may be carried out in accordance with Article 14c of Regulation (EU) No 536/2014.
 
@@ -1711,9 +1686,7 @@ Clinical investigations in combined studies
 - (69) the following Article 87a is inserted:
 
 <a id="ins-art-87a"></a>
-### ‘Article 87a
-
-Reporting of actively exploited vulnerabilities and severe incidents related to devices
+### ‘Article 87a – Reporting of actively exploited vulnerabilities and severe incidents related to devices
 
   - 1. Without prejudice to the reporting obligations regarding serious incidents and field safety corrective actions set out in Article 87, the manufacturer of a device shall report to the computer security incident response teams (‘CSIRTs’), designated as coordinators of the Member States where a device has been made available, and to the European Union Agency for Cybersecurity (ENISA), either of the following:
 
@@ -1796,9 +1769,7 @@ Reporting of actively exploited vulnerabilities and severe incidents related to 
 - (75) Article 94 is replaced by the following:
 
 <a id="ins-art-94"></a>
-### ‘Article 94
-
-Evaluation of devices suspected of presenting an unacceptable risk or other non-compliance
+### ‘Article 94 – Evaluation of devices suspected of presenting an unacceptable risk or other non-compliance
 
     The competent authorities of a Member State shall, alone or in cooperation with the competent authorities of other Member States, carry out an evaluation of a device of of an economic operator covering all the relevant requirements laid down in this Regulation relating to the risk presented by the device, or to any other non-compliance of the device or of the economic operator, where they, based on data obtained by vigilance or market surveillance activities or on other information, have reason to believe either of the following:
 
@@ -1863,9 +1834,7 @@ Cooperation between Member States, the MDCG, expert panels, expert laboratories 
 - (82) Article 101 is replaced by the following:
 
 <a id="ins-art-101"></a>
-### ‘Article 101
-
-Competent authorities
+### ‘Article 101 – Competent authorities
 
     The Member States shall designate the competent authority or authorities responsible for the implementation and practical application of this Regulation. They shall ensure that those authorities are entrusted with sufficient powers, resources, equipment and knowledge to effectively and efficiently perform their tasks pursuant to this Regulation. The Member States shall communicate the names and contact details of the competent authorities to the Commission which shall publish a list of competent authorities.’;
 
@@ -1890,9 +1859,7 @@ Competent authorities
 - (86) Articles 105 and 106 are replaced by the following:
 
 <a id="ins-art-105"></a>
-### ‘Article 105
-
-Tasks of the MDCG
+### ‘Article 105 – Tasks of the MDCG
 
     In addition to the tasks assigned to it in other provisions of this Regulation and Regulation (EU) 2017/746, the MDCG shall in particular assist the Commission in the assessment of any issue related to the implementation of those Regulations and contribute to the development of guidance aimed at ensuring their effective and harmonised implementation.
 
@@ -1938,9 +1905,7 @@ Tasks of the MDCG
 - (87) the following Articles 106a and 106b are inserted:
 
 <a id="ins-art-106a"></a>
-### ‘Article 106a
-
-Expert laboratories
+### ‘Article 106a – Expert laboratories
 
   - 1. The Commission may, by means of implementing acts and following consultation with the MDCG, designate expert laboratories, on the basis of their expertise in the field of testing of medical devices, such as physico-chemical characterisation, microbiological, biocompatibility, mechanical, electrical, electronic or non-clinical toxicological testing of specific devices, categories or groups of devices.
 
@@ -1977,9 +1942,7 @@ Expert laboratories
   - 5. The expert laboratories may charge fees in accordance with predetermined and transparent terms and conditions for scientific and technical assistance provided to the EMA, Member States or notified bodies for carrying out the requested task. For the provision of services within the public interest on request of the Commission or the MDCG, the expert laboratories may be granted a Union financial contribution.
 
 <a id="ins-art-106b"></a>
-### Article 106b
-
-Support by the EMA
+### Article 106b – Support by the EMA
 
   - 1. The EMA shall, on behalf of the Commission, provide scientific, technical and administrative support to the national competent authorities designated under this Regulation and under Regulation (EU) 2017/746 to facilitate the exchange of experience, cooperation and coordination with a view to ensuring a uniform application of such Regulations, in particular in the following areas:
 
@@ -2030,9 +1993,8 @@ Support by the EMA
 
   - 5. The Union shall finance the activities of the Commission and the Member States relating to international cooperation as referred to in this Article and the reliance mechanisms referred to in Article 108b.
 
-**Article 108b**
-
-Reliance mechanisms
+<a id="ins-art-108b"></a>
+### Article 108b – Reliance mechanisms
 
   - 1. The Commission, may participate in bilateral or multilateral reliance mechanisms or reliance programmes in the field of medical devices and in vitro diagnostic medical devices, which shall enable the use of assessments, inspections, and other regulatory decisions carried out or taken by regulatory authorities of third countries or international organisations or international bodies, provided that the following conditions are fulfilled:
 
@@ -2046,9 +2008,8 @@ Reliance mechanisms
 
   - 4. The Commission may adopt implementing acts establishing detailed rules for the recognition of reliance mechanisms or reliance programmes, which may include conditions for participation of notified bodies to reliance mechanisms or reliance programmes, requirements relating to the scope of assessments, inspections or other regulatory decisions carried out or taken in the course of reliance mechanisms or reliance programmes, and procedural safeguards for manufacturers. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 114(3).
 
-**Article 108c**
-
-Capacity building and technical assistance
+<a id="ins-art-108c"></a>
+### Article 108c – Capacity building and technical assistance
 
   - 1. The Commission may support the strengthening of regulatory capacity in third countries, including through the provision of technical assistance, training, exchange of experts, and dissemination of best practices.
 
@@ -2059,9 +2020,7 @@ Capacity building and technical assistance
 - (91) the following Article 110a is added:
 
 <a id="ins-art-110a"></a>
-### ‘Article 110a
-
-Submission of information or documents
+### ‘Article 110a – Submission of information or documents
 
     The submission of information or documents in accordance with this Regulation shall take place electronically.’;
 
@@ -2100,9 +2059,7 @@ Submission of information or documents
 - (96) Article 121 is replaced by the following:
 
 <a id="ins-art-121"></a>
-### ‘Article 121
-
-Evaluation
+### ‘Article 121 – Evaluation
 
     No sooner than …[Publications Office, please insert the date five years after the date of application of this Regulation], the Commission shall carry out an evaluation of this Regulation and present a report on the main findings to the European Parliament and the Council.
 
@@ -2151,9 +2108,8 @@ Regulation (EU) 2017/746 is amended as follows:
 
 - (3) Article 3 is replaced by the following
 
-**‘Article 3**
-
-Regulatory status of products
+<a id="ins-2017-746-art-3"></a>
+### ‘Article 3 – Regulatory status of products
 
   - 1. The competent authorities of the Member States shall coordinate their activities when determining whether a specific product, or category or group of products, falls within the definition of an ‘in vitro diagnostic medical device’ or of an ‘accessory for an in vitro diagnostic medical device’.
 
@@ -2170,9 +2126,7 @@ Regulatory status of products
 - (4) the following Article 3a is inserted:
 
 <a id="ins-art-3a"></a>
-### ‘Article 3a
-
-Opinion on and determination of the regulatory status of products at Union level
+### ‘Article 3a – Opinion on and determination of the regulatory status of products at Union level
 
   - 1. A competent authority, a notified body, a manufacturer, a developer of a product or the Commission may submit a substantiated request for an opinion from an expert panel referred to in Article 106 of Regulation (EU) 2017/745 on the question whether a specific product, or category or group of products, falls within the definitions of ‘in vitro diagnostic medical device’ or ‘accessory for an in vitro diagnostic medical device’. Where, in such a request, the requester considers that the product in question is an in vitro diagnostic medical device, the request shall also specify the proposed classification of the device in accordance with Article 47 and Annex VIII.
 
@@ -2371,9 +2325,7 @@ Opinion on and determination of the regulatory status of products at Union level
 - (16) The following Article 19a is inserted:
 
 <a id="ins-art-19a"></a>
-### ‘Article 19a
-
-Kits
+### ‘Article 19a – Kits
 
     A kit may contain the following components:
 
@@ -2420,9 +2372,7 @@ Kits
 - (19) Article 26 is replaced by the following:
 
 <a id="ins-art-26"></a>
-### ‘Article 26
-
-Registration of devices
+### ‘Article 26 – Registration of devices
 
   - 1. Before placing a device, other than a device for performance study, on the market, the manufacturer shall provide the Basic UDI-DI to the UDI database together with the other core data elements referred to in Part B of Annex VI related to that device, as applicable. The manufacturer shall keep up to date the information provided to the UDI database.
 
@@ -2477,9 +2427,7 @@ Registration of devices
 - (24) Article 31 is replaced by the following:
 
 <a id="ins-art-31"></a>
-### ‘Article 31
-
-Application of Chapter IV of Regulation (EU) 2017/745
+### ‘Article 31 – Application of Chapter IV of Regulation (EU) 2017/745
 
     Article 35 and Articles 37 to 50 of Regulation (EU) 2017/745 shall apply, mutatis mutandis, to the following:
 
@@ -2536,9 +2484,7 @@ Application of Chapter IV of Regulation (EU) 2017/745
 - (28) the following Articles 47a and 47b are inserted:
 
 <a id="ins-art-47a"></a>
-### ‘Article 47a
-
-Classification in the event of a dispute between manufacturer and notified body
+### ‘Article 47a – Classification in the event of a dispute between manufacturer and notified body
 
   - 1. A manufacturer or a notified body may refer any dispute between them arising from the application of Annex VIII to the competent authority of the Member State in which the manufacturer has its registered place of business. In cases where the manufacturer has no registered place of business in the Union and has not yet designated an authorised representative, the matter shall be referred to the competent authority of the Member State in which the authorised representative referred to in Section 2.2., second paragraph, point (b), last indent, of Annex IX has its registered place of business.
 
@@ -2555,9 +2501,7 @@ Classification in the event of a dispute between manufacturer and notified body
   - 6. The Commission may, by means of implementing acts, lay down further details of the procedure for the application of this Article and of Article 47b. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 107(3).
 
 <a id="ins-art-47b"></a>
-### Article 47b
-
-Challenges to the classification of CE marked devices
+### Article 47b – Challenges to the classification of CE marked devices
 
   - 1. Where a competent authority, after having performed an evaluation in accordance with Article 89, considers that a device that is CE marked in accordance with Article 18, is not classified in accordance with Annex VIII, it shall consult the other Member States regarding its envisaged measure on the classification of the device.
 
@@ -2622,9 +2566,7 @@ Challenges to the classification of CE marked devices
 - (30) the following Articles 48a and 48b are inserted:
 
 <a id="ins-art-48a"></a>
-### ‘Article 48a
-
-Conformity assessment of breakthrough devices and of orphan devices
+### ‘Article 48a – Conformity assessment of breakthrough devices and of orphan devices
 
   - 1. For the conformity assessment of breakthrough devices and orphan devices, for which a notified body is involved in the conformity assessment, the procedures laid down in Article 48 shall apply subject to the specific arrangements set out in this Article.
 
@@ -2669,9 +2611,7 @@ Conformity assessment of breakthrough devices and of orphan devices
   - 9. The Commission may, by means of implementing acts, lay down further details of the procedure for the conformity assessment of breakthrough devices or orphan devices set out in this Article. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 107(3).
 
 <a id="ins-art-48b"></a>
-### Article 48b
-
-Digitalisation of technical documentation, conformity assessment and reports
+### Article 48b – Digitalisation of technical documentation, conformity assessment and reports
 
   - 1. The manufacturer may draw up and make available the technical documentation and any reports or other documents required pursuant to this Regulation in digital format, in particular structured machine-readable format, provided that it is possible to transform it into human-readable format, and that there is version-control to enable the conduct of retrospective conformity checks. Where the technical documentation, reports or other documents are to be submitted to and assessed by a notified body, the manufacturer shall agree with the notified body on the digital format.
 
@@ -2683,9 +2623,8 @@ Digitalisation of technical documentation, conformity assessment and reports
 
 - (32) Article 50 is replaced by the following:
 
-**‘Article 50**
-
-Mechanism for scrutiny of conformity assessments
+<a id="ins-2017-746-art-50"></a>
+### ‘Article 50 – Mechanism for scrutiny of conformity assessments
 
   - 1. The MDCG or the Commission may, based on reasonable concerns, request advice from an expert panel in relation to the safety and performance of any device. For that purpose, the MDCG or the Commission may request the notified body that issued the certificate for the device in question to submit to the expert panel its performance evaluation assessment report and any subsequent surveillance assessment reports regarding that device. The expert panel may request the notified body or the manufacturer to submit any additional information needed for its assessment.
 
@@ -2754,9 +2693,7 @@ Mechanism for scrutiny of conformity assessments
 - (36) the following Articles 54a, 54b and 54c are inserted:
 
 <a id="ins-art-54a"></a>
-### ‘Article 54a
-
-Derogations from certain requirements in the event of a serious cross-border threat to health, disaster or crisis
+### ‘Article 54a – Derogations from certain requirements in the event of a serious cross-border threat to health, disaster or crisis
 
   - 1. Upon a duly justified request by a manufacturer, a competent authority may authorise for a limited period of time, by way of derogation from the relevant provisions in Annexes II, III, IX, X and XI, an exemption from the requirements related to changes to the manufacturing, design or intended purpose of a CE marked device, where it is in the interest of public health, patient safety or patient health in either of the following circumstances:
 
@@ -2779,9 +2716,7 @@ Derogations from certain requirements in the event of a serious cross-border thr
       ****** Regulation (EU) .../... of the European Parliament and of the Council of ... on ... (OJ ..., ELI ).
 
 <a id="ins-art-54b"></a>
-### Article 54b
-
-Regulatory sandboxes at national level
+### Article 54b – Regulatory sandboxes at national level
 
   - 1. Member States, on their own initiative or upon a substantiated request by manufacturer or a prospective manufacturer, may establish one or more regulatory sandboxes to which the application of certain requirements of Chapters V or VI or of Annexes I, VIII, IX, X, XI, XIII or XIV would not be appropriate. The Member States shall designate the competent authority that is responsible for the supervision of the regulatory sandbox.
 
@@ -2804,9 +2739,7 @@ Regulatory sandboxes at national level
   - 7. The Member State shall inform the Commission and the MDCG about the establishment of a regulatory sandbox and keep them informed about its implementation and outcome.
 
 <a id="ins-art-54c"></a>
-### Article 54c
-
-Union regulatory sandboxes
+### Article 54c – Union regulatory sandboxes
 
   - 1. The Commission, on its own initiative or upon a substantiated request by a Member State, may establish by means of implementing acts for a limited time and pursuant to a specific plan, Union regulatory sandboxes, which shall inform whether the existing requirements appropriately regulate a specific type of device with particular characteristics or emerging technologies, and there is a risk that the existing requirements:
 
@@ -2861,9 +2794,7 @@ Union regulatory sandboxes
 - (39) the following Article 56a is inserted:
 
 <a id="ins-art-56a"></a>
-### ‘Article 56a
-
-Advice from expert panels
+### ‘Article 56a – Advice from expert panels
 
     For class C and class D devices, a manufacturer may, prior to its performance study or clinical performance evaluation, consult an expert panel as referred to in Article 106 of Regulation (EU) 2017/745, with the aim of reviewing the manufacturer’s intended strategy for demonstrating clinical performance or proposals for any clinical performance study. The manufacturer and the notified body involved in any future conformity assessment procedure shall, in the performance evaluation report and the performance evaluation assessment report, give due consideration to the advice of the expert panel, and where they do not follow that advice, they shall provide duly justified reasons.’;
 
@@ -2950,9 +2881,7 @@ Advice from expert panels
 - (50) the following Article 75a is inserted:
 
 <a id="ins-art-75a"></a>
-### ‘Article 75a
-
-Performance studies in combined studies
+### ‘Article 75a – Performance studies in combined studies
 
     Performance studies that are part of combined studies, and which are subject to authorisation in accordance with Article 58, may be carried out in accordance with Article 14c of Regulation (EU) No 536/2014.
 
@@ -2993,9 +2922,7 @@ Performance studies in combined studies
 - (55) The following Article 82a is inserted:
 
 <a id="ins-art-82a"></a>
-### ‘Article 82a
-
-Reporting of actively exploited vulnerabilities and severe incidents related to devices
+### ‘Article 82a – Reporting of actively exploited vulnerabilities and severe incidents related to devices
 
   - 1. Without prejudice to the reporting obligations regarding serious incidents and field safety corrective actions set out in Article 82, the manufacturer of a device shall report to the computer security incident response teams (‘CSIRTs’), designated as coordinators of the Member States where a device has been made available, and to the European Union Agency for Cybersecurity (ENISA), either of the following:
 
@@ -3072,9 +2999,7 @@ Reporting of actively exploited vulnerabilities and severe incidents related to 
 - (61) Article 89 is replaced by the following:
 
 <a id="ins-art-89"></a>
-### ‘Article 89
-
-Evaluation of devices suspected of presenting an unacceptable risk or other non-compliance
+### ‘Article 89 – Evaluation of devices suspected of presenting an unacceptable risk or other non-compliance
 
     The competent authorities of a Member State, either alone or in cooperation with the competent authorities of other Member States, shall carry out an evaluation of a device or of an economic operator covering the relevant requirements laid down in this Regulation relating to the risk presented by the device or to any other non-compliance of the device or of the economic operator, where they, based on data obtained by vigilance or market surveillance activities or on other information, have reason to believe either of the following:
 
@@ -3181,9 +3106,7 @@ Evaluation of devices suspected of presenting an unacceptable risk or other non-
 - (73) the following Article 103a is inserted:
 
 <a id="ins-art-103a"></a>
-### ‘Article 103a
-
-Submission of information or documents
+### ‘Article 103a – Submission of information or documents
 
     The submission of information or documents in accordance with this Regulation shall take place electronically. ’;
 

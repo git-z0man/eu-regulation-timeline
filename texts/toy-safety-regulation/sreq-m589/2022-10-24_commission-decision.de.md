@@ -216,7 +216,8 @@ Referenzangaben Frist für die Annahme durch die europäischen Normungsorganisat
 <a id="annex-ii"></a>
 ## Anhang II – Anforderungen an die in Artikel 1 genannten Normen
 
-Teil A. Allgemeine Anforderungen an die in Anhang I aufgeführten Normen
+<a id="annex-ii-part-a"></a>
+### Teil A – Allgemeine Anforderungen an die in Anhang I aufgeführten Normen
 
 1. Rechtliche Anforderungen, die durch die harmonisierten Normen unterstützt werden sollen
 
@@ -258,7 +259,8 @@ Die harmonisierten Normen für die Sicherheit von Spielzeug werden unter Anwendu
 
 CEN und Cenelec nehmen in jede harmonisierte Norm eine klare und präzise Beschreibung der Entsprechung zwischen den Abschnitten der Norm und den wesentlichen Sicherheitsanforderungen nach Artikel 10 der Richtlinie 2009/48/EG und Anhang II der genannten Richtlinie auf, die sie abdecken soll.
 
-Teil B. Besondere Anforderungen an die Ausarbeitung der neuen, in Tabelle 1 des Anhangs I aufgeführten Normen
+<a id="annex-ii-part-b"></a>
+### Teil B – Besondere Anforderungen an die Ausarbeitung der neuen, in Tabelle 1 des Anhangs I aufgeführten Normen
 
 1. Für alle Normen geltende Anforderungen
 

@@ -40,39 +40,40 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 ## Meetings with interest representatives
 
-24 meetings published by 7 Members between 10 Feb 2026 and 8 Sep 2026: 30 contacts with organisations, among them 24 distinct organisations in the Transparency Register.
+30 meetings published by 8 Members between 10 Feb 2026 and 26 Oct 2026: 36 contacts with organisations, among them 27 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-nis2-amendment.svg)
 
-- **By year:** 2026: 24
-- **By the Member's role:** Shadow rapporteur 11, Rapporteur for opinion 7, Other member 6
-- **By kind of contact:** Companies & groups 19, Trade and business associations 9, Law firms 1, Not matched to the register 1
+- **By year:** 2026: 30
+- **By the Member's role:** Shadow rapporteur 17, Rapporteur for opinion 7, Other member 6
+- **By kind of contact:** Companies & groups 22, Trade and business associations 11, Not matched to the register 2, Law firms 1
 - **European Commission:** no meeting found whose subject names this act
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
 | Computer and Communications Industry Association (281864052407-46) | Trade and business associations | 3 |
-| Ericsson (02021363105-42) | Companies & groups | 2 |
+| Ericsson (02021363105-42) | Companies & groups | 3 |
+| DIGITALEUROPE (64270747023-20) | Trade and business associations | 2 |
 | KK Group (377580496287-61) | Companies & groups | 2 |
 | The Danish Chamber of Commerce (0330934426-12) | Trade and business associations | 2 |
 | American Chamber of Commerce to the European Union (5265780509-97) | Trade and business associations | 1 |
 | Broadcom (240029014014-18) | Companies & groups | 1 |
 | Business Software Alliance (75039383277-48) | Trade and business associations | 1 |
 | Confederation of Danish Industry (5749958415-41) | Trade and business associations | 1 |
-| DIGITALEUROPE (64270747023-20) | Trade and business associations | 1 |
 | DLA Piper UK LLP - Belgium (038826514581-56) | Law firms | 1 |
 
 | Member | Role | Meetings |
 | --- | --- | --- |
 | [DAHL Henrik](https://www.europarl.europa.eu/meps/en/257028) | Rapporteur for opinion | 7 |
 | [GEIER Jens](https://www.europarl.europa.eu/meps/en/96833) | Shadow rapporteur | 6 |
+| [GROOTHUIS Bart](https://www.europarl.europa.eu/meps/en/197780) | Shadow rapporteur | 6 |
 | [LØKKEGAARD Morten](https://www.europarl.europa.eu/meps/en/96709) | Shadow rapporteur | 5 |
 | [GORI Giorgio](https://www.europarl.europa.eu/meps/en/257102) | Other member | 3 |
 | [VIVALDINI Mariateresa](https://www.europarl.europa.eu/meps/en/257143) | Other member | 1 |
 | [WINZIG Angelika](https://www.europarl.europa.eu/meps/en/197652) | Other member | 1 |
 | [ZIJLSTRA Auke](https://www.europarl.europa.eu/meps/en/103246) | Other member | 1 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012%28COD%29), read 19 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 18 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 19 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents

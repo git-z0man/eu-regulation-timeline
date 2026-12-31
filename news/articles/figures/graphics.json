@@ -1,5 +1,19 @@
 [
   {
+    "name": "enisa-consultations-announced.en",
+    "title": "ENISA's main website announced 3 of 11 consultations and surveys",
+    "note": "Consultations and surveys we record, by where ENISA announced them. Three had a news item on ENISA's main website, one only an announcement on the certification website, seven neither. The record is not complete: it leaves out consultations outside our subjects, such as the one on the identity wallet scheme.",
+    "page": "enisa-consultations.html",
+    "lang": "en"
+  },
+  {
+    "name": "enisa-consultations-announced.de",
+    "title": "Nur 3 von 11 Konsultationen und Umfragen standen auf der Hauptseite der ENISA",
+    "note": "Von uns erfasste Konsultationen und Umfragen danach, wo ENISA sie angek\u00fcndigt hat. Drei hatten eine Meldung auf der Hauptseite der ENISA, eine nur eine Ank\u00fcndigung auf der Zertifizierungs-Website, sieben keines von beiden. Die Erfassung ist nicht vollst\u00e4ndig: Konsultationen au\u00dferhalb unserer Themen fehlen, etwa die zum Schema f\u00fcr die Identit\u00e4ts-Wallet.",
+    "page": "enisa-consultations.html",
+    "lang": "de"
+  },
+  {
     "name": "enisa-consultations-volume.en",
     "title": "Product security went from almost nothing to ENISA's largest area in 2026",
     "note": "ENISA's publication list per year and area. Product security under the Cyber Resilience Act had one entry in 2023 and none in 2024 or 2025; in 2026 it has eight of 22. Drafts for consultation and the documents of the certification website are not in this list.",

@@ -107,9 +107,9 @@ Whereas:
 (16) In order to mitigate legal uncertainties that could discourage innovative business models, it is necessary to address the substantial compliance ambiguities and burdens associated with the provisions on smart contracts executing data sharing agreements under Article 36 of Regulation (EU) 2023/2854. The absence of harmonised standards and clear definitions for key concepts such as ‘robustness’, ‘access control’, and ‘consistency with contractual terms’, combined with the requirement for a ‘safe termination or interruption mechanism’ potentially incompatible with decentralised or public blockchain architectures built on immutable ledgers, posed challenges to innovators from a cost and opportunity perspective. Additionally, the ambiguity surrounding the performance of the conformity assessment under Article 36(2) of that Regulation risks imposing disproportionate burdens. The elimination of Article 36 of Regulation (EU) 2023/2854 would therefore promote the development and market introduction of new business models, foster innovation, and reduce barriers for emerging technologies.
 
 <a id="rec-17"></a>
-(17) Certain data processing services, which do not fall within the Infrastructure as a Service (IaaS) delivery model, are ++~~adapted~~++ custom-made to the needs or ecosystem of a customer. The provision of such data processing services is based on time-intensive pre-contractual and contractual negotiations to determine the specific requirements of the customer and subsequent technical efforts to customise the data processing service and to deliver a tailored solution. Those are services not provided off-the-shelf and are personalised to the needs of a customer to provide a tailored solution where the majority of features and functionalities of the data processing service has been adapted by the provider to the specific needs of the customer **~~where the majority of features and functionalities would~~**
+(17) Certain data processing services, which do not fall within the Infrastructure as a Service (IaaS) delivery model, are ++~~adapted~~++ ++custom-made++ to the needs or ecosystem of a customer. The provision of such data processing services is based on time-intensive pre-contractual and contractual negotiations to determine the specific requirements of the customer and subsequent technical efforts to customise the data processing service and to deliver a tailored solution. Those are services not provided off-the-shelf and are personalised to the needs of a customer to provide a tailored solution where the majority of features and functionalities of the data processing service has been adapted by the provider to the specific needs of the customer **~~where the majority of features and functionalities would~~**
 
-European Communities (OJ L 87, 31.3.2009, p. 164, ELI: http://data.europa.eu/eli/reg/2009/223/oj).**~~not be usable for a customer without prior adaptation by the provider~~**. Those services differ from custom-built data processing services referred to in Article 31(1) of Regulation (EU) 2023/2854. Custom-built data processing services are services of which the majority of main features has been custom-built to accommodate the specific needs of an individual customer or where those data processing services are not offered at broad commercial scale via the service catalogue of the provider. To avoid additional costs and administrative burden connected to the need to reopen and renegotiate contracts concluded before or on 12 September 2025, it is necessary to clarify that, with the exception of the obligation to reduce and ultimately remove switching and egress charges, ++~~those adapted~~++ custom-made services provided according to contracts concluded before or on 12 September 2025 should not fall within scope of Chapter VI of Regulation (EU) 2023/2854.
+European Communities (OJ L 87, 31.3.2009, p. 164, ELI: http://data.europa.eu/eli/reg/2009/223/oj).**~~not be usable for a customer without prior adaptation by the provider~~**. Those services differ from custom-built data processing services referred to in Article 31(1) of Regulation (EU) 2023/2854. Custom-built data processing services are services of which the majority of main features has been custom-built to accommodate the specific needs of an individual customer or where those data processing services are not offered at broad commercial scale via the service catalogue of the provider. To avoid additional costs and administrative burden connected to the need to reopen and renegotiate contracts concluded before or on 12 September 2025, it is necessary to clarify that, with the exception of the obligation to reduce and ultimately remove switching and egress charges, ++~~those adapted~~++ ++custom-made++ services provided according to contracts concluded before or on 12 September 2025 should not fall within scope of Chapter VI of Regulation (EU) 2023/2854.
 
 <a id="rec-18"></a>
 (18) For reasons relating to financial planning and attracting investment, providers of data processing services, especially SMEs and SMCs, may prefer and offer contracts of a fixed duration. It is necessary to clarify that providers of data processing services may include provisions on proportionate early termination penalties in those contracts as long as they do not constitute an obstacle to switching. In addition, providers of data processing services that are SMEs or SMCs are particularly burdened by the need to align existing contracts for the provision of data processing services to Regulation (EU) 2023/2854. It is therefore necessary to establish a specific regime for those providers if they provide data processing services, other than IaaS, based on contracts concluded before or on 12 September 2025. Taking into account the aim of Regulation (EU) 2023/2854 to enable switching between data processing services and given that switching charges, including egress charges, constitute a serious obstacle to switching, the new lighter regimes for data processing services that are custom-made or are provided by SMEs or SMCs should not undermine the gradual withdrawal of those charges. Contractual provisions running contrary to that objective should be considered to never have existed, if they are included in contractual agreements on the provision of services falling within the scope of those two new specific regimes.
@@ -239,7 +239,7 @@ European Communities (OJ L 87, 31.3.2009, p. 164, ELI: http://data.europa.eu/eli
 **~~detection or prosecution of criminal offences or the execution of criminal penalties, and~~** **~~on the free movement of such data, and repealing Council Framework Decision~~** **~~2008/977/JHA (OJ L 119, 4.5.2016, p. 89, ELI:~~** **~~http://data.europa.eu/eli/dir/2016/680/oj).~~**
 
 <a id="rec-44"></a>
-(44) The storing of **information** **~~personal data~~**, or the gaining of access to **information** **~~personal data~~** already stored, in a terminal equipment and the subsequent processing of such data should be regulated under a single legal framework, namely **Directive 2002/58/EC on privacy and electronic communications** **~~Regulation (EU)~~** **~~2016/679~~**, where the subscriber of the electronic communications service or the user of the terminal equipment is a natural person. The amendments **to this Directive** **should** **~~presented in this Regulation~~** continue to offer the highest levels of protection for personal data, while simplifying the experiences of data subjects in exerting their rights and expressing their choices online. The amendments concern in particular storage of information in that equipment, accessing or otherwise collecting information from that equipment that entails the processing of personal data through cookies or similar technologies to gain information from the terminal equipment. **~~The~~** ++**Privacy enhancing**++ ++**technologies that reduce the processing of personal data**++ **~~relevant rules should also~~** **~~apply regardless of whether the terminal~~** ++**and**++ **~~equipment~~** ++**support**++ **~~is~~** ++**the**++ **~~owned~~** ++**effective**++ **~~by~~** ++**implementation of**++ the **~~natural~~** ++**obligations**++ **~~person~~** ++**of**++ **~~or~~** ++**data minimisation and data**++ ++**protection**++ by ++**design**++ **~~lanotheregalornatural~~** ++**and by default**++ **~~person~~** ++**under Regulation**++ ++**(EU) 2016/679 can play a crucial role in maintaining citizens’ trust in online digital**++ ++**ecosystems and it is important to incentivise the update of such technologies**++.
+(44) The storing of **information** **~~personal data~~**, or the gaining of access to **information** **~~personal data~~** already stored, in a terminal equipment and the subsequent processing of such data should be regulated under a single legal framework, namely **Directive 2002/58/EC on privacy and electronic communications** **~~Regulation (EU)~~** **~~2016/679~~**, where the subscriber of the electronic communications service or the user of the terminal equipment is a natural person. The amendments **to this Directive** **should** **~~presented in this Regulation~~** continue to offer the highest levels of protection for personal data, while simplifying the experiences of data subjects in exerting their rights and expressing their choices online. The amendments concern in particular storage of information in that equipment, accessing or otherwise collecting information from that equipment that entails the processing of personal data through cookies or similar technologies to gain information from the terminal equipment. **~~The~~** ++**Privacy enhancing**++ ++**technologies that reduce the processing of personal data**++ **~~relevant rules should also~~** **~~apply regardless of whether the terminal~~** ++**and**++ **~~equipment~~** ++**support**++ **~~is~~** ++**the**++ **~~owned~~** ++**effective**++ **~~by~~** ++**implementation of**++ ++the++ **~~natural~~** ++**obligations**++ **~~person~~** ++**of**++ **~~or~~** ++**data minimisation and data**++ ++**protection**++ ++by++ ++**design**++ **~~lanotheregalornatural~~** ++**and by default**++ **~~person~~** ++**under Regulation**++ ++**(EU) 2016/679 can play a crucial role in maintaining citizens’ trust in online digital**++ ++**ecosystems and it is important to incentivise the update of such technologies**++++.++
 
 <a id="rec-44a"></a>
 (44a) The storing of **information** **~~personal data~~**, or the gaining of access to **information** **~~personal data~~** already stored, in a terminal equipment should continue to be allowed only on the basis of consent. **~~Similar to the approach in Directive 2002/58/EC,~~** **~~this requirement should not preclude storing of personal data, or gaining of access to~~** **~~personal data already stored, in the terminal equipment of a natural person, when~~** **~~that is based on Union or Member State law within the meaning of Article 6 of~~** **~~Regulation (EU) 2016/679 and if it fulfils all conditions of lawfulness laid down in that~~** **~~provision, and is done for the objectives laid down in Article 23(1) of Regulation (EU)~~** **~~2016/679.~~**
@@ -959,7 +959,7 @@ Any decision revoking the right to use the label as referred to in the first sub
 
 - (4) Public sector bodies shall ensure that any charges can also be paid online through widely available cross-border payment services, without discrimination based on the place of establishment of the payment service provider, the place of issue of the payment instrument or the location of the payment account within the Union.
 
-~~4a.~~ ~~4b.~~
+++~~4a.~~++ ++~~4b.~~++
 
 <a id="art-32la"></a>
 ### Article 32la – Procedure for re-quests for re-use
@@ -1542,7 +1542,7 @@ Regulation (EU) 2016/679 is amended as follows:
 
 - (b) refuse to act on the request **and inform the data subject of the reasons** **thereof**.
 
-The controller shall bear the burden of demonstrating **~~that~~** ++**that**++ the request is manifestly unfounded or **~~that~~** ++**that**++ there are reasonable grounds to believe **~~that~~** **, in the** **light of all the relevant circumstances of the case,** ++**that**++ **the request is** ++~~manifestly~~++ ++~~unfounded,~~++ **~~it is~~** excessive **or that there is an abusive intention on the part of the** **data subject**.’
+The controller shall bear the burden of demonstrating **~~that~~** ++**that**++ ++the request is++ ++manifestly unfounded or++ **~~that~~** ++**that**++ there are reasonable grounds to believe **~~that~~** **, in the** **light of all the relevant circumstances of the case,** ++**that**++ **the request is** ++~~manifestly~~++ ++~~unfounded,~~++ **~~it is~~** excessive **or that there is an abusive intention on the part of the** **data subject**.’
 
 5. In Article 13, **~~paragraph 4 is replaced by~~** the following **paragraph 5 is added**:
 
@@ -1550,7 +1550,7 @@ The controller shall bear the burden of demonstrating **~~that~~** ++**that**++ 
 
 **a)** **~~where the personal data have been collected in the context of a clear and~~** **~~circumscribed relationship between data subjects and a controller exercising an~~** **~~activity that is not data-intensive and~~** there are reasonable grounds to assume that the data subject already has the information referred to in points (a) and (c) of paragraph 1 **~~, unless the controller transmits the data to other recipients or~~** **~~categories of recipients, transfers the data to a third country, carries out~~** **~~automated decision-making, including profiling, referred to in Article 22(1), or~~** ++~~[or the provision of information would prove impossible]~~++ **, or**
 
-**b) the provision of information would involve a disproportionate effort and** the processing is ++**not**++ likely to result in a ++~~low~~++ high risk to the rights and freedoms of data subjects ++**within the meaning of Article 35**++**.**
+**b) the provision of information would involve a disproportionate effort and** the processing is ++**not**++ likely to result in a ++~~low~~++ ++high++ risk to the rights and freedoms of data subjects ++**within the meaning of Article 35**++**.**
 
 **This paragraph shall not apply where the processing requires complex** **processing operations, the processing of large amounts of personal data,** ++~~[~~++ **or** **personal data referred to in Articles 9 and 10.** ++~~]~~++ **~~within the meaning of Article~~** **~~35~~**.’
 
@@ -1631,7 +1631,7 @@ The controller shall bear the burden of demonstrating **~~that~~** ++**that**++ 
 
   - (4) **~~(a)~~** **Where a processor processes personal data on behalf of a controller, that** **information shall be considered personal data for the processor, and the** **processor continues to be subject to the obligations applicable under this** **Regulation.** **~~assess the state of the art of available techniques;~~**
 
-  - (5) **~~(b)~~** ++~~Where a~~++ ++**To determine whether a natural**++ **person** ++~~other than the controller~~++ ++~~discloses, transmits or otherwise makes such data available to a third party and,~~++ ++~~in light~~++ ++**is identifiable, including through personal data having undergone**++ ++**pseudonymisation, account shall be taken**++ **of all** ++~~relevant circumstances, the~~++ ++~~third party possesses or can obtain~~++ ++**the**++ **means reasonably likely to** ++**be used**++ ++**either by the controller or by another person**++ ++~~enable the data subject to be~~++ ++~~identified, both the transmission of the data to this third party and the~~++ ++~~subsequent processing of the data by this third party is processing of~~++ ++~~personal~~++**~~develo~~**~~p~~ ++~~data.~~++ ~~Criteria and or categories for controllers and~~ **~~recipients~~** to **~~assess~~** ++**identify**++ the **~~risk of re-identification in~~** ++**natural**++ **~~relation~~** ++**person**++ **~~to~~** ++**directly**++ **~~typical~~** ++**or**++ **~~recipients~~** ++**indirectly.**++ **~~of data.~~**
+  - (5) **~~(b)~~** ++~~Where a~~++ ++**To determine whether a natural**++ **person** ++~~other than the controller~~++ ++~~discloses, transmits or otherwise makes such data available to a third party and,~~++ ++~~in light~~++ ++**is identifiable, including through personal data having undergone**++ ++**pseudonymisation, account shall be taken**++ **of all** ++~~relevant circumstances, the~~++ ++~~third party possesses or can obtain~~++ ++**the**++ **means reasonably likely to** ++**be used**++ ++**either by the controller or by another person**++ ++~~enable the data subject to be~~++ ++~~identified, both the transmission of the data to this third party and the~~++ ++~~subsequent processing of the data by this third party is processing of~~++ ++~~personal~~++**~~develo~~**~~p~~ ++~~data.~~++ ~~Criteria and or categories for controllers and~~ **~~recipients~~** ++to++ **~~assess~~** ++**identify**++ ++the++ **~~risk of re-identification in~~** ++**natural**++ **~~relation~~** ++**person**++ **~~to~~** ++**directly**++ **~~typical~~** ++**or**++ **~~recipients~~** ++**indirectly.**++ **~~of data.~~**
 
 - (6) **The Board shall issue an opinion, in accordance with Article 64(2) of this** **Regulation, addressing the application of pseudonymisation and anonymisation,** **including related technical and organisational measures.**
 
@@ -1725,10 +1725,8 @@ The controller shall bear the burden of demonstrating **~~that~~** ++**that**++ 
 
 - ~~(7)~~ **~~Paragraph 6 shall apply from [OP: please insert the date = 48 months following~~** **~~the date of entry into force of this Regulation].~~**
 
-<a id="ins-art-88"></a>
-### Article 88 – bis ~~88c~~
-
-Processing in the context of the development and operation of AI
+<a id="ins-art-88c"></a>
+### Article ~~88c~~ 88 bis – Processing in the context of the development and operation of AI
 
 - (1) **~~Where~~** **The** **~~the~~** processing of personal data **~~is necessary for the interests of the~~** **~~controller~~** in the context of the development and operation of an AI system **or of** **~~as~~** **~~defined in Article 3, point (1), of Regulation (EU) 2024/1689 or~~** an AI model, **~~such processing~~** may be **carried out for a** **~~pursued for~~** legitimate **interest of the** **controller or a third party in accordance with** **~~interests within the meaning of~~** Article 6(1)(f) of **this** Regulation **~~(EU) 2016/679, where appropriate, except where~~** **~~other Union or national laws explicitly require consent, and where such~~** **~~interests are overridden by the interests, or fundamental rights and freedoms of~~** **~~the data subject which require protection of personal data, in particular where~~** **~~the data subject is a child~~**.
 
@@ -1777,7 +1775,7 @@ Regulation (EU) 2018/1725 is amended as follows:
 
 4. in Article 14, paragraph 5 is replaced by the following:
 
-‘5. Information provided under Articles 15 and 16 and any communication and any actions taken under Articles 17 to 24 and 35 shall be provided free of charge. Where requests from a data subject are manifestly unfounded or excessive, in particular because of their repetitive character or++**, for a request under Article 17,**++ **where an** **abusive intention on the part of** **~~also, for requests under Article 17 because~~** the data subject **can be demonstrated** **~~abuses the rights conferred by this Regulation~~** **~~for purposes other than the protection of their data~~**, the controller may refuse to act on the request **and inform the data subject of the reason thereof**. The controller shall bear the burden of demonstrating that the request is manifestly unfounded or that there are reasonable grounds to believe ++**~~that~~**++ **, in light of all the** **relevant circumstances of the case,** ++**that**++ **the request is** ++~~manifestly unfounded or~~++ ++**excessive**++ **~~it~~** ++**or that there**++ is **~~excessive~~** ++**an abusive intention on the part of the data**++ ++**subject**++.’
+‘5. Information provided under Articles 15 and 16 and any communication and any actions taken under Articles 17 to 24 and 35 shall be provided free of charge. Where requests from a data subject are manifestly unfounded or excessive, in particular because of their repetitive character or++**, for a request under Article 17,**++ **where an** **abusive intention on the part of** **~~also, for requests under Article 17 because~~** the data subject **can be demonstrated** **~~abuses the rights conferred by this Regulation~~** **~~for purposes other than the protection of their data~~**, the controller may refuse to act on the request **and inform the data subject of the reason thereof**. The controller shall bear the burden of demonstrating that ++the request is manifestly++ ++unfounded or that++ there are reasonable grounds to believe ++**~~that~~**++ **, in light of all the** **relevant circumstances of the case,** ++**that**++ **the request is** ++~~manifestly unfounded or~~++ ++**excessive**++ **~~it~~** ++**or that there**++ ++is++ **~~excessive~~** ++**an abusive intention on the part of the data**++ ++**subject**++.’
 
 5. in Article 15 the new paragraph 5 is added:
 
@@ -1869,13 +1867,13 @@ Regulation (EU) 2018/1725 is amended as follows:
 
 - ~~(10)~~ **~~Paragraphs 7 to 9 shall apply from [OP: please insert the date = 24 months~~** **~~following the date of entry into force of this Regulation].’~~**
 
-9. Article 39 is amended as follows:
+9. ++Article 39 is amended as follows:++
 
-- (a) **~~Paragraph~~** ++**paragraph**++ 4 is replaced by the following:
+- (a) **~~Paragraph~~** ++**paragraph**++ ++4 is replaced by the following:++
 
-‘4. The lists, the template and methodology **~~adopted by the Commission and~~** referred to in **~~paragraph 6a of~~** Article 35 of Regulation (EU) 2016/679 should apply to the processing of personal data under this Regulation.’
+‘4. ++The lists, the template and methodology++ **~~adopted by the Commission and~~** ++referred to in++ **~~paragraph 6a of~~** ++Article 35 of Regulation (EU) 2016/679 should++ ++apply to the processing of personal data under this Regulation.’++
 
-- (b) Paragraphs 5 and 6 are deleted.
+- (b) ++Paragraphs 5 and 6 are deleted.++
 
 ++**~~10. the following article is added:~~**++
 
@@ -1975,7 +1973,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1a. The following Article 23b is added:**
 
-~~6b.~~ ~~6c.~~
+++~~6b.~~++ ++~~6c.~~++
 
 <a id="ins-art-23b"></a>
 ### Article 23b – National entry point for incident reporting
@@ -1992,7 +1990,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1b. The following article 23c is added:**
 
-~~8.~~ ~~9.~~
+++~~8.~~++ ++~~9.~~++
 
 <a id="ins-art-23c"></a>
 ### Article 23c – Harmonising incident notification framework
@@ -2015,7 +2013,7 @@ Directive (EU) 2022/2555 is amended as follows:
 
 **1c. The following article 23d is added:**
 
-~~7b.~~ ~~7c.~~
+++~~7b.~~++ ++~~7c.~~++
 
 <a id="ins-art-23d"></a>
 ### Article 23d – Cross-border incident notification

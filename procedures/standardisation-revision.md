@@ -40,7 +40,7 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 - **By year:** 2026: 9
 - **By the Member's role:** Other member 3, Rapporteur 3, Shadow rapporteur 3
 - **By kind of contact:** Non-governmental organisations, platforms and networks and similar 4, Other organisations, public or mixed entities 2, Trade and business associations 2, Companies & groups 1, Organisations without register link on the MEP's list 1, Trade unions and professional associations 1
-- **European Commission:** 39 meetings with 25 registered organisations whose subject names this act (lower bound)
+- **European Commission:** 56 meetings with 34 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 | [GOTINK Dirk](https://www.europarl.europa.eu/meps/en/97399) | Other member | 1 |
 | [MÜLLER Piotr](https://www.europarl.europa.eu/meps/en/257080) | Other member | 1 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0307%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0307%28COD%29), read 19 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 18 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 19 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents

@@ -179,7 +179,8 @@ Referenzangaben Frist für die Annahme ^(1) durch die europäischen Normungsorga
 <a id="annex-ii"></a>
 ## Anhang II – Anforderungen an die harmonisierten Normen gemäß Artikel 1 Absatz 1
 
-Teil A: Allgemeine Anforderungen
+<a id="annex-ii-part-a"></a>
+### Teil A – Allgemeine Anforderungen
 
 1. Rechtliche Anforderungen, die durch die harmonisierten Normen unterstützt werden sollen
 
@@ -223,7 +224,8 @@ Teil A: Allgemeine Anforderungen
 
 Mit dem Durchführungsbeschluss C(2015) 5376 ^(2) stellte die Kommission bei dem Europäischen Komitee für elektrotechnische Normung (CENELEC) und dem ETSI einen Antrag auf Ausarbeitung und Überarbeitung der harmonisierten Normen für Funkanlagen zur Unterstützung der Richtlinie 2014/53/EU. Der Durchführungsbeschluss C(2015) 5376 enthält keinen Antrag auf Ausarbeitung oder Überarbeitung harmonisierter Normen zur Unterstützung der Anwendung der in Artikel 3 Absatz 3 Buchstabe g der Richtlinie 2014/53/EU in Verbindung mit Artikel 1 der Delegierten Verordnung (EU) 2019/320 festgelegten Anforderungen. Die in Anhang I aufgeführten harmonisierten Normen fallen daher nicht unter den Durchführungsbeschluss C(2015) 5376.
 
-Teil B: Spezifische Anforderungen
+<a id="annex-ii-part-b"></a>
+### Teil B – Spezifische Anforderungen
 
 1. Anforderungen an alle in Anhang I aufgeführten harmonisierten Normen
 

@@ -9,7 +9,7 @@ retrieved: '2026-12-14'
 converter: tools/eurlex2md.py
 counts:
   recitals: 103
-  articles: 159
+  articles: 161
   annexes: 14
 official_source: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184
 reuse: '© European Union, EUR-Lex. Reuse: Commission Decision 2011/833/EU, Article 6.'
@@ -955,9 +955,8 @@ Where a product that has not previously been placed on the market is offered for
 
 4. Where a manufacturer not established in the Union appoints an authorised representative as the responsible economic operator, the manufacturer shall, in respect of products under non-aligned sectoral Union product legislation ensure that, at any given time, only one such authorised representative is appointed in respect of each product throughout the Union. The mandate provided shall identify the product or products covered by that appointment and the date from which the appointment takes effect.
 
-    Article 10
-
-    Obligations of the manufacturer and authorised representative with respect to the product responsibility record
+<a id="art-10"></a>
+### Article 10 – Obligations of the manufacturer and authorised representative with respect to the product responsibility record
 
 1. This Article shall apply to:
 
@@ -2670,9 +2669,8 @@ This Title shall apply to products that are subject to sectoral Union product le
 
 5. The market surveillance authority in question shall make available to the public the agreement on joint actions, including the names of the parties involved, and shall enter that agreement in the EU Market Surveillance Data Hub referred to in Article 121. The Commission shall make that agreement available on the Safety Gate Portal referred to in Article 34(3) of Regulation (EU) 2023/988. At the request of a Member State, the Network established in accordance with Article 100 shall assist in the drawing up of the agreement on joint actions.
 
-    Article 87
-
-    Simultaneous coordinated control actions of market surveillance authorities (‘Sweeps’)
+<a id="art-87"></a>
+### Article 87 – Simultaneous coordinated control actions of market surveillance authorities (‘Sweeps’)
 
 1. The market surveillance authorities concerned shall conduct simultaneous coordinated control actions (‘sweeps’) of particular products or categories of products with the objective of checking whether the products concerned are compliant products.
 

@@ -97,42 +97,42 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 
 ## Meetings with interest representatives
 
-217 meetings published by 23 Members between 14 Nov 2025 and 18 Nov 2026: 231 contacts with organisations, among them 85 distinct organisations in the Transparency Register.
+218 meetings published by 23 Members between 14 Nov 2025 and 8 Dec 2026: 232 contacts with organisations, among them 87 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-medical-devices-simplification.svg)
 
-- **By year:** 2025: 1, 2026: 216
-- **By the Member's role:** Shadow rapporteur 108, Other member 38, Rapporteur 33, Rapporteur for opinion 21, Shadow rapporteur for opinion 12, Committee chair 5
-- **By kind of contact:** Trade and business associations 81, Companies & groups 75, Organisations without register link on the MEP's list 20, Non-governmental organisations, platforms and networks and similar 19, Trade unions and professional associations 14, Public bodies (not in the register) 6, Law firms 5, Professional consultancies 4, Natural persons (not named) 3, Other organisations, public or mixed entities 2, Associations and networks of public authorities 1, No longer in the register 1
-- **European Commission:** 5 meetings with 5 registered organisations whose subject names this act (lower bound)
+- **By year:** 2025: 1, 2026: 217
+- **By the Member's role:** Shadow rapporteur 110, Other member 39, Rapporteur 30, Rapporteur for opinion 23, Shadow rapporteur for opinion 11, Committee chair 5
+- **By kind of contact:** Trade and business associations 82, Companies & groups 73, Non-governmental organisations, platforms and networks and similar 21, Organisations without register link on the MEP's list 18, Trade unions and professional associations 14, Law firms 5, Public bodies (not in the register) 5, Professional consultancies 4, Natural persons (not named) 3, Other organisations, public or mixed entities 3, Academic institutions 2, Associations and networks of public authorities 1, No longer in the register 1
+- **European Commission:** 6 meetings with 5 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
 | MedTech Europe (433743725252-26) | Trade and business associations | 22 |
 | European Coordination Committee of the Radiological, Electromedical and healthcare IT Industry (05366537746-69) | Trade and business associations | 8 |
 | Edwards Lifesciences (908457634413-95) | Companies & groups | 6 |
-| Scarlet NB B.V. (7646428102526-62) | Companies & groups | 6 |
+| Mölnlycke Health Care AB (150331249562-81) | Companies & groups | 6 |
 | Alber & Geiger (67820416722-09) | Law firms | 5 |
 | Bundesverband Medizintechnologie (103122495301-83) | Trade and business associations | 5 |
-| Mölnlycke Health Care AB (150331249562-81) | Companies & groups | 5 |
+| European Patients' Forum (EPF) (61911227368-75) | Non-governmental organisations, platforms and networks and similar | 5 |
+| Scarlet NB B.V. (7646428102526-62) | Companies & groups | 5 |
 | Standing Committee of European Doctors (9276943405-41) | Trade unions and professional associations | 5 |
 | Blood Transfusion Association (882567936674-26) | Trade and business associations | 4 |
-| Bundesverband der Deutschen Industrie e.V. (1771817758-48) | Trade and business associations | 4 |
 
 | Member | Role | Meetings |
 | --- | --- | --- |
-| [WÖLKEN Tiemo](https://www.europarl.europa.eu/meps/en/185619) | Other member, Rapporteur, Shadow rapporteur | 56 |
-| [GLÜCK Andreas](https://www.europarl.europa.eu/meps/en/197443) | Shadow rapporteur | 40 |
-| [SCHENK Oliver](https://www.europarl.europa.eu/meps/en/256979) | Rapporteur | 32 |
-| [GUZENINA Maria](https://www.europarl.europa.eu/meps/en/256803) | Rapporteur for opinion | 20 |
+| [WÖLKEN Tiemo](https://www.europarl.europa.eu/meps/en/185619) | Other member, Rapporteur, Shadow rapporteur | 58 |
+| [GLÜCK Andreas](https://www.europarl.europa.eu/meps/en/197443) | Shadow rapporteur | 42 |
+| [SCHENK Oliver](https://www.europarl.europa.eu/meps/en/256979) | Rapporteur | 29 |
+| [GUZENINA Maria](https://www.europarl.europa.eu/meps/en/256803) | Rapporteur for opinion | 22 |
 | [NEVADO DEL CAMPO Elena](https://www.europarl.europa.eu/meps/en/257039) | Other member | 10 |
-| [DAHL Henrik](https://www.europarl.europa.eu/meps/en/257028) | Shadow rapporteur for opinion | 8 |
-| [CASTILLO Laurent](https://www.europarl.europa.eu/meps/en/256921) | Shadow rapporteur | 7 |
+| [DAHL Henrik](https://www.europarl.europa.eu/meps/en/257028) | Shadow rapporteur for opinion | 7 |
 | [NÍ MHURCHÚ Cynthia](https://www.europarl.europa.eu/meps/en/257301) | Rapporteur for opinion, Shadow rapporteur, Shadow rapporteur for opinion | 6 |
 | [SOKOL Tomislav](https://www.europarl.europa.eu/meps/en/197417) | Other member | 6 |
+| [CASTILLO Laurent](https://www.europarl.europa.eu/meps/en/256921) | Shadow rapporteur | 5 |
 | [JARUBAS Adam](https://www.europarl.europa.eu/meps/en/197517) | Committee chair | 5 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404%28COD%29), read 19 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 18 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 19 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents

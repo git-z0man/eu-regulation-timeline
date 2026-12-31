@@ -9,7 +9,7 @@ retrieved: '2026-12-04'
 converter: tools/pdf2md.py
 counts:
   recitals: 61
-  articles: 52
+  articles: 57
   annexes: 0
 official_source: https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/en/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -24,7 +24,7 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **16416/26** **ADD 1** **Interinstitutional File:** ++**2025/0404 (COD)**++ **SAN 833** **PHARM 210** **MI 1270** **COMPET 1439** **CODEC 2285** ++**NOTE**++ From: General Secretariat of the Council To: Council Subject: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I - General approach
 
-Delegations will find in Annex the compromise proposed by the Presidency for the above-mentioned proposal.
+Delegations will find in ++Annex++ the compromise proposed by the Presidency for the above-mentioned proposal.
 
 ++**ANNEX**++
 
@@ -1065,7 +1065,7 @@ On duly justified imperative grounds of urgency relating to the health and safet
 
 On duly justified imperative grounds of urgency relating to the health and safety of humans, the Commission may adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 114(4). ___________________ \*\*\*\*\*\*\*\* Regulation (EU).../... of the European Parliament and of the Council of... on... (OJ..., ELI) + OJ: Please insert in the text the number of the Regulation contained in 2025/0223(COD) (Proposal for a Regulation on the Union Civil Protection Mechanism and Union support for health emergency preparedness and response, and repealing Decision No 1313/2013/EU) and insert the number, date, title and OJ reference of that Regulation in the footnote.’
 
-<a id="art-59b"></a>
+<a id="ins-art-59b"></a>
 ### Article 59b – Regulatory sandboxes at national level
 
 1. Member States, on their own initiative or upon a substantiated request by a manufacturer, may establish one or more regulatory sandboxes where:
@@ -1112,7 +1112,7 @@ The implementing acts shall include at least the following: (-a) procedures for 
 
 Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 114(3).
 
-<a id="art-59c"></a>
+<a id="ins-art-59c"></a>
 ### Article 59c – Union regulatory sandboxes
 
 1. The Commission, on its own initiative, and in consultation with the MDCG, or upon a substantiated request by a Member State, may establish, by means of implementing acts for a limited time and pursuant to a specific plan, Union regulatory sandboxes, to technically adapt existing requirements applicable to a specific type of device with particular characteristics or emerging technologies, where:
@@ -1766,7 +1766,10 @@ However, if the action of the medical device is principal and not ancillary to t
 
     - (78) ‘Union regulatory sandbox’ means a controlled environment set up by the Commission for testing alternative or new regulatory requirements or enforcement practices and appraising their validity in comparison with existing requirements and practices under this Regulation for a limited time.’;
 
-- (3) Article 3 is replaced by the following: ‘Article 3 **Regulatory status of products**
+- (3) Article 3 is replaced by the following: ‘
+
+<a id="ins-2017-746-art-3"></a>
+### Article 3 – Regulatory status of products
 
 1. Upon a duly substantiated request by a manufacturer or an authorised representative, or on its own initiative, the competent authority of the Member State in which the manufacturer or authorised representative is established (the ‘responsible competent authority’) shall, after obtaining information from the manufacturer or authorised representative and, where applicable, the notified body that issued the certificate for that product, determine whether a specific product of the manufacturer falls within the definition of an in vitro diagnostic medical device as set out in Article 2(2) or the definition of ‘accessory for an in vitro diagnostic medical device’ set out in Article 2(4).
 
@@ -1856,25 +1859,28 @@ This paragraph shall also apply to devices manufactured and used within a labora
 
   - (h) in paragraph 15, '85/374/EEC' is replaced by '(EU) 2024/2853\*\*\* ______________________ \*\*\*Directive (EU) 2024/2853 of the European Parliament and of the Council of 23 October 2024 on liability for defective products and repealing Council Directive 85/374/EEC (L, 2024/2853, 18.11.2024, ELI: http://data.europa.eu/eli/dir/2024/2853/oj).';
 
-- (9a) the following Article 10-a is inserted: ‘Article 10-a **Deployment of certain Artificial Intelligence medical devices**
+- (9a) the following Article 10-a is inserted: ‘
+
+<a id="ins-2017-746-art-10-a"></a>
+### Article 10-a – Deployment of certain Artificial Intelligence medical devices
 
 ‘1. This Article shall apply to the following devices:
 
-  - (a) high-risk AI systems as referred to in Article 6(1) of Regulation (EU) 2024/1689 of the European Parliament and of the Council; or (b) without prejudice to Regulation (EU) 2024/1689, devices referred to in Article 5, paragraph 5, that are Class B devices, Class C devices or Class D devices, in accordance with the rules set out in Annex VIII, and that incorporate an AI system that is intended to be used as a safety component of that device, or the AI system is itself the device.
+- (a) high-risk AI systems as referred to in Article 6(1) of Regulation (EU) 2024/1689 of the European Parliament and of the Council; or (b) without prejudice to Regulation (EU) 2024/1689, devices referred to in Article 5, paragraph 5, that are Class B devices, Class C devices or Class D devices, in accordance with the rules set out in Annex VIII, and that incorporate an AI system that is intended to be used as a safety component of that device, or the AI system is itself the device.
 
 2. Member states shall ensure that when deployers use the devices referred to in paragraph 1 in a health setting, they do so only when all of the following conditions are met:
 
-    - (a) the deployer has taken appropriate technical and organisational measures to ensure they use such devices in accordance with the instructions for use accompanying the device;
+- (a) the deployer has taken appropriate technical and organisational measures to ensure they use such devices in accordance with the instructions for use accompanying the device;
 
-    - (b) the deployer has assigned human oversight to natural persons who have the necessary competence, training and authority as well as the necessary support;
+- (b) the deployer has assigned human oversight to natural persons who have the necessary competence, training and authority as well as the necessary support;
 
-    - (c) the deployer monitors the operation of such devices on the basis of the instructions for use;
+- (c) the deployer monitors the operation of such devices on the basis of the instructions for use;
 
-    - (d) the deployer keeps the logs automatically generated by such devices to the extent such logs are under the deployer’s control, for a period appropriate to the intended purpose of those devices, of at least six months;
+- (d) the deployer keeps the logs automatically generated by such devices to the extent such logs are under the deployer’s control, for a period appropriate to the intended purpose of those devices, of at least six months;
 
-    - (e) to the extent the deployer exercises control over the input data, the deployer ensures that input data is relevant and sufficiently representative in view of the intended purpose of the device;
+- (e) to the extent the deployer exercises control over the input data, the deployer ensures that input data is relevant and sufficiently representative in view of the intended purpose of the device;
 
-    - (f) the deployer cooperates with the relevant competent authorities in any action those authorities take in relation to the device in order to implement this Article.
+- (f) the deployer cooperates with the relevant competent authorities in any action those authorities take in relation to the device in order to implement this Article.
 
 3. For the purposes of this Article, ‘deployer’ shall be understood as any natural or legal person, public authority, agency or other body using any of the devices referred to in paragraph 1 under its authority except where they are used in the course of a personal non-professional activity.’;
 
@@ -1884,7 +1890,7 @@ This paragraph shall also apply to devices manufactured and used within a labora
 
 The information referred to in the first subparagraph shall, other than in exceptional circumstances, be provided at least six months before the anticipated interruption or discontinuation. The manufacturer shall specify the reasons for the interruption or discontinuation in the information provided to the competent authority.’;
 
-  - (b) the following paragraphs 4, 5, 5a and 6 are added: ‘4. The Commission, in cooperation with the Agency, and in consultation with the MDCG, shall set up, maintain, and manage an IT system to facilitate the reporting and information exchange regarding cases of interruption or discontinuation of the supply of devices in accordance with paragraphs 1, 2, 4, 5, 5a and 6. That IT system shall be integrated in or interoperable with the European database on medical devices referred to in Article 30 and shall be accessible to manufacturers, competent authorities, health institutions, and healthcare professionals. It shall also enable health institutions and healthcare professionals to inform competent authorities about the unavailability or the immediate risk of unavailability of devices needed for the exercise of their professional activity. Information referred to in paragraph 6 shall be accessible exclusively to the Commission, the Agency and the competent authorities.
+- (b) the following paragraphs 4, 5, 5a and 6 are added: ‘4. The Commission, in cooperation with the Agency, and in consultation with the MDCG, shall set up, maintain, and manage an IT system to facilitate the reporting and information exchange regarding cases of interruption or discontinuation of the supply of devices in accordance with paragraphs 1, 2, 4, 5, 5a and 6. That IT system shall be integrated in or interoperable with the European database on medical devices referred to in Article 30 and shall be accessible to manufacturers, competent authorities, health institutions, and healthcare professionals. It shall also enable health institutions and healthcare professionals to inform competent authorities about the unavailability or the immediate risk of unavailability of devices needed for the exercise of their professional activity. Information referred to in paragraph 6 shall be accessible exclusively to the Commission, the Agency and the competent authorities.
 
 5. The Agency, in particular through the Executive Steering Group on Shortages of Medical Devices (MDSSG) established by Article 21 of Regulation (EU) 2022/123\*\*\*\*, and in collaboration with the MDCG shall develop a methodology to identify devices as referred to in paragraph 1 for which an interruption or discontinuation of supply would result in an unacceptable risk of serious harm to patients or public health in the Union, consisting of criteria based on the criticality of their intended purpose, and the availability of appropriate alternatives to those devices. Based on that methodology, the Agency, in particular through the MDSSG and in collaboration with the MDCG and in agreement with the Commission, shall propose a list of devices, or categories of devices, that are deemed to meet those criteria on the basis of the available information, including the information referred to in paragraph 1. The Commission shall, by means of implementing acts and taking into account the list proposed by the Agency, and those criteria, adopt, publish and keep up to date a list of devices, or categories of devices, for which an interruption or discontinuation of supply would result in serious harm or risk of serious harm to patients or public health in the Union and to which paragraphs 1, 2, 3, 4, 5a and 6 shall apply. The methodology shall be drawn up and published within one year from the date of application of this Regulation. The list of devices, or categories of devices, shall be developed within one year from the date of the development of the methodology. The list shall be reviewed and updated regularly, to ensure its continued relevance and accuracy. For the purpose of this paragraph, the MDCG, representatives of manufacturers, other relevant actors in the supply chain for the medical device sector and representatives of healthcare professionals, of patients and of consumers may be consulted as necessary.
 
@@ -2353,7 +2359,10 @@ Where appropriate, the notified body shall limit the validity of the certificate
 
 - (31) in Article 49, paragraph 5 is replaced by the following: ‘5. Notified bodies and the personnel of notified bodies shall carry out their conformity assessment activities in the public interest and with the highest degree of professional integrity and the requisite technical and scientific competence in the specific field and shall be free from all pressures and inducements, particularly financial, which might influence their judgement or the results of their conformity assessment activities, especially as regards persons or groups with an interest in the results of those activities.’;
 
-- (32) Article 50 is replaced by the following: ‘Article 50 **Mechanism for scrutiny of conformity assessments**
+- (32) Article 50 is replaced by the following: ‘
+
+<a id="ins-2017-746-art-50"></a>
+### Article 50 – Mechanism for scrutiny of conformity assessments
 
 1. The MDCG or the Commission may, based on reasonable concerns, and having consulted the authority responsible for notified bodies, request advice from an expert panel in relation to the safety and performance of any device which has undergone conformity assessment with the involvement of a notified body. For that purpose, the MDCG or the Commission may request the notified body that issued the certificate for the device in question to submit to the expert panel its performance evaluation assessment report and any subsequent surveillance assessment reports regarding that device. The expert panel may request the notified body or the manufacturer to submit any additional information necessary to provide its advice.
 
@@ -2790,7 +2799,10 @@ Member States may require that information or documents in accordance with this 
 
 - (75) Article 105 is deleted;
 
-- (75a) the following Article 106a is inserted: ‘Article 106a **Economic operators non-compliance**
+- (75a) the following Article 106a is inserted: ‘
+
+<a id="ins-2017-746-art-106a"></a>
+### Article 106a – Economic operators non-compliance
 
 Without prejudice to Articles 94 to 98, where the competent authorities of a Member State find, based on data obtained from vigilance, market surveillance, or other information, that an economic operator does not comply with the obligations applicable to it set out in this Regulation, they shall require that economic operator to bring the non-compliance concerned to an end within a reasonable period that is clearly defined and communicated to the economic operator and that is proportionate to the non-compliance.
 
@@ -2820,7 +2832,10 @@ At least every 7 years, the manufacturer shall request an opinion from an expert
 
 Where the expert panel issues a negative opinion, the competent authority shall decide, with due consideration to this opinion, whether continued placing on the market or putting into service of the device in accordance with this paragraph is no longer appropriate. Where the competent authority decides this is no longer appropriate, the device may continue to be placed on the market or put into service in accordance with this paragraph for no longer than one year following the competent authority’s decision, after which Article 5 shall apply.’;
 
-- (78a) The following Article 110a is added: ‘Article 110a **Additional transitional provisions related to the amendments by Regulation (EU) […./….]**
+- (78a) The following Article 110a is added: ‘
+
+<a id="ins-2017-746-art-110a"></a>
+### Article 110a – Additional transitional provisions related to the amendments by Regulation (EU) […./….]
 
 1. By way of derogation from Article 5, and without prejudice to Article 110(3) to (3e), devices for which a certificate was issued by a notified body in accordance with Article 51 of this Regulation before … [date of application of this Regulation], and devices, for which the conformity assessment procedure pursuant to Article 48 does not require the involvement of a notified body, that were registered in Eudamed in accordance with Article 26(1) before … [date of application of this Regulation] may be placed on the market or put into service without the need to undertake a new or additional conformity assessment. Annex IX, Sections 2.4. and 4.11., Annex X, Section 5, and Annex XI, Section 3.4., as applicable, shall apply for changes requiring prior approval.
 

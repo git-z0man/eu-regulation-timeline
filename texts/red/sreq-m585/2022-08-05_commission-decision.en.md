@@ -205,7 +205,8 @@ No Reference information Deadline for the adoption by the ESOs
 <a id="annex-ii"></a>
 ## Annex II – Requirements for the harmonised standards referred to in Article 1
 
-Part A. General requirements for the harmonised standards listed in Annex I
+<a id="annex-ii-part-a"></a>
+### Part A – General requirements for the harmonised standards listed in Annex I
 
 1. Legal requirements to be supported by the harmonised standards
 
@@ -241,7 +242,8 @@ The elements listed in points (a) and (b) shall be described in an exhaustive ma
 
 1.7. Each harmonised standard shall refer to this Decision.
 
-Part B. Specific requirements for the harmonised standards listed in Annex I
+<a id="annex-ii-part-b"></a>
+### Part B – Specific requirements for the harmonised standards listed in Annex I
 
 1. Requirements for all harmonised standards
 

@@ -67,7 +67,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 - **By year:** 2022: 1, 2023: 64, 2024: 2
 - **By the Member's role:** Shadow rapporteur 31, Rapporteur 18, Shadow rapporteur for opinion 12, Other member 5, Rapporteur for opinion 1
 - **By kind of contact:** Companies & groups 42, Trade and business associations 37, Non-governmental organisations, platforms and networks and similar 15, Organisations without register link on the MEP's list 9, Not matched to the register 7, Think tanks and research institutions 5, No longer in the register 4, Public bodies (not in the register) 3, Trade unions and professional associations 2, Natural persons (not named) 1, Professional consultancies 1
-- **European Commission:** 9 meetings with 12 registered organisations whose subject names this act (lower bound)
+- **European Commission:** 16 meetings with 18 registered organisations whose subject names this act (lower bound)
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ Votes by political group; no Member's vote is shown. A group counts as in favour
 | [KALJURAND Marina](https://www.europarl.europa.eu/meps/en/197491) | Other member | 1 |
 | [LØKKEGAARD Morten](https://www.europarl.europa.eu/meps/en/96709) | Rapporteur for opinion | 1 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0272%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0272%28COD%29), read 19 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 18 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 19 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Notes

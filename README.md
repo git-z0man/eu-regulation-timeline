@@ -1,4 +1,4 @@
-<!-- as_of: 2026-12-30 -->
+<!-- as_of: 2026-12-31 -->
 # EU regulation timeline
 
 When do EU rules on cybersecurity, AI and products start to apply, and what do they
@@ -7,7 +7,7 @@ criticality rating per company profile.
 
 **Interactive page:** <https://git-z0man.github.io/eu-regulation-timeline/>
 
-As of **30 December 2026**. Dates are taken from the legal texts (links open EUR-Lex).
+As of **31 December 2026**. Dates are taken from the legal texts (links open EUR-Lex).
 Criticality is computed from the dates and is an orientation for planning, not legal
 advice. This repository is generated automatically; please do not open pull requests
 against the files.
@@ -42,14 +42,14 @@ Editable in draw.io: [`machinery-builder.drawio`](machinery-builder.drawio) · I
 | 🔴 | [CRA – Reg. 2024/2847](http://data.europa.eu/eli/reg/2024/2847/oj) | act | obligations start 11 Dec 2027 | 11 Dec 2027 Full application | Connected machines and their software are products with digital elements; security by design, SBOM, vulnerability handling, 24 h / 72 h reporting. |
 | 🔴 | [Machinery Reg. 2023/1230](http://data.europa.eu/eli/reg/2023/1230/oj) | act | obligations start 20 Jan 2027 | 20 Jan 2027 Applies | Replaces the Machinery Directive; safety of software and AI, protection against corruption, digital instructions. |
 | 🔴 | [PLD – Dir. 2024/2853](http://data.europa.eu/eli/dir/2024/2853/oj) | act | obligations started 09 Dec 2026 | – | Software is a product; liability for defects including missing security updates, for products placed from 9 Dec 2026. |
-| 🟠 | [AI Act – Reg. 2024/1689](http://data.europa.eu/eli/reg/2024/1689/oj) | prepare | obligations start 02 Aug 2028 | 02 Dec 2027 High-risk Annex III | AI safety components in machines are high-risk (Annex I); rules apply from 2 Aug 2028 after the Omnibus. |
+| 🟠 | [Digitalisation & common specs](http://data.europa.eu/eli/reg/2026/2810/oj) | prepare | obligations start 13 Jul 2029 | 19 Jan 2029 Directive: transposition, common specifications | Regulation (EU) 2026/2810 and Directive (EU) 2026/2867, published 29 Dec 2026. Digital declaration of conformity and instructions for machinery from 13 Jul 2029, for EMC, LVD and RED products from 19 Jul 2029 (paper on request up to 24 months after purchase); common specifications where harmonised standards are missing. |
+| 🟢 | [AI Act – Reg. 2024/1689](http://data.europa.eu/eli/reg/2024/1689/oj) | operate | applies | 02 Dec 2027 High-risk Annex III | Machines are in Section B of Annex I since the AI Omnibus (Reg. 2026/1744); for AI that is high-risk as a safety component of a machine only Art. 6(1), 60a and 102 to 112 AI Act apply. Its requirements come into the Machinery Regulation by delegated acts applying by 2 Aug 2028 (see Machinery Reg.). |
 | 🟢 | [GPSR – Reg. 2023/988](http://data.europa.eu/eli/reg/2023/988/oj) | operate | applies | – | Consumer machinery and spare parts; safety, recalls, online sales. |
 | 🟢 | [MSR – Reg. 2019/1020](http://data.europa.eu/eli/reg/2019/1020/oj) | operate | applies | – | Market surveillance of machinery and other CE-marked products. A machine under the Machinery Directive (listed in Art. 4(5) MSR) may be placed on the market only with an economic operator established in the Union who answers to the authorities (Art. 4 MSR), also for online sales. To be merged into the European Product Act. |
 | 🟢 | [NIS-2 – Dir. 2022/2555](http://data.europa.eu/eli/dir/2022/2555/oj) | operate | applies | – | Medium and large machinery manufacturers are important entities (Annex II); risk management, incident reporting, supply chain. |
 | 🟢 | [RED cyber DA 2022/30](http://data.europa.eu/eli/reg_del/2022/30/oj) | operate | applies | 11 Dec 2027 Repealed, CRA takes over | Machines with radio modules (Wi-Fi, Bluetooth, cellular); EN 18031 until the CRA takes over. |
 | 🔵 | [CSA 2019/881 → CSA2](http://data.europa.eu/eli/reg/2019/881/oj) | monitor | certification under the CSA is voluntary; CSA2 may shape CRA conformity assessment | – | EUCC certification; CSA2 proposes ICT supply-chain rules and may shape CRA conformity. |
 | 🔵 | [Digital Omnibus (data, incident reporting)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837) | monitor | proposal or legislative procedure | – | Data Act (machine data, trade secrets); one entry point for incident reports, a CRA notification counts for NIS-2. |
-| 🔵 | [Digitalisation & common specs](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0504) | monitor | proposal or legislative procedure | – | Agreed 9 Jun 2026, applies 30 months after entry into force. Digital declaration of conformity and instructions; common specifications; amends the Machinery Regulation. |
 | 🔵 | [EPA (NLF revision)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC1184) | monitor | proposal or legislative procedure | – | New horizontal product framework replacing the NLF acts; CE marking, conformity assessment, digital product information. |
 | 🔵 | [Industrial Accelerator Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100) | monitor | proposal or legislative procedure | – | "Made in Europe" criteria for public support; amends the NZIA: no high-risk suppliers (CSA2) in control and SCADA systems of energy auctions. |
 | 🔵 | [NSR (revision of Reg. 1025/2012)](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0780) | monitor | proposal or legislative procedure | – | Proposed 6 Oct 2026 (COM(2026) 780), replaces Reg. 1025/2012 six months after entry into force (Art. 43; entry into force expected in 2028), without transitional rules. Free online access to referenced standards (Art. 5); interim deliverables, designated standards development organisations and common specifications when the ESOs are late (Arts. 2(7), 29, 32). M/606 (CRA) expires before, M/605 phase 2 (machinery, due 2034) runs across the switch; Art. 20 MR and Art. 27 CRA still name only harmonised standards. |

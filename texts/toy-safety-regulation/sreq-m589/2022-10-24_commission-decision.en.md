@@ -216,7 +216,8 @@ Reference information Deadline for the adoption by the ESOs
 <a id="annex-ii"></a>
 ## Annex II – Requirements for the standards referred to in Article 1
 
-Part A. General requirements for standards listed in Annex I
+<a id="annex-ii-part-a"></a>
+### Part A – General requirements for standards listed in Annex I
 
 1. Legal requirements to be supported by the harmonised standards
 
@@ -258,7 +259,8 @@ The harmonised standards concerning safety of toys shall be drafted and revised 
 
 CEN and Cenelec shall include in each harmonised standard a clear and precise description of the correspondence between the clauses of the standard and the essential safety requirements set out in Article 10 of Directive 2009/48/EC and Annex II to that Directive that it aims to cover.
 
-Part B. Specific requirements for drafting new standards listed in Table 1 of Annex I
+<a id="annex-ii-part-b"></a>
+### Part B – Specific requirements for drafting new standards listed in Table 1 of Annex I
 
 1. Requirements for all standards
 

@@ -26,33 +26,33 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **I.** ++**BACKGROUND**++
 
-1. The Commission put forward a fourth Omnibus package (‘Omnibus IV’) on 21 May 2025. It contains two proposals aiming to extend certain mitigating measures for small and medium-sized enterprises (SMEs) to small mid-cap enterprises (SMCs), two proposals regarding digitalisation and alignment of common specifications, and a ‘stop-the-clock’ proposal on certain obligations regarding battery due diligence. This note concerns the proposal for a Regulation and a Directive on digitalisation and common specifications.
+1. The ++Commission++ put forward a fourth Omnibus package (‘Omnibus IV’) on 21 May 2025. It contains two proposals aiming to extend certain mitigating measures for small and medium-sized enterprises (SMEs) to small mid-cap enterprises (SMCs), two proposals regarding digitalisation and alignment of common specifications, and a ‘stop-the-clock’ proposal on certain obligations regarding battery due diligence. This note concerns the proposal for a Regulation and a Directive on digitalisation and common specifications.
 
-2. On digitalisation, the proposal follows up on a broader strategy to prioritise digital formats with the aim of eliminating paper-based requirements in product legislation. In particular, the proposal foresees the digitalisation of the EU declaration of conformity, as well as the exchanges between competent national authorities and economic operators. The proposal additionally gives the possibility for manufacturers to provide instructions for use to end users in digital format in lieu of paper; it also foresees the insertion of a ‘digital contact’ in the manufacturer's information to be indicated on products placed on the market.
+2. On ++digitalisation++, the proposal follows up on a broader strategy to prioritise digital formats with the aim of eliminating paper-based requirements in product legislation. In particular, the proposal foresees the digitalisation of the EU declaration of conformity, as well as the exchanges between competent national authorities and economic operators. The proposal additionally gives the possibility for manufacturers to provide instructions for use to end users in digital format in lieu of paper; it also foresees the insertion of a ‘digital contact’ in the manufacturer's information to be indicated on products placed on the market.
 
-3. Furthermore, the proposal introduces alternative solutions to prove compliance of a product with EU rules via ‘a common specification’ in situations where harmonised standards do not exist or where they are insufficient.
+3. Furthermore, the proposal introduces alternative solutions to prove compliance of a product with EU rules via ‘a ++common specification++’ in situations where harmonised standards do not exist or where they are insufficient.
 
 **II.** ++**STATE OF PLAY**++
 
-4. The Antici Group on Simplification (AGS) met on 28 May, 4, 10, 16 and 25 June, 24 July and 1 and 11 September to examine the Commission proposals and prepare Presidency compromise texts. Following a swift procedure applied with the utmost priority by both co-legislators, the ‘stop-the-clock’ text on certain battery due diligence obligations was adopted by the Council on 18 July 2025 ^(1).
+4. The ++Antici Group on Simplification (AGS)++ met on 28 May, 4, 10, 16 and 25 June, 24 July and 1 and 11 September to examine the Commission proposals and prepare Presidency compromise texts. Following a swift procedure applied with the utmost priority by both co-legislators, the ‘stop-the-clock’ text on certain battery due diligence obligations was adopted by the Council on 18 July 2025 ^(1).
 
 **III.** ++**KEY COMPROMISE ELEMENTS**++
 
 5. Upon request of delegations, the Presidency deleted the proposed amendments to the Regulation on requirements for accreditation and market surveillance relating to the marketing of products, as it is not a product-related regulation and was therefore considered out of scope.
 
-6. For common specifications, in response to the request of delegations, the Presidency aligned the text with the approach agreed in the Toy Safety Regulation ^(2) (Article 14) earlier this year. The compromise text makes it clear that the common specifications should only serve as a fallback option when harmonised standards are not available or insufficient.
+6. For ++common specifications++, in response to the request of delegations, the ++Presidency++ aligned the text with the approach agreed in the Toy Safety Regulation ^(2) (Article 14) earlier this year. The compromise text makes it clear that the common specifications should only serve as a fallback option when harmonised standards are not available or insufficient.
 
-7. On digitalisation, the Presidency introduced further clarifications regarding the access to digitally available information and to a company’s ‘digital contact’. It is also ensured that in cases where there is a risk of serious harm to consumers, safety information is always available in paper form.
+7. On ++digitalisation++, the ++Presidency++ introduced further clarifications regarding the access to digitally available information and to a company’s ‘digital contact’. It is also ensured that in cases where there is a risk of serious harm to consumers, safety information is always available in paper form.
 
-8. The deadline to transpose amendments to the Directive was extended to 24 months.
+8. ++The deadline to transpose amendments++ to the Directive was extended to 24 months.
 
-9. Finally, one delegation requested to include an additional amendment to the Ecodesign for Sustainable Products Regulation ^(3) to prolong the validity of the transitional continued application of Directive 2009/125/EC ^(4) for a number of product groups by two years to 31 December 2028. The proposal received support from several delegations and the Presidency therefore proposes to include it in the compromise text.
+9. Finally, one delegation requested to include an additional amendment to the ++Ecodesign for++ ++Sustainable Products Regulation ^(3)++ to prolong the validity of the transitional continued application of Directive 2009/125/EC ^(4) for a number of product groups by two years to 31 December 2028. The proposal received support from several delegations and the Presidency therefore proposes to include it in the compromise text.
 
 10. The Presidency compromise text on the Regulation is set out in Annex I and the Presidency compromise text on the Directive is set out in Annex II. Changes compared to the Commission proposal are marked in **bold**, deletions in ~~strikethrough~~.
 
 **IV.** ++**CONCLUSION**++
 
-11. The Permanent Representatives Committee is invited to agree on a mandate with regard to the proposed Regulation and Directive, as set out in the Annexes to this note, and to invite the Presidency to conduct negotiations with the European Parliament on the basis of this mandate.
+11. The ++Permanent Representatives Committee++ is invited to agree on a mandate with regard to the proposed Regulation and Directive, as set out in the ++Annexes++ to this note, and to invite the Presidency to conduct negotiations with the European Parliament on the basis of this mandate.
 
 12. In accordance with the approach to legislative transparency endorsed by Coreper on 14 July 2023, and in full consistency with Regulation (EC) 1049/2001 and the Council’s Rules of Procedure, the text of the mandate thus agreed will be made public unless the Permanent Representatives Committee objects.
 

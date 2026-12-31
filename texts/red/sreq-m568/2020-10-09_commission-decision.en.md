@@ -179,7 +179,8 @@ Reference information Deadline for the adoption ^(1) by the European Standardisa
 <a id="annex-ii"></a>
 ## Annex II – Requirements for the harmonised standards referred to in Article 1(1)
 
-Part A. General requirements
+<a id="annex-ii-part-a"></a>
+### Part A – General requirements
 
 1. Legal requirements to be supported by the harmonised standards
 
@@ -223,7 +224,8 @@ Part A. General requirements
 
 By Implementing Decision C(2015) 5376 ^(2), the Commission made a request to the European Committee for Electrotechnical Standardisation (CENELEC) and ETSI for the drafting and revision of harmonised standards for radio equipment in support of Directive 2014/53/EU. Implementing Decision C(2015) 5376 does not include a request to draft or revise harmonised standards in support of the application of the requirements set out in Article 3(3)(g) of Directive 2014/53/EU in conjunction with Article 1 of Delegated Regulation (EU) 2019/320. Therefore, the harmonised standards listed in Annex I are not covered by Implementing Decision C(2015) 5376.
 
-Part B. Specific requirements
+<a id="annex-ii-part-b"></a>
+### Part B – Specific requirements
 
 1. Requirements for all harmonised standards listed in Annex I
 

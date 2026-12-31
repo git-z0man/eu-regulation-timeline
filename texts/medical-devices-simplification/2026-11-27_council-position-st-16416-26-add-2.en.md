@@ -24,7 +24,7 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **16416/26** **ADD 2** **Interinstitutional File:** ++**2025/0404 (COD)**++ **SAN 833** **PHARM 210** **MI 1270** **COMPET 1439** **CODEC 2285** ++**NOTE**++ From: General Secretariat of the Council To: Council Subject: Proposal for a REGULATION OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I - General approach
 
-Delegations will find in Annex the compromise proposed by the Presidency for the Annexes to the above-mentioned proposal.
+Delegations will find in ++Annex++ the compromise proposed by the Presidency for the Annexes to the above-mentioned proposal.
 
 ++**ANNEX**++
 

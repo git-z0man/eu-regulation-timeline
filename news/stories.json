@@ -1,7 +1,85 @@
 {
- "edition": "2026-12-30",
- "previous": "2026-12-29",
+ "edition": "2026-12-31",
+ "previous": "2026-12-30",
  "stories": [
+  {
+   "id": "product-digitalisation-directive/oj",
+   "kind": "adopted",
+   "desk": "Legislation",
+   "date": "2026-12-29",
+   "act": "product-digitalisation-directive",
+   "kicker": "Omnibus IV – Digitalisation and common specifications (Directive)",
+   "kicker_de": "Omnibus IV – Digitalisation and common specifications (Directive)",
+   "headline": "Omnibus IV – Digitalisation and common specifications (Directive) published in the Official Journal",
+   "deck": "Digitalisation and common specifications in product legislation (Directive).",
+   "headline_de": "Omnibus IV – Digitalisation and common specifications (Directive) im Amtsblatt veröffentlicht",
+   "deck_de": "Digitalisation and common specifications in product legislation (Directive).",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Act page",
+     "../acts/product-digitalisation-directive.html"
+    ],
+    [
+     "EUR-Lex",
+     "https://eur-lex.europa.eu/eli/reg/32026L2867"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 111,
+   "crumbs": {
+    "en": [
+     "Omnibus IV – Digitalisation and common specifications (Directive)",
+     "Legislation"
+    ],
+    "de": [
+     "Omnibus IV – Digitalisation and common specifications (Directive)",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-31"
+  },
+  {
+   "id": "product-digitalisation-regulation/oj",
+   "kind": "adopted",
+   "desk": "Legislation",
+   "date": "2026-12-29",
+   "act": "product-digitalisation-regulation",
+   "kicker": "Omnibus IV – Digitalisation and common specifications (Regulation)",
+   "kicker_de": "Omnibus IV – Digitalisation and common specifications (Regulation)",
+   "headline": "Omnibus IV – Digitalisation and common specifications (Regulation) published in the Official Journal",
+   "deck": "Digitalisation and common specifications in product legislation (Regulation).",
+   "headline_de": "Omnibus IV – Digitalisation and common specifications (Regulation) im Amtsblatt veröffentlicht",
+   "deck_de": "Digitalisation and common specifications in product legislation (Regulation).",
+   "facts": [],
+   "facts_de": [],
+   "links": [
+    [
+     "Act page",
+     "../acts/product-digitalisation-regulation.html"
+    ],
+    [
+     "EUR-Lex",
+     "https://eur-lex.europa.eu/eli/reg/32026R2810"
+    ]
+   ],
+   "items": [],
+   "brief": null,
+   "score": 111,
+   "crumbs": {
+    "en": [
+     "Omnibus IV – Digitalisation and common specifications (Regulation)",
+     "Legislation"
+    ],
+    "de": [
+     "Omnibus IV – Digitalisation and common specifications (Regulation)",
+     "Gesetzgebung"
+    ]
+   },
+   "added": "2026-12-31"
+  },
   {
    "id": "industrial-accelerator-act/ep-vote/Plenary-confirms-mandate-for-trilogues-2026-12-17",
    "kind": "ep-vote",
@@ -28,7 +106,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 44,
+   "score": 42,
    "crumbs": {
     "en": [
      "Industrial Accelerator Act",
@@ -79,7 +157,7 @@
     "en": "The procedure reached a new step: Parliament's vote (before: Referral to EP committee).",
     "de": "Das Verfahren hat einen neuen Schritt erreicht: Abstimmung im Plenum des Parlaments (zuvor: Überweisung an den Ausschuss des Parlaments)."
    },
-   "score": 44,
+   "score": 42,
    "ladder": {
     "place": {
      "en": [
@@ -177,7 +255,7 @@
     "en": "A step further: prEN 50770-1-1:2027 to Drafting EN; 1 only changed status within their step (Voting prEN); 8 without an earlier status on record (EN 304 635, EN 304 623, EN 304 620 …).",
     "de": "Einen Schritt weiter: prEN 50770-1-1:2027 auf Entwurf EN; 1 nur mit neuem Status im selben Schritt (Umfrage prEN); 8 ohne früheren Stand in den Daten (EN 304 635, EN 304 623, EN 304 620 …)."
    },
-   "score": 44,
+   "score": 42,
    "tree": {
     "other": {
      "CEN-CENELEC": {
@@ -359,134 +437,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "industrial-accelerator-act/mandate/ST-17079-26",
-   "kind": "mandate",
-   "desk": "Legislation",
-   "date": "2026-12-16",
-   "act": "industrial-accelerator-act",
-   "kicker": "Industrial Accelerator Act",
-   "kicker_de": "IAA",
-   "headline": "Industrial Accelerator Act · Council: negotiating mandate",
-   "deck": "Council negotiating mandate. Draft until Coreper agrees it; trilogues follow.",
-   "headline_de": "IAA · Rat: Verhandlungsmandat",
-   "deck_de": "Titel im Original: Mandate for negotiations with the European Parliament. Entwurf, bis Coreper es billigt; dann folgen Trilogverhandlungen.",
-   "facts": [
-    "Draft, not law"
-   ],
-   "facts_de": [
-    "Entwurf, kein Recht"
-   ],
-   "links": [
-    [
-     "Procedure",
-     "../procedures/industrial-accelerator-act.html"
-    ],
-    [
-     "Document",
-     "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110648"
-    ]
-   ],
-   "items": [],
-   "brief": null,
-   "score": 42,
-   "not_public": true,
-   "crumbs": {
-    "en": [
-     "Industrial Accelerator Act",
-     "Legislation"
-    ],
-    "de": [
-     "IAA",
-     "Gesetzgebung"
-    ]
-   },
-   "added": "2026-12-19"
-  },
-  {
-   "id": "medical-devices-simplification/ep-vote/P10-TA-2026-0433",
-   "kind": "ep-vote",
-   "desk": "Legislation",
-   "date": "2026-12-16",
-   "act": "medical-devices-simplification",
-   "kicker": "Simplification of the medical devices rules",
-   "kicker_de": "MDR/IVDR-Vereinfachung",
-   "headline": "Simplification of the medical devices rules: Plenary adopts amendments (mandate for trilogues)",
-   "deck": "Amendments adopted by the European Parliament on 16 December 2026 (P10_TA(2026)0433) on the Commission proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations; the plenary referred the matter back to the Committee on Public Health for interinstitutional negotiations, so the text is Parliament's basis for the talks with the Council, not law, and can still change.",
-   "headline_de": "MDR/IVDR-Vereinfachung: neuer Schritt im Verfahren",
-   "deck_de": "Amendments adopted by the European Parliament on 16 December 2026 (P10_TA(2026)0433) on the Commission proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations; the plenary referred the matter back to the Committee on Public Health for interinstitutional negotiations, so the text is Parliament's basis for the talks with the Council, not law, and can still change.",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Procedure",
-     "../procedures/medical-devices-simplification.html"
-    ],
-    [
-     "Document",
-     "https://www.europarl.europa.eu/doceo/document/TA-10-2026-0433_EN.pdf"
-    ]
-   ],
-   "items": [],
-   "brief": {
-    "status": "summary",
-    "en": "It is the committee's report A10-0326/2026 with a few corrections only, among them the condition on Regulation (EC) No 1394/2007 for products with substances of human origin and the wording of the 90-day limit for the on-site assessment of an applicant notified body. It therefore keeps the committee's links to the AI Act and the Cyber Resilience Act: connected devices would have to meet the CRA's essential cybersecurity and vulnerability handling requirements, devices that are high-risk AI systems get AI-specific requirements, and actively exploited vulnerabilities and severe incidents would be reported within 24 hours through Eudamed.",
-    "de": "It is the committee's report A10-0326/2026 with a few corrections only, among them the condition on Regulation (EC) No 1394/2007 for products with substances of human origin and the wording of the 90-day limit for the on-site assessment of an applicant notified body. It therefore keeps the committee's links to the AI Act and the Cyber Resilience Act: connected devices would have to meet the CRA's essential cybersecurity and vulnerability handling requirements, devices that are high-risk AI systems get AI-specific requirements, and actively exploited vulnerabilities and severe incidents would be reported within 24 hours through Eudamed.",
-    "lang": "en"
-   },
-   "score": 42,
-   "deck_lang": "en",
-   "crumbs": {
-    "en": [
-     "Simplification of the medical devices rules",
-     "Legislation"
-    ],
-    "de": [
-     "MDR/IVDR-Vereinfachung",
-     "Gesetzgebung"
-    ]
-   },
-   "added": "2026-12-19"
-  },
-  {
-   "id": "medical-devices-simplification/ep-vote/Plenary-refers-back-for-trilogues-2026-12-16",
-   "kind": "ep-vote",
-   "desk": "Legislation",
-   "date": "2026-12-16",
-   "act": "medical-devices-simplification",
-   "kicker": "Simplification of the medical devices rules",
-   "kicker_de": "MDR/IVDR-Vereinfachung",
-   "headline": "Simplification of the medical devices rules: Plenary refers back for trilogues",
-   "deck": "European Parliament.",
-   "headline_de": "MDR/IVDR-Vereinfachung: neuer Schritt im Verfahren",
-   "deck_de": "Europäisches Parlament (im Original): Plenary refers back for trilogues",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Procedure",
-     "../procedures/medical-devices-simplification.html"
-    ],
-    [
-     "Document",
-     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0404%28COD%29"
-    ]
-   ],
-   "items": [],
-   "brief": null,
-   "score": 42,
-   "crumbs": {
-    "en": [
-     "Simplification of the medical devices rules",
-     "Legislation"
-    ],
-    "de": [
-     "MDR/IVDR-Vereinfachung",
-     "Gesetzgebung"
-    ]
-   },
-   "added": "2026-12-19"
-  },
-  {
    "id": "csa2/released/2026-12-21",
    "kind": "released",
    "desk": "Documents",
@@ -523,7 +473,7 @@
     "de": "WK 16145/26: Presidency second compromise text on Title IV (security of ICT supply chains, Articles 98-117) of the CSA2 proposal, WK 16145/26 of 23 October 2026, sent by the General Secretariat of the Council to the Horizontal Working Party on Cyber Issues; a draft, not law and not the Council's position, which can still change.",
     "lang": "en"
    },
-   "score": 42,
+   "score": 40,
    "crumbs": {
     "en": [
      "Cybersecurity Act 2",
@@ -572,7 +522,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 41,
+   "score": 39,
    "crumbs": {
     "en": [
      "Cyber Resilience Act",
@@ -584,69 +534,6 @@
     ]
    },
    "added": "2026-12-23"
-  },
-  {
-   "id": "industrial-accelerator-act/forecast/shift/2026-W51",
-   "kind": "forecast-shift",
-   "desk": "Analysis",
-   "date": "2026-12-16",
-   "act": "industrial-accelerator-act",
-   "kicker": "Industrial Accelerator Act",
-   "kicker_de": "IAA",
-   "headline": "Industrial Accelerator Act: forecast earlier by 9 months",
-   "deck": "Median of publication in the Official Journal now Oct 2027; reported on 15 Dec 2026 as Jun 2028.",
-   "headline_de": "IAA: Prognose 9 Monate früher",
-   "deck_de": "Median der Veröffentlichung im Amtsblatt jetzt Okt. 2027; am 15. Dez. 2026 gemeldet: Juni 2028.",
-   "facts": [
-    "Was: Jun 2028",
-    "Now: Oct 2027",
-    "-262 days"
-   ],
-   "facts_de": [
-    "Bisher: Juni 2028",
-    "Jetzt: Okt. 2027",
-    "-262 Tage"
-   ],
-   "links": [
-    [
-     "Forecast",
-     "../forecast/industrial-accelerator-act.html"
-    ],
-    [
-     "Procedure",
-     "../procedures/industrial-accelerator-act.html"
-    ]
-   ],
-   "items": [],
-   "brief": {
-    "status": "rule",
-    "en": "The procedure reached a new step: Trilogues can start (before: Referral to EP committee).",
-    "de": "Das Verfahren hat einen neuen Schritt erreicht: Beginn der Trilogverhandlungen (zuvor: Überweisung an den Ausschuss des Parlaments)."
-   },
-   "score": 40,
-   "ladder": {
-    "place": {
-     "en": [
-      "Forecast"
-     ],
-     "de": [
-      "Prognose"
-     ]
-    }
-   },
-   "crumbs": {
-    "en": [
-     "Industrial Accelerator Act",
-     "Analysis",
-     "Forecast"
-    ],
-    "de": [
-     "IAA",
-     "Analyse",
-     "Prognose"
-    ]
-   },
-   "added": "2026-12-16"
   },
   {
    "id": "ai-act/standards/M613/2026-W52",
@@ -689,7 +576,7 @@
     "en": "A step further: prEN 18229-2 to Drafting EN; 1 without an earlier status on record (prEN 18229-1).",
     "de": "Einen Schritt weiter: prEN 18229-2 auf Entwurf EN; 1 ohne früheren Stand in den Daten (prEN 18229-1)."
    },
-   "score": 38,
+   "score": 36,
    "tree": {
     "": {
      "CEN-CENELEC": {
@@ -787,7 +674,7 @@
     }
    ],
    "brief": null,
-   "score": 37,
+   "score": 35,
    "tree": {
     "vertical": {
      "ETSI": {
@@ -870,7 +757,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 34,
+   "score": 32,
    "crumbs": {
     "en": [
      "Cyber Resilience Act",
@@ -921,7 +808,7 @@
     "en": "On 25 Mar 2026, when the procedure reached its current step, the median of publication in the Official Journal was 25 Aug 2027; it held within 14 days only if the step came by 16 Dec 2026. The step is overdue: the median now stands at 7 Mar 2028. If the step came on 17 Dec 2026, the median would be 16 Sep 2027.",
     "de": "Am 25. März 2026, als das Verfahren seinen jetzigen Schritt erreichte, lag der Median der Veröffentlichung im Amtsblatt beim 25. Aug. 2027; er hielt sich nur dann innerhalb von 14 Tagen, wenn der Schritt bis 16. Dez. 2026 kam. Der Schritt steht aus: der Median liegt jetzt beim 7. März 2028. Käme der Schritt am 17. Dez. 2026, läge der Median beim 16. Sept. 2027."
    },
-   "score": 29,
+   "score": 27,
    "ladder": {
     "place": {
      "en": [
@@ -983,7 +870,7 @@
     }
    ],
    "brief": null,
-   "score": 28,
+   "score": 26,
    "tree": {
     "vertical": {
      "ETSI": {
@@ -1045,84 +932,6 @@
    "added": "2026-12-15"
   },
   {
-   "id": "product-digitalisation-directive/legislation/Signature-by-the-Presidents-of-EP-and-Council-2026-12-16",
-   "kind": "legislation",
-   "desk": "Legislation",
-   "date": "2026-12-16",
-   "act": "product-digitalisation-directive",
-   "kicker": "Omnibus IV – Digitalisation and common specifications (Directive)",
-   "kicker_de": "Omnibus IV – Digitalisation and common specifications (Directive)",
-   "headline": "Omnibus IV – Digitalisation and common specifications (Directive): Signature by the Presidents of EP and Council",
-   "deck": "Signature and publication.",
-   "headline_de": "Omnibus IV – Digitalisation and common specifications (Directive): Unterzeichnung durch die Präsidenten von EP und Rat",
-   "deck_de": "Signature and publication.",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Procedure",
-     "../procedures/product-digitalisation-directive.html"
-    ],
-    [
-     "Document",
-     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0133%28COD%29"
-    ]
-   ],
-   "items": [],
-   "brief": null,
-   "score": 27,
-   "crumbs": {
-    "en": [
-     "Omnibus IV – Digitalisation and common specifications (Directive)",
-     "Legislation"
-    ],
-    "de": [
-     "Omnibus IV – Digitalisation and common specifications (Directive)",
-     "Gesetzgebung"
-    ]
-   },
-   "added": "2026-12-17"
-  },
-  {
-   "id": "product-digitalisation-regulation/legislation/Signature-by-the-Presidents-of-EP-and-Council-2026-12-16",
-   "kind": "legislation",
-   "desk": "Legislation",
-   "date": "2026-12-16",
-   "act": "product-digitalisation-regulation",
-   "kicker": "Omnibus IV – Digitalisation and common specifications (Regulation)",
-   "kicker_de": "Omnibus IV – Digitalisation and common specifications (Regulation)",
-   "headline": "Omnibus IV – Digitalisation and common specifications (Regulation): Signature by the Presidents of EP and Council",
-   "deck": "Signature and publication.",
-   "headline_de": "Omnibus IV – Digitalisation and common specifications (Regulation): Unterzeichnung durch die Präsidenten von EP und Rat",
-   "deck_de": "Signature and publication.",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Procedure",
-     "../procedures/product-digitalisation-regulation.html"
-    ],
-    [
-     "Document",
-     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0134%28COD%29"
-    ]
-   ],
-   "items": [],
-   "brief": null,
-   "score": 27,
-   "crumbs": {
-    "en": [
-     "Omnibus IV – Digitalisation and common specifications (Regulation)",
-     "Legislation"
-    ],
-    "de": [
-     "Omnibus IV – Digitalisation and common specifications (Regulation)",
-     "Gesetzgebung"
-    ]
-   },
-   "added": "2026-12-17"
-  },
-  {
    "id": "chips-act-2/released/2026-12-21",
    "kind": "released",
    "desk": "Documents",
@@ -1154,7 +963,7 @@
     }
    ],
    "brief": null,
-   "score": 27,
+   "score": 25,
    "crumbs": {
     "en": [
      "Chips Act 2.0",
@@ -1213,7 +1022,7 @@
     "de": "WK 18171/26: Working document of the Presidency of 24 November 2026 (WK 18171/26): the clean version of the fourth Presidency compromise text on the Industrial Accelerator Act proposal, that is the text of ST 15418/26 of 23 November 2026 with its changes applied and without marks; a Presidency draft, not law, which can still change. ST 15418/26: Fourth Presidency compromise text of 23 November 2026 (ST 15418/26) on the Industrial Accelerator Act proposal, sent by the General Secretariat of the Council to delegations for the working party meeting of 27 November 2026 and marked against the third compromise text (ST 14387/26); a Presidency draft, not law, which can still change.",
     "lang": "en"
    },
-   "score": 21,
+   "score": 19,
    "crumbs": {
     "en": [
      "Industrial Accelerator Act",
@@ -1258,7 +1067,7 @@
     }
    ],
    "brief": null,
-   "score": 21,
+   "score": 19,
    "crumbs": {
     "en": [
      "EU Space Act",
@@ -1312,109 +1121,6 @@
     }
    ],
    "brief": null,
-   "score": 19,
-   "crumbs": {
-    "en": [
-     "Simplification of the medical devices rules",
-     "Legislation"
-    ],
-    "de": [
-     "MDR/IVDR-Vereinfachung",
-     "Gesetzgebung"
-    ]
-   },
-   "added": "2026-12-19"
-  },
-  {
-   "id": "debate/MTG-PL-2026-12-16-PVCRE-ITM-15",
-   "kind": "debate",
-   "desk": "Legislation",
-   "date": "2026-12-16",
-   "act": "space-act",
-   "kicker": "EU Space Act",
-   "kicker_de": "EU-Weltraumgesetz",
-   "headline": "EU Space Act: debate in Parliament",
-   "deck": "Council and Commission statements: EU Space Act.",
-   "headline_de": "EU-Weltraumgesetz: Aussprache im Parlament",
-   "deck_de": "Council and Commission statements (Titel im Original): EU Space Act.",
-   "facts": [
-    "Held 16 Dec 2026",
-    "Council and Commission statements",
-    "Speakers: Thomas Byrne (President-in-Office of the Council), Henna Virkkunen (Executive Vice-President of the Commission)",
-    "Political statements, not law"
-   ],
-   "facts_de": [
-    "Gehalten am 16. Dez. 2026",
-    "Council and Commission statements (im Original)",
-    "Rednerinnen und Redner: Thomas Byrne (President-in-Office of the Council), Henna Virkkunen (Executive Vice-President of the Commission)",
-    "Politische Erklärungen, kein Recht"
-   ],
-   "links": [
-    [
-     "Verbatim report (EP)",
-     "https://www.europarl.europa.eu/doceo/document/CRE-10-2026-12-16-ITM-015_EN.html"
-    ],
-    [
-     "Procedure file (EP)",
-     "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3026%28RSP%29"
-    ],
-    [
-     "Act page",
-     "../procedures/space-act.html"
-    ]
-   ],
-   "items": [],
-   "brief": null,
-   "score": 17,
-   "crumbs": {
-    "en": [
-     "EU Space Act",
-     "Legislation"
-    ],
-    "de": [
-     "EU-Weltraumgesetz",
-     "Gesetzgebung"
-    ]
-   },
-   "added": "2026-12-19"
-  },
-  {
-   "id": "medical-devices-simplification/released/2026-12-16",
-   "kind": "released",
-   "desk": "Documents",
-   "date": "2026-12-16",
-   "act": "medical-devices-simplification",
-   "kicker": "Simplification of the medical devices rules",
-   "kicker_de": "MDR/IVDR-Vereinfachung",
-   "headline": "Council releases 1 Simplification of the medical devices rules document",
-   "deck": "1 Council position: General approach. Listed as not public since 23 Nov 2026; now public in the register.",
-   "headline_de": "Rat gibt 1 Dokument zu MDR/IVDR-Vereinfachung frei",
-   "deck_de": "1 Ratsposition: General approach. Seit 23. Nov. 2026 als nicht öffentlich geführt, jetzt im Ratsregister abrufbar.",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Procedure",
-     "../procedures/medical-devices-simplification.html"
-    ]
-   ],
-   "items": [
-    {
-     "type": "Council position",
-     "type_de": "Ratsposition",
-     "rank": 2,
-     "ref": "ST 15342/26",
-     "date": "2026-11-20",
-     "title": "General approach",
-     "url": "https://data.consilium.europa.eu/doc/document/ST-15342-2026-INIT/en/pdf"
-    }
-   ],
-   "brief": {
-    "status": "summary",
-    "en": "ST 15342/26: Note of the General Secretariat of the Council of 20 November 2026 inviting the Permanent Representatives Committee to examine the Irish Presidency's compromise text on the proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations and to submit it to the Council (EPSCO, Health) with a view to a general approach on 8 December 2026; the compromise text itself is set out in the addenda ADD 1 and ADD 2, and it can still change.",
-    "de": "ST 15342/26: Note of the General Secretariat of the Council of 20 November 2026 inviting the Permanent Representatives Committee to examine the Irish Presidency's compromise text on the proposal to simplify the Medical Devices and In Vitro Diagnostic Medical Devices Regulations and to submit it to the Council (EPSCO, Health) with a view to a general approach on 8 December 2026; the compromise text itself is set out in the addenda ADD 1 and ADD 2, and it can still change.",
-    "lang": "en"
-   },
    "score": 17,
    "crumbs": {
     "en": [
@@ -1426,7 +1132,7 @@
      "Gesetzgebung"
     ]
    },
-   "added": "2026-12-17"
+   "added": "2026-12-19"
   },
   {
    "id": "red/standards/M536/2026-W51",
@@ -1436,10 +1142,10 @@
    "act": "red",
    "kicker": "Radio Equipment Directive",
    "kicker_de": "Funkanlagenrichtlinie",
-   "headline": "Radio Equipment Directive: 5 ETSI standards with a new status in week 51",
-   "deck": "2 adopted, 3 in drafting. Standardisation request M/536.",
-   "headline_de": "Funkanlagenrichtlinie: 5 ETSI-Normen mit neuem Status in KW 51",
-   "deck_de": "2 angenommen, 3 in der Ausarbeitung. Normungsauftrag M/536.",
+   "headline": "Radio Equipment Directive: 4 ETSI standards with a new status in week 51",
+   "deck": "2 adopted, 2 in drafting. Standardisation request M/536.",
+   "headline_de": "Funkanlagenrichtlinie: 4 ETSI-Normen mit neuem Status in KW 51",
+   "deck_de": "2 angenommen, 2 in der Ausarbeitung. Normungsauftrag M/536.",
    "facts": [
     "M/536"
    ],
@@ -1468,18 +1174,14 @@
     {
      "label": "EN 301 908-13: Drafting Stage – Work item adopted",
      "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=79454"
-    },
-    {
-     "label": "EN 303 687: Drafting Stage – Early draft",
-     "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=69134"
     }
    ],
    "brief": {
     "status": "rule",
-    "en": "1 only changed status within their step (Drafting prEN); 4 without an earlier status on record (EN 302 340, EN 301 427, EN 301 908-13 …).",
-    "de": "1 nur mit neuem Status im selben Schritt (Entwurf prEN); 4 ohne früheren Stand in den Daten (EN 302 340, EN 301 427, EN 301 908-13 …)."
+    "en": "1 only changed status within their step (Drafting prEN); 3 without an earlier status on record (EN 302 340, EN 301 427, EN 301 908-13).",
+    "de": "1 nur mit neuem Status im selben Schritt (Entwurf prEN); 3 ohne früheren Stand in den Daten (EN 302 340, EN 301 427, EN 301 908-13)."
    },
-   "score": 16,
+   "score": 13,
    "tree": {
     "": {
      "ETSI": {
@@ -1550,22 +1252,6 @@
          false,
          true
         ],
-        "also": []
-       }
-      ],
-      "BRAN": [
-       {
-        "project": "EN 303 687",
-        "title": "Harmonised Standard for access to radio spectrum",
-        "now": "Drafting Stage – Early draft",
-        "date": "2026-12-16",
-        "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=69134",
-        "step": [
-         1,
-         false,
-         true
-        ],
-        "prev": null,
         "also": []
        }
       ]
@@ -1639,7 +1325,7 @@
     "en": "2 only changed status within their step (Drafting prEN); 2 without an earlier status on record (EN 302 326-2, EN 300 328).",
     "de": "2 nur mit neuem Status im selben Schritt (Entwurf prEN); 2 ohne früheren Stand in den Daten (EN 302 326-2, EN 300 328)."
    },
-   "score": 15,
+   "score": 13,
    "tree": {
     "": {
      "ETSI": {
@@ -1735,67 +1421,6 @@
    "added": "2026-12-22"
   },
   {
-   "id": "medical-devices-simplification/forecast/reached/mandate/2026-12-16",
-   "kind": "forecast-step",
-   "desk": "Analysis",
-   "date": "2026-12-16",
-   "act": "medical-devices-simplification",
-   "kicker": "Simplification of the medical devices rules",
-   "kicker_de": "MDR/IVDR-Vereinfachung",
-   "headline": "Simplification of the medical devices rules: Trilogues can start reached",
-   "deck": "Trilogues can start on 16 Dec 2026.",
-   "headline_de": "MDR/IVDR-Vereinfachung: Beginn der Trilogverhandlungen erreicht",
-   "deck_de": "Beginn der Trilogverhandlungen am 16. Dez. 2026.",
-   "facts": [
-    "Step: Trilogues can start",
-    "Reached 16 Dec 2026"
-   ],
-   "facts_de": [
-    "Schritt: Beginn der Trilogverhandlungen",
-    "Erreicht 16. Dez. 2026"
-   ],
-   "links": [
-    [
-     "Forecast",
-     "../forecast/medical-devices-simplification.html"
-    ],
-    [
-     "Procedure",
-     "../procedures/medical-devices-simplification.html"
-    ]
-   ],
-   "items": [],
-   "brief": {
-    "status": "rule",
-    "en": "The forecast now starts from the next step.",
-    "de": "Die Prognose geht jetzt vom nächsten Schritt aus."
-   },
-   "score": 12,
-   "ladder": {
-    "place": {
-     "en": [
-      "Forecast"
-     ],
-     "de": [
-      "Prognose"
-     ]
-    }
-   },
-   "crumbs": {
-    "en": [
-     "Simplification of the medical devices rules",
-     "Analysis",
-     "Forecast"
-    ],
-    "de": [
-     "MDR/IVDR-Vereinfachung",
-     "Analyse",
-     "Prognose"
-    ]
-   },
-   "added": "2026-12-19"
-  },
-  {
    "id": "ehds/committee/2026-12-23",
    "kind": "committee",
    "desk": "Committees",
@@ -1817,7 +1442,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": 6,
+   "score": 4,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -1852,7 +1477,7 @@
    ],
    "items": [],
    "brief": null,
-   "score": -4,
+   "score": -6,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -1900,7 +1525,7 @@
     }
    ],
    "brief": null,
-   "score": -6,
+   "score": -8,
    "crumbs": {
     "en": [
      "European Health Data Space Regulation",
@@ -1944,7 +1569,7 @@
     }
    ],
    "brief": null,
-   "score": -6,
+   "score": -8,
    "crumbs": {
     "en": [
      "Radio Equipment Directive",
@@ -1988,7 +1613,7 @@
     }
    ],
    "brief": null,
-   "score": -7,
+   "score": -9,
    "crumbs": {
     "en": [
      "Net Zero Industry Act",
@@ -2000,50 +1625,6 @@
     ]
    },
    "added": "2026-12-25"
-  },
-  {
-   "id": "standardisation-regulation/committee/2026-12-16",
-   "kind": "committee",
-   "desk": "Committees",
-   "date": "2026-12-16",
-   "act": "standardisation-regulation",
-   "kicker": "Regulation on European standardisation",
-   "kicker_de": "Normungs-VO",
-   "headline": "Regulation on European standardisation: 2 committee documents",
-   "deck": "Committee on Standards.",
-   "headline_de": "Normungs-VO: 2 Ausschussdokumente",
-   "deck_de": "Committee on Standards (Titel im Original): Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Radio equipment RED (2026-12-01)",
-   "facts": [],
-   "facts_de": [],
-   "links": [
-    [
-     "Committee page",
-     "../procedures/standardisation-regulation.html"
-    ]
-   ],
-   "items": [
-    {
-     "label": "Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Radio equipment RED (2026-12-01)",
-     "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120227/1/consult"
-    },
-    {
-     "label": "Draft implementing act published: Written consultation of the Committee on Standards - Draft Standardisation request regarding Children's products (2026-12-11)",
-     "url": "https://ec.europa.eu/transparency/comitology-register/screen/documents/120231/1/consult"
-    }
-   ],
-   "brief": null,
-   "score": -8,
-   "crumbs": {
-    "en": [
-     "Regulation on European standardisation",
-     "Committees"
-    ],
-    "de": [
-     "Normungs-VO",
-     "Ausschüsse"
-    ]
-   },
-   "added": "2026-12-17"
   },
   {
    "id": "digital-decade/committee/2026-12-21",
@@ -2088,7 +1669,7 @@
     }
    ],
    "brief": null,
-   "score": -13,
+   "score": -15,
    "crumbs": {
     "en": [
      "Digital Decade Policy Programme 2030",
@@ -2171,6 +1752,7 @@
     "machinery-regulation",
     "market-surveillance",
     "pld",
+    "product-digitalisation-directive",
     "product-digitalisation-regulation",
     "standardisation-regulation",
     "standardisation-revision"

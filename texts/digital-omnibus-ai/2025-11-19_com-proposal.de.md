@@ -368,18 +368,14 @@ Die Verordnung (EU) 2024/1689 wird wie folgt geändert:
 - 4. Artikel 4 erhält folgende Fassung:
 
 <a id="ins-art-4"></a>
-### „Artikel 4
-
-KI-Kompetenz
+### „Artikel 4 – KI-Kompetenz
 
     Die Kommission und die Mitgliedstaaten halten die Anbieter und Betreiber von KI-Systemen dazu an, Maßnahmen zu ergreifen, die sicherstellen, dass ihr Personal und andere Personen, die in ihrem Auftrag mit dem Betrieb und der Nutzung von KI-Systemen befasst sind, über ein ausreichendes Maß an KI-Kompetenz verfügen, wobei ihre technischen Kenntnisse, ihre Erfahrung, ihr Ausbildungs- und Schulungsniveau und der Kontext, in dem die KI-Systeme eingesetzt werden sollen, sowie die Personen oder Personengruppen, bei denen die KI-Systeme eingesetzt werden sollen, zu berücksichtigen sind.“
 
 - 5. In Kapitel I wird folgender Artikel 4a eingefügt:
 
 <a id="ins-art-4a"></a>
-### „Artikel 4a
-
-    Verarbeitung besonderer Kategorien personenbezogener Daten zur Erkennung und Korrektur von Verzerrungen
+### „Artikel 4a – Verarbeitung besonderer Kategorien personenbezogener Daten zur Erkennung und Korrektur von Verzerrungen
 
   - (1) Soweit dies zur Erkennung und Korrektur von Verzerrungen im Zusammenhang mit Hochrisiko-KI-Systemen im Einklang mit Artikel 10 Absatz 2 Buchstaben f und g dieser Verordnung erforderlich ist, dürfen die Anbieter solcher Systeme ausnahmsweise besondere Kategorien personenbezogener Daten verarbeiten, wobei sie angemessene Vorkehrungen zum Schutz der Grundrechte und Grundfreiheiten natürlicher Personen treffen müssen. Zusätzlich zu den Vorkehrungen der Verordnungen (EU) 2016/679 und (EU) 2018/1725 und der Richtlinie (EU) 2016/680, soweit zutreffend, müssen alle folgenden Bedingungen erfüllt sein, damit eine solche Verarbeitung stattfinden darf:
 
@@ -510,9 +506,7 @@ KI-Kompetenz
 - 20. Folgender Artikel 60a wird eingefügt:
 
 <a id="ins-art-60a"></a>
-### „Artikel 60a
-
-    Tests von Hochrisiko-KI-Systemen, die unter die in Anhang I Abschnitt B aufgeführten Harmonisierungsrechtsvorschriften der Union fallen, unter Realbedingungen außerhalb von KI-Reallaboren
+### „Artikel 60a – Tests von Hochrisiko-KI-Systemen, die unter die in Anhang I Abschnitt B aufgeführten Harmonisierungsrechtsvorschriften der Union fallen, unter Realbedingungen außerhalb von KI-Reallaboren
 
   - (1) Tests von Hochrisiko-KI-Systemen unter Realbedingungen können von Anbietern oder zukünftigen Anbietern von KI-gestützten Produkten, die unter die in Anhang I Abschnitt B aufgeführten Harmonisierungsrechtsvorschriften der Union fallen, außerhalb von KI-Reallaboren gemäß diesem Artikel und einer freiwilligen Realtestvereinbarung – unbeschadet der Verbote des Artikels 5 – durchgeführt werden.“
 

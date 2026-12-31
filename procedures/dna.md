@@ -66,42 +66,42 @@ Source: EP Open Data API (participations) and the Legislative Observatory (joint
 
 ## Meetings with interest representatives
 
-346 meetings published by 40 Members between 21 Jan 2026 and 24 Nov 2026: 484 contacts with organisations, among them 122 distinct organisations in the Transparency Register.
+360 meetings published by 42 Members between 21 Jan 2026 and 9 Dec 2026: 496 contacts with organisations, among them 128 distinct organisations in the Transparency Register.
 
 ![Meetings with interest representatives per month](../acts/lobby/lobby-dna.svg)
 
-- **By year:** 2026: 346
-- **By the Member's role:** Shadow rapporteur 162, Other member 78, Rapporteur 49, Shadow rapporteur for opinion 33, Rapporteur for opinion 22, Committee chair 2
-- **By kind of contact:** Companies & groups 234, Trade and business associations 88, Non-governmental organisations, platforms and networks and similar 39, Not matched to the register 33, Organisations without register link on the MEP's list 26, Natural persons (not named) 22, Trade unions and professional associations 18, No longer in the register 11, Professional consultancies 7, Public bodies (not in the register) 3, Other organisations, public or mixed entities 2, Think tanks and research institutions 1
+- **By year:** 2026: 360
+- **By the Member's role:** Shadow rapporteur 169, Other member 81, Rapporteur 50, Shadow rapporteur for opinion 33, Rapporteur for opinion 25, Committee chair 2
+- **By kind of contact:** Companies & groups 242, Trade and business associations 101, Non-governmental organisations, platforms and networks and similar 38, Not matched to the register 31, Organisations without register link on the MEP's list 31, Natural persons (not named) 20, Trade unions and professional associations 19, Professional consultancies 7, Other organisations, public or mixed entities 3, Public bodies (not in the register) 3, Think tanks and research institutions 1
 - **European Commission:** no meeting found whose subject names this act
 
 | Organisation (Transparency Register) | Category | Meetings |
 | --- | --- | --- |
+| Connect Europe (08957111909-85) | Trade and business associations | 15 |
 | Deutsche Telekom (60052162589-72) | Companies & groups | 15 |
 | Telefonica, S.A. (52431421-12) | Companies & groups | 15 |
-| Connect Europe (08957111909-85) | Trade and business associations | 14 |
 | Orange (76704342721-41) | Companies & groups | 14 |
-| Twilio Inc. (067223231522-58) | Companies & groups | 12 |
-| GSMA Europe (30988577529-37) | Trade unions and professional associations | 11 |
+| Twilio Inc. (067223231522-58) | Companies & groups | 13 |
+| GSMA Europe (30988577529-37) | Trade unions and professional associations | 12 |
 | FiberCop SpA (780285493468-41) | Companies & groups | 10 |
+| MVNO Europe (458563610807-24) | Trade and business associations | 10 |
 | Vodafone Belgium SA (90142503473-81) | Companies & groups | 10 |
 | epicenter.works - Plattform Grundrechtspolitik (881375334337-75) | Non-governmental organisations, platforms and networks and similar | 10 |
-| Akamai Technologies, Inc. (756663618867-82) | Companies & groups | 8 |
 
 | Member | Role | Meetings |
 | --- | --- | --- |
-| [TORSELLI Francesco](https://www.europarl.europa.eu/meps/en/257163) | Shadow rapporteur | 54 |
-| [KOBOSKO Michał](https://www.europarl.europa.eu/meps/en/257037) | Rapporteur | 49 |
-| [ECKE Matthias](https://www.europarl.europa.eu/meps/en/237465) | Other member, Shadow rapporteur | 39 |
+| [TORSELLI Francesco](https://www.europarl.europa.eu/meps/en/257163) | Shadow rapporteur | 55 |
+| [KOBOSKO Michał](https://www.europarl.europa.eu/meps/en/257037) | Rapporteur | 50 |
+| [ECKE Matthias](https://www.europarl.europa.eu/meps/en/237465) | Other member, Shadow rapporteur | 40 |
 | [WINZIG Angelika](https://www.europarl.europa.eu/meps/en/197652) | Other member | 30 |
-| [BOESELAGER Damian](https://www.europarl.europa.eu/meps/en/197439) | Shadow rapporteur | 25 |
-| [DISDIER Mélanie](https://www.europarl.europa.eu/meps/en/256874) | Shadow rapporteur | 22 |
+| [BOESELAGER Damian](https://www.europarl.europa.eu/meps/en/197439) | Shadow rapporteur | 23 |
+| [DISDIER Mélanie](https://www.europarl.europa.eu/meps/en/256874) | Shadow rapporteur | 23 |
+| [DEL CASTILLO VERA Pilar](https://www.europarl.europa.eu/meps/en/28390) | Other member, Shadow rapporteur | 20 |
 | [VĂLEAN Adina](https://www.europarl.europa.eu/meps/en/37324) | Shadow rapporteur for opinion | 18 |
-| [DEL CASTILLO VERA Pilar](https://www.europarl.europa.eu/meps/en/28390) | Other member, Shadow rapporteur | 14 |
+| [YON-COURTIN Stéphanie](https://www.europarl.europa.eu/meps/en/197581) | Rapporteur for opinion | 14 |
 | [VASCONCELOS Ana](https://www.europarl.europa.eu/meps/en/257061) | Rapporteur for opinion | 11 |
-| [YON-COURTIN Stéphanie](https://www.europarl.europa.eu/meps/en/197581) | Rapporteur for opinion | 11 |
 
-Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0013%28COD%29), read 12 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 11 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 12 Dec 2026), a lower bound. A count of meetings measures access, not influence.
+Source: the Transparency section of the procedure file in the [Legislative Observatory](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0013%28COD%29), read 19 Dec 2026: the meetings with interest representatives that Members of the European Parliament published for this procedure (rapporteurs, shadow rapporteurs and committee chairs publish theirs; other Members may). Organisations are named as in the EU Transparency Register (export of 18 Dec 2026) where the meeting is linked to a registration number; other contacts are only counted, by kind; natural persons and self-employed registrants are never named. Commission: meetings of registrants with members of the Commission, their Cabinets and senior staff whose published subject names this act (the Commission's lists, read 19 Dec 2026), a lower bound. A count of meetings measures access, not influence.
 
 
 ## Documents

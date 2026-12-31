@@ -1,4 +1,14 @@
 {
+  "enisa-consultations-announced.de": {
+    "pdf": "enisa-consultations-announced.de.pdf",
+    "png": "enisa-consultations-announced.de.png",
+    "svg_sha256": "8975fa6b382279c1edbbbc964628a104def5db5cbdd146b8833891b6308c231d"
+  },
+  "enisa-consultations-announced.en": {
+    "pdf": "enisa-consultations-announced.en.pdf",
+    "png": "enisa-consultations-announced.en.png",
+    "svg_sha256": "66ddc5e433b383330282f5c1de9a210bea7d4897886cc0a876b2a51fa65bcb83"
+  },
   "enisa-consultations-channels.de": {
     "pdf": "enisa-consultations-channels.de.pdf",
     "png": "enisa-consultations-channels.de.png",

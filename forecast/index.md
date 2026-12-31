@@ -4,8 +4,6 @@ When the open procedures are likely to reach the Official Journal. Data of 2026-
 
 | Act | Where it stands | Official Journal, median | Half of the runs | Eight in ten | Before the 2029 elections | Delayed by the elections | Without the elections: eight in ten | Next step on track until |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Omnibus IV – Digitalisation and common specifications (Regulation)](product-digitalisation-regulation.html) | Council adopted since 11 Dec 2026 | Jan 2027 | Jan 2027 – Jan 2027 | Dec 2026 – Jan 2027 | 100 % | 0 % of the runs, +0 % on average | Dec 2026 – Jan 2027 | 2027-01-15 (on track; next: Official Journal) |
-| [Omnibus IV – Digitalisation and common specifications (Directive)](product-digitalisation-directive.html) | Council adopted since 11 Dec 2026 | Jan 2027 | Jan 2027 – Jan 2027 | Dec 2026 – Jan 2027 | 100 % | 0 % of the runs, +0 % on average | Dec 2026 – Jan 2027 | 2027-01-15 (on track; next: Official Journal) |
 | [MDR/IVDR simplification](medical-devices-simplification.html) | Parliament voted since 16 Dec 2026 | Feb 2027 | Jan 2027 – Mar 2028 | Jan 2027 – Dec 2028 | 94 % | 6 % of the runs, +2 % on average | Jan 2027 – Dec 2028 | 2027-01-27 (on track; next: Council adoption) |
 | [EU Space Act](space-act.html) | in trilogues since 25 Nov 2026 | Sep 2027 | Jul 2027 – Jan 2028 | May 2027 – Jun 2028 | 92 % | 8 % of the runs, +1 % on average | May 2027 – Jun 2028 | 2027-06-16 (on track; next: Provisional agreement) |
 | [Industrial Accelerator Act](industrial-accelerator-act.html) | in trilogues since 17 Dec 2026 | Oct 2027 | Jul 2027 – Jan 2028 | May 2027 – Jun 2028 | 92 % | 8 % of the runs, +2 % on average | May 2027 – Jun 2028 | 2027-07-08 (on track; next: Provisional agreement) |

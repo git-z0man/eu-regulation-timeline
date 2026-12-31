@@ -541,9 +541,7 @@ Die Verordnung (EU) 2017/745 wird wie folgt geändert:
 - 3. Die Artikel 3 und 4 erhalten folgende Fassung:
 
 <a id="ins-art-3"></a>
-### „Artikel 3
-
-Änderung und Anwendung bestimmter Begriffsbestimmungen
+### „Artikel 3 – Änderung und Anwendung bestimmter Begriffsbestimmungen
 
   - (1) Der Kommission wird die Befugnis übertragen, gemäß Artikel 115 delegierte Rechtsakte zu erlassen, um die in Artikel 2 Nummer 72 festgelegte Begriffsbestimmung eines Produkts mit bewährter Technologie unter Berücksichtigung des technischen und wissenschaftlichen Fortschritts und der auf Unionsebene und auf internationaler Ebene vereinbarten Begriffsbestimmungen zu ändern.
 
@@ -569,9 +567,7 @@ Die Verordnung (EU) 2017/745 wird wie folgt geändert:
 - 4. Folgender Artikel 4a wird eingefügt:
 
 <a id="ins-art-4a"></a>
-### „Artikel 4a
-
-Stellungnahme zum und Feststellung des rechtlichen Status eines Produkts
+### „Artikel 4a – Stellungnahme zum und Feststellung des rechtlichen Status eines Produkts
 
   - (1) Eine zuständige Behörde, eine Benannte Stelle, ein Hersteller, ein Entwickler eines Produkts oder die Kommission können einen begründeten Antrag auf Abgabe einer Stellungnahme durch ein Expertengremium gemäß Artikel 106 zu der Frage stellen, ob ein bestimmtes Produkt, eine Produktkategorie oder eine Produktgruppe unter die Begriffsbestimmungen ‚Medizinprodukt‘ oder ‚Zubehör eines Medizinprodukts‘ fällt oder ob ein Produkt in den Anwendungsbereich von Anhang XVI fällt oder das Zubehör eines in diesem Anhang aufgeführten Produkts ist. Hält der Antragsteller in einem solchen Antrag das betreffende Produkt für ein Medizinprodukt, so ist in dem Antrag außerdem die vorgeschlagene Klassifizierung des Medizinprodukts gemäß Artikel 51 und Anhang VIII anzugeben.
 
@@ -742,9 +738,7 @@ Stellungnahme zum und Feststellung des rechtlichen Status eines Produkts
 - 15. Artikel 17 erhält folgende Fassung:
 
 <a id="ins-art-17"></a>
-### „Artikel 17
-
-Einmalprodukte und Aufbereitung von nicht zur einmaligen Verwendung bestimmten Produkten
+### „Artikel 17 – Einmalprodukte und Aufbereitung von nicht zur einmaligen Verwendung bestimmten Produkten
 
   - (1) Ein Produkt darf nur dann zur einmaligen Verwendung bestimmt sein, wenn der Hersteller unter Berücksichtigung der Konzeption, der Konstruktion, des Materials sowie der chemischen, physikalischen und biologischen Eigenschaften des Produkts nicht gewährleisten kann, dass das Produkt bei einer Wiederverwendung gemäß seiner Zweckbestimmung nach einer geeigneten Aufbereitung weiterhin die einschlägigen Sicherheits- und Leistungsanforderungen erfüllt. Die Begründung des Herstellers für die Ausweisung als Einmalprodukt ist Bestandteil der technischen Dokumentation gemäß Anhang II.
 
@@ -829,9 +823,7 @@ Einmalprodukte und Aufbereitung von nicht zur einmaligen Verwendung bestimmten P
 - 21. Artikel 29 erhält folgende Fassung:
 
 <a id="ins-art-29"></a>
-### „Artikel 29
-
-Registrierung von Produkten und Systemen oder Behandlungseinheiten
+### „Artikel 29 – Registrierung von Produkten und Systemen oder Behandlungseinheiten
 
   - (1) Bevor ein Produkt, das keine Sonderanfertigung und kein Prüfprodukt ist, in Verkehr gebracht wird, gibt der Hersteller die Basis-UDI-DI zusammen mit den anderen in Anhang VI Teil B aufgeführten zentralen Datenelementen zu diesem Produkt in die UDI-Datenbank ein. Der Hersteller hält die in der UDI-Datenbank bereitgestellten Informationen auf dem neuesten Stand.
 
@@ -956,9 +948,7 @@ Registrierung von Produkten und Systemen oder Behandlungseinheiten
 - 30. Artikel 39 erhält folgende Fassung:
 
 <a id="ins-art-39"></a>
-### „Artikel 39
-
-Bewertung des Antrags
+### „Artikel 39 – Bewertung des Antrags
 
   - (1) Die für Benannte Stellen zuständige Behörde prüft innerhalb von 30 Tagen, ob der Antrag gemäß Artikel 38 vollständig ist, und fordert den Antragsteller gegebenenfalls auf, fehlende Informationen nachzureichen. Sobald der Antrag vollständig ist, übermittelt ihn diese Behörde der Kommission.
 
@@ -1035,9 +1025,7 @@ Bewertung des Antrags
 - 32. Folgender Artikel 40a wird eingefügt:
 
 <a id="ins-art-40a"></a>
-### „Artikel 40a
-
-Finanzierung der Tätigkeiten im Zusammenhang mit der Benennung und Überwachung der Benannten Stellen
+### „Artikel 40a – Finanzierung der Tätigkeiten im Zusammenhang mit der Benennung und Überwachung der Benannten Stellen
 
   - (1) Konformitätsbewertungsstellen und Benannte Stellen entrichten für die Bewertung ihres Antrags auf Benennung und für ihre Überwachung eine Gebühr, in der die Kosten für die Mitwirkung der gemäß Artikel 40 ernannten Sachverständigen an diesen Bewertungs- und Überwachungstätigkeiten enthalten sind.
 
@@ -1162,9 +1150,7 @@ Finanzierung der Tätigkeiten im Zusammenhang mit der Benennung und Überwachung
 - 40. Die Artikel 49 und 50 erhalten folgende Fassung:
 
 <a id="ins-art-49"></a>
-### „Artikel 49
-
-Koordinierung der Benannten Stellen
+### „Artikel 49 – Koordinierung der Benannten Stellen
 
   - (1) Die Kommission stellt sicher, dass eine angemessene Koordinierung und Zusammenarbeit der Benannten Stellen stattfindet, und zwar in Form einer Koordinierungsgruppe für Benannte Stellen auf dem Gebiet der Medizinprodukte einschließlich In-vitro-Diagnostika. Die Koordinierungsgruppe tritt regelmäßig, mindestens einmal jährlich, zusammen und erstattet der Koordinierungsgruppe Medizinprodukte Bericht.
 
@@ -1220,9 +1206,7 @@ Koordinierung der Benannten Stellen
 - 42. Die folgenden Artikel 51a und 51b werden eingefügt:
 
 <a id="ins-art-51a"></a>
-### „Artikel 51a
-
-Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter Stelle
+### „Artikel 51a – Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter Stelle
 
   - (1) Ein Hersteller oder eine Benannte Stelle kann jede zwischen ihnen aus der Anwendung von Anhang VIII entstehende Streitigkeit an die zuständige Behörde des Mitgliedstaats verweisen, in dem der Hersteller seine eingetragene Niederlassung hat. In Fällen, in denen der Hersteller keine eingetragene Niederlassung in der Union hat und noch keinen Bevollmächtigten ernannt hat, wird die Angelegenheit an die zuständige Behörde des Mitgliedstaats verwiesen, in dem der in Anhang IX Abschnitt 2.2 Unterabsatz 2 Buchstabe b letzter Gedankenstrich genannte Bevollmächtigte seine eingetragene Niederlassung hat.
 
@@ -1300,9 +1284,7 @@ Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter St
 - 44. Die folgenden Artikel 52a und 52b werden eingefügt:
 
 <a id="ins-art-52a"></a>
-### „Artikel 52a
-
-Konformitätsbewertung von bahnbrechenden Medizinprodukten und Medizinprodukten für seltene Erkrankungen
+### „Artikel 52a – Konformitätsbewertung von bahnbrechenden Medizinprodukten und Medizinprodukten für seltene Erkrankungen
 
   - (1) Für die Konformitätsbewertung von bahnbrechenden Produkten und von Produkten für seltene Erkrankungen, bei denen eine Benannte Stelle an der Konformitätsbewertung mitwirkt, gelten die in Artikel 52 festgelegten Verfahren vorbehaltlich der im vorliegenden Artikel festgelegten besonderen Regelungen.
 
@@ -1360,9 +1342,7 @@ Konformitätsbewertung von bahnbrechenden Medizinprodukten und Medizinprodukten 
 - 46. Die Artikel 54 und 55 erhalten folgende Fassung:
 
 <a id="ins-art-54"></a>
-### „Artikel 54
-
-Konsultationsverfahren zur klinischen Bewertung bestimmter Hochrisikoprodukte
+### „Artikel 54 – Konsultationsverfahren zur klinischen Bewertung bestimmter Hochrisikoprodukte
 
   - (1) Zusätzlich zu den gemäß Artikel 52 geltenden Verfahren wendet eine Benannte Stelle bei der Durchführung einer Konformitätsbewertung von implantierbaren Produkten der Klasse III, mit Ausnahme von Sonderanfertigungen, das Konsultationsverfahren zur klinischen Bewertung gemäß Anhang IX Abschnitt 5.1 bzw. gemäß Anhang X Abschnitt 6 an.
 
@@ -1458,9 +1438,7 @@ Konsultationsverfahren zur klinischen Bewertung bestimmter Hochrisikoprodukte
 - 50. Folgende Artikel 59a, 59b und 59c werden eingefügt:
 
 <a id="ins-art-59a"></a>
-### „Artikel 59a
-
-Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzüberschreitenden Gesundheitsgefahr, einer Katastrophe oder einer Krise
+### „Artikel 59a – Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzüberschreitenden Gesundheitsgefahr, einer Katastrophe oder einer Krise
 
   - (1) Auf einen ordnungsgemäß begründeten Antrag des Herstellers hin kann eine zuständige Behörde für einen begrenzten Zeitraum abweichend von den einschlägigen Bestimmungen der Anhänge II, III, IX, X und XI eine Ausnahme von den Anforderungen in Bezug auf Änderungen der Herstellung, der Auslegung oder des Verwendungszwecks eines Produkts mit CE-Kennzeichnung genehmigen, sofern dies im Interesse der öffentlichen Gesundheit, der Patientensicherheit oder der Gesundheit der Patienten liegt, und zwar in einem der folgenden Fälle:
 
@@ -1505,9 +1483,8 @@ Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzü
 
   - (7) Der Mitgliedstaat unterrichtet die Kommission und die Koordinierungsgruppe Medizinprodukte über die Einrichtung eines Reallabors und hält sie über dessen Durchführung und Ergebnisse auf dem Laufenden.
 
-**Artikel 59c**
-
-Reallabore der Union
+<a id="ins-art-59c"></a>
+### Artikel 59c – Reallabore der Union
 
   - (1) Die Kommission kann von sich aus oder auf begründeten Antrag eines Mitgliedstaats im Wege von Durchführungsrechtsakten für einen begrenzten Zeitraum und nach Maßgabe eines spezifischen Plans Reallabore der Union einrichten, die Aufschluss darüber geben, ob die bestehenden Anforderungen einen bestimmten Produkttyp mit besonderen Merkmalen oder aufkommenden Technologien angemessen regulieren, und ob die Gefahr besteht, dass die bestehenden Anforderungen:
 
@@ -1656,9 +1633,7 @@ Reallabore der Union
 - 63. Folgender Artikel 79a wird eingefügt:
 
 <a id="ins-art-79a"></a>
-### „Artikel 79a
-
-Klinische Prüfungen in kombinierten Studien
+### „Artikel 79a – Klinische Prüfungen in kombinierten Studien
 
     Klinische Prüfungen, die Teil kombinierter Studien sind und die gemäß Artikel 62 genehmigungspflichtig sind, können gemäß Artikel 14c der Verordnung (EU) Nr. 536/2014 durchgeführt werden.
 
@@ -1711,9 +1686,7 @@ Klinische Prüfungen in kombinierten Studien
 - 69. Folgender Artikel 87a wird eingefügt:
 
 <a id="ins-art-87a"></a>
-### „Artikel 87a
-
-Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfälle im Zusammenhang mit Produkten
+### „Artikel 87a – Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfälle im Zusammenhang mit Produkten
 
   - (1) Unbeschadet der Meldepflichten in Bezug auf schwerwiegende Vorkommnisse und Sicherheitskorrekturmaßnahmen im Feld gemäß Artikel 87 meldet der Hersteller eines Produkts den als Koordinatoren der Mitgliedstaaten, in denen ein Produkt bereitgestellt wurde, benannten Computer-Notfallteams (im Folgenden „CSIRTs“) sowie der Europäischen Agentur der Europäischen Union für Cybersicherheit (ENISA) jedes der folgenden Ereignisse:
 
@@ -1796,9 +1769,7 @@ Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfäl
 - 75. Artikel 94 erhält folgende Fassung:
 
 <a id="ins-art-94"></a>
-### „Artikel 94
-
-Bewertung von Produkten, die mutmaßlich ein unannehmbares Risiko darstellen oder anderweitig nicht konform sind
+### „Artikel 94 – Bewertung von Produkten, die mutmaßlich ein unannehmbares Risiko darstellen oder anderweitig nicht konform sind
 
     Die zuständigen Behörden eines Mitgliedstaats führen allein oder in Zusammenarbeit mit den zuständigen Behörden anderer Mitgliedstaaten eine Bewertung eines Produkts oder eines Wirtschaftsakteurs durch, die alle einschlägigen in dieser Verordnung festgelegten Anforderungen im Zusammenhang mit dem vom Produkt ausgehenden Risiko oder mit einer sonstigen Nichtkonformitäten des Produkts oder des Wirtschaftsakteurs erfasst, wenn sie auf der Grundlage von im Rahmen der Vigilanz- oder Marktüberwachungstätigkeiten gewonnenen Daten oder anderer Informationen Grund zu der Annahme haben, dass einer der folgenden Fälle vorliegt:
 
@@ -1863,9 +1834,7 @@ Kooperation zwischen den Mitgliedstaaten, der Koordinierungsgruppe Medizinproduk
 - 82. Artikel 101 erhält folgende Fassung:
 
 <a id="ins-art-101"></a>
-### „Artikel 101
-
-Zuständige Behörden
+### „Artikel 101 – Zuständige Behörden
 
     Die Mitgliedstaaten benennen die für die Durchführung und praktische Anwendung dieser Verordnung zuständige(n) Behörde(n). Sie stellen sicher, dass diese Behörden mit ausreichenden Befugnissen, Ressourcen, Ausrüstung und Fachkenntnissen ausgestattet werden, damit sie ihre Aufgaben gemäß dieser Verordnung wirksam und effizient wahrnehmen können. Die Mitgliedstaaten teilen der Kommission die Namen und Kontaktdaten der zuständigen Behörden mit; die Kommission veröffentlicht eine Liste der zuständigen Behörden.“
 
@@ -1890,9 +1859,7 @@ Zuständige Behörden
 - 86. Die Artikel 105 und 106 erhalten folgende Fassung:
 
 <a id="ins-art-105"></a>
-### „Artikel 105
-
-Aufgaben der Koordinierungsgruppe Medizinprodukte
+### „Artikel 105 – Aufgaben der Koordinierungsgruppe Medizinprodukte
 
     Zusätzlich zu den ihr in anderen Bestimmungen dieser Verordnung und der Verordnung (EU) 2017/746 übertragenen Aufgaben unterstützt die Koordinierungsgruppe Medizinprodukte insbesondere die Kommission bei der Bewertung aller Fragen im Zusammenhang mit der Durchführung dieser Verordnungen und trägt zur Ausarbeitung von Leitlinien bei, die auf eine wirksame und einheitliche Durchführung abzielen.
 
@@ -1938,9 +1905,7 @@ Aufgaben der Koordinierungsgruppe Medizinprodukte
 - 87. Die folgenden Artikel 106a und 106b werden eingefügt:
 
 <a id="ins-art-106a"></a>
-### „Artikel 106a
-
-Fachlaboratorien
+### „Artikel 106a – Fachlaboratorien
 
   - (1) Die Kommission kann nach Anhörung der Koordinierungsgruppe Medizinprodukte im Wege von Durchführungsrechtsakten Fachlaboratorien benennen, und zwar auf der Grundlage ihrer Fachkompetenz im Bereich der Prüfung von Medizinprodukten, etwa der physikalisch-chemischen Charakterisierung sowie mikrobiologischer, Biokompatibilitäts-, mechanischer, elektrischer, elektronischer oder nichtklinisch-toxikologischer Untersuchungen bestimmter Produkte, Kategorien oder Gruppen von Produkten.
 
@@ -1977,9 +1942,7 @@ Fachlaboratorien
   - (5) Die Fachlaboratorien können für die der EMA, den Mitgliedstaaten oder den Benannten Stellen zur Durchführung der angeforderten Aufgabe geleistete wissenschaftliche und technische Unterstützung unter vorab festgelegten und transparenten Bedingungen Gebühren erheben. Für die Erbringung von Dienstleistungen im öffentlichen Interesse auf Ersuchen der Kommission oder der Koordinierungsgruppe Medizinprodukte kann den Fachlaboratorien ein finanzieller Beitrag der Union gewährt werden.
 
 <a id="ins-art-106b"></a>
-### Artikel 106b
-
-Unterstützung durch die EMA
+### Artikel 106b – Unterstützung durch die EMA
 
   - (1) Die EMA leistet im Auftrag der Kommission den nach dieser Verordnung und der Verordnung (EU) 2017/746 benannten nationalen zuständigen Behörden wissenschaftliche, technische und administrative Unterstützung, um den Erfahrungsaustausch, die Zusammenarbeit und die Koordinierung zu erleichtern, mit dem Ziel, eine einheitliche Anwendung dieser Verordnungen sicherzustellen, insbesondere in folgenden Bereichen:
 
@@ -2030,9 +1993,8 @@ Unterstützung durch die EMA
 
   - (5) Die Europäische Union finanziert die Tätigkeiten der Kommission und der Mitgliedstaaten im Zusammenhang mit der in diesem Artikel genannten internationalen Zusammenarbeit sowie den in Artikel 108b genannten Anerkennungsmechanismen.
 
-**Artikel 108b**
-
-Anerkennungsmechanismen
+<a id="ins-art-108b"></a>
+### Artikel 108b – Anerkennungsmechanismen
 
   - (1) Die Europäische Kommission kann an bilateralen oder multilateralen Anerkennungsmechanismen oder Anerkennungsprogrammen im Bereich der Medizinprodukte und In-vitro-Diagnostika teilnehmen, die die Nutzung von Bewertungen, Inspektionen und sonstigen regulatorischen Entscheidungen ermöglichen, die von Regulierungsbehörden von Drittländern oder von internationalen Organisationen oder internationalen Gremien durchgeführt oder getroffen wurden, sofern die folgenden Bedingungen erfüllt sind:
 
@@ -2046,9 +2008,8 @@ Anerkennungsmechanismen
 
   - (4) Die Kommission kann Durchführungsrechtsakte erlassen, mit denen detaillierte Vorschriften für die Beteiligung an Anerkennungsmechanismen oder Anerkennungsprogrammen festgelegt werden; diese können Bedingungen für die Beteiligung von Benannten Stellen an Anerkennungsmechanismen oder Anerkennungsprogrammen, Anforderungen in Bezug auf den Umfang der im Rahmen von Anerkennungsmechanismen oder Anerkennungsprogrammen durchgeführten Bewertungen, Inspektionen oder sonstigen regulatorischen Entscheidungen sowie Verfahrensgarantien für Hersteller umfassen. Diese Durchführungsrechtsakte werden gemäß dem in Artikel 114 Absatz 3 genannten Prüfverfahren erlassen.
 
-**Artikel 108c**
-
-Kapazitätsaufbau sowie technische Hilfe
+<a id="ins-art-108c"></a>
+### Artikel 108c – Kapazitätsaufbau sowie technische Hilfe
 
   - (1) Die Kommission kann die Stärkung der regulatorischen Kapazitäten in Drittländern unterstützen, einschließlich durch die Bereitstellung technischer Unterstützung, Schulungen, den Austausch von Sachverständigen sowie die Verbreitung bewährter Verfahren.
 
@@ -2059,9 +2020,7 @@ Kapazitätsaufbau sowie technische Hilfe
 - 91. Folgender Artikel 110a wird angefügt:
 
 <a id="ins-art-110a"></a>
-### „Artikel 110a
-
-Übermittlung von Informationen oder Unterlagen
+### „Artikel 110a – Übermittlung von Informationen oder Unterlagen
 
     Die Übermittlung von Informationen oder Unterlagen gemäß dieser Verordnung erfolgt elektronisch.“
 
@@ -2100,9 +2059,7 @@ Kapazitätsaufbau sowie technische Hilfe
 - 96. Artikel 121 erhält folgende Fassung:
 
 <a id="ins-art-121"></a>
-### „Artikel 121
-
-Bewertung
+### „Artikel 121 – Bewertung
 
     Frühestens am … [Amt für Veröffentlichungen: bitte Datum einfügen = fünf Jahre nach dem Geltungsbeginn dieser Verordnung] nimmt die Kommission eine Bewertung dieser Verordnung vor und legt dem Europäischen Parlament und dem Rat einen Bericht über die wichtigsten Ergebnisse vor.
 
@@ -2115,11 +2072,7 @@ Bewertung
 - 98. Die Anhänge I, II, III, VI, VII, VIII, IX, X, XI, XII, XIII, XIV und XV werden gemäß Anhang I der vorliegenden Verordnung geändert.
 
 <a id="art-2"></a>
-### Artikel 2
-
-**Artikel 2**
-
-Änderungen der Verordnung (EU) 2017/746
+### Artikel 2 – Änderungen der Verordnung (EU) 2017/746
 
 Die Verordnung (EU) 2017/746 wird wie folgt geändert:
 
@@ -2155,9 +2108,8 @@ Die Verordnung (EU) 2017/746 wird wie folgt geändert:
 
 - 3. Artikel 3 erhält folgende Fassung:
 
-**„Artikel 3**
-
-Rechtlicher Status von Produkten
+<a id="ins-2017-746-art-3"></a>
+### „Artikel 3 – Rechtlicher Status von Produkten
 
   - (1) Die zuständigen Behörden der Mitgliedstaaten koordinieren ihre Tätigkeiten, wenn sie feststellen, ob ein bestimmtes Produkt oder eine Produktkategorie oder eine Produktgruppe unter die Begriffsbestimmung eines ‚In-vitro-Diagnostikums‘ oder eines ‚Zubehörs für ein In-vitro-Diagnostikum‘ fällt.
 
@@ -2174,9 +2126,7 @@ Rechtlicher Status von Produkten
 - 4. es wird folgender Artikel 3a eingefügt:
 
 <a id="ins-art-3a"></a>
-### „Artikel 3a
-
-Stellungnahme zum und Feststellung des rechtlichen Status von Produkten auf Unionsebene
+### „Artikel 3a – Stellungnahme zum und Feststellung des rechtlichen Status von Produkten auf Unionsebene
 
   - (1) Eine zuständige Behörde, eine Benannte Stelle, ein Hersteller, ein Entwickler eines Produkts oder die Kommission kann einen begründeten Antrag auf Abgabe einer Stellungnahme durch ein Expertengremium gemäß Artikel 106 der Verordnung (EU) 2017/745 zu der Frage stellen, ob ein bestimmtes Produkt oder eine Produktkategorie oder Produktgruppe unter die Begriffsbestimmung eines ‚In-vitro-Diagnostikums‘ oder eines ‚Zubehörs für ein In-vitro-Diagnostikum‘ fällt“. Hält der Antragsteller in einem solchen Antrag das betreffende Produkt für ein In-vitro-Diagnostikum, so ist im Antrag auch die vorgeschlagene Klassifizierung des Produkts gemäß Artikel 47 und Anhang VIII anzugeben.
 
@@ -2375,9 +2325,7 @@ Stellungnahme zum und Feststellung des rechtlichen Status von Produkten auf Unio
 - 16. Es wird folgender Artikel 19a eingefügt:
 
 <a id="ins-art-19a"></a>
-### „Artikel 19a
-
-Kits
+### „Artikel 19a – Kits
 
     Ein Kit kann folgende Komponenten enthalten:
 
@@ -2424,9 +2372,7 @@ Kits
 - 19. Artikel 26 erhält folgende Fassung:
 
 <a id="ins-art-26"></a>
-### „Artikel 26
-
-Registrierung von Produkten
+### „Artikel 26 – Registrierung von Produkten
 
   - (1) Bevor ein Produkt, das kein Produkt für Leistungsstudien ist, in Verkehr gebracht wird, gibt der Hersteller die Basis-UDI-DI zusammen mit den anderen in Anhang VI Teil B aufgeführten zentralen Datenelementen zu diesem Produkt in die UDI-Datenbank ein. Der Hersteller hält die in der UDI-Datenbank bereitgestellten Informationen auf dem neuesten Stand.
 
@@ -2481,9 +2427,7 @@ Registrierung von Produkten
 - 24. Artikel 31 erhält folgende Fassung:
 
 <a id="ins-art-31"></a>
-### „Artikel 31
-
-Anwendung von Kapitel IV der Verordnung (EU) 2017/745
+### „Artikel 31 – Anwendung von Kapitel IV der Verordnung (EU) 2017/745
 
     Artikel 35 und Artikel 37 bis 50 der Verordnung (EU) 2017/745 gelten entsprechend für:
 
@@ -2540,9 +2484,7 @@ Anwendung von Kapitel IV der Verordnung (EU) 2017/745
 - 28. Es werden folgende Artikel 47a und 47b eingefügt:
 
 <a id="ins-art-47a"></a>
-### „Artikel 47a
-
-Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter Stelle
+### „Artikel 47a – Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter Stelle
 
   - (1) Ein Hersteller oder eine Benannte Stelle kann jede zwischen ihnen aus der Anwendung von Anhang VIII entstehende Streitigkeit an die zuständige Behörde des Mitgliedstaats verweisen, in dem der Hersteller seine eingetragene Niederlassung hat. In Fällen, in denen der Hersteller keine eingetragene Niederlassung in der Union hat und noch keinen Bevollmächtigten ernannt hat, wird die Angelegenheit an die zuständige Behörde des Mitgliedstaats verwiesen, in dem der in Anhang IX Abschnitt 2.2 Absatz 2 Buchstabe b letzter Gedankenstrich genannte Bevollmächtigte seine eingetragene Niederlassung hat.
 
@@ -2559,9 +2501,7 @@ Klassifizierung im Falle einer Streitigkeit zwischen Hersteller und Benannter St
   - (6) Die Kommission kann im Wege von Durchführungsrechtsakten weitere Einzelheiten des Verfahrens für die Anwendung dieses Artikels und des Artikels 47b festlegen. Diese Durchführungsrechtsakte werden gemäß dem in Artikel 107 Absatz 3 genannten Prüfverfahren erlassen.
 
 <a id="ins-art-47b"></a>
-### Artikel 47b
-
-Anfechtung der Klassifizierung CE-gekennzeichneter Produkte
+### Artikel 47b – Anfechtung der Klassifizierung CE-gekennzeichneter Produkte
 
   - (1) Ist eine zuständige Behörde nach Durchführung einer Bewertung gemäß Artikel 89 der Auffassung, dass ein gemäß Artikel 18 CE-gekennzeichnetes Produkt nicht im Einklang mit Anhang VIII klassifiziert wurde, so konsultiert sie die anderen Mitgliedstaaten zu der von ihr vorgesehenen Maßnahme hinsichtlich der Klassifizierung des Produkts.
 
@@ -2626,9 +2566,7 @@ Anfechtung der Klassifizierung CE-gekennzeichneter Produkte
 - 30. Es werden folgende Artikel 48a und 48b eingefügt:
 
 <a id="ins-art-48a"></a>
-### „Artikel 48a
-
-Konformitätsbewertung von bahnbrechenden Produkten und Produkten für seltene Erkrankungen
+### „Artikel 48a – Konformitätsbewertung von bahnbrechenden Produkten und Produkten für seltene Erkrankungen
 
   - (1) Für die Konformitätsbewertung von bahnbrechenden Produkten und von Produkten für seltene Erkrankungen, bei denen eine Benannte Stelle an der Konformitätsbewertung mitwirkt, gelten die in Artikel 48 festgelegten Verfahren vorbehaltlich der im vorliegenden Artikel festgelegten besonderen Regelungen.
 
@@ -2673,9 +2611,7 @@ Konformitätsbewertung von bahnbrechenden Produkten und Produkten für seltene E
   - (9) Die Kommission kann im Wege von Durchführungsrechtsakten weitere Einzelheiten des in diesem Artikel festgelegten Verfahrens für die Konformitätsbewertung von bahnbrechenden Produkten oder Produkten für seltene Erkrankungen festlegen. Diese Durchführungsrechtsakte werden im Einklang mit dem Prüfverfahren gemäß Artikel 107 Absatz 3 erlassen.
 
 <a id="ins-art-48b"></a>
-### Artikel 48b
-
-Digitalisierung der technischen Dokumentation, der Konformitätsbewertung und der Berichte
+### Artikel 48b – Digitalisierung der technischen Dokumentation, der Konformitätsbewertung und der Berichte
 
   - (1) Der Hersteller kann die technische Dokumentation sowie alle nach dieser Verordnung erforderlichen Berichte oder sonstigen Unterlagen in einem digitalen Format, insbesondere in einem strukturierten maschinenlesbaren Format, erstellen und bereitstellen, sofern es in ein vom Menschen lesbares Format umgewandelt werden kann und eine Versionskontrolle besteht, die die Durchführung rückblickender Konformitätsprüfungen ermöglicht. Sind die technische Dokumentation, die Berichte oder sonstige Unterlagen einer Benannten Stelle vorzulegen und von dieser zu bewerten, vereinbart der Hersteller mit der Benannten Stelle das digitale Format.
 
@@ -2687,9 +2623,8 @@ Digitalisierung der technischen Dokumentation, der Konformitätsbewertung und de
 
 - 32. Artikel 50 erhält folgende Fassung:
 
-**„Artikel 50**
-
-Mechanismus zur Kontrolle von Konformitätsbewertungen
+<a id="ins-2017-746-art-50"></a>
+### „Artikel 50 – Mechanismus zur Kontrolle von Konformitätsbewertungen
 
   - (1) Die Koordinierungsgruppe Medizinprodukte oder die Kommission kann sich auf der Grundlage begründeter Bedenken in Bezug auf die Sicherheit und die Leistung eines Produkts durch ein Expertengremium beraten lassen. Zu diesem Zweck kann die Koordinierungsgruppe Medizinprodukte oder die Kommission die Benannte Stelle, die die Bescheinigung für das betreffende Produkt ausgestellt hat, auffordern, dem Expertengremium ihren Bericht über die Begutachtung der Leistungsbewertung sowie alle nachfolgenden Überwachungsbewertungsberichte zu diesem Produkt vorzulegen. Das Expertengremium kann die Benannte Stelle oder den Hersteller auffordern, alle zusätzlichen für seine Bewertung erforderlichen Informationen vorzulegen.
 
@@ -2758,9 +2693,7 @@ Mechanismus zur Kontrolle von Konformitätsbewertungen
 - 36. Folgende Artikel 54a, 54b und 54c werden eingefügt:
 
 <a id="ins-art-54a"></a>
-### „Artikel 54a
-
-Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzüberschreitenden Gesundheitsgefahr, einer Katastrophe oder einer Krise
+### „Artikel 54a – Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzüberschreitenden Gesundheitsgefahr, einer Katastrophe oder einer Krise
 
   - (1) Auf einen ordnungsgemäß begründeten Antrag eines Herstellers hin kann eine zuständige Behörde für einen begrenzten Zeitraum abweichend von den einschlägigen Bestimmungen der Anhänge II, III, IX, X und XI eine Ausnahme von den Anforderungen in Bezug auf Änderungen der Herstellung, der Auslegung oder des Verwendungszwecks eines Produkts mit CE-Kennzeichnung genehmigen, sofern dies im Interesse der öffentlichen Gesundheit, der Patientensicherheit oder der Gesundheit der Patienten liegt, und zwar in einem der folgenden Fälle:
 
@@ -2783,9 +2716,7 @@ Abweichungen von bestimmten Anforderungen im Falle einer schwerwiegenden grenzü
       ****** Verordnung (EU) .../... des Europäischen Parlaments und des Rates vom ... über ... (ABl. ..., ELI). ABl.: Bitte in den Text die Nummer der in 2025/0223(COD) enthaltenen Verordnung (Vorschlag für eine Verordnung des Europäischen Parlaments und des Rates über das Katastrophenschutzverfahren der Union und die Unterstützung der Union für die Krisenvorsorge und -reaktion bei gesundheitlichen Notlagen sowie zur Aufhebung des Beschlusses Nr. 1313/2013/EU (Katastrophenschutzverfahren der Union)) einfügen und in der Fußnote die Nummer, das Datum, den Titel und die Fundstelle im Amtsblatt dieser Verordnung einsetzen.
 
 <a id="ins-art-54b"></a>
-### Artikel 54b
-
-Reallabore auf nationaler Ebene
+### Artikel 54b – Reallabore auf nationaler Ebene
 
   - (1) Die Mitgliedstaaten können von sich aus oder auf begründeten Antrag eines Herstellers oder eines künftigen Herstellers ein oder mehrere Reallabore einrichten, für die die Anwendung bestimmter Anforderungen der Kapitel V oder VI oder der Anhänge I, VIII, IX, X, XI, XIII oder XIV nicht zweckmäßig wäre. Die Mitgliedstaaten benennen die zuständige Behörde, die für die Beaufsichtigung des Reallabors verantwortlich ist.
 
@@ -2808,9 +2739,7 @@ Reallabore auf nationaler Ebene
   - (7) Der Mitgliedstaat unterrichtet die Kommission und die Koordinierungsgruppe Medizinprodukte über die Einrichtung eines Reallabors und hält sie über dessen Durchführung und Ergebnisse auf dem Laufenden.
 
 <a id="ins-art-54c"></a>
-### Artikel 54c
-
-Reallabore der Union
+### Artikel 54c – Reallabore der Union
 
   - (1) Die Kommission kann von sich aus oder auf begründeten Antrag eines Mitgliedstaats, im Wege von Durchführungsrechtsakten, für einen begrenzten Zeitraum und gemäß einem spezifischen Plan, Reallabore der Union einrichten, die Aufschluss darüber geben, ob die bestehenden Anforderungen einen bestimmten Produkttyp mit besonderen Merkmalen oder aufkommenden Technologien angemessen regulieren, und ob die Gefahr besteht, dass die bestehenden Anforderungen
 
@@ -2865,9 +2794,7 @@ Reallabore der Union
 - 39. Folgender Artikel 56a wird eingefügt:
 
 <a id="ins-art-56a"></a>
-### „Artikel 56a
-
-Beratung durch Expertengremien
+### „Artikel 56a – Beratung durch Expertengremien
 
     Für Produkte der Klassen C und D kann ein Hersteller vor seiner Leistungsstudie oder klinischen Leistungsbewertung ein Expertengremium gemäß Artikel 106 der Verordnung (EU) 2017/745 konsultieren, um die vom Hersteller vorgesehene Strategie zum Nachweis der klinischen Leistung oder Vorschläge für eine klinische Leistungsstudie überprüfen zu lassen. Der Hersteller und die an einem künftigen Konformitätsbewertungsverfahren mitwirkende Benannte Stelle, tragen im Leistungsbewertungsbericht und im Bericht der Begutachtung der Leistungsbewertung der Stellungnahme des Expertengremiums gebührend Rechnung, andernfalls ist dies von ihnen hinreichend zu begründen.“
 
@@ -2954,9 +2881,7 @@ Beratung durch Expertengremien
 - 50. Folgender Artikel 75a wird eingefügt:
 
 <a id="ins-art-75a"></a>
-### „Artikel 75a
-
-Leistungsstudien in kombinierten Studien
+### „Artikel 75a – Leistungsstudien in kombinierten Studien
 
     Leistungsstudien, die Teil kombinierter Studien sind und die gemäß Artikel 58 genehmigungspflichtig sind, können nach Maßgabe des Artikels 14c der Verordnung (EU) Nr. 536/2014 durchgeführt werden.
 
@@ -2997,9 +2922,7 @@ Leistungsstudien in kombinierten Studien
 - 55. Folgender Artikel 82a wird eingefügt:
 
 <a id="ins-art-82a"></a>
-### „Artikel 82a
-
-Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfälle im Zusammenhang mit Produkten
+### „Artikel 82a – Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfälle im Zusammenhang mit Produkten
 
   - (1) Unbeschadet der Meldepflichten in Bezug auf schwerwiegende Vorkommnisse und Sicherheitskorrekturmaßnahmen im Feld gemäß Artikel 82 meldet der Hersteller eines Produkts den als Koordinatoren der Mitgliedstaaten, in denen ein Produkt bereitgestellt wurde, benannten Computer-Notfallteams (im Folgenden „CSIRTs“) sowie der Europäischen Agentur der Europäischen Union für Cybersicherheit (ENISA) jedes der folgenden Ereignisse:
 
@@ -3076,9 +2999,7 @@ Meldung aktiv ausgenutzter Schwachstellen und schwerwiegender Sicherheitsvorfäl
 - 61. Artikel 89 erhält folgende Fassung:
 
 <a id="ins-art-89"></a>
-### „Artikel 89
-
-Bewertung von Produkten, die mutmaßlich ein unannehmbares Risiko darstellen oder anderweitig nicht konform sind
+### „Artikel 89 – Bewertung von Produkten, die mutmaßlich ein unannehmbares Risiko darstellen oder anderweitig nicht konform sind
 
     Die zuständigen Behörden eines Mitgliedstaats führen allein oder in Zusammenarbeit mit den zuständigen Behörden anderer Mitgliedstaaten eine Bewertung eines Produkts oder eines Wirtschaftsakteurs durch, die die einschlägigen in dieser Verordnung festgelegten Anforderungen im Zusammenhang mit dem vom Produkt ausgehenden Risiko oder mit einer sonstigen Nichtkonformität des Produkts oder des Wirtschaftsakteurs erfasst, wenn sie auf der Grundlage von im Rahmen der Vigilanz- oder Marktüberwachungstätigkeiten gewonnenen Daten oder anderer Informationen Grund zu der Annahme haben, dass einer der folgenden Fälle vorliegt:
 
@@ -3185,9 +3106,7 @@ Bewertung von Produkten, die mutmaßlich ein unannehmbares Risiko darstellen ode
 - 73. Folgender Artikel 103a wird eingefügt:
 
 <a id="ins-art-103a"></a>
-### „Artikel 103a
-
-Übermittlung von Informationen oder Unterlagen
+### „Artikel 103a – Übermittlung von Informationen oder Unterlagen
 
     Die Übermittlung von Informationen oder Unterlagen gemäß dieser Verordnung erfolgt elektronisch. “
 

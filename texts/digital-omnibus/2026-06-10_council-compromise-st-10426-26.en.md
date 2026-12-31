@@ -1481,7 +1481,7 @@ Regulation (EU) 2016/679 is amended as follows:
 
 The controller shall bear the burden of demonstrating**, in the light of all the relevant** **circumstances of the case,** that the request is manifestly unfounded or **excessive.**
 
-For discussion**: [**that there are reasonable grounds to believe that it is excessive **or** **submitted with an abusive intention, based on objective circumstances related to** **the request or the conduct of the data subject]**.’
+++For discussion++**: [**that there are reasonable grounds to believe that it is excessive **or** **submitted with an abusive intention, based on objective circumstances related to** **the request or the conduct of the data subject]**.’
 
 5. In Article 13, ~~paragraph 4 is replaced by~~ the following **paragraph 5 is added**:
 

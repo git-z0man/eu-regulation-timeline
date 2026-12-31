@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#ffffff"/>
-<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Source Sans 3&quot;, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" role="img" aria-label="Who Members met, by kind of organisation" x="48" y="48" width="1824" height="984" viewBox="0 0 960 726" preserveAspectRatio="xMidYMid meet">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="&quot;Source Sans 3&quot;, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif" role="img" aria-label="Who Members met, by kind of organisation" x="48" y="48" width="1824" height="984" viewBox="0 0 960 752" preserveAspectRatio="xMidYMid meet">
 <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:title>Who Members met, by kind of organisation</dc:title><dc:creator>Steffen Zimmermann</dc:creator><dc:source>https://git-z0man.github.io/eu-regulation-timeline/</dc:source><dc:rights>Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0</dc:rights><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/></cc:Work></rdf:RDF></metadata>
-<rect width="960" height="726" fill="#fff"/>
+<rect width="960" height="752" fill="#fff"/>
 <text x="24" y="30" font-size="19" font-weight="600" fill="#1d2327">Who Members met, by kind of organisation</text>
 <text x="24" y="52" font-size="13" fill="#4a5258">Share of the contacts in each procedure with at least 20; procedures with the largest share of business first</text>
 <rect x="24" y="64" width="12" height="12" rx="2" fill="#0b4f57" stroke="#0b4f57"/>
@@ -16,112 +16,114 @@
 <text x="662.5999999999999" y="74" font-size="12" fill="#1d2327">Public and mixed bodies</text>
 <rect x="24" y="84" width="12" height="12" rx="2" fill="#d3d6d9" stroke="#c9cdd1"/>
 <text x="41" y="94" font-size="12" fill="#1d2327">Not registered or not matched</text>
-<line x1="220.0" x2="220.0" y1="132" y2="658" stroke="#e6e8ea"/>
+<line x1="220.0" x2="220.0" y1="132" y2="684" stroke="#e6e8ea"/>
 <text x="220.0" y="128" font-size="11" text-anchor="middle" fill="#4a5258">0 %</text>
-<line x1="389.0" x2="389.0" y1="132" y2="658" stroke="#e6e8ea"/>
+<line x1="389.0" x2="389.0" y1="132" y2="684" stroke="#e6e8ea"/>
 <text x="389.0" y="128" font-size="11" text-anchor="middle" fill="#4a5258">25 %</text>
-<line x1="558.0" x2="558.0" y1="132" y2="658" stroke="#e6e8ea"/>
+<line x1="558.0" x2="558.0" y1="132" y2="684" stroke="#e6e8ea"/>
 <text x="558.0" y="128" font-size="11" text-anchor="middle" fill="#4a5258">50 %</text>
-<line x1="727.0" x2="727.0" y1="132" y2="658" stroke="#e6e8ea"/>
+<line x1="727.0" x2="727.0" y1="132" y2="684" stroke="#e6e8ea"/>
 <text x="727.0" y="128" font-size="11" text-anchor="middle" fill="#4a5258">75 %</text>
-<line x1="896.0" x2="896.0" y1="132" y2="658" stroke="#e6e8ea"/>
+<line x1="896.0" x2="896.0" y1="132" y2="684" stroke="#e6e8ea"/>
 <text x="896.0" y="128" font-size="11" text-anchor="middle" fill="#4a5258">100 %</text>
 <text x="210" y="151" font-size="12" text-anchor="end" fill="#1d2327">NIS-2 amendment</text>
-<rect x="220.0" y="138" width="426.1" height="18" fill="#0b4f57"><title>Targeted amendment of NIS-2 (simplification, alignment with CSA2): Companies 19 of 30 (63%)</title></rect>
-<text x="225.0" y="151" font-size="11" fill="#fff">63%</text>
-<rect x="648.1" y="138" width="223.3" height="18" fill="#5b9aa0"><title>Targeted amendment of NIS-2 (simplification, alignment with CSA2): Business associations and consultancies 10 of 30 (33%)</title></rect>
-<text x="653.1" y="151" font-size="11" fill="#fff">33%</text>
-<rect x="873.5" y="138" width="20.5" height="18" fill="#d3d6d9"><title>Targeted amendment of NIS-2 (simplification, alignment with CSA2): Not registered or not matched 1 of 30 (3%)</title></rect>
-<text x="902" y="151" font-size="11" fill="#4a5258">30</text>
+<rect x="220.0" y="138" width="411.1" height="18" fill="#0b4f57"><title>Targeted amendment of NIS-2 (simplification, alignment with CSA2): Companies 22 of 36 (61%)</title></rect>
+<text x="225.0" y="151" font-size="11" fill="#fff">61%</text>
+<rect x="633.1" y="138" width="223.3" height="18" fill="#5b9aa0"><title>Targeted amendment of NIS-2 (simplification, alignment with CSA2): Business associations and consultancies 12 of 36 (33%)</title></rect>
+<text x="638.1" y="151" font-size="11" fill="#fff">33%</text>
+<rect x="858.4" y="138" width="35.6" height="18" fill="#d3d6d9"><title>Targeted amendment of NIS-2 (simplification, alignment with CSA2): Not registered or not matched 2 of 36 (6%)</title></rect>
+<text x="863.4" y="151" font-size="11" fill="#1d2327">6%</text>
+<text x="902" y="151" font-size="11" fill="#4a5258">36</text>
 <text x="210" y="177" font-size="12" text-anchor="end" fill="#1d2327">Cybersecurity Act 2</text>
-<rect x="220.0" y="164" width="359.1" height="18" fill="#0b4f57"><title>Cybersecurity Act 2: Companies 164 of 307 (53%)</title></rect>
-<text x="225.0" y="177" font-size="11" fill="#fff">53%</text>
-<rect x="581.1" y="164" width="196.2" height="18" fill="#5b9aa0"><title>Cybersecurity Act 2: Business associations and consultancies 90 of 307 (29%)</title></rect>
-<text x="586.1" y="177" font-size="11" fill="#fff">29%</text>
-<rect x="779.3" y="164" width="39.8" height="18" fill="#b9d6d9"><title>Cybersecurity Act 2: Civil society, unions and research 19 of 307 (6%)</title></rect>
-<text x="784.3" y="177" font-size="11" fill="#1d2327">6%</text>
-<rect x="821.1" y="164" width="28.8" height="18" fill="#6b7177"><title>Cybersecurity Act 2: Public and mixed bodies 14 of 307 (5%)</title></rect>
-<rect x="852.0" y="164" width="42.0" height="18" fill="#d3d6d9"><title>Cybersecurity Act 2: Not registered or not matched 20 of 307 (7%)</title></rect>
-<text x="857.0" y="177" font-size="11" fill="#1d2327">7%</text>
-<text x="902" y="177" font-size="11" fill="#4a5258">307</text>
+<rect x="220.0" y="164" width="351.4" height="18" fill="#0b4f57"><title>Cybersecurity Act 2: Companies 161 of 308 (52%)</title></rect>
+<text x="225.0" y="177" font-size="11" fill="#fff">52%</text>
+<rect x="573.4" y="164" width="193.3" height="18" fill="#5b9aa0"><title>Cybersecurity Act 2: Business associations and consultancies 89 of 308 (29%)</title></rect>
+<text x="578.4" y="177" font-size="11" fill="#fff">29%</text>
+<rect x="768.7" y="164" width="41.9" height="18" fill="#b9d6d9"><title>Cybersecurity Act 2: Civil society, unions and research 20 of 308 (6%)</title></rect>
+<text x="773.7" y="177" font-size="11" fill="#1d2327">6%</text>
+<rect x="812.6" y="164" width="30.9" height="18" fill="#6b7177"><title>Cybersecurity Act 2: Public and mixed bodies 15 of 308 (5%)</title></rect>
+<rect x="845.5" y="164" width="48.5" height="18" fill="#d3d6d9"><title>Cybersecurity Act 2: Not registered or not matched 23 of 308 (7%)</title></rect>
+<text x="850.5" y="177" font-size="11" fill="#1d2327">7%</text>
+<text x="902" y="177" font-size="11" fill="#4a5258">308</text>
 <text x="210" y="203" font-size="12" text-anchor="end" fill="#1d2327">Digital Omnibus on AI</text>
-<rect x="220.0" y="190" width="234.6" height="18" fill="#0b4f57"><title>Digital Omnibus on AI: Companies 140 of 400 (35%)</title></rect>
-<text x="225.0" y="203" font-size="11" fill="#fff">35%</text>
-<rect x="456.6" y="190" width="256.6" height="18" fill="#5b9aa0"><title>Digital Omnibus on AI: Business associations and consultancies 153 of 400 (38%)</title></rect>
-<text x="461.6" y="203" font-size="11" fill="#fff">38%</text>
-<rect x="715.2" y="190" width="80.8" height="18" fill="#b9d6d9"><title>Digital Omnibus on AI: Civil society, unions and research 49 of 400 (12%)</title></rect>
+<rect x="220.0" y="190" width="231.2" height="18" fill="#0b4f57"><title>Digital Omnibus on AI: Companies 138 of 400 (34%)</title></rect>
+<text x="225.0" y="203" font-size="11" fill="#fff">34%</text>
+<rect x="453.2" y="190" width="259.9" height="18" fill="#5b9aa0"><title>Digital Omnibus on AI: Business associations and consultancies 155 of 400 (39%)</title></rect>
+<text x="458.2" y="203" font-size="11" fill="#fff">39%</text>
+<rect x="715.2" y="190" width="79.1" height="18" fill="#b9d6d9"><title>Digital Omnibus on AI: Civil society, unions and research 48 of 400 (12%)</title></rect>
 <text x="720.2" y="203" font-size="11" fill="#1d2327">12%</text>
-<rect x="798.0" y="190" width="8.1" height="18" fill="#6b7177"><title>Digital Omnibus on AI: Public and mixed bodies 6 of 400 (2%)</title></rect>
+<rect x="796.3" y="190" width="9.8" height="18" fill="#6b7177"><title>Digital Omnibus on AI: Public and mixed bodies 7 of 400 (2%)</title></rect>
 <rect x="808.1" y="190" width="85.9" height="18" fill="#d3d6d9"><title>Digital Omnibus on AI: Not registered or not matched 52 of 400 (13%)</title></rect>
 <text x="813.1" y="203" font-size="11" fill="#1d2327">13%</text>
 <text x="902" y="203" font-size="11" fill="#4a5258">400</text>
 <text x="210" y="229" font-size="12" text-anchor="end" fill="#1d2327">MDR/IVDR simplification</text>
-<rect x="220.0" y="216" width="217.5" height="18" fill="#0b4f57"><title>Simplification of the medical devices rules: Companies 75 of 231 (32%)</title></rect>
-<text x="225.0" y="229" font-size="11" fill="#fff">32%</text>
-<rect x="439.5" y="216" width="261.4" height="18" fill="#5b9aa0"><title>Simplification of the medical devices rules: Business associations and consultancies 90 of 231 (39%)</title></rect>
-<text x="444.5" y="229" font-size="11" fill="#fff">39%</text>
-<rect x="702.9" y="216" width="94.6" height="18" fill="#b9d6d9"><title>Simplification of the medical devices rules: Civil society, unions and research 33 of 231 (14%)</title></rect>
-<text x="707.9" y="229" font-size="11" fill="#1d2327">14%</text>
-<rect x="799.4" y="216" width="24.3" height="18" fill="#6b7177"><title>Simplification of the medical devices rules: Public and mixed bodies 9 of 231 (4%)</title></rect>
-<rect x="825.8" y="216" width="68.2" height="18" fill="#d3d6d9"><title>Simplification of the medical devices rules: Not registered or not matched 24 of 231 (10%)</title></rect>
-<text x="830.8" y="229" font-size="11" fill="#1d2327">10%</text>
-<text x="902" y="229" font-size="11" fill="#4a5258">231</text>
-<text x="210" y="255" font-size="12" text-anchor="end" fill="#1d2327">Cloud and AI Development Act</text>
-<rect x="220.0" y="242" width="355.3" height="18" fill="#0b4f57"><title>Cloud and AI Development Act: Companies 157 of 297 (53%)</title></rect>
-<text x="225.0" y="255" font-size="11" fill="#fff">53%</text>
-<rect x="577.3" y="242" width="116.4" height="18" fill="#5b9aa0"><title>Cloud and AI Development Act: Business associations and consultancies 52 of 297 (18%)</title></rect>
-<text x="582.3" y="255" font-size="11" fill="#fff">18%</text>
-<rect x="695.7" y="242" width="52.6" height="18" fill="#b9d6d9"><title>Cloud and AI Development Act: Civil society, unions and research 24 of 297 (8%)</title></rect>
-<text x="700.7" y="255" font-size="11" fill="#1d2327">8%</text>
-<rect x="750.3" y="242" width="9.4" height="18" fill="#6b7177"><title>Cloud and AI Development Act: Public and mixed bodies 5 of 297 (2%)</title></rect>
-<rect x="761.7" y="242" width="132.3" height="18" fill="#d3d6d9"><title>Cloud and AI Development Act: Not registered or not matched 59 of 297 (20%)</title></rect>
-<text x="766.7" y="255" font-size="11" fill="#1d2327">20%</text>
-<text x="902" y="255" font-size="11" fill="#4a5258">297</text>
-<text x="210" y="281" font-size="12" text-anchor="end" fill="#1d2327">Chips Act 2.0</text>
-<rect x="220.0" y="268" width="366.7" height="18" fill="#0b4f57"><title>Chips Act 2.0: Companies 66 of 121 (55%)</title></rect>
-<text x="225.0" y="281" font-size="11" fill="#fff">55%</text>
-<rect x="588.7" y="268" width="104.1" height="18" fill="#5b9aa0"><title>Chips Act 2.0: Business associations and consultancies 19 of 121 (16%)</title></rect>
-<text x="593.7" y="281" font-size="11" fill="#fff">16%</text>
-<rect x="694.9" y="268" width="37.1" height="18" fill="#b9d6d9"><title>Chips Act 2.0: Civil society, unions and research 7 of 121 (6%)</title></rect>
-<text x="699.9" y="281" font-size="11" fill="#1d2327">6%</text>
-<rect x="734.0" y="268" width="14.8" height="18" fill="#6b7177"><title>Chips Act 2.0: Public and mixed bodies 3 of 121 (2%)</title></rect>
-<rect x="750.7" y="268" width="143.3" height="18" fill="#d3d6d9"><title>Chips Act 2.0: Not registered or not matched 26 of 121 (21%)</title></rect>
-<text x="755.7" y="281" font-size="11" fill="#1d2327">21%</text>
-<text x="902" y="281" font-size="11" fill="#4a5258">121</text>
+<rect x="220.0" y="216" width="210.7" height="18" fill="#0b4f57"><title>Simplification of the medical devices rules: Companies 73 of 232 (31%)</title></rect>
+<text x="225.0" y="229" font-size="11" fill="#fff">31%</text>
+<rect x="432.7" y="216" width="263.2" height="18" fill="#5b9aa0"><title>Simplification of the medical devices rules: Business associations and consultancies 91 of 232 (39%)</title></rect>
+<text x="437.7" y="229" font-size="11" fill="#fff">39%</text>
+<rect x="697.9" y="216" width="105.8" height="18" fill="#b9d6d9"><title>Simplification of the medical devices rules: Civil society, unions and research 37 of 232 (16%)</title></rect>
+<text x="702.9" y="229" font-size="11" fill="#1d2327">16%</text>
+<rect x="805.7" y="216" width="24.2" height="18" fill="#6b7177"><title>Simplification of the medical devices rules: Public and mixed bodies 9 of 232 (4%)</title></rect>
+<rect x="831.9" y="216" width="62.1" height="18" fill="#d3d6d9"><title>Simplification of the medical devices rules: Not registered or not matched 22 of 232 (9%)</title></rect>
+<text x="836.9" y="229" font-size="11" fill="#1d2327">9%</text>
+<text x="902" y="229" font-size="11" fill="#4a5258">232</text>
+<text x="210" y="255" font-size="12" text-anchor="end" fill="#1d2327">Digital Networks Act</text>
+<rect x="220.0" y="242" width="327.8" height="18" fill="#0b4f57"><title>Digital Networks Act: Companies 242 of 496 (49%)</title></rect>
+<text x="225.0" y="255" font-size="11" fill="#fff">49%</text>
+<rect x="549.8" y="242" width="145.2" height="18" fill="#5b9aa0"><title>Digital Networks Act: Business associations and consultancies 108 of 496 (22%)</title></rect>
+<text x="554.8" y="255" font-size="11" fill="#fff">22%</text>
+<rect x="697.0" y="242" width="77.0" height="18" fill="#b9d6d9"><title>Digital Networks Act: Civil society, unions and research 58 of 496 (12%)</title></rect>
+<text x="702.0" y="255" font-size="11" fill="#1d2327">12%</text>
+<rect x="776.1" y="242" width="6.2" height="18" fill="#6b7177"><title>Digital Networks Act: Public and mixed bodies 6 of 496 (1%)</title></rect>
+<rect x="784.2" y="242" width="109.8" height="18" fill="#d3d6d9"><title>Digital Networks Act: Not registered or not matched 82 of 496 (17%)</title></rect>
+<text x="789.2" y="255" font-size="11" fill="#1d2327">17%</text>
+<text x="902" y="255" font-size="11" fill="#4a5258">496</text>
+<text x="210" y="281" font-size="12" text-anchor="end" fill="#1d2327">Cloud and AI Development Act</text>
+<rect x="220.0" y="268" width="342.7" height="18" fill="#0b4f57"><title>Cloud and AI Development Act: Companies 181 of 355 (51%)</title></rect>
+<text x="225.0" y="281" font-size="11" fill="#fff">51%</text>
+<rect x="564.7" y="268" width="116.1" height="18" fill="#5b9aa0"><title>Cloud and AI Development Act: Business associations and consultancies 62 of 355 (17%)</title></rect>
+<text x="569.7" y="281" font-size="11" fill="#fff">17%</text>
+<rect x="682.7" y="268" width="57.0" height="18" fill="#b9d6d9"><title>Cloud and AI Development Act: Civil society, unions and research 31 of 355 (9%)</title></rect>
+<text x="687.7" y="281" font-size="11" fill="#1d2327">9%</text>
+<rect x="741.8" y="268" width="9.4" height="18" fill="#6b7177"><title>Cloud and AI Development Act: Public and mixed bodies 6 of 355 (2%)</title></rect>
+<rect x="753.2" y="268" width="140.8" height="18" fill="#d3d6d9"><title>Cloud and AI Development Act: Not registered or not matched 75 of 355 (21%)</title></rect>
+<text x="758.2" y="281" font-size="11" fill="#1d2327">21%</text>
+<text x="902" y="281" font-size="11" fill="#4a5258">355</text>
 <text x="210" y="307" font-size="12" text-anchor="end" fill="#1d2327">EU Space Act</text>
-<rect x="220.0" y="294" width="329.7" height="18" fill="#0b4f57"><title>EU Space Act: Companies 132 of 269 (49%)</title></rect>
+<rect x="220.0" y="294" width="331.0" height="18" fill="#0b4f57"><title>EU Space Act: Companies 133 of 270 (49%)</title></rect>
 <text x="225.0" y="307" font-size="11" fill="#fff">49%</text>
-<rect x="551.7" y="294" width="126.2" height="18" fill="#5b9aa0"><title>EU Space Act: Business associations and consultancies 51 of 269 (19%)</title></rect>
-<text x="556.7" y="307" font-size="11" fill="#fff">19%</text>
-<rect x="679.9" y="294" width="45.7" height="18" fill="#b9d6d9"><title>EU Space Act: Civil society, unions and research 19 of 269 (7%)</title></rect>
-<text x="684.9" y="307" font-size="11" fill="#1d2327">7%</text>
-<rect x="727.6" y="294" width="53.3" height="18" fill="#6b7177"><title>EU Space Act: Public and mixed bodies 22 of 269 (8%)</title></rect>
-<text x="732.6" y="307" font-size="11" fill="#fff">8%</text>
-<rect x="782.9" y="294" width="111.1" height="18" fill="#d3d6d9"><title>EU Space Act: Not registered or not matched 45 of 269 (17%)</title></rect>
-<text x="787.9" y="307" font-size="11" fill="#1d2327">17%</text>
-<text x="902" y="307" font-size="11" fill="#4a5258">269</text>
-<text x="210" y="333" font-size="12" text-anchor="end" fill="#1d2327">Digital Networks Act</text>
-<rect x="220.0" y="320" width="324.8" height="18" fill="#0b4f57"><title>Digital Networks Act: Companies 234 of 484 (48%)</title></rect>
-<text x="225.0" y="333" font-size="11" fill="#fff">48%</text>
-<rect x="546.8" y="320" width="130.7" height="18" fill="#5b9aa0"><title>Digital Networks Act: Business associations and consultancies 95 of 484 (20%)</title></rect>
-<text x="551.8" y="333" font-size="11" fill="#fff">20%</text>
-<rect x="679.5" y="320" width="79.0" height="18" fill="#b9d6d9"><title>Digital Networks Act: Civil society, unions and research 58 of 484 (12%)</title></rect>
-<text x="684.5" y="333" font-size="11" fill="#1d2327">12%</text>
-<rect x="760.5" y="320" width="5.0" height="18" fill="#6b7177"><title>Digital Networks Act: Public and mixed bodies 5 of 484 (1%)</title></rect>
-<rect x="767.5" y="320" width="126.5" height="18" fill="#d3d6d9"><title>Digital Networks Act: Not registered or not matched 92 of 484 (19%)</title></rect>
-<text x="772.5" y="333" font-size="11" fill="#1d2327">19%</text>
-<text x="902" y="333" font-size="11" fill="#4a5258">484</text>
-<text x="210" y="359" font-size="12" text-anchor="end" fill="#1d2327">Industrial Accelerator Act</text>
-<rect x="220.0" y="346" width="241.8" height="18" fill="#0b4f57"><title>Industrial Accelerator Act: Companies 343 of 951 (36%)</title></rect>
-<text x="225.0" y="359" font-size="11" fill="#fff">36%</text>
-<rect x="463.8" y="346" width="202.0" height="18" fill="#5b9aa0"><title>Industrial Accelerator Act: Business associations and consultancies 287 of 951 (30%)</title></rect>
-<text x="468.8" y="359" font-size="11" fill="#fff">30%</text>
-<rect x="667.8" y="346" width="91.1" height="18" fill="#b9d6d9"><title>Industrial Accelerator Act: Civil society, unions and research 131 of 951 (14%)</title></rect>
-<text x="672.8" y="359" font-size="11" fill="#1d2327">14%</text>
-<rect x="760.9" y="346" width="27.1" height="18" fill="#6b7177"><title>Industrial Accelerator Act: Public and mixed bodies 41 of 951 (4%)</title></rect>
-<rect x="790.1" y="346" width="103.9" height="18" fill="#d3d6d9"><title>Industrial Accelerator Act: Not registered or not matched 149 of 951 (16%)</title></rect>
-<text x="795.1" y="359" font-size="11" fill="#1d2327">16%</text>
-<text x="902" y="359" font-size="11" fill="#4a5258">951</text>
+<rect x="553.0" y="294" width="125.7" height="18" fill="#5b9aa0"><title>EU Space Act: Business associations and consultancies 51 of 270 (19%)</title></rect>
+<text x="558.0" y="307" font-size="11" fill="#fff">19%</text>
+<rect x="680.7" y="294" width="45.6" height="18" fill="#b9d6d9"><title>EU Space Act: Civil society, unions and research 19 of 270 (7%)</title></rect>
+<text x="685.7" y="307" font-size="11" fill="#1d2327">7%</text>
+<rect x="728.3" y="294" width="53.1" height="18" fill="#6b7177"><title>EU Space Act: Public and mixed bodies 22 of 270 (8%)</title></rect>
+<text x="733.3" y="307" font-size="11" fill="#fff">8%</text>
+<rect x="783.3" y="294" width="110.7" height="18" fill="#d3d6d9"><title>EU Space Act: Not registered or not matched 45 of 270 (17%)</title></rect>
+<text x="788.3" y="307" font-size="11" fill="#1d2327">17%</text>
+<text x="902" y="307" font-size="11" fill="#4a5258">270</text>
+<text x="210" y="333" font-size="12" text-anchor="end" fill="#1d2327">Industrial Accelerator Act</text>
+<rect x="220.0" y="320" width="236.5" height="18" fill="#0b4f57"><title>Industrial Accelerator Act: Companies 355 of 1006 (35%)</title></rect>
+<text x="225.0" y="333" font-size="11" fill="#fff">35%</text>
+<rect x="458.5" y="320" width="204.3" height="18" fill="#5b9aa0"><title>Industrial Accelerator Act: Business associations and consultancies 307 of 1006 (31%)</title></rect>
+<text x="463.5" y="333" font-size="11" fill="#fff">31%</text>
+<rect x="664.8" y="320" width="88.0" height="18" fill="#b9d6d9"><title>Industrial Accelerator Act: Civil society, unions and research 134 of 1006 (13%)</title></rect>
+<text x="669.8" y="333" font-size="11" fill="#1d2327">13%</text>
+<rect x="754.9" y="320" width="32.9" height="18" fill="#6b7177"><title>Industrial Accelerator Act: Public and mixed bodies 52 of 1006 (5%)</title></rect>
+<text x="759.9" y="333" font-size="11" fill="#fff">5%</text>
+<rect x="789.8" y="320" width="104.2" height="18" fill="#d3d6d9"><title>Industrial Accelerator Act: Not registered or not matched 158 of 1006 (16%)</title></rect>
+<text x="794.8" y="333" font-size="11" fill="#1d2327">16%</text>
+<text x="902" y="333" font-size="11" fill="#4a5258">1006</text>
+<text x="210" y="359" font-size="12" text-anchor="end" fill="#1d2327">Chips Act 2.0</text>
+<rect x="220.0" y="346" width="350.3" height="18" fill="#0b4f57"><title>Chips Act 2.0: Companies 74 of 142 (52%)</title></rect>
+<text x="225.0" y="359" font-size="11" fill="#fff">52%</text>
+<rect x="572.3" y="346" width="88.5" height="18" fill="#5b9aa0"><title>Chips Act 2.0: Business associations and consultancies 19 of 142 (13%)</title></rect>
+<text x="577.3" y="359" font-size="11" fill="#fff">13%</text>
+<rect x="662.7" y="346" width="50.4" height="18" fill="#b9d6d9"><title>Chips Act 2.0: Civil society, unions and research 11 of 142 (8%)</title></rect>
+<text x="667.7" y="359" font-size="11" fill="#1d2327">8%</text>
+<rect x="715.1" y="346" width="17.0" height="18" fill="#6b7177"><title>Chips Act 2.0: Public and mixed bodies 4 of 142 (3%)</title></rect>
+<rect x="734.1" y="346" width="159.9" height="18" fill="#d3d6d9"><title>Chips Act 2.0: Not registered or not matched 34 of 142 (24%)</title></rect>
+<text x="739.1" y="359" font-size="11" fill="#1d2327">24%</text>
+<text x="902" y="359" font-size="11" fill="#4a5258">142</text>
 <text x="210" y="385" font-size="12" text-anchor="end" fill="#1d2327">Cyber Resilience Act</text>
 <rect x="220.0" y="372" width="223.3" height="18" fill="#0b4f57"><title>Cyber Resilience Act: Companies 42 of 126 (33%)</title></rect>
 <text x="225.0" y="385" font-size="11" fill="#fff">33%</text>
@@ -133,123 +135,134 @@
 <rect x="783.3" y="372" width="110.7" height="18" fill="#d3d6d9"><title>Cyber Resilience Act: Not registered or not matched 21 of 126 (17%)</title></rect>
 <text x="788.3" y="385" font-size="11" fill="#1d2327">17%</text>
 <text x="902" y="385" font-size="11" fill="#4a5258">126</text>
-<text x="210" y="411" font-size="12" text-anchor="end" fill="#1d2327">Product Liability Directive</text>
-<rect x="220.0" y="398" width="132.0" height="18" fill="#0b4f57"><title>Product Liability Directive: Companies 22 of 111 (20%)</title></rect>
-<text x="225.0" y="411" font-size="11" fill="#fff">20%</text>
-<rect x="354.0" y="398" width="290.3" height="18" fill="#5b9aa0"><title>Product Liability Directive: Business associations and consultancies 48 of 111 (43%)</title></rect>
-<text x="359.0" y="411" font-size="11" fill="#fff">43%</text>
-<rect x="646.3" y="398" width="95.4" height="18" fill="#b9d6d9"><title>Product Liability Directive: Civil society, unions and research 16 of 111 (14%)</title></rect>
-<text x="651.3" y="411" font-size="11" fill="#1d2327">14%</text>
-<rect x="743.7" y="398" width="58.9" height="18" fill="#6b7177"><title>Product Liability Directive: Public and mixed bodies 10 of 111 (9%)</title></rect>
-<text x="748.7" y="411" font-size="11" fill="#fff">9%</text>
-<rect x="804.6" y="398" width="89.4" height="18" fill="#d3d6d9"><title>Product Liability Directive: Not registered or not matched 15 of 111 (14%)</title></rect>
-<text x="809.6" y="411" font-size="11" fill="#1d2327">14%</text>
-<text x="902" y="411" font-size="11" fill="#4a5258">111</text>
-<text x="210" y="437" font-size="12" text-anchor="end" fill="#1d2327">Digital Omnibus</text>
-<rect x="220.0" y="424" width="169.1" height="18" fill="#0b4f57"><title>Digital Omnibus: Companies 162 of 640 (25%)</title></rect>
-<text x="225.0" y="437" font-size="11" fill="#fff">25%</text>
-<rect x="391.1" y="424" width="225.1" height="18" fill="#5b9aa0"><title>Digital Omnibus: Business associations and consultancies 215 of 640 (34%)</title></rect>
-<text x="396.1" y="437" font-size="11" fill="#fff">34%</text>
-<rect x="618.2" y="424" width="106.8" height="18" fill="#b9d6d9"><title>Digital Omnibus: Civil society, unions and research 103 of 640 (16%)</title></rect>
-<text x="623.2" y="437" font-size="11" fill="#1d2327">16%</text>
-<rect x="727.0" y="424" width="39.2" height="18" fill="#6b7177"><title>Digital Omnibus: Public and mixed bodies 39 of 640 (6%)</title></rect>
-<text x="732.0" y="437" font-size="11" fill="#fff">6%</text>
-<rect x="768.2" y="424" width="125.8" height="18" fill="#d3d6d9"><title>Digital Omnibus: Not registered or not matched 121 of 640 (19%)</title></rect>
-<text x="773.2" y="437" font-size="11" fill="#1d2327">19%</text>
-<text x="902" y="437" font-size="11" fill="#4a5258">640</text>
-<text x="210" y="463" font-size="12" text-anchor="end" fill="#1d2327">Net Zero Industry Act</text>
-<rect x="220.0" y="450" width="187.4" height="18" fill="#0b4f57"><title>Net Zero Industry Act: Companies 72 of 257 (28%)</title></rect>
-<text x="225.0" y="463" font-size="11" fill="#fff">28%</text>
-<rect x="409.4" y="450" width="166.3" height="18" fill="#5b9aa0"><title>Net Zero Industry Act: Business associations and consultancies 64 of 257 (25%)</title></rect>
-<text x="414.4" y="463" font-size="11" fill="#fff">25%</text>
-<rect x="577.7" y="450" width="132.1" height="18" fill="#b9d6d9"><title>Net Zero Industry Act: Civil society, unions and research 51 of 257 (20%)</title></rect>
-<text x="582.7" y="463" font-size="11" fill="#1d2327">20%</text>
-<rect x="711.9" y="450" width="26.9" height="18" fill="#6b7177"><title>Net Zero Industry Act: Public and mixed bodies 11 of 257 (4%)</title></rect>
-<rect x="740.8" y="450" width="153.2" height="18" fill="#d3d6d9"><title>Net Zero Industry Act: Not registered or not matched 59 of 257 (23%)</title></rect>
-<text x="745.8" y="463" font-size="11" fill="#1d2327">23%</text>
-<text x="902" y="463" font-size="11" fill="#4a5258">257</text>
-<text x="210" y="489" font-size="12" text-anchor="end" fill="#1d2327">Ecodesign for Sustainable Prod…</text>
-<rect x="220.0" y="476" width="161.8" height="18" fill="#0b4f57"><title>Ecodesign for Sustainable Products Regulation: Companies 47 of 194 (24%)</title></rect>
-<text x="225.0" y="489" font-size="11" fill="#fff">24%</text>
-<rect x="383.8" y="476" width="186.2" height="18" fill="#5b9aa0"><title>Ecodesign for Sustainable Products Regulation: Business associations and consultancies 54 of 194 (28%)</title></rect>
-<text x="388.8" y="489" font-size="11" fill="#fff">28%</text>
-<rect x="571.9" y="476" width="140.9" height="18" fill="#b9d6d9"><title>Ecodesign for Sustainable Products Regulation: Civil society, unions and research 41 of 194 (21%)</title></rect>
-<text x="576.9" y="489" font-size="11" fill="#1d2327">21%</text>
-<rect x="714.8" y="476" width="36.3" height="18" fill="#6b7177"><title>Ecodesign for Sustainable Products Regulation: Public and mixed bodies 11 of 194 (6%)</title></rect>
-<text x="719.8" y="489" font-size="11" fill="#fff">6%</text>
-<rect x="753.1" y="476" width="140.9" height="18" fill="#d3d6d9"><title>Ecodesign for Sustainable Products Regulation: Not registered or not matched 41 of 194 (21%)</title></rect>
-<text x="758.1" y="489" font-size="11" fill="#1d2327">21%</text>
-<text x="902" y="489" font-size="11" fill="#4a5258">194</text>
-<text x="210" y="515" font-size="12" text-anchor="end" fill="#1d2327">Artificial Intelligence Act</text>
-<rect x="220.0" y="502" width="193.0" height="18" fill="#0b4f57"><title>Artificial Intelligence Act: Companies 193 of 669 (29%)</title></rect>
-<text x="225.0" y="515" font-size="11" fill="#fff">29%</text>
-<rect x="415.0" y="502" width="152.6" height="18" fill="#5b9aa0"><title>Artificial Intelligence Act: Business associations and consultancies 153 of 669 (23%)</title></rect>
-<text x="420.0" y="515" font-size="11" fill="#fff">23%</text>
-<rect x="569.6" y="502" width="145.5" height="18" fill="#b9d6d9"><title>Artificial Intelligence Act: Civil society, unions and research 146 of 669 (22%)</title></rect>
-<text x="574.6" y="515" font-size="11" fill="#1d2327">22%</text>
-<rect x="717.1" y="502" width="27.3" height="18" fill="#6b7177"><title>Artificial Intelligence Act: Public and mixed bodies 29 of 669 (4%)</title></rect>
-<rect x="746.5" y="502" width="147.5" height="18" fill="#d3d6d9"><title>Artificial Intelligence Act: Not registered or not matched 148 of 669 (22%)</title></rect>
-<text x="751.5" y="515" font-size="11" fill="#1d2327">22%</text>
-<text x="902" y="515" font-size="11" fill="#4a5258">669</text>
-<text x="210" y="541" font-size="12" text-anchor="end" fill="#1d2327">Toy Safety Regulation</text>
-<rect x="220.0" y="528" width="139.1" height="18" fill="#0b4f57"><title>Toy Safety Regulation: Companies 19 of 91 (21%)</title></rect>
-<text x="225.0" y="541" font-size="11" fill="#fff">21%</text>
-<rect x="361.1" y="528" width="176.3" height="18" fill="#5b9aa0"><title>Toy Safety Regulation: Business associations and consultancies 24 of 91 (26%)</title></rect>
-<text x="366.1" y="541" font-size="11" fill="#fff">26%</text>
-<rect x="539.4" y="528" width="87.1" height="18" fill="#b9d6d9"><title>Toy Safety Regulation: Civil society, unions and research 12 of 91 (13%)</title></rect>
-<text x="544.4" y="541" font-size="11" fill="#1d2327">13%</text>
-<rect x="628.6" y="528" width="64.9" height="18" fill="#6b7177"><title>Toy Safety Regulation: Public and mixed bodies 9 of 91 (10%)</title></rect>
-<text x="633.6" y="541" font-size="11" fill="#fff">10%</text>
-<rect x="695.4" y="528" width="198.6" height="18" fill="#d3d6d9"><title>Toy Safety Regulation: Not registered or not matched 27 of 91 (30%)</title></rect>
-<text x="700.4" y="541" font-size="11" fill="#1d2327">30%</text>
-<text x="902" y="541" font-size="11" fill="#4a5258">91</text>
-<text x="210" y="567" font-size="12" text-anchor="end" fill="#1d2327">Machinery Regulation</text>
-<rect x="220.0" y="554" width="90.2" height="18" fill="#0b4f57"><title>Machinery Regulation: Companies 3 of 22 (14%)</title></rect>
-<text x="225.0" y="567" font-size="11" fill="#fff">14%</text>
-<rect x="312.2" y="554" width="213.1" height="18" fill="#5b9aa0"><title>Machinery Regulation: Business associations and consultancies 7 of 22 (32%)</title></rect>
-<text x="317.2" y="567" font-size="11" fill="#fff">32%</text>
-<rect x="527.3" y="554" width="59.5" height="18" fill="#b9d6d9"><title>Machinery Regulation: Civil society, unions and research 2 of 22 (9%)</title></rect>
-<text x="532.3" y="567" font-size="11" fill="#1d2327">9%</text>
-<rect x="588.7" y="554" width="305.3" height="18" fill="#d3d6d9"><title>Machinery Regulation: Not registered or not matched 10 of 22 (45%)</title></rect>
-<text x="593.7" y="567" font-size="11" fill="#1d2327">45%</text>
-<text x="902" y="567" font-size="11" fill="#4a5258">22</text>
-<text x="210" y="593" font-size="12" text-anchor="end" fill="#1d2327">European Health Data Space Reg…</text>
-<rect x="220.0" y="580" width="156.2" height="18" fill="#0b4f57"><title>European Health Data Space Regulation: Companies 44 of 188 (23%)</title></rect>
-<text x="225.0" y="593" font-size="11" fill="#fff">23%</text>
-<rect x="378.2" y="580" width="87.9" height="18" fill="#5b9aa0"><title>European Health Data Space Regulation: Business associations and consultancies 25 of 188 (13%)</title></rect>
-<text x="383.2" y="593" font-size="11" fill="#fff">13%</text>
-<rect x="468.1" y="580" width="174.2" height="18" fill="#b9d6d9"><title>European Health Data Space Regulation: Civil society, unions and research 49 of 188 (26%)</title></rect>
-<text x="473.1" y="593" font-size="11" fill="#1d2327">26%</text>
-<rect x="644.3" y="580" width="48.3" height="18" fill="#6b7177"><title>European Health Data Space Regulation: Public and mixed bodies 14 of 188 (7%)</title></rect>
-<text x="649.3" y="593" font-size="11" fill="#fff">7%</text>
-<rect x="694.6" y="580" width="199.4" height="18" fill="#d3d6d9"><title>European Health Data Space Regulation: Not registered or not matched 56 of 188 (30%)</title></rect>
-<text x="699.6" y="593" font-size="11" fill="#1d2327">30%</text>
-<text x="902" y="593" font-size="11" fill="#4a5258">188</text>
-<text x="210" y="619" font-size="12" text-anchor="end" fill="#1d2327">Public Procurement Act</text>
-<rect x="220.0" y="606" width="41.3" height="18" fill="#0b4f57"><title>Public Procurement Act: Companies 5 of 78 (6%)</title></rect>
-<text x="225.0" y="619" font-size="11" fill="#fff">6%</text>
-<rect x="263.3" y="606" width="171.3" height="18" fill="#5b9aa0"><title>Public Procurement Act: Business associations and consultancies 20 of 78 (26%)</title></rect>
-<text x="268.3" y="619" font-size="11" fill="#fff">26%</text>
-<rect x="436.7" y="606" width="266.7" height="18" fill="#b9d6d9"><title>Public Procurement Act: Civil society, unions and research 31 of 78 (40%)</title></rect>
-<text x="441.7" y="619" font-size="11" fill="#1d2327">40%</text>
-<rect x="705.3" y="606" width="84.7" height="18" fill="#6b7177"><title>Public Procurement Act: Public and mixed bodies 10 of 78 (13%)</title></rect>
-<text x="710.3" y="619" font-size="11" fill="#fff">13%</text>
-<rect x="792.0" y="606" width="102.0" height="18" fill="#d3d6d9"><title>Public Procurement Act: Not registered or not matched 12 of 78 (15%)</title></rect>
-<text x="797.0" y="619" font-size="11" fill="#1d2327">15%</text>
-<text x="902" y="619" font-size="11" fill="#4a5258">78</text>
-<text x="210" y="645" font-size="12" text-anchor="end" fill="#1d2327">Cyber Solidarity Act</text>
-<rect x="220.0" y="632" width="174.3" height="18" fill="#0b4f57"><title>Cyber Solidarity Act: Companies 6 of 23 (26%)</title></rect>
-<text x="225.0" y="645" font-size="11" fill="#fff">26%</text>
-<rect x="396.3" y="632" width="86.2" height="18" fill="#b9d6d9"><title>Cyber Solidarity Act: Civil society, unions and research 3 of 23 (13%)</title></rect>
-<text x="401.3" y="645" font-size="11" fill="#1d2327">13%</text>
-<rect x="484.5" y="632" width="115.6" height="18" fill="#6b7177"><title>Cyber Solidarity Act: Public and mixed bodies 4 of 23 (17%)</title></rect>
-<text x="489.5" y="645" font-size="11" fill="#fff">17%</text>
-<rect x="602.1" y="632" width="291.9" height="18" fill="#d3d6d9"><title>Cyber Solidarity Act: Not registered or not matched 10 of 23 (43%)</title></rect>
-<text x="607.1" y="645" font-size="11" fill="#1d2327">43%</text>
-<text x="902" y="645" font-size="11" fill="#4a5258">23</text>
+<text x="210" y="411" font-size="12" text-anchor="end" fill="#1d2327">Revised Union Customs Code and…</text>
+<rect x="220.0" y="398" width="209.8" height="18" fill="#0b4f57"><title>Revised Union Customs Code and European Union Customs Authority: Companies 47 of 150 (31%)</title></rect>
+<text x="225.0" y="411" font-size="11" fill="#fff">31%</text>
+<rect x="431.8" y="398" width="214.3" height="18" fill="#5b9aa0"><title>Revised Union Customs Code and European Union Customs Authority: Business associations and consultancies 48 of 150 (32%)</title></rect>
+<text x="436.8" y="411" font-size="11" fill="#fff">32%</text>
+<rect x="648.1" y="398" width="74.6" height="18" fill="#b9d6d9"><title>Revised Union Customs Code and European Union Customs Authority: Civil society, unions and research 17 of 150 (11%)</title></rect>
+<text x="653.1" y="411" font-size="11" fill="#1d2327">11%</text>
+<rect x="724.7" y="398" width="11.5" height="18" fill="#6b7177"><title>Revised Union Customs Code and European Union Customs Authority: Public and mixed bodies 3 of 150 (2%)</title></rect>
+<rect x="738.3" y="398" width="155.7" height="18" fill="#d3d6d9"><title>Revised Union Customs Code and European Union Customs Authority: Not registered or not matched 35 of 150 (23%)</title></rect>
+<text x="743.3" y="411" font-size="11" fill="#1d2327">23%</text>
+<text x="902" y="411" font-size="11" fill="#4a5258">150</text>
+<text x="210" y="437" font-size="12" text-anchor="end" fill="#1d2327">Product Liability Directive</text>
+<rect x="220.0" y="424" width="132.0" height="18" fill="#0b4f57"><title>Product Liability Directive: Companies 22 of 111 (20%)</title></rect>
+<text x="225.0" y="437" font-size="11" fill="#fff">20%</text>
+<rect x="354.0" y="424" width="290.3" height="18" fill="#5b9aa0"><title>Product Liability Directive: Business associations and consultancies 48 of 111 (43%)</title></rect>
+<text x="359.0" y="437" font-size="11" fill="#fff">43%</text>
+<rect x="646.3" y="424" width="95.4" height="18" fill="#b9d6d9"><title>Product Liability Directive: Civil society, unions and research 16 of 111 (14%)</title></rect>
+<text x="651.3" y="437" font-size="11" fill="#1d2327">14%</text>
+<rect x="743.7" y="424" width="58.9" height="18" fill="#6b7177"><title>Product Liability Directive: Public and mixed bodies 10 of 111 (9%)</title></rect>
+<text x="748.7" y="437" font-size="11" fill="#fff">9%</text>
+<rect x="804.6" y="424" width="89.4" height="18" fill="#d3d6d9"><title>Product Liability Directive: Not registered or not matched 15 of 111 (14%)</title></rect>
+<text x="809.6" y="437" font-size="11" fill="#1d2327">14%</text>
+<text x="902" y="437" font-size="11" fill="#4a5258">111</text>
+<text x="210" y="463" font-size="12" text-anchor="end" fill="#1d2327">Digital Omnibus</text>
+<rect x="220.0" y="450" width="171.3" height="18" fill="#0b4f57"><title>Digital Omnibus: Companies 170 of 663 (26%)</title></rect>
+<text x="225.0" y="463" font-size="11" fill="#fff">26%</text>
+<rect x="393.3" y="450" width="222.3" height="18" fill="#5b9aa0"><title>Digital Omnibus: Business associations and consultancies 220 of 663 (33%)</title></rect>
+<text x="398.3" y="463" font-size="11" fill="#fff">33%</text>
+<rect x="617.6" y="450" width="106.1" height="18" fill="#b9d6d9"><title>Digital Omnibus: Civil society, unions and research 106 of 663 (16%)</title></rect>
+<text x="622.6" y="463" font-size="11" fill="#1d2327">16%</text>
+<rect x="725.7" y="450" width="37.8" height="18" fill="#6b7177"><title>Digital Omnibus: Public and mixed bodies 39 of 663 (6%)</title></rect>
+<text x="730.7" y="463" font-size="11" fill="#fff">6%</text>
+<rect x="765.5" y="450" width="128.5" height="18" fill="#d3d6d9"><title>Digital Omnibus: Not registered or not matched 128 of 663 (19%)</title></rect>
+<text x="770.5" y="463" font-size="11" fill="#1d2327">19%</text>
+<text x="902" y="463" font-size="11" fill="#4a5258">663</text>
+<text x="210" y="489" font-size="12" text-anchor="end" fill="#1d2327">Net Zero Industry Act</text>
+<rect x="220.0" y="476" width="187.4" height="18" fill="#0b4f57"><title>Net Zero Industry Act: Companies 72 of 257 (28%)</title></rect>
+<text x="225.0" y="489" font-size="11" fill="#fff">28%</text>
+<rect x="409.4" y="476" width="166.3" height="18" fill="#5b9aa0"><title>Net Zero Industry Act: Business associations and consultancies 64 of 257 (25%)</title></rect>
+<text x="414.4" y="489" font-size="11" fill="#fff">25%</text>
+<rect x="577.7" y="476" width="129.5" height="18" fill="#b9d6d9"><title>Net Zero Industry Act: Civil society, unions and research 50 of 257 (19%)</title></rect>
+<text x="582.7" y="489" font-size="11" fill="#1d2327">19%</text>
+<rect x="709.2" y="476" width="26.9" height="18" fill="#6b7177"><title>Net Zero Industry Act: Public and mixed bodies 11 of 257 (4%)</title></rect>
+<rect x="738.2" y="476" width="155.8" height="18" fill="#d3d6d9"><title>Net Zero Industry Act: Not registered or not matched 60 of 257 (23%)</title></rect>
+<text x="743.2" y="489" font-size="11" fill="#1d2327">23%</text>
+<text x="902" y="489" font-size="11" fill="#4a5258">257</text>
+<text x="210" y="515" font-size="12" text-anchor="end" fill="#1d2327">Ecodesign for Sustainable Prod…</text>
+<rect x="220.0" y="502" width="161.8" height="18" fill="#0b4f57"><title>Ecodesign for Sustainable Products Regulation: Companies 47 of 194 (24%)</title></rect>
+<text x="225.0" y="515" font-size="11" fill="#fff">24%</text>
+<rect x="383.8" y="502" width="186.2" height="18" fill="#5b9aa0"><title>Ecodesign for Sustainable Products Regulation: Business associations and consultancies 54 of 194 (28%)</title></rect>
+<text x="388.8" y="515" font-size="11" fill="#fff">28%</text>
+<rect x="571.9" y="502" width="140.9" height="18" fill="#b9d6d9"><title>Ecodesign for Sustainable Products Regulation: Civil society, unions and research 41 of 194 (21%)</title></rect>
+<text x="576.9" y="515" font-size="11" fill="#1d2327">21%</text>
+<rect x="714.8" y="502" width="36.3" height="18" fill="#6b7177"><title>Ecodesign for Sustainable Products Regulation: Public and mixed bodies 11 of 194 (6%)</title></rect>
+<text x="719.8" y="515" font-size="11" fill="#fff">6%</text>
+<rect x="753.1" y="502" width="140.9" height="18" fill="#d3d6d9"><title>Ecodesign for Sustainable Products Regulation: Not registered or not matched 41 of 194 (21%)</title></rect>
+<text x="758.1" y="515" font-size="11" fill="#1d2327">21%</text>
+<text x="902" y="515" font-size="11" fill="#4a5258">194</text>
+<text x="210" y="541" font-size="12" text-anchor="end" fill="#1d2327">Artificial Intelligence Act</text>
+<rect x="220.0" y="528" width="193.0" height="18" fill="#0b4f57"><title>Artificial Intelligence Act: Companies 193 of 669 (29%)</title></rect>
+<text x="225.0" y="541" font-size="11" fill="#fff">29%</text>
+<rect x="415.0" y="528" width="152.6" height="18" fill="#5b9aa0"><title>Artificial Intelligence Act: Business associations and consultancies 153 of 669 (23%)</title></rect>
+<text x="420.0" y="541" font-size="11" fill="#fff">23%</text>
+<rect x="569.6" y="528" width="148.6" height="18" fill="#b9d6d9"><title>Artificial Intelligence Act: Civil society, unions and research 149 of 669 (22%)</title></rect>
+<text x="574.6" y="541" font-size="11" fill="#1d2327">22%</text>
+<rect x="720.2" y="528" width="27.3" height="18" fill="#6b7177"><title>Artificial Intelligence Act: Public and mixed bodies 29 of 669 (4%)</title></rect>
+<rect x="749.5" y="528" width="144.5" height="18" fill="#d3d6d9"><title>Artificial Intelligence Act: Not registered or not matched 145 of 669 (22%)</title></rect>
+<text x="754.5" y="541" font-size="11" fill="#1d2327">22%</text>
+<text x="902" y="541" font-size="11" fill="#4a5258">669</text>
+<text x="210" y="567" font-size="12" text-anchor="end" fill="#1d2327">Toy Safety Regulation</text>
+<rect x="220.0" y="554" width="139.1" height="18" fill="#0b4f57"><title>Toy Safety Regulation: Companies 19 of 91 (21%)</title></rect>
+<text x="225.0" y="567" font-size="11" fill="#fff">21%</text>
+<rect x="361.1" y="554" width="176.3" height="18" fill="#5b9aa0"><title>Toy Safety Regulation: Business associations and consultancies 24 of 91 (26%)</title></rect>
+<text x="366.1" y="567" font-size="11" fill="#fff">26%</text>
+<rect x="539.4" y="554" width="87.1" height="18" fill="#b9d6d9"><title>Toy Safety Regulation: Civil society, unions and research 12 of 91 (13%)</title></rect>
+<text x="544.4" y="567" font-size="11" fill="#1d2327">13%</text>
+<rect x="628.6" y="554" width="64.9" height="18" fill="#6b7177"><title>Toy Safety Regulation: Public and mixed bodies 9 of 91 (10%)</title></rect>
+<text x="633.6" y="567" font-size="11" fill="#fff">10%</text>
+<rect x="695.4" y="554" width="198.6" height="18" fill="#d3d6d9"><title>Toy Safety Regulation: Not registered or not matched 27 of 91 (30%)</title></rect>
+<text x="700.4" y="567" font-size="11" fill="#1d2327">30%</text>
+<text x="902" y="567" font-size="11" fill="#4a5258">91</text>
+<text x="210" y="593" font-size="12" text-anchor="end" fill="#1d2327">Machinery Regulation</text>
+<rect x="220.0" y="580" width="90.2" height="18" fill="#0b4f57"><title>Machinery Regulation: Companies 3 of 22 (14%)</title></rect>
+<text x="225.0" y="593" font-size="11" fill="#fff">14%</text>
+<rect x="312.2" y="580" width="213.1" height="18" fill="#5b9aa0"><title>Machinery Regulation: Business associations and consultancies 7 of 22 (32%)</title></rect>
+<text x="317.2" y="593" font-size="11" fill="#fff">32%</text>
+<rect x="527.3" y="580" width="59.5" height="18" fill="#b9d6d9"><title>Machinery Regulation: Civil society, unions and research 2 of 22 (9%)</title></rect>
+<text x="532.3" y="593" font-size="11" fill="#1d2327">9%</text>
+<rect x="588.7" y="580" width="305.3" height="18" fill="#d3d6d9"><title>Machinery Regulation: Not registered or not matched 10 of 22 (45%)</title></rect>
+<text x="593.7" y="593" font-size="11" fill="#1d2327">45%</text>
+<text x="902" y="593" font-size="11" fill="#4a5258">22</text>
+<text x="210" y="619" font-size="12" text-anchor="end" fill="#1d2327">European Health Data Space Reg…</text>
+<rect x="220.0" y="606" width="156.2" height="18" fill="#0b4f57"><title>European Health Data Space Regulation: Companies 44 of 188 (23%)</title></rect>
+<text x="225.0" y="619" font-size="11" fill="#fff">23%</text>
+<rect x="378.2" y="606" width="87.9" height="18" fill="#5b9aa0"><title>European Health Data Space Regulation: Business associations and consultancies 25 of 188 (13%)</title></rect>
+<text x="383.2" y="619" font-size="11" fill="#fff">13%</text>
+<rect x="468.1" y="606" width="174.2" height="18" fill="#b9d6d9"><title>European Health Data Space Regulation: Civil society, unions and research 49 of 188 (26%)</title></rect>
+<text x="473.1" y="619" font-size="11" fill="#1d2327">26%</text>
+<rect x="644.3" y="606" width="48.3" height="18" fill="#6b7177"><title>European Health Data Space Regulation: Public and mixed bodies 14 of 188 (7%)</title></rect>
+<text x="649.3" y="619" font-size="11" fill="#fff">7%</text>
+<rect x="694.6" y="606" width="199.4" height="18" fill="#d3d6d9"><title>European Health Data Space Regulation: Not registered or not matched 56 of 188 (30%)</title></rect>
+<text x="699.6" y="619" font-size="11" fill="#1d2327">30%</text>
+<text x="902" y="619" font-size="11" fill="#4a5258">188</text>
+<text x="210" y="645" font-size="12" text-anchor="end" fill="#1d2327">Public Procurement Act</text>
+<rect x="220.0" y="632" width="51.1" height="18" fill="#0b4f57"><title>Public Procurement Act: Companies 11 of 140 (8%)</title></rect>
+<text x="225.0" y="645" font-size="11" fill="#fff">8%</text>
+<rect x="273.1" y="632" width="186.3" height="18" fill="#5b9aa0"><title>Public Procurement Act: Business associations and consultancies 39 of 140 (28%)</title></rect>
+<text x="278.1" y="645" font-size="11" fill="#fff">28%</text>
+<rect x="461.4" y="632" width="196.0" height="18" fill="#b9d6d9"><title>Public Procurement Act: Civil society, unions and research 41 of 140 (29%)</title></rect>
+<text x="466.4" y="645" font-size="11" fill="#1d2327">29%</text>
+<rect x="659.4" y="632" width="89.7" height="18" fill="#6b7177"><title>Public Procurement Act: Public and mixed bodies 19 of 140 (14%)</title></rect>
+<text x="664.4" y="645" font-size="11" fill="#fff">14%</text>
+<rect x="751.1" y="632" width="142.9" height="18" fill="#d3d6d9"><title>Public Procurement Act: Not registered or not matched 30 of 140 (21%)</title></rect>
+<text x="756.1" y="645" font-size="11" fill="#1d2327">21%</text>
+<text x="902" y="645" font-size="11" fill="#4a5258">140</text>
+<text x="210" y="671" font-size="12" text-anchor="end" fill="#1d2327">Cyber Solidarity Act</text>
+<rect x="220.0" y="658" width="174.3" height="18" fill="#0b4f57"><title>Cyber Solidarity Act: Companies 6 of 23 (26%)</title></rect>
+<text x="225.0" y="671" font-size="11" fill="#fff">26%</text>
+<rect x="396.3" y="658" width="86.2" height="18" fill="#b9d6d9"><title>Cyber Solidarity Act: Civil society, unions and research 3 of 23 (13%)</title></rect>
+<text x="401.3" y="671" font-size="11" fill="#1d2327">13%</text>
+<rect x="484.5" y="658" width="115.6" height="18" fill="#6b7177"><title>Cyber Solidarity Act: Public and mixed bodies 4 of 23 (17%)</title></rect>
+<text x="489.5" y="671" font-size="11" fill="#fff">17%</text>
+<rect x="602.1" y="658" width="291.9" height="18" fill="#d3d6d9"><title>Cyber Solidarity Act: Not registered or not matched 10 of 23 (43%)</title></rect>
+<text x="607.1" y="671" font-size="11" fill="#1d2327">43%</text>
+<text x="902" y="671" font-size="11" fill="#4a5258">23</text>
 <text x="956" y="112" font-size="11" text-anchor="end" fill="#4a5258">contacts</text>
-<text x="24" y="682" font-size="11" fill="#5b646b">Source: European Parliament, Legislative Observatory (Transparency section), read 2026-12-12; categories of the EU Transparency Register (export of</text>
-<text x="24" y="698" font-size="11" fill="#5b646b">2026-12-11). A contact is one organisation at one meeting.</text><text x="24" y="714" font-size="11" fill="#5b646b">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 12 Dec 2026</text>
+<text x="24" y="708" font-size="11" fill="#5b646b">Source: European Parliament, Legislative Observatory (Transparency section), read 2026-12-19; categories of the EU Transparency Register (export of</text>
+<text x="24" y="724" font-size="11" fill="#5b646b">2026-12-18). A contact is one organisation at one meeting.</text><text x="24" y="740" font-size="11" fill="#5b646b">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 19 Dec 2026</text>
 </svg>
 
 </svg>

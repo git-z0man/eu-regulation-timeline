@@ -58,11 +58,11 @@ iii) On the establishment of a **national entry point for cyber security and dat
 
 13. The proposed corresponding new recital 40a states that the transfer of personal data relying on such a derogation includes the implementation, application and compliance with international agreements or administrative arrangements on mutual assistance or cooperation in tax matters concluded by a Member State with a third country or an international organisation where personal data are exchanged on a periodic or automated basis. In such cases, Member States should ensure that appropriate safeguards are provided so that the level of protection guaranteed by the GDPR is not undermined.
 
-14. In the latest Presidency compromise text in Annex which includes the above adjustments in response to delegations’ requests, changes as compared to the Commission’s proposal are indicated in **bold** and ~~strikethrough~~. Changes as compared to the previous compromise text ^(7) issued on 18 June 2026 are underlined.
+14. In the latest ++Presidency compromise text++ in ++Annex++ which includes the above adjustments in response to delegations’ requests, changes as compared to the Commission’s proposal are indicated in **bold** and ~~strikethrough~~. Changes as compared to the previous compromise text ^(7) issued on 18 June 2026 are ++underlined++.
 
 **III.** ++**CONCLUSION**++
 
-15. In view of the above, the Permanent Representatives Committee is therefore invited to confirm agreement on the text of the mandate for negotiations with the European Parliament, as set out in the Annex to this Note, to enable the Presidency to conduct those negotiations.
+15. In view of the above, the ++Permanent Representatives Committee++ is therefore invited to confirm agreement on the text of the mandate for negotiations with the European Parliament, as set out in the Annex to this Note, to enable the Presidency to conduct those negotiations.
 
 16. In accordance with the approach to legislative transparency endorsed by Coreper on 14 July 2023, and in full consistency with Regulation (EC) 1049/2001 and the Council's Rules of Procedure, the text of the mandate thus agreed will be made public unless the Permanent Representatives Committee objects.
 
@@ -965,7 +965,7 @@ Any decision revoking the right to use the label as referred to in the first sub
 
 - (4) Public sector bodies shall ensure that any charges can also be paid online through widely available cross-border payment services, without discrimination based on the place of establishment of the payment service provider, the place of issue of the payment instrument or the location of the payment account within the Union.
 
-~~4a.~~ ~~4b.~~
+++~~4a.~~++ ++~~4b.~~++
 
 <a id="art-32la"></a>
 ### Article 32la – Procedure for re-quests for re-use

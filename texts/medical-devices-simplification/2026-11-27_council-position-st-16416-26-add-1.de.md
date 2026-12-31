@@ -9,7 +9,7 @@ retrieved: '2026-12-04'
 converter: tools/pdf2md.py
 counts:
   recitals: 61
-  articles: 52
+  articles: 56
   annexes: 0
 official_source: https://data.consilium.europa.eu/doc/document/ST-16416-2026-ADD-1/de/pdf
 reuse: '© European Union, Council of the EU (Council register). Reuse: Council Decision (EU) 2017/1842, Article 6: source acknowledged, meaning not distorted, no liability of the Council.'
@@ -24,7 +24,7 @@ extraction: Text extracted from the PDF text layer; headers, footers and page nu
 
 **16416/26** **ADD 1** **Interinstitutionelles Dossier:** ++**2025/0404(COD)**++ **SAN 833** **PHARM 210** **MI 1270** **COMPET 1439** **CODEC 2285** ++**VERMERK**++ Absender: Generalsekretariat des Rates Empfänger: Rat Betr.: Vorschlag für eine VERORDNUNG DES EUROPÄISCHEN PARLAMENTS UND DES RATES zur Änderung der Verordnungen (EU) 2017/745 und (EU) 2017/746 hinsichtlich der Vereinfachung und Verringerung der Belastungen durch die Vorschriften für Medizinprodukte und In-vitro-Diagnostika sowie zur Änderung der Verordnung (EU) 2022/123 hinsichtlich der Unterstützung der Europäischen Arzneimittel-Agentur für die Expertengremien für Medizinprodukte und zur Änderung der Verordnung (EU) 2024/1689 hinsichtlich der Liste der in Anhang I genannten Harmonisierungsrechtsvorschriften der Union – Allgemeine Ausrichtung
 
-Die Delegationen erhalten in der Anlage den Kompromissvorschlag des Vorsitzes für den eingangs genannten Vorschlag.
+Die Delegationen erhalten in der ++Anlage++ den Kompromissvorschlag des Vorsitzes für den eingangs genannten Vorschlag.
 
 ++**ANLAGE**++ **VERORDNUNG DES EUROPÄISCHEN PARLAMENTS UND DES RATES** **zur Änderung der Verordnungen (EU) 2017/745 und (EU) 2017/746 zwecks Vereinfachung** **der Vorschriften über Medizinprodukte und In-vitro-Diagnostika und Reduzierung des mit** **ihnen verbundenen Aufwands sowie zur Änderung der Verordnung (EU) 2022/123** **hinsichtlich der Unterstützung der Expertengremien für Medizinprodukte durch die** **Europäische Arzneimittel-Agentur und zur Änderung der Verordnung (EU) 2024/1689** **hinsichtlich der in ihrem Anhang I enthaltenen Liste der Harmonisierungsrechtsvorschriften** **der Union** (Text von Bedeutung für den EWR)
 
@@ -1182,7 +1182,10 @@ Kommt der Wirkung des Medizinprodukts jedoch eine hauptsächliche und keine unte
 
 78. ‚Reallabor der Union‘ bezeichnet eine von der Kommission eingerichtete kontrollierte Umgebung zur Erprobung über einen begrenzten Zeitraum von alternativen oder neuen regulatorischen Anforderungen oder Durchsetzungspraktiken sowie zur Bewertung ihrer Validität im Vergleich zu den bestehenden Anforderungen und Praktiken nach dieser Verordnung.“
 
-3. Artikel 3 erhält folgende Fassung: „Artikel 3 **Rechtlicher Status von Produkten**
+3. Artikel 3 erhält folgende Fassung: „
+
+<a id="ins-2017-746-art-3"></a>
+### Artikel 3 – Rechtlicher Status von Produkten
 
 - (1) Auf hinreichend begründeten Antrag eines Herstellers oder eines Bevollmächtigten oder auf eigene Initiative stellt die zuständige Behörde des Mitgliedstaats, in dem der Hersteller oder Bevollmächtigte niedergelassen ist (im Folgenden ‚verantwortliche zuständige Behörde‘), nach Einholung von Informationen des Herstellers oder Bevollmächtigten und gegebenenfalls der Benannten Stelle, die die Bescheinigung für dieses Produkt ausgestellt hat, fest, ob ein bestimmtes Produkt des Herstellers unter die Begriffsbestimmung für In-vitro-Diagnostikum gemäß Artikel 2 Nummer 1 oder unter die Begriffsbestimmung für Zubehör eines In-vitro-Diagnostikums gemäß Artikel 2 Nummer 4 fällt.
 
@@ -1551,7 +1554,10 @@ Gegebenenfalls begrenzt die Benannte Stelle die Gültigkeit der Bescheinigung un
 
 31. Artikel 49 Absatz 5 erhält folgende Fassung: „(5) Die Benannten Stellen und ihre Mitarbeiter führen ihre Konformitätsbewertungstätigkeiten im öffentlichen Interesse und mit höchster beruflicher Integrität und der erforderlichen technischen und wissenschaftlichen Kompetenz in dem betreffenden Bereich durch; sie dürfen keinerlei Druck oder Einflussnahme, insbesondere finanzieller Art, ausgesetzt sein, der/die sich auf ihre Beurteilung oder die Ergebnisse ihrer Konformitätsbewertungstätigkeit auswirken könnte und der/die insbesondere von Personen oder Personengruppen ausgeht, die ein Interesse am Ergebnis dieser Tätigkeiten haben.“
 
-32. Artikel 50 erhält folgende Fassung: „Artikel 50 **Mechanismus zur Kontrolle von Konformitätsbewertungen**
+32. Artikel 50 erhält folgende Fassung: „
+
+<a id="ins-2017-746-art-50"></a>
+### Artikel 50 – Mechanismus zur Kontrolle von Konformitätsbewertungen
 
 - (1) Die Koordinierungsgruppe Medizinprodukte oder die Kommission kann sich auf der Grundlage begründeter Bedenken und nach Absprache mit der für Benannte Stellen zuständigen Behörde in Bezug auf die Sicherheit und die Leistung eines Produkts, das unter Mitwirkung einer Benannten Stelle einer Konformitätsbewertung unterzogen wurde, durch ein Expertengremium beraten lassen. Zu diesem Zweck kann die Koordinierungsgruppe Medizinprodukte oder die Kommission die Benannte Stelle, die die Bescheinigung für das betreffende Produkt ausgestellt hat, auffordern, dem Expertengremium ihren Bericht über die Begutachtung der Leistungsbewertung sowie alle nachfolgenden Überwachungsbewertungsberichte zu diesem Produkt vorzulegen. Das Expertengremium kann die Benannte Stelle oder den Hersteller auffordern, etwaige zusätzliche für seine Beratung erforderliche Informationen vorzulegen.
 
@@ -1796,7 +1802,10 @@ Die Mitgliedstaaten können verlangen, dass Informationen oder Unterlagen gemä�
 
 75. Artikel 105 wird gestrichen;
 
-75a. Folgender Artikel 106a wird eingefügt: „Artikel 106a **Nichtkonformität der Wirtschaftsakteure**
+75a. Folgender Artikel 106a wird eingefügt: „
+
+<a id="ins-2017-746-art-106a"></a>
+### Artikel 106a – Nichtkonformität der Wirtschaftsakteure
 
 Stellen die zuständigen Behörden eines Mitgliedstaats auf der Grundlage von Vigilanz- oder Marktüberwachungsdaten oder anderen Informationen fest, dass ein Wirtschaftsakteur die für ihn nach dieser Verordnung geltenden Verpflichtungen nicht einhält, so fordern sie diesen Wirtschaftsakteur unbeschadet der Artikel 94 bis 98 auf, die betreffende Nichtkonformität innerhalb eines der Nichtkonformität angemessenen, eindeutig festgelegten und dem Wirtschaftsakteur mitgeteilten Zeitraums zu beheben.
 
@@ -1818,7 +1827,10 @@ Der Hersteller informiert die vorgesehenen Anwender gegebenenfalls im Kurzberich
 
 Mindestens alle sieben Jahre beantragt der Hersteller bei einem Expertengremium gemäß Artikel 106 der Verordnung (EU) 2017/745 eine Stellungnahme, in der die Erfüllung der Kriterien für ein Medizinprodukt für seltene Erkrankungen, wie in Artikel 48a Absatz 3 dieser Verordnung festgelegt, bestätigt wird. Die Stellungnahme des Expertengremiums wird dem Hersteller und der zuständigen Behörde in dem Mitgliedstaat, in dem der Hersteller ansässig ist, zur Verfügung gestellt.
 
-Gibt das Expertengremium eine negative Stellungnahme ab, so entscheidet die zuständige Behörde unter gebührender Berücksichtigung dieser Stellungnahme, ob ein fortgesetztes Inverkehrbringen oder eine fortgesetzte Inbetriebnahme des Produkts gemäß diesem Absatz nicht mehr angemessen ist. Entscheidet die zuständige Behörde, dass dies nicht mehr angemessen ist, so darf das Produkt gemäß diesem Absatz höchstens ein Jahr nach der Entscheidung der zuständigen Behörde weiter in Verkehr gebracht oder in Betrieb genommen werden; danach findet Artikel 5 Anwendung.“ 78a. Folgender Artikel 110a wird angefügt: „Artikel 110a **Zusätzliche Übergangsbestimmungen im Zusammenhang mit den Änderungen durch die** **Verordnung (EU) [..../....]**
+Gibt das Expertengremium eine negative Stellungnahme ab, so entscheidet die zuständige Behörde unter gebührender Berücksichtigung dieser Stellungnahme, ob ein fortgesetztes Inverkehrbringen oder eine fortgesetzte Inbetriebnahme des Produkts gemäß diesem Absatz nicht mehr angemessen ist. Entscheidet die zuständige Behörde, dass dies nicht mehr angemessen ist, so darf das Produkt gemäß diesem Absatz höchstens ein Jahr nach der Entscheidung der zuständigen Behörde weiter in Verkehr gebracht oder in Betrieb genommen werden; danach findet Artikel 5 Anwendung.“ 78a. Folgender Artikel 110a wird angefügt: „
+
+<a id="ins-2017-746-art-110a"></a>
+### Artikel 110a – Zusätzliche Übergangsbestimmungen im Zusammenhang mit den Änderungen durch die Verordnung (EU) [..../....]
 
 - (1) Abweichend von Artikel 5 und unbeschadet des Artikels 110 Absätze 3 bis 3e dürfen Produkte, für die vor dem... [Tag des Geltungsbeginns dieser Verordnung] gemäß Artikel 51 dieser Verordnung eine Bescheinigung ausgestellt wurde, und Produkte, für die das Konformitätsbewertungsverfahren gemäß Artikel 48 keine Beteiligung einer Benannten Stelle erfordert und die vor dem... [Tag des Geltungsbeginns dieser Verordnung] gemäß Artikel 26 Absatz 1 in Eudamed registriert wurden, in Verkehr gebracht oder in Betrieb genommen werden, ohne dass eine neue oder zusätzliche Konformitätsbewertung durchgeführt werden muss. Anhang IX Abschnitte 2.4 und 4.11, Anhang X Abschnitt 5 bzw. Anhang XI Abschnitt 3.4 gelten für Änderungen, die einer vorherigen Genehmigung bedürfen.
 
