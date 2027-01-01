@@ -1,6 +1,6 @@
 # Legislative procedure – Public Procurement Act – COM(2026) 590 (proposal)
 
-Procedure 2026/0265(COD), as of 23 Dec 2026.
+Procedure 2026/0265(COD), as of 1 Jan 2027.
 Drawing: [public-procurement-act.svg](public-procurement-act.svg), [public-procurement-act.pdf](public-procurement-act.pdf) · Web page: [public-procurement-act.html](public-procurement-act.html)
 
 ## Status and next steps
@@ -120,10 +120,10 @@ Every document the Council register, the EU database of the Parliament of Austri
 | 2026-12-07 | [ST 16893/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108371) | council-note | Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover note from the Senate of the Parliament of the Czech Republic | not public\* | – | – | – |
 | 2026-12-08 | [WK 19051/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/108678) | council-note | Public Procurement Act: Proposal for a Regulation of the European Parliament and of the Council on public contracts and concessions, repealing Directives … | not public\* | Release expected about 2027-01-04 | – | – |
 | 2026-12-17 | [WK 19715/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/110822) | council-note | Working Party on Competitiveness and Growth (Public Procurement) on 9 and 10 December 2026 - Presentation by the Presidency and the forthcoming LT Presidency | not public\* | – | – | – |
-| 2026-12-22 | [ST 17525/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/111450) | council-note | [12969/26, ADDs 1-5 - COM(2026) 590] - Opinion on the application of the Principles of Subsidiarity and Proportionality | not public\* | – | – | – |
-| 2026-12-22 | [ST 17542/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/111453) | council-note | [12969/26, ADDs 1-5 - COM(2026) 590] - Opinion on the application of the Principles of Subsidiarity and Proportionality | not public\* | – | – | – |
+| 2026-12-22 | [ST 17525/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/111450) | council-note | [12969/26, ADDs 1-5 - COM(2026) 590] - Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover note from the Parliament of the … | not public\* | – | – | – |
+| 2026-12-22 | [ST 17542/26](https://www.parlament.gv.at/gegenstand/XXVIII/EU/111453) | council-note | [12969/26, ADDs 1-5 - COM(2026) 590] - Opinion on the application of the Principles of Subsidiarity and Proportionality - Cover note from the Italian Chamber … | not public\* | – | – | – |
 
-\* Not public: the registers are checked again daily until the document is released; last check 2026-12-23.
+\* Not public: the registers are checked again daily until the document is released; last check 2027-01-01.
 
 4 documents that the official procedure file listed for this procedure earlier are no longer linked to it there, meeting agendas included: [list](unlinked.md).
 

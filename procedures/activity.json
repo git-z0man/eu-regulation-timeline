@@ -1,6 +1,19 @@
 {
  "items": [
   {
+   "date": "2027-01-01",
+   "act": "cra",
+   "title": "CRA",
+   "actor": "CYBER EUSR",
+   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
+   "doc": "EN 304 625",
+   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
+   "key": "eso-DEN/CYBER-EUS-0017-2027-01-01",
+   "page": "cra",
+   "type": "Standardisation",
+   "hub": "standardisation"
+  },
+  {
    "date": "2026-12-28",
    "act": "cra",
    "title": "CRA",
@@ -142,19 +155,6 @@
    "page": "ehds",
    "type": "Committees",
    "hub": null
-  },
-  {
-   "date": "2026-12-23",
-   "act": "cra",
-   "title": "CRA",
-   "actor": "CYBER EUSR",
-   "label": "EN 304 625 – Cybersecurity requirements for physical and virtual network interfaces: Approval Stage – Draft Review after PE",
-   "doc": "EN 304 625",
-   "url": "https://portal.etsi.org/webapp/WorkProgram/Report_WorkItem.asp?WKI_ID=74860",
-   "key": "eso-DEN/CYBER-EUS-0017-2026-12-23",
-   "page": "cra",
-   "type": "Standardisation",
-   "hub": "standardisation"
   },
   {
    "date": "2026-12-22",
@@ -717,6 +717,19 @@
    "doc": "ST 17079/26",
    "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110648",
    "key": "ST 17079/26",
+   "page": "industrial-accelerator-act",
+   "type": "Legislation",
+   "listed": "council-position"
+  },
+  {
+   "date": "2026-12-16",
+   "act": "industrial-accelerator-act",
+   "title": "Industrial Accelerator Act – COM(2026) 100 (proposal)",
+   "actor": "Council",
+   "label": "Mandate for negotiations with the European Parliament (not public)",
+   "doc": "ST 17079/26 COR 1",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/110798",
+   "key": "ST 17079/26 COR 1",
    "page": "industrial-accelerator-act",
    "type": "Legislation",
    "listed": "council-position"
@@ -2009,6 +2022,19 @@
    "page": "ai-act",
    "type": "Committees",
    "hub": "committees"
+  },
+  {
+   "date": "2026-11-26",
+   "act": "medical-devices-simplification",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "Council",
+   "label": "General approach (not public)",
+   "doc": "ST 15342/26 ADD 1 COR 1",
+   "url": "https://www.parlament.gv.at/gegenstand/XXVIII/EU/106523",
+   "key": "ST 15342/26 ADD 1 COR 1",
+   "page": "medical-devices-simplification",
+   "type": "Legislation",
+   "listed": "council-position"
   },
   {
    "date": "2026-11-26",
@@ -5230,6 +5256,18 @@
    "page": "cra",
    "type": "Standardisation",
    "hub": "standardisation"
+  },
+  {
+   "date": "2026-10-13",
+   "act": "nis2-amendment",
+   "title": "Targeted amendment of NIS-2 (simplification, alignment with CSA2) – COM(2026) 13 (proposal)",
+   "actor": "Consultative bodies",
+   "label": "Committee of the Regions opinion",
+   "doc": "CELEX 52026IR0983",
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026IR0983",
+   "key": "CELEX 52026IR0983",
+   "page": "nis2-amendment",
+   "type": "Legislation"
   },
   {
    "date": "2026-10-13",
@@ -8942,6 +8980,18 @@
    "page": "espr",
    "type": "Committees",
    "hub": null
+  },
+  {
+   "date": "2026-06-05",
+   "act": "medical-devices-simplification",
+   "title": "Simplification of the medical devices rules – COM(2025) 1023 (proposal)",
+   "actor": "Council",
+   "label": "Regulation to simplify rules on medical and in vitro diagnostic devices - Progress report",
+   "doc": "ST 9801/26",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-9801-2026-INIT/en/pdf",
+   "key": "ST 9801/26",
+   "page": "medical-devices-simplification",
+   "type": "Legislation"
   },
   {
    "date": "2026-06-05",

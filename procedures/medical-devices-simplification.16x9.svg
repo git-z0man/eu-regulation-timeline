@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1080" viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#ffffff"/>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family='"Source Sans 3", Helvetica, Arial, sans-serif' x="48" y="48" width="1824" height="984" viewBox="0 0 1800 884" preserveAspectRatio="xMidYMid meet">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" font-family='"Source Sans 3", Helvetica, Arial, sans-serif' x="48" y="48" width="1824" height="984" viewBox="0 0 1800 897" preserveAspectRatio="xMidYMid meet">
 <metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:creator>Steffen Zimmermann</dc:creator><dc:source>https://git-z0man.github.io/eu-regulation-timeline/</dc:source><dc:rights>Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0</dc:rights><cc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/></cc:Work></rdf:RDF></metadata>
-<rect width="1800" height="884" fill="#ffffff"/>
-<g class="procedure" data-route="" data-state="ongoing" data-as_of="2026-12-23">
+<rect width="1800" height="897" fill="#ffffff"/>
+<g class="procedure" data-route="" data-state="ongoing" data-as_of="2026-12-31">
 <text font-size="18" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="28.3">Legislative procedure – Simplification of the medical devices rules – COM(2025) 1023 (proposal)</tspan></text>
-<text font-size="11" fill="#454c53" text-anchor="start"><tspan x="24.0" y="48.9">Procedure 2025/0404(COD). State as of 23 Dec 2026: steps done and in progress are marked. Upper part: the ordinary legislative procedure (Art. 294 TFEU); lower part: the act&#x27;s procedure over time. Every event cites its source (see medical-devices-simplification.html).</tspan></text>
+<text font-size="11" fill="#454c53" text-anchor="start"><tspan x="24.0" y="48.9">Procedure 2025/0404(COD). State as of 31 Dec 2026: steps done and in progress are marked. Upper part: the ordinary legislative procedure (Art. 294 TFEU); lower part: the act&#x27;s procedure over time. Every event cites its source (see medical-devices-simplification.html).</tspan></text>
 <text font-size="13" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="82.5">Ordinary legislative procedure (Art. 294 TFEU)</tspan></text>
 <rect x="1010.0" y="94.0" width="22.0" height="11.0" fill="#e3eeef" stroke="#0f5a63" stroke-width="1.5"/>
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1041.0" y="102.7">route taken / step done</tspan></text>
@@ -75,27 +75,27 @@
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1424.0" y="398.6">phase</tspan></text>
 <line x1="1470.0" y1="388.0" x2="1470.0" y2="403.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
 <text font-size="9" fill="#454c53" text-anchor="start"><tspan x="1480.0" y="398.6">date of this drawing</tspan></text>
-<line x1="210.0" y1="440.0" x2="210.0" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="317.0" y1="440.0" x2="317.0" y2="800.0" stroke="#b5bac0" stroke-width="1"/>
+<line x1="210.0" y1="440.0" x2="210.0" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="317.0" y1="440.0" x2="317.0" y2="813.0" stroke="#b5bac0" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle" font-weight="bold"><tspan x="317.0" y="435.1">Jan 2026</tspan></text>
-<line x1="423.9" y1="440.0" x2="423.9" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="520.5" y1="440.0" x2="520.5" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="627.5" y1="440.0" x2="627.5" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="423.9" y1="440.0" x2="423.9" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="520.5" y1="440.0" x2="520.5" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="627.5" y1="440.0" x2="627.5" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="627.5" y="435.1">Apr</tspan></text>
-<line x1="731.0" y1="440.0" x2="731.0" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="838.0" y1="440.0" x2="838.0" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="941.5" y1="440.0" x2="941.5" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="731.0" y1="440.0" x2="731.0" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="838.0" y1="440.0" x2="838.0" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="941.5" y1="440.0" x2="941.5" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="941.5" y="435.1">Jul</tspan></text>
-<line x1="1048.5" y1="440.0" x2="1048.5" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1155.5" y1="440.0" x2="1155.5" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1259.0" y1="440.0" x2="1259.0" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1048.5" y1="440.0" x2="1048.5" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1155.5" y1="440.0" x2="1155.5" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1259.0" y1="440.0" x2="1259.0" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle"><tspan x="1259.0" y="435.1">Oct</tspan></text>
-<line x1="1365.9" y1="440.0" x2="1365.9" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1469.5" y1="440.0" x2="1469.5" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1576.4" y1="440.0" x2="1576.4" y2="800.0" stroke="#b5bac0" stroke-width="1"/>
+<line x1="1365.9" y1="440.0" x2="1365.9" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1469.5" y1="440.0" x2="1469.5" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1576.4" y1="440.0" x2="1576.4" y2="813.0" stroke="#b5bac0" stroke-width="1"/>
 <text font-size="9" fill="#454c53" text-anchor="middle" font-weight="bold"><tspan x="1576.4" y="435.1">Jan 2027</tspan></text>
-<line x1="1683.4" y1="440.0" x2="1683.4" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
-<line x1="1780.0" y1="440.0" x2="1780.0" y2="800.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1683.4" y1="440.0" x2="1683.4" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
+<line x1="1780.0" y1="440.0" x2="1780.0" y2="813.0" stroke="#e3e6e9" stroke-width="1"/>
 <rect x="20.0" y="440.0" width="1760.0" height="50.0" fill="#ffffff" stroke="#eceef0"/>
 <rect x="20.0" y="444.0" width="6.0" height="42.0" fill="#2a78d6" stroke="none"/>
 <text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="468.9">European Commission</tspan></text>
@@ -109,15 +109,15 @@
 <rect x="20.0" y="672.0" width="6.0" height="20.0" fill="#eda100" stroke="none" opacity="0.35"/>
 <text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="685.9">Trilogues (informal)</tspan></text>
 <text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="685.1">no events yet</tspan></text>
-<rect x="20.0" y="696.0" width="1760.0" height="76.0" fill="#ffffff" stroke="#eceef0"/>
-<rect x="20.0" y="700.0" width="6.0" height="68.0" fill="#4a3aa7" stroke="none"/>
-<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="737.9">Council</tspan></text>
-<rect x="20.0" y="772.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
-<rect x="20.0" y="776.0" width="6.0" height="20.0" fill="#454c53" stroke="none" opacity="0.35"/>
-<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="789.9">Signature and publication</tspan></text>
-<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="789.1">no events yet</tspan></text>
-<line x1="1545.4" y1="440.0" x2="1545.4" y2="800.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
-<text font-size="9" fill="#0f5a63" text-anchor="middle" font-weight="bold"><tspan x="1545.4" y="810.1">as of 23 Dec 2026</tspan></text>
+<rect x="20.0" y="696.0" width="1760.0" height="89.0" fill="#ffffff" stroke="#eceef0"/>
+<rect x="20.0" y="700.0" width="6.0" height="81.0" fill="#4a3aa7" stroke="none"/>
+<text font-size="11" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="34.0" y="744.4">Council</tspan></text>
+<rect x="20.0" y="785.0" width="1760.0" height="28.0" fill="#fafbfc" stroke="#eceef0"/>
+<rect x="20.0" y="789.0" width="6.0" height="20.0" fill="#454c53" stroke="none" opacity="0.35"/>
+<text font-size="11" fill="#8a9097" text-anchor="start"><tspan x="34.0" y="802.9">Signature and publication</tspan></text>
+<text font-size="9" fill="#8a9097" text-anchor="start"><tspan x="222.0" y="802.1">no events yet</tspan></text>
+<line x1="1573.0" y1="440.0" x2="1573.0" y2="813.0" stroke="#0f5a63" stroke-width="2" stroke-dasharray="5 4"/>
+<text font-size="9" fill="#0f5a63" text-anchor="middle" font-weight="bold"><tspan x="1573.0" y="823.1">as of 31 Dec 2026</tspan></text>
 <rect x="257.8" y="453.0" width="258.0" height="12.0" fill="#ffffff"/>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC1023" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start" font-weight="bold"><tspan x="261.8" y="462.1">16 Dec 2025 · Commission proposal (COM(2025) 1023)</tspan></text></a>
 <a xlink:href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC1023" target="_blank"><title>16 Dec 2025: Commission proposal – COM(2025) 1023</title><polygon points="261.75824175824175,465 269.75824175824175,473 261.75824175824175,481 253.75824175824175,473" fill="#2a78d6" stroke="#14181c" stroke-width="1.5"/></a>
@@ -161,12 +161,14 @@
 <g><title>16 Dec 2026: Plenary refers back for trilogues</title><polygon points="1521.2087912087914,606.5 1526.7087912087914,612 1521.2087912087914,617.5 1515.7087912087914,612" fill="#ffffff" stroke="#1baf7a" stroke-width="1.5"/></g>
 <rect x="820.2" y="722.0" width="487.4" height="12.0" fill="#ffffff"/>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-9114-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="824.2" y="731.1">28 May 2026 · Regulation to simplify rules on medical and in vitro diagnostic devices - … (ST 9114/26)</tspan></text></a>
+<rect x="847.8" y="751.0" width="487.4" height="12.0" fill="#ffffff"/>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-9801-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="851.8" y="760.1">05 Jun 2026 · Regulation to simplify rules on medical and in vitro diagnostic devices - … (ST 9801/26)</tspan></text></a>
 <rect x="1427.5" y="722.0" width="214.8" height="12.0" fill="#ffffff"/>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-15342-2026-INIT/en/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1431.5" y="731.1">20 Nov 2026 · General approach (ST 15342/26)</tspan></text></a>
 <rect x="1451.6" y="751.0" width="214.8" height="12.0" fill="#ffffff"/>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/de/pdf" target="_blank"><text font-size="9" fill="#14181c" text-anchor="start"><tspan x="1455.6" y="760.1">27 Nov 2026 · General approach (ST 16416/26)</tspan></text></a>
-<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="596.5" y="759.9">Working Party on Pharmaceuticals and Medical Devices: 14 meetings (23 Mar 2026 – 12 Nov 2026; ● each)</tspan></text>
-<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="945.0" y="717.9">Meeting of the Working Party on Public Health and of the Working Party on Pharmaceuticals and Medical Devices …: 1 meeting (2 Jul 2026 – 2 Jul 2026; ● each)</tspan></text>
+<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="596.5" y="717.9">Working Party on Pharmaceuticals and Medical Devices: 14 meetings (23 Mar 2026 – 12 Nov 2026; ● each)</tspan></text>
+<text font-size="8.3" fill="#454c53" text-anchor="start"><tspan x="945.0" y="772.9">Meeting of the Working Party on Public Health and of the Working Party on Pharmaceuticals and Medical Devices …: 1 meeting (2 Jul 2026 – 2 Jul 2026; ● each)</tspan></text>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-2027-2026-INIT/en/pdf" target="_blank"><title>23 Mar 2026: Working Party on Pharmaceuticals and Medical Devices: Examination of cluster 1 of the proposal – scope, UDI … – CM 2027/26</title><polygon points="596.4615384615386,738.5 599.9615384615386,742 596.4615384615386,745.5 592.9615384615386,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-2298-2026-INIT/en/pdf" target="_blank"><title>21 Apr 2026: Working Party on Pharmaceuticals and Medical Devices: Examination of cluster 2 of the proposal – Support to … – CM 2298/26</title><polygon points="696.5274725274726,738.5 700.0274725274726,742 696.5274725274726,745.5 693.0274725274726,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-2622-2026-INIT/en/pdf" target="_blank"><title>7 May 2026: Working Party on Pharmaceuticals and Medical Devices: Examination of cluster 3 of the proposal – notified … – CM 2622/26</title><polygon points="751.7362637362637,738.5 755.2362637362637,742 751.7362637362637,745.5 748.2362637362637,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
@@ -174,6 +176,7 @@
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-9114-2026-INIT/en/pdf" target="_blank"><title>28 May 2026: Regulation to simplify rules on medical and in vitro diagnostic devices - Progress report – ST 9114/26</title><polygon points="824.1978021978022,736.5 829.6978021978022,742 824.1978021978022,747.5 818.6978021978022,742" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-2909-2026-INIT/en/pdf" target="_blank"><title>28 May 2026: Working Party on Pharmaceuticals and Medical Devices: Examination of cluster 5 of the proposal – Placing on … – CM 2909/26</title><polygon points="824.1978021978022,738.5 827.6978021978022,742 824.1978021978022,745.5 820.6978021978022,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3008-2026-REV-1/en/pdf" target="_blank"><title>3 Jun 2026: Working Party on Pharmaceuticals and Medical Devices: Examination of cluster 6 of the proposal – Interplay … – CM 3008/26 REV 1</title><polygon points="844.9010989010989,738.5 848.4010989010989,742 844.9010989010989,745.5 841.4010989010989,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
+<a xlink:href="https://data.consilium.europa.eu/doc/document/ST-9801-2026-INIT/en/pdf" target="_blank"><title>5 Jun 2026: Regulation to simplify rules on medical and in vitro diagnostic devices - Progress report – ST 9801/26</title><polygon points="851.8021978021978,736.5 857.3021978021978,742 851.8021978021978,747.5 846.3021978021978,742" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3277-2026-INIT/en/pdf" target="_blank"><title>2 Jul 2026: Meeting of the Working Party on Public Health and of the Working Party on Pharmaceuticals and Medical Devices … – CM 3277/26</title><polygon points="944.967032967033,738.5 948.467032967033,742 944.967032967033,745.5 941.467032967033,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3278-2026-INIT/en/pdf" target="_blank"><title>3 Jul 2026: Working Party on Pharmaceuticals and Medical Devices: cluster 2 – Exchange of views (document to be … – CM 3278/26</title><polygon points="948.4175824175824,738.5 951.9175824175824,742 948.4175824175824,745.5 944.9175824175824,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-3481-2026-INIT/en/pdf" target="_blank"><title>15 Jul 2026: Working Party on Pharmaceuticals and Medical Devices: cluster 3 and 4 – Exchange of views = Block 1 – … – CM 3481/26</title><polygon points="989.8241758241759,738.5 993.3241758241759,742 989.8241758241759,745.5 986.3241758241759,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
@@ -185,10 +188,10 @@
 <a xlink:href="https://data.consilium.europa.eu/doc/document/CM-4831-2026-INIT/en/pdf" target="_blank"><title>12 Nov 2026: Working Party on Pharmaceuticals and Medical Devices: = Exchange of views on the fourth compromise proposed … – CM 4831/26</title><polygon points="1403.89010989011,738.5 1407.39010989011,742 1403.89010989011,745.5 1400.39010989011,742" fill="#4a3aa7" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-15342-2026-INIT/en/pdf" target="_blank"><title>20 Nov 2026: General approach – ST 15342/26</title><polygon points="1431.4945054945056,736.5 1436.9945054945056,742 1431.4945054945056,747.5 1425.9945054945056,742" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
 <a xlink:href="https://data.consilium.europa.eu/doc/document/ST-16416-2026-INIT/de/pdf" target="_blank"><title>27 Nov 2026: General approach – ST 16416/26</title><polygon points="1455.6483516483515,736.5 1461.1483516483515,742 1455.6483516483515,747.5 1450.1483516483515,742" fill="#ffffff" stroke="#4a3aa7" stroke-width="1.5"/></a>
-<text font-size="11" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="831.9">Notes</tspan></text>
-<text font-size="9" fill="#6f757b" text-anchor="start"><tspan x="24.0" y="849.1">Labels are shortened; the procedure page lists every event in full with its document and source. Sources: EP Open Data API (procedure events), Cellar procedure file, Council register documents and agendas, EUR-Lex. Our own compilation, not an official record.</tspan></text>
+<text font-size="11" fill="#222222" text-anchor="start" font-weight="bold"><tspan x="24.0" y="844.9">Notes</tspan></text>
+<text font-size="9" fill="#6f757b" text-anchor="start"><tspan x="24.0" y="862.1">Labels are shortened; the procedure page lists every event in full with its document and source. Sources: EP Open Data API (procedure events), Cellar procedure file, Council register documents and agendas, EUR-Lex. Our own compilation, not an official record.</tspan></text>
 </g>
-<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1776.0" y="875.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 23 Dec 2026</tspan></text>
+<text font-size="10" fill="#5b646b" text-anchor="end"><tspan x="1776.0" y="888.5">Steffen Zimmermann, git-z0man.github.io/eu-regulation-timeline, CC BY 4.0 · as of 31 Dec 2026</tspan></text>
 </svg>
 
 </svg>
