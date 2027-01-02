@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "views": [
   {
    "key": "all",
@@ -18,7 +18,7 @@
     {
      "date": "2027-01-01",
      "act": "Cyber Resilience Act",
-     "text": "3 standardisation projects moved on, e.g. EN 304 625: Approval Stage – Draft Review after PE",
+     "text": "2 standardisation projects moved on, e.g. EN 304 625: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": true
     }
@@ -33,7 +33,7 @@
     {
      "date": "2027-01-01",
      "act": "Cyber Resilience Act",
-     "text": "3 standardisation projects moved on, e.g. EN 304 625: Approval Stage – Draft Review after PE",
+     "text": "2 standardisation projects moved on, e.g. EN 304 625: Approval Stage – Draft Review after PE",
      "url": "acts/cra.html#standardisation",
      "top": true
     }
